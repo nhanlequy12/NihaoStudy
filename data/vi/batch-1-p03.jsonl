@@ -8,7 +8,7 @@
 {"hz":"请坐","vi":"mời ngồi","hv":"thỉnh tọa","pos_vi":"cụm từ","ex":["您好，请坐。","Nín hǎo, qǐngzuò.","Chào anh, mời ngồi."]}
 {"hz":"半年","vi":"nửa năm","hv":"bán niên","pos_vi":"danh từ","ex":["我学了半年中文。","Wǒ xué le bànnián Zhōngwén.","Tôi đã học tiếng Trung nửa năm."]}
 {"hz":"听写","vi":"nghe viết, viết chính tả","hv":"thính tả","pos_vi":"động từ, danh từ","ex":["老师让我们听写。","Lǎoshī ràng wǒmen tīngxiě.","Cô giáo cho chúng tôi nghe viết."]}
-{"hz":"面条儿","vi":"mì, mì sợi","hv":"diện điều nhi","pos_vi":"danh từ","ex":["我想吃面条儿。","Wǒ xiǎng chī miàntiáor.","Tôi muốn ăn mì."]}
+{"hz":"面条儿","vi":"mì, mì sợi","hv":"miến điều nhi","pos_vi":"danh từ","ex":["我想吃面条儿。","Wǒ xiǎng chī miàntiáor.","Tôi muốn ăn mì."]}
 {"hz":"男孩儿","vi":"bé trai, cậu bé","hv":"nam hài nhi","pos_vi":"danh từ","ex":["那个男孩儿很高。","Nàge nánháir hěn gāo.","Cậu bé kia rất cao."]}
 {"hz":"一下儿","vi":"một chút, một lát (sau động từ); bỗng chốc","hv":"nhất hạ nhi","pos_vi":"số lượng từ","ex":["你等一下儿。","Nǐ děng yíxiàr.","Bạn đợi một lát."]}
 {"hz":"有一些","vi":"có một số, có một ít; hơi, có phần","hv":"hữu nhất ta","pos_vi":"cụm từ","ex":["我有一些问题。","Wǒ yǒu yìxiē wèntí.","Tôi có một số câu hỏi."]}
@@ -83,7 +83,7 @@
 {"hz":"排","vi":"xếp, sắp xếp; hàng, dãy; (lượng từ) hàng, dãy","hv":"bài","pos_vi":"động từ, lượng từ, danh từ","ex":["我们坐在第一排。","Wǒmen zuò zài dì-yī pái.","Chúng tôi ngồi ở hàng đầu."]}
 {"hz":"留下","vi":"để lại; ở lại","hv":"lưu hạ","pos_vi":"động từ","ex":["请留下你的电话。","Qǐng liúxià nǐ de diànhuà.","Vui lòng để lại số điện thoại."]}
 {"hz":"日子","vi":"ngày; ngày tháng, cuộc sống","hv":"nhật tử","pos_vi":"danh từ","ex":["今天是个好日子。","Jīntiān shì ge hǎo rìzi.","Hôm nay là một ngày đẹp."]}
-{"hz":"心里","vi":"trong lòng, trong bụng","hv":"tâm lí","pos_vi":"danh từ","ex":["我心里很高兴。","Wǒ xīnli hěn gāoxìng.","Trong lòng tôi rất vui."]}
+{"hz":"心里","vi":"trong lòng, trong bụng","hv":"tâm lý","pos_vi":"danh từ","ex":["我心里很高兴。","Wǒ xīnli hěn gāoxìng.","Trong lòng tôi rất vui."]}
 {"hz":"全国","vi":"toàn quốc, cả nước","hv":"toàn quốc","pos_vi":"danh từ","ex":["他在全国都很有名。","Tā zài quánguó dōu hěn yǒumíng.","Anh ấy nổi tiếng khắp cả nước."]}
 {"hz":"街","vi":"phố, đường phố","hv":"nhai","pos_vi":"danh từ","ex":["我们去街上走走。","Wǒmen qù jiē shàng zǒuzou.","Chúng ta ra phố dạo một chút."]}
 {"hz":"笔","vi":"bút; (lượng từ cho khoản tiền) khoản","hv":"bút","pos_vi":"danh từ, lượng từ","ex":["你有笔吗？","Nǐ yǒu bǐ ma?","Bạn có bút không?"]}

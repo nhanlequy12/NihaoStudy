@@ -4,12 +4,12 @@
 {"hz":"时差","vi":"chênh lệch múi giờ; tình trạng mệt do lệch múi giờ","hv":"thời sai","pos_vi":"danh từ","ex":["我刚到，还在倒时差。","Wǒ gāng dào, hái zài dǎo shíchā.","Tôi vừa đến, vẫn đang điều chỉnh lệch múi giờ."]}
 {"hz":"敷衍","vi":"qua loa, đối phó, làm cho có","hv":"phu diễn","pos_vi":"động từ","ex":["他总是敷衍我。","Tā zǒngshì fūyǎn wǒ.","Anh ấy lúc nào cũng đối phó cho qua với tôi."]}
 {"hz":"运算","vi":"tính toán; phép tính","hv":"vận toán","pos_vi":"động từ, danh từ","ex":["电脑的运算速度很快。","Diànnǎo de yùnsuàn sùdù hěn kuài.","Tốc độ tính toán của máy tính rất nhanh."]}
-{"hz":"瓦解","vi":"tan rã, sụp đổ; làm tan rã","hv":"ngoã giải","pos_vi":"động từ","ex":["敌人的防线瓦解了。","Dírén de fángxiàn wǎjiě le.","Phòng tuyến của địch đã tan rã."]}
-{"hz":"多元化","vi":"đa dạng hoá, đa nguyên hoá","hv":"đa nguyên hoá","pos_vi":"động từ, tính từ","ex":["现在的社会越来越多元化。","Xiànzài de shèhuì yuèláiyuè duōyuánhuà.","Xã hội ngày nay ngày càng đa dạng."]}
+{"hz":"瓦解","vi":"tan rã, sụp đổ; làm tan rã","hv":"ngõa giải","pos_vi":"động từ","ex":["敌人的防线瓦解了。","Dírén de fángxiàn wǎjiě le.","Phòng tuyến của địch đã tan rã."]}
+{"hz":"多元化","vi":"đa dạng hóa, đa nguyên hóa","hv":"đa nguyên hóa","pos_vi":"động từ, tính từ","ex":["现在的社会越来越多元化。","Xiànzài de shèhuì yuèláiyuè duōyuánhuà.","Xã hội ngày nay ngày càng đa dạng."]}
 {"hz":"攀登","vi":"leo, trèo; vươn tới (đỉnh cao)","hv":"phàn đăng","pos_vi":"động từ","ex":["他们成功攀登了那座高山。","Tāmen chénggōng pāndēng le nà zuò gāoshān.","Họ đã leo thành công lên ngọn núi cao ấy."]}
 {"hz":"颠簸","vi":"xóc nảy, chòng chành; long đong vất vả","hv":"điên bá","pos_vi":"động từ","ex":["山路很颠簸。","Shānlù hěn diānbǒ.","Đường núi rất xóc."]}
 {"hz":"以至","vi":"đến nỗi, đến mức; cho đến (cũng viết 以至于)","hv":"dĩ chí","pos_vi":"liên từ","ex":["他太紧张了，以至说不出话来。","Tā tài jǐnzhāng le, yǐzhì shuō bu chū huà lái.","Anh ấy căng thẳng đến mức không nói nên lời."]}
-{"hz":"摧残","vi":"tàn phá, giày vò, huỷ hoại","hv":"tồi tàn","pos_vi":"động từ","ex":["战争摧残了这座城市。","Zhànzhēng cuīcán le zhè zuò chéngshì.","Chiến tranh đã tàn phá thành phố này."]}
+{"hz":"摧残","vi":"tàn phá, giày vò, hủy hoại","hv":"tồi tàn","pos_vi":"động từ","ex":["战争摧残了这座城市。","Zhànzhēng cuīcán le zhè zuò chéngshì.","Chiến tranh đã tàn phá thành phố này."]}
 {"hz":"英明","vi":"anh minh, sáng suốt","hv":"anh minh","pos_vi":"tính từ","ex":["这是一个英明的决定。","Zhè shì yí ge yīngmíng de juédìng.","Đây là một quyết định sáng suốt."]}
 {"hz":"法人","vi":"pháp nhân","hv":"pháp nhân","pos_vi":"danh từ","ex":["他是公司的法人代表。","Tā shì gōngsī de fǎrén dàibiǎo.","Ông ấy là người đại diện theo pháp luật của công ty."]}
 {"hz":"羞耻","vi":"xấu hổ, nhục nhã; nỗi hổ thẹn","hv":"tu sỉ","pos_vi":"danh từ, tính từ","ex":["说谎是一件羞耻的事。","Shuōhuǎng shì yí jiàn xiūchǐ de shì.","Nói dối là việc đáng xấu hổ."]}
@@ -22,7 +22,7 @@
 {"hz":"停滞","vi":"đình trệ, ngưng trệ","hv":"đình trệ","pos_vi":"động từ","ex":["经济发展停滞了。","Jīngjì fāzhǎn tíngzhì le.","Sự phát triển kinh tế bị đình trệ."]}
 {"hz":"反动","vi":"phản động; phản ứng ngược","hv":"phản động","pos_vi":"tính từ, danh từ","ex":["他们散布反动言论。","Tāmen sànbù fǎndòng yánlùn.","Chúng phát tán luận điệu phản động."]}
 {"hz":"气压","vi":"khí áp, áp suất không khí","hv":"khí áp","pos_vi":"danh từ","ex":["山上气压比较低。","Shān shàng qìyā bǐjiào dī.","Trên núi khí áp khá thấp."]}
-{"hz":"无动于衷","vi":"dửng dưng, thờ ơ, không động lòng","hv":"vô động ư trung","pos_vi":"thành ngữ","ex":["看到别人哭，他却无动于衷。","Kàndào biérén kū, tā què wúdòngyúzhōng.","Thấy người khác khóc, anh ta vẫn dửng dưng."]}
+{"hz":"无动于衷","vi":"dửng dưng, thờ ơ, không động lòng","hv":"vô động vu trung","pos_vi":"thành ngữ","ex":["看到别人哭，他却无动于衷。","Kàndào biérén kū, tā què wúdòngyúzhōng.","Thấy người khác khóc, anh ta vẫn dửng dưng."]}
 {"hz":"不择手段","vi":"bất chấp thủ đoạn","hv":"bất trạch thủ đoạn","pos_vi":"thành ngữ","ex":["他为了赚钱不择手段。","Tā wèile zhuànqián bùzéshǒuduàn.","Hắn bất chấp thủ đoạn để kiếm tiền."]}
 {"hz":"迁徙","vi":"di cư, di chuyển chỗ ở","hv":"thiên tỉ","pos_vi":"động từ","ex":["每年冬天，这些鸟向南迁徙。","Měi nián dōngtiān, zhèxiē niǎo xiàng nán qiānxǐ.","Mỗi mùa đông, những con chim này di cư về phương nam."]}
 {"hz":"过问","vi":"hỏi đến, quan tâm đến; can thiệp","hv":"quá vấn","pos_vi":"động từ","ex":["这件事你别过问了。","Zhè jiàn shì nǐ bié guòwèn le.","Việc này anh đừng can thiệp nữa."]}
@@ -43,7 +43,7 @@
 {"hz":"贬低","vi":"hạ thấp, chê bai, coi thường","hv":"biếm đê","pos_vi":"động từ","ex":["不要贬低别人来抬高自己。","Búyào biǎndī biérén lái táigāo zìjǐ.","Đừng hạ thấp người khác để nâng mình lên."]}
 {"hz":"狠心","vi":"nhẫn tâm; đành lòng, quyết tâm","hv":"ngận tâm","pos_vi":"tính từ, động từ","ex":["她狠心离开了家乡。","Tā hěnxīn líkāi le jiāxiāng.","Cô ấy đành lòng rời xa quê hương."]}
 {"hz":"山脉","vi":"dãy núi, mạch núi","hv":"sơn mạch","pos_vi":"danh từ","ex":["这条山脉有一千多公里长。","Zhè tiáo shānmài yǒu yìqiān duō gōnglǐ cháng.","Dãy núi này dài hơn một nghìn ki-lô-mét."]}
-{"hz":"淡水","vi":"nước ngọt (không mặn)","hv":"đạm thuỷ","pos_vi":"danh từ","ex":["地球上的淡水资源很有限。","Dìqiú shàng de dànshuǐ zīyuán hěn yǒuxiàn.","Tài nguyên nước ngọt trên Trái Đất rất hạn chế."]}
+{"hz":"淡水","vi":"nước ngọt (không mặn)","hv":"đạm thủy","pos_vi":"danh từ","ex":["地球上的淡水资源很有限。","Dìqiú shàng de dànshuǐ zīyuán hěn yǒuxiàn.","Tài nguyên nước ngọt trên Trái Đất rất hạn chế."]}
 {"hz":"款待","vi":"khoản đãi, tiếp đãi","hv":"khoản đãi","pos_vi":"động từ","ex":["谢谢你们的热情款待。","Xièxie nǐmen de rèqíng kuǎndài.","Cảm ơn sự tiếp đãi nồng hậu của các bạn."]}
 {"hz":"名次","vi":"thứ hạng","hv":"danh thứ","pos_vi":"danh từ","ex":["他在比赛中取得了好名次。","Tā zài bǐsài zhōng qǔdé le hǎo míngcì.","Anh ấy đạt thứ hạng cao trong cuộc thi."]}
 {"hz":"匪徒","vi":"kẻ cướp, thổ phỉ, côn đồ","hv":"phỉ đồ","pos_vi":"danh từ","ex":["警察抓住了匪徒。","Jǐngchá zhuā zhù le fěitú.","Cảnh sát đã bắt được bọn cướp."]}
@@ -62,13 +62,13 @@
 {"hz":"颈椎","vi":"đốt sống cổ","hv":"cảnh chuy","pos_vi":"danh từ","ex":["长时间看手机对颈椎不好。","Cháng shíjiān kàn shǒujī duì jǐngzhuī bù hǎo.","Xem điện thoại lâu không tốt cho đốt sống cổ."]}
 {"hz":"肆无忌惮","vi":"không kiêng nể gì, ngang nhiên, trắng trợn","hv":"tứ vô kỵ đạn","pos_vi":"thành ngữ","ex":["他们肆无忌惮地破坏环境。","Tāmen sìwújìdàn de pòhuài huánjìng.","Bọn họ ngang nhiên phá hoại môi trường."]}
 {"hz":"纵横","vi":"ngang dọc, chằng chịt; tung hoành, tự do","hv":"tung hoành","pos_vi":"động từ, tính từ","ex":["城市里道路纵横。","Chéngshì lǐ dàolù zònghéng.","Đường sá trong thành phố chằng chịt ngang dọc."]}
-{"hz":"调和","vi":"hài hoà, điều hoà; hoà giải; pha trộn","hv":"điều hoà","pos_vi":"động từ, tính từ","ex":["这幅画的颜色很调和。","Zhè fú huà de yánsè hěn tiáohé.","Màu sắc của bức tranh này rất hài hoà."]}
+{"hz":"调和","vi":"hài hòa, điều hòa; hòa giải; pha trộn","hv":"điều hòa","pos_vi":"động từ, tính từ","ex":["这幅画的颜色很调和。","Zhè fú huà de yánsè hěn tiáohé.","Màu sắc của bức tranh này rất hài hòa."]}
 {"hz":"油腻","vi":"béo ngậy, nhiều dầu mỡ; (tiếng lóng) bóng bẩy, sến sẩm","hv":"du nị","pos_vi":"tính từ","ex":["我不喜欢吃太油腻的菜。","Wǒ bù xǐhuan chī tài yóunì de cài.","Tôi không thích ăn món nhiều dầu mỡ."]}
 {"hz":"迟缓","vi":"chậm chạp, trì trệ","hv":"trì hoãn","pos_vi":"tính từ","ex":["老人的动作很迟缓。","Lǎorén de dòngzuò hěn chíhuǎn.","Động tác của ông cụ rất chậm chạp."]}
 {"hz":"神色","vi":"thần sắc, vẻ mặt","hv":"thần sắc","pos_vi":"danh từ","ex":["他神色紧张地走了进来。","Tā shénsè jǐnzhāng de zǒu le jìnlai.","Anh ấy bước vào với vẻ mặt căng thẳng."]}
 {"hz":"迎面","vi":"ngược chiều, đối diện; thẳng vào mặt","hv":"nghênh diện","pos_vi":"phó từ","ex":["一阵冷风迎面吹来。","Yí zhèn lěngfēng yíngmiàn chuī lái.","Một luồng gió lạnh thổi thẳng vào mặt."]}
 {"hz":"举足轻重","vi":"có vai trò quyết định, có sức ảnh hưởng lớn","hv":"cử túc khinh trọng","pos_vi":"thành ngữ","ex":["他在公司里举足轻重。","Tā zài gōngsī lǐ jǔzúqīngzhòng.","Anh ấy có vai trò rất quan trọng trong công ty."]}
-{"hz":"固有","vi":"vốn có, cố hữu","hv":"cố hữu","pos_vi":"tính từ","ex":["每种文化都有固有的特点。","Měi zhǒng wénhuà dōu yǒu gùyǒu de tèdiǎn.","Mỗi nền văn hoá đều có những đặc điểm vốn có."]}
+{"hz":"固有","vi":"vốn có, cố hữu","hv":"cố hữu","pos_vi":"tính từ","ex":["每种文化都有固有的特点。","Měi zhǒng wénhuà dōu yǒu gùyǒu de tèdiǎn.","Mỗi nền văn hóa đều có những đặc điểm vốn có."]}
 {"hz":"呼啸","vi":"rít, gào rú (gió, đạn, xe)","hv":"hô khiếu","pos_vi":"động từ","ex":["北风呼啸着。","Běifēng hūxiàozhe.","Gió bấc rít từng cơn."]}
 {"hz":"斯文","vi":"nho nhã, lịch sự, nhã nhặn","hv":"tư văn","pos_vi":"tính từ","ex":["他说话很斯文。","Tā shuōhuà hěn sīwén.","Anh ấy ăn nói rất nho nhã."]}
 {"hz":"礼节","vi":"lễ tiết, phép lịch sự","hv":"lễ tiết","pos_vi":"danh từ","ex":["去别人家要注意礼节。","Qù biérén jiā yào zhùyì lǐjié.","Đến nhà người khác phải chú ý phép lịch sự."]}
@@ -93,8 +93,8 @@
 {"hz":"疙瘩","vi":"mụn, cục u, nốt; nút thắt; khúc mắc (trong lòng)","hv":"ngật đáp","pos_vi":"danh từ","ex":["他们之间的疙瘩终于解开了。","Tāmen zhījiān de gēda zhōngyú jiě kāi le.","Khúc mắc giữa họ cuối cùng đã được gỡ."]}
 {"hz":"情理","vi":"lẽ thường, tình lý","hv":"tình lý","pos_vi":"danh từ","ex":["他的要求不合情理。","Tā de yāoqiú bù hé qínglǐ.","Yêu cầu của anh ta không hợp tình hợp lý."]}
 {"hz":"周折","vi":"trắc trở, quanh co, rắc rối","hv":"chu chiết","pos_vi":"danh từ","ex":["经过一番周折，我们终于找到了他。","Jīngguò yì fān zhōuzhé, wǒmen zhōngyú zhǎo dào le tā.","Sau bao trắc trở, cuối cùng chúng tôi cũng tìm được anh ấy."]}
-{"hz":"不言而喻","vi":"không nói cũng hiểu, hiển nhiên","hv":"bất ngôn nhi dụ","pos_vi":"thành ngữ","ex":["健康的重要性是不言而喻的。","Jiànkāng de zhòngyàoxìng shì bùyán'éryù de.","Tầm quan trọng của sức khoẻ là điều hiển nhiên."]}
+{"hz":"不言而喻","vi":"không nói cũng hiểu, hiển nhiên","hv":"bất ngôn nhi dụ","pos_vi":"thành ngữ","ex":["健康的重要性是不言而喻的。","Jiànkāng de zhòngyàoxìng shì bùyán'éryù de.","Tầm quan trọng của sức khỏe là điều hiển nhiên."]}
 {"hz":"枯竭","vi":"cạn kiệt","hv":"khô kiệt","pos_vi":"động từ, tính từ","ex":["这里的石油资源快要枯竭了。","Zhèlǐ de shíyóu zīyuán kuàiyào kūjié le.","Tài nguyên dầu mỏ ở đây sắp cạn kiệt."]}
 {"hz":"包庇","vi":"bao che","hv":"bao tý","pos_vi":"động từ","ex":["你不能包庇犯错的人。","Nǐ bù néng bāobì fàn cuò de rén.","Anh không được bao che cho người phạm lỗi."]}
 {"hz":"变故","vi":"biến cố","hv":"biến cố","pos_vi":"danh từ","ex":["家里发生了变故。","Jiā lǐ fāshēng le biàngù.","Trong nhà xảy ra biến cố."]}
-{"hz":"熨","vi":"là, ủi (quần áo) (đọc yùn); (đọc yù, trong 熨帖) thoả đáng, dễ chịu","hv":"uất","pos_vi":"động từ","ex":["我要熨一下衬衫。","Wǒ yào yùn yíxià chènshān.","Tôi phải là lại cái áo sơ mi."]}
+{"hz":"熨","vi":"là, ủi (quần áo) (đọc yùn); (đọc yù, trong 熨帖) thỏa đáng, dễ chịu","hv":"uất","pos_vi":"động từ","ex":["我要熨一下衬衫。","Wǒ yào yùn yíxià chènshān.","Tôi phải là lại cái áo sơ mi."]}

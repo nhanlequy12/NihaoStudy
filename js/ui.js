@@ -61,7 +61,7 @@
   host.setAttribute("role", "status");
   host.setAttribute("aria-live", "polite");
   window.toast = function (msg, opts = {}) {
-    const type = opts.type || (/không hỗ trợ|không tải được|không hợp lệ|lỗi/i.test(msg) ? "error" : /hết giờ|bắt đầu|chưa thấy|hết từ/i.test(msg) ? "info" : "success");
+    const type = opts.type || (/không hỗ trợ|không tải được|không hợp lệ|lỗi/i.test(msg) ? "error" : /hết giờ|bắt đầu|chưa|không có từ|đã có trong/i.test(msg) ? "info" : "success");
     const icon = { success: "check", error: "alert", info: "info" }[type];
     host.className = `toast ${type}`;
     host.innerHTML = `${ic(icon)}<span>${String(msg).replace(/[<>&]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;" }[c]))}</span>${opts.undo ? `<button class="toast-undo">Hoàn tác</button>` : ""}`;
@@ -79,7 +79,7 @@
       back.innerHTML = `<div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="dlg-t">
         <div class="dialog-ic ${opts.danger ? "danger" : ""}">${ic(opts.danger ? "alert" : "info")}</div>
         <h3 id="dlg-t">${opts.title || "Xác nhận"}</h3><p>${message}</p>
-        <div class="dialog-actions"><button class="btn" data-v="0">${opts.cancelText || "Huỷ"}</button><button class="btn ${opts.danger ? "btn-danger" : "btn-primary"}" data-v="1">${opts.okText || "Đồng ý"}</button></div></div>`;
+        <div class="dialog-actions"><button class="btn" data-v="0">${opts.cancelText || "Hủy"}</button><button class="btn ${opts.danger ? "btn-danger" : "btn-primary"}" data-v="1">${opts.okText || "Đồng ý"}</button></div></div>`;
       const close = (v) => { back.classList.remove("show"); setTimeout(() => back.remove(), 160); document.removeEventListener("keydown", onKey, true); resolve(v); };
       const onKey = (e) => { if (e.key === "Escape") { e.stopPropagation(); close(false); } };
       back.addEventListener("click", (e) => { if (e.target === back) close(false); });
@@ -87,7 +87,7 @@
       document.addEventListener("keydown", onKey, true);
       document.body.appendChild(back);
       requestAnimationFrame(() => back.classList.add("show"));
-      back.querySelector('[data-v="1"]').focus();
+      back.querySelector(`[data-v="${opts.danger ? 0 : 1}"]`).focus(); // việc không hoàn tác được: Enter mặc định là Hủy
     });
   };
 

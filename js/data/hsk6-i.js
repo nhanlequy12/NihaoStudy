@@ -397,7 +397,7 @@
     { hz: "悔恨", py: "huǐhèn", hv: "hối hận", vi: "hối hận, ân hận", pos: "động từ", ex: ["他对自己做的事非常悔恨。", "Tā duì zìjǐ zuò de shì fēicháng huǐhèn.", "Anh ấy vô cùng hối hận về việc mình đã làm."], l: 235 },
     { hz: "嫉妒", py: "jídù", hv: "tật đố", vi: "ghen tị, đố kỵ", pos: "động từ", ex: ["他嫉妒同事比自己升得快。", "Tā jídù tóngshì bǐ zìjǐ shēng de kuài.", "Anh ta ghen tị vì đồng nghiệp thăng chức nhanh hơn mình."], l: 235 },
     { hz: "焦急", py: "jiāojí", hv: "tiêu cấp", vi: "sốt ruột, lo lắng", pos: "tính từ", ex: ["她焦急地等着消息。", "Tā jiāojí de děng zhe xiāoxi.", "Cô ấy sốt ruột chờ tin."], l: 235 },
-    { hz: "沮丧", py: "jǔsàng", hv: "trở tang", vi: "chán nản, ủ rũ, thất vọng", pos: "tính từ", ex: ["考试没通过，他很沮丧。", "Kǎoshì méi tōngguò, tā hěn jǔsàng.", "Thi trượt, cậu ấy rất chán nản."], l: 235 },
+    { hz: "沮丧", py: "jǔsàng", hv: "trở táng", vi: "chán nản, ủ rũ, thất vọng", pos: "tính từ", ex: ["考试没通过，他很沮丧。", "Kǎoshì méi tōngguò, tā hěn jǔsàng.", "Thi trượt, cậu ấy rất chán nản."], l: 235 },
     { hz: "绝望", py: "juéwàng", hv: "tuyệt vọng", vi: "tuyệt vọng", pos: "động từ", ex: ["不管多难，都不要绝望。", "Bùguǎn duō nán, dōu búyào juéwàng.", "Dù khó khăn đến đâu cũng đừng tuyệt vọng."], l: 235 },
     { hz: "可恶", py: "kěwù", hv: "khả ố", vi: "đáng ghét, đáng giận", pos: "tính từ", ex: ["这只蚊子真可恶！", "Zhè zhī wénzi zhēn kěwù!", "Con muỗi này thật đáng ghét!"], l: 235 },
     { hz: "空虚", py: "kōngxū", hv: "không hư", vi: "trống rỗng, trống trải", pos: "tính từ", ex: ["退休以后他感到很空虚。", "Tuìxiū yǐhòu tā gǎndào hěn kōngxū.", "Sau khi nghỉ hưu ông ấy thấy rất trống trải."], l: 235 },
@@ -409,7 +409,7 @@
     { hz: "藐视", py: "miǎoshì", hv: "miểu thị", vi: "coi thường, xem nhẹ, không coi ra gì", pos: "động từ", ex: ["我们不能藐视任何一个对手。", "Wǒmen bù néng miǎoshì rènhé yí ge duìshǒu.", "Chúng ta không thể coi thường bất kỳ đối thủ nào."], l: 235 },
     { hz: "蔑视", py: "mièshì", hv: "miệt thị", vi: "khinh miệt, coi khinh", pos: "động từ", ex: ["他用蔑视的眼光看着我。", "Tā yòng mièshì de yǎnguāng kànzhe wǒ.", "Hắn nhìn tôi bằng ánh mắt khinh miệt."], l: 235 },
     { hz: "难堪", py: "nánkān", hv: "nan kham", vi: "khó xử, ngượng ngùng; khó chịu đựng", pos: "tính từ", ex: ["他的话让我很难堪。", "Tā de huà ràng wǒ hěn nánkān.", "Lời anh ta khiến tôi rất khó xử."], l: 235 },
-    { hz: "恼火", py: "nǎohuǒ", hv: "não hoả", vi: "bực bội, tức giận", pos: "tính từ", ex: ["他一直迟到，让我很恼火。", "Tā yìzhí chídào, ràng wǒ hěn nǎohuǒ.", "Anh ta cứ đến muộn mãi khiến tôi rất bực."], l: 235 },
+    { hz: "恼火", py: "nǎohuǒ", hv: "não hỏa", vi: "bực bội, tức giận", pos: "tính từ", ex: ["他一直迟到，让我很恼火。", "Tā yìzhí chídào, ràng wǒ hěn nǎohuǒ.", "Anh ta cứ đến muộn mãi khiến tôi rất bực."], l: 235 },
     // ---- Bài 236: Chán ghét và dằn vặt ----
     { hz: "凄凉", py: "qīliáng", hv: "thê lương", vi: "thê lương, buồn thảm, hiu quạnh", pos: "tính từ", ex: ["他晚年过得很凄凉。", "Tā wǎnnián guò de hěn qīliáng.", "Tuổi già của ông ấy rất hiu quạnh."], l: 236 },
     { hz: "忍受", py: "rěnshòu", hv: "nhẫn thụ", vi: "chịu đựng, nhẫn nhịn", pos: "động từ", ex: ["我再也忍受不了这里的噪音了。", "Wǒ zài yě rěnshòu bu liǎo zhèlǐ de zàoyīn le.", "Tôi không chịu nổi tiếng ồn ở đây nữa rồi."], l: 236 },

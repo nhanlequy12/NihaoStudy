@@ -1,6 +1,6 @@
 // Luyện tập: Hỏi đáp – nghe / đọc một câu hỏi rồi chọn câu đáp tự nhiên nhất, luyện phản xạ hội thoại.
 // Nội dung tự soạn cho web, nằm trong js/data/practice-qa-data.js (window.QA_ITEMS). Mỗi mục có id cố định;
-// muốn gỡ một câu sau khi rà soát thì xoá mục đó hoặc thêm id vào window.QA_OFF.
+// muốn gỡ một câu sau khi rà soát thì xóa mục đó hoặc thêm id vào window.QA_OFF.
 // Thứ tự 4 phương án được xáo cố định theo id, nên mỗi câu luôn hiện giống nhau và rà soát được trước.
 (function () {
   const { esc, pyHtml, speakBtn, bindSpeak, shuffle } = Views.util;
@@ -47,8 +47,8 @@
       std,
       levels,
       counts: [10, 15, 20],
-      intro: "Đọc hoặc nghe một câu hỏi, rồi chọn câu đáp tự nhiên nhất trong bốn câu. Mỗi câu sai đều có giải thích vì sao không hợp.",
-      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó</summary><b>Dễ:</b> câu hỏi có pinyin và nghĩa, các phương án có pinyin. <b>Vừa:</b> chỉ có chữ Hán, nghĩa câu hỏi để trong nút Gợi ý. <b>Khó:</b> luyện nghe, máy đọc câu hỏi (nghe lại, nghe chậm được), chữ chỉ hiện sau khi bạn trả lời.</details>`,
+      intro: "Mỗi câu hỏi có 4 câu đáp, chọn câu tự nhiên nhất để được 10 điểm. Câu không hợp đều có giải thích.",
+      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó</summary><b>Dễ:</b> câu hỏi có pinyin và nghĩa, các phương án có pinyin. <b>Vừa:</b> chỉ có chữ Hán, pinyin và nghĩa câu hỏi để trong nút Gợi ý. <b>Khó:</b> chỉ nghe câu hỏi, có nút nghe chậm, chữ hiện sau khi trả lời.</details>`,
       bestKeyOf: (v) => `${KEY}:${std}:${v.level}:${v.diff}`,
       onStart: (v) => {
         const pool = itemsOf(std, v.level);
@@ -72,10 +72,10 @@
     function questionHtml(it) {
       if (hard) {
         return `<div class="qa-listen" id="qa-listen">
-            <button class="btn btn-primary qa-play" id="qa-play">${ic("headphones")} Nghe câu hỏi</button>
+            <button class="btn qa-play" id="qa-play">${ic("headphones")} Nghe câu hỏi</button>
             <button class="btn qa-slow" id="qa-slow">${ic("clock")} Nghe chậm</button>
           </div>
-          <div class="qa-hidden muted small" id="qa-qtext">Câu hỏi sẽ hiện ra sau khi bạn trả lời.</div>`;
+          <div class="qa-hidden muted small" id="qa-qtext">Câu hỏi hiện sau khi trả lời.</div>`;
       }
       return `<div class="qa-qrow"><div class="zh qa-qzh">${esc(it.q)}</div>${speakBtn(it.q)}</div>
         ${easy ? `<div class="qa-py">${pyHtml(it.qpy)}</div><div class="qa-vi">${esc(it.qvi)}</div>`
@@ -145,14 +145,14 @@
         if (hint) hint.remove();
       }
       if (ok) { score += 10; right++; }
-      else wrong.push({ hz: `${it.q} ${it.a}`, py: `${it.qpy} ${it.apy}`, vi: `${it.qvi} – ${it.avi}`, say: it.q + it.a, note: `Bạn chọn: ${pick.zh}` });
+      else wrong.push({ hz: `${it.q} ${it.a}`, py: `${it.qpy} ${it.apy}`, vi: `${it.qvi} – ${it.avi}`, say: it.q + it.a, note: `Đã chọn: ${pick.zh}` });
       const others = opts.filter((o) => !o.ok && o !== pick);
       const fb = box.querySelector("#fb");
       fb.innerHTML = `<div class="feedback tr-fb ${ok ? "good" : "bad"}">
-          <div class="tr-verdict"><span class="pill ${ok ? "green" : "red"}">${ok ? "Đúng rồi" : "Chưa đúng"}</span><span class="small muted">+${ok ? 10 : 0} điểm</span></div>
+          <div class="tr-verdict"><span class="pill ${ok ? "green" : "red"}">${ok ? "Đúng" : "Chưa đúng"}</span><span class="small muted">+${ok ? 10 : 0} điểm</span></div>
           <div class="qa-dialog">${lineHtml("Hỏi", "", it.q, it.qpy, it.qvi)}${lineHtml("Đáp", "ok", it.a, it.apy, it.avi)}</div>
           <p class="qa-explain">${ic("info")}<span>${esc(it.explain)}</span></p>
-          ${ok ? "" : `<div class="qa-mine"><div class="small muted">Bạn chọn</div><div><span class="zh">${esc(pick.zh)}</span> <span class="qa-py">${pyHtml(pick.py)}</span></div><div class="qa-vi">${esc(pick.vi)}</div><div class="qa-why">${ic("x")}<span>${esc(pick.why)}</span></div></div>`}
+          ${ok ? "" : `<div class="qa-mine"><div class="small muted">Đã chọn</div><div><span class="zh">${esc(pick.zh)}</span> <span class="qa-py">${pyHtml(pick.py)}</span></div><div class="qa-vi">${esc(pick.vi)}</div><div class="qa-why">${ic("x")}<span>${esc(pick.why)}</span></div></div>`}
           <details class="small qa-others"><summary>Vì sao ${ok ? "ba" : "hai"} câu còn lại không hợp</summary><ul>${others.map((o) => `<li><span class="zh">${esc(o.zh)}</span> <span class="muted">${esc(o.vi)}</span><br>${esc(o.why)}</li>`).join("")}</ul></details>
           <div class="row mt"><button class="btn btn-primary" id="next">${i + 1 < items.length ? "Câu tiếp" : "Xem kết quả"} ${ic("next")}</button></div>
         </div>`;

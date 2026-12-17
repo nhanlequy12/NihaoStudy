@@ -33,7 +33,7 @@
       grammar: [
         { pattern: "连…都/也…", vi: "'Ngay cả… cũng…', nhấn mạnh trường hợp cực đoan nhất mà vẫn đúng.", ex: ["他激动得连话都说不出来了。", "Tā jīdòng de lián huà dōu shuō bu chūlai le.", "Anh ấy xúc động đến mức nói không nên lời."] },
         { pattern: "竟然", vi: "Phó từ 'không ngờ, lại', đặt trước động từ/tính từ để tỏ ý ngạc nhiên.", ex: ["他竟然一点儿也不紧张。", "Tā jìngrán yìdiǎnr yě bù jǐnzhāng.", "Không ngờ anh ấy chẳng hề căng thẳng chút nào."] },
-        { pattern: "不仅…而且…", vi: "'Không những… mà còn…', vế sau nâng cao hơn vế trước. Cùng chủ ngữ thì 不仅 đứng sau chủ ngữ.", ex: ["这本书不仅有趣，而且很感动人。", "Zhè běn shū bùjǐn yǒuqù, érqiě hěn gǎndòng rén.", "Cuốn sách này không những thú vị mà còn rất cảm động."] },
+        { pattern: "不仅…而且…", vi: "'Không những… mà còn…', vế sau nâng cao hơn vế trước. Cùng chủ ngữ thì 不仅 đứng sau chủ ngữ.", ex: ["这本书不仅有趣，而且很感人。", "Zhè běn shū bùjǐn yǒuqù, érqiě hěn gǎnrén.", "Cuốn sách này không những thú vị mà còn rất cảm động."] },
       ],
       dialogue: [
         ["A", "你今天心情怎么这么好？", "Nǐ jīntiān xīnqíng zěnme zhème hǎo?", "Sao hôm nay tâm trạng cậu vui thế?"],
@@ -353,7 +353,7 @@
     { hz: "猜", py: "cāi", hv: "sai", vi: "đoán", pos: "động từ", ex: ["你猜猜我是谁？", "Nǐ cāicai wǒ shì shéi?", "Bạn đoán xem tôi là ai?"], l: 70 },
     { hz: "判断", py: "pànduàn", hv: "phán đoán", vi: "phán đoán, nhận định", pos: "động từ", ex: ["你的判断是对的。", "Nǐ de pànduàn shì duì de.", "Nhận định của bạn là đúng."], l: 70 },
     { hz: "考虑", py: "kǎolǜ", hv: "khảo lự", vi: "cân nhắc, suy nghĩ", pos: "động từ", ex: ["让我考虑一下。", "Ràng wǒ kǎolǜ yíxià.", "Để tôi cân nhắc một chút."], l: 70 },
-    { hz: "估计", py: "gūjì", hv: "cô kế", vi: "ước tính, đoán chừng", pos: "động từ", ex: ["我估计他不会来了。", "Wǒ gūjì tā bú huì lái le.", "Tôi đoán anh ấy sẽ không đến nữa."], l: 70 },
+    { hz: "估计", py: "gūjì", hv: "cổ kế", vi: "ước tính, đoán chừng", pos: "động từ", ex: ["我估计他不会来了。", "Wǒ gūjì tā bú huì lái le.", "Tôi đoán anh ấy sẽ không đến nữa."], l: 70 },
     // ---- Bài 71: Kế hoạch & tổ chức ----
     { hz: "计划", py: "jìhuà", hv: "kế hoạch", vi: "kế hoạch, dự định", pos: "danh từ", ex: ["你周末有什么计划？", "Nǐ zhōumò yǒu shénme jìhuà?", "Cuối tuần bạn có kế hoạch gì?"], l: 71 },
     { hz: "目的", py: "mùdì", hv: "mục đích", vi: "mục đích", pos: "danh từ", ex: ["你学汉语的目的是什么？", "Nǐ xué Hànyǔ de mùdì shì shénme?", "Mục đích học tiếng Trung của bạn là gì?"], l: 71 },

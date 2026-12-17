@@ -281,7 +281,7 @@
     { hz: "任务", py: "rènwu", hv: "nhiệm vụ", vi: "nhiệm vụ", pos: "danh từ", ex: ["这个任务很重要。", "Zhège rènwu hěn zhòngyào.", "Nhiệm vụ này rất quan trọng."], l: 56 },
     { hz: "传真", py: "chuánzhēn", hv: "truyền chân", vi: "fax, gửi fax", pos: "danh từ", ex: ["请给我发传真。", "Qǐng gěi wǒ fā chuánzhēn.", "Hãy gửi fax cho tôi."], l: 56 },
     { hz: "打印", py: "dǎyìn", hv: "đả ấn", vi: "in (máy in)", pos: "động từ", ex: ["请打印这份文件。", "Qǐng dǎyìn zhè fèn wénjiàn.", "Hãy in tài liệu này."], l: 56 },
-    { hz: "复印", py: "fùyìn", hv: "phục ấn", vi: "photocopy, sao chụp", pos: "động từ", ex: ["我去复印一下护照。", "Wǒ qù fùyìn yíxià hùzhào.", "Tôi đi photo hộ chiếu một chút."], l: 56 },
+    { hz: "复印", py: "fùyìn", hv: "phức ấn", vi: "photocopy, sao chụp", pos: "động từ", ex: ["我去复印一下护照。", "Wǒ qù fùyìn yíxià hùzhào.", "Tôi đi photo hộ chiếu một chút."], l: 56 },
     { hz: "表格", py: "biǎogé", hv: "biểu cách", vi: "bảng biểu, mẫu đơn", pos: "danh từ", ex: ["请填好这张表格。", "Qǐng tián hǎo zhè zhāng biǎogé.", "Hãy điền xong mẫu đơn này."], l: 56 },
     { hz: "工具", py: "gōngjù", hv: "công cụ", vi: "công cụ, dụng cụ", pos: "danh từ", ex: ["电脑是工作的工具。", "Diànnǎo shì gōngzuò de gōngjù.", "Máy tính là công cụ làm việc."], l: 56 },
     { hz: "管理", py: "guǎnlǐ", hv: "quản lý", vi: "quản lý", pos: "động từ", ex: ["他管理一家公司。", "Tā guǎnlǐ yì jiā gōngsī.", "Anh ấy quản lý một công ty."], l: 56 },

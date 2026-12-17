@@ -45,7 +45,7 @@ for(const f of files) vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),
 const lv=(w)=>w.level||(w.l<=12?1:2);
 process.stdout.write(JSON.stringify(ctx.window.VOCAB.map(w=>({hz:w.hz,py:w.py,hv:w.hv,vi:w.vi,pos:w.pos,ex:w.ex,lesson:w.l,site_level:lv(w)}))));
 """
-    out = subprocess.run(["node", "-e", js, ROOT], capture_output=True, text=True, check=True).stdout
+    out = subprocess.run(["node", "-e", js, ROOT], capture_output=True, text=True, encoding="utf-8", check=True).stdout
     res = {}
     for w in json.loads(out):
         res.setdefault(w["hz"], w)
@@ -206,7 +206,24 @@ def pick_cvdict(entries, py_num, limit=5):
     return "; ".join(senses[:limit])
 
 
+def readable_cvdict(g, hz):
+    """Bỏ chữ phồn thể, số thanh và nhãn LT của CVDICT: «LT:顆|颗[ke1]» → «lượng từ: 颗»; đặt dấu thanh kiểu «hóa, thủy»."""
+    g = re.sub(r"LT:([^;]+)", lambda m: "lượng từ: " + ", ".join(re.sub(r"\[[^\]]*\]", "", x).split("|")[-1].strip() for x in m[1].split(",")), g)
+    g = g.replace("biến thể er hoá của", "dạng thêm 儿 của")
+    g = re.sub(r"(?<=[\u3400-\u9fff])\[[a-zA-Z0-9: ]+\]", "", g)
+    g = re.sub(r"[\u3400-\u9fff]+\|([\u3400-\u9fff]+)", r"\1", g).replace("tỷ lệ", "tỉ lệ")
+    g = re.sub(r" ?\([^()]*\[[a-zA-Z0-9: ]+\][^()]*\)", "", g)  # ghi chú cách đọc trong ngoặc
+    # bỏ vế chỉ ghi cách đọc khác và vế «biến thể của X» trỏ về chính X (mất nghĩa sau khi bỏ chữ phồn thể)
+    keep = [x for x in g.split("; ") if not re.search(r"\[[a-zA-Z0-9: ]+\]", x) and not re.fullmatch(rf"biến thể( cũ)? của {re.escape(hz)}", x)]
+    g = "; ".join(keep) or g
+    return re.sub(r"(?<![qQ])(o[àáảãạèéẻẽẹ]|u[ỳýỷỹỵ])(?!\w)", lambda m: OLD_TONE[m[0]], g)
+
+
+OLD_TONE = dict(zip("oà oá oả oã oạ oè oé oẻ oẽ oẹ uỳ uý uỷ uỹ uỵ".split(), "òa óa ỏa õa ọa òe óe ỏe õe ọe ùy úy ủy ũy ụy".split()))
+
+
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows mặc định cp1252, in tiếng Việt là lỗi
     ap = argparse.ArgumentParser()
     ap.add_argument("--raw", default=os.path.join(ROOT, "data", "raw"))
     ap.add_argument("--no-cedict", action="store_true", help="không đưa nghĩa tiếng Anh CC-CEDICT vào đầu ra")
@@ -279,6 +296,8 @@ def main():
 
     hv_file = os.path.join(ROOT, "data", "vi", "hanviet-chars.json")  # âm Hán Việt tự soạn cho chữ chưa gặp
     hv_extra = json.load(open(hv_file, encoding="utf-8")) if os.path.exists(hv_file) else {}
+    # âm Hán Việt đã rà cho cả từ (chữ đa âm mà ghép từng chữ ra sai: 苦难 khổ nạn), thay cho âm tự ghép
+    hv_words = json.load(open(os.path.join(ROOT, "data", "vi", "hanviet-words.json"), encoding="utf-8"))
 
     def hv_of(c):
         if char_hv.get(c):
@@ -295,7 +314,7 @@ def main():
         # chữ đa âm có âm Hán Việt khác nhau theo cách đọc (划 huá = hoa, huà = hoạch): chọn theo py_num
         cj0 = [c for c in hz if "\u3400" <= c <= "\u9fff"]
         pn = (rec.get("py_num") or "").lower().split()
-        hv_auto = " ".join(HV_BY_PY.get(c, {}).get(pn[k] if len(pn) == len(cj0) else "", None) or hv_of(c) for k, c in enumerate(cj0))
+        hv_auto = hv_words.get(hz) or " ".join(HV_BY_PY.get(c, {}).get(pn[k] if len(pn) == len(cj0) else "", None) or hv_of(c) for k, c in enumerate(cj0))
         rec["vi_cvdict"] = pick_cvdict(cvdict.get(hz), rec.get("py_num"))
         cj = [c for c in hz if "\u3400" <= c <= "\u9fff"]
         sk = [unihan.get(c, {}).get("kTotalStrokes", "").split(" ")[0] for c in cj]
@@ -311,7 +330,7 @@ def main():
             rec.update(vi=t["vi"], hv=t.get("hv", hv_auto), pos_vi=t.get("pos_vi", ""), ex_zh=ex[0], ex_py=ex[1], ex_vi=ex[2], vi_src="nihao-authored")
         else:
             guess = [POS_ZH_VI[k] for k in POS_ZH_VI if k in rec.get("pos_zh", "")] or [POS_VI.get(p, "") for p in codes]
-            rec.update(vi=rec["vi_cvdict"], hv=hv_auto, pos_vi=", ".join(dict.fromkeys(g for g in guess if g)), ex_zh="", ex_py="", ex_vi="",
+            rec.update(vi=readable_cvdict(rec["vi_cvdict"], hz), hv=hv_auto, pos_vi=", ".join(dict.fromkeys(g for g in guess if g)), ex_zh="", ex_py="", ex_vi="",
                        vi_src="cvdict" if rec["vi_cvdict"] else "")
             rec["hv_src"] = "tu-ghep"
         in_syl = hz in syl

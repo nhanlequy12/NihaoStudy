@@ -24,7 +24,7 @@
   }
 
   function promptUpdate() {
-    actionToast("Đã có phiên bản mới của Nǐ hǎo.", "Tải lại", applyUpdate);
+    actionToast("Đã có phiên bản mới", "Tải lại", applyUpdate);
   }
 
   function watchWorker(w) {
@@ -73,13 +73,13 @@
   // ---------- Thẻ "Ứng dụng" trong trang Cài đặt ----------
   function cardBody() {
     const offline = navigator.serviceWorker && navigator.serviceWorker.controller
-      ? "Đã lưu sẵn để dùng khi không có mạng. Chữ đã xem nét viết một lần cũng luyện được khi offline."
-      : "Mở lại trang một lần khi có mạng để lưu sẵn dùng offline.";
+      ? "Đã lưu sẵn để học khi mất mạng. Chữ đã xem nét một lần vẫn luyện viết được."
+      : "Mở lại trang một lần khi có mạng để lưu sẵn, sau đó học được khi mất mạng.";
     let action;
-    if (standalone()) action = `<p class="small muted">Bạn đang dùng Nǐ hǎo như một ứng dụng đã cài.</p>`;
-    else if (deferred) action = `<div class="row"><button class="btn btn-primary" id="pwa-install" type="button">⬇ Cài ứng dụng</button></div>`;
+    if (standalone()) action = `<p class="small muted">Đang dùng bản ứng dụng đã cài.</p>`;
+    else if (deferred) action = `<div class="row"><button class="btn btn-primary" id="pwa-install" type="button">Cài ứng dụng</button></div>`;
     else if (isIOS) action = `<p class="small">Trên iPhone/iPad: mở bằng <b>Safari</b>, bấm nút <b>Chia sẻ</b> (ô vuông có mũi tên lên) rồi chọn <b>Thêm vào MH chính</b> (Add to Home Screen).</p>`;
-    else action = `<p class="small muted">Trên Chrome hoặc Edge: mở menu trình duyệt và chọn <b>Cài đặt ứng dụng</b> / <b>Thêm vào màn hình chính</b>. Nếu không thấy, có thể ứng dụng đã được cài.</p>`;
+    else action = `<p class="small muted">Trên Chrome hoặc Edge: mở menu trình duyệt và chọn <b>Cài đặt ứng dụng</b> / <b>Thêm vào màn hình chính</b>. Nếu không thấy mục này, có thể ứng dụng đã được cài.</p>`;
     return `<h3 style="margin-top:0">Ứng dụng</h3><p class="small muted">${offline}</p>${action}`;
   }
 

@@ -17,7 +17,7 @@
     }
     return { letters, tone };
   }
-  const SYL_RE = /[bpmfdtnlgkhjqxzcsryw]?h?[aeiouü]+(?:ngr|nr|ng|n|r)?/g;   // gồm cả âm cuối 儿 hoá (diǎnr, wánr)
+  const SYL_RE = /[bpmfdtnlgkhjqxzcsryw]?h?[aeiouü]+(?:(?:ngr|nr|ng|n|r)(?![aeiouü]))?/g;   // gồm cả âm cuối 儿 hóa (diǎnr, wánr)
   // Chuẩn bị đáp án cho một từ: chuỗi chữ cái + từng âm tiết (khoảng vị trí, thanh, chữ Hán tương ứng)
   function target(w) {
     // tách theo dấu cách / dấu nháy trong pinyin gốc (Xī'ān ≠ xiān), rồi tách âm tiết trong từng cụm
@@ -79,7 +79,7 @@
     }
     return t;
   }
-  // khoá đồng nghĩa: đúng chữ hiển thị trên bong bóng (kể cả phần trong ngoặc), bỏ dấu câu, không phân biệt hoa thường
+  // khóa đồng nghĩa: đúng chữ hiển thị trên bong bóng (kể cả phần trong ngoặc), bỏ dấu câu, không phân biệt hoa thường
   const viKey = (w) => viText(w.vi, w.py).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   // ngắt dòng: tối đa khoảng 16 ký tự mỗi dòng, 3 dòng
   const linesCache = new WeakMap();
@@ -126,7 +126,7 @@
     stroke: () => beep([880], { dur: 0.03, vol: 0.03 }),
   };
 
-  // ---------- Đồ hoạ: bong bóng pixel vẽ sẵn vào canvas nhỏ rồi phóng to ----------
+  // ---------- Đồ họa: bong bóng pixel vẽ sẵn vào canvas nhỏ rồi phóng to ----------
   const COLORS = ["#ff5d73", "#ffb547", "#4fd18b", "#4ab3ff", "#b388ff", "#ff8a3d"];
   const spriteCache = {};
   function bubbleSprite(r, color, glow) {
@@ -161,13 +161,13 @@
     App.setFocus(false);
     Practice.setup(box, {
       std,
-      counts: [20, 40, 60],
-      intro: "Bong bóng chứa từ rơi xuống. Bắn vỡ trước khi chạm đáy: mỗi bong bóng lọt xuống mất một mạng.",
-      extra: `<div class="setup-row"><div class="setup-label">Chế độ</div><div class="chips" data-name="mode"><button type="button" data-v="py" class="on">Phiên âm<small>gõ pinyin</small></button><button type="button" data-v="hz">Chữ Hán<small>vẽ từng nét</small></button><button type="button" data-v="vi">Nghĩa Việt<small>gõ pinyin ra chữ Hán</small></button></div></div>
+      counts: [20, 40, 60], countLabel: "Số từ",
+      intro: "Mỗi lượt có 3 mạng, một bong bóng chạm đáy mất 1 mạng. Bắn vỡ càng sớm càng nhiều điểm.",
+      extra: `<div class="setup-row"><div class="setup-label">Chế độ</div><div class="chips" data-name="mode"><button type="button" data-v="py" class="on">Pinyin<small>gõ pinyin</small></button><button type="button" data-v="hz">Chữ Hán<small>vẽ từng nét</small></button><button type="button" data-v="vi">Nghĩa Việt<small>gõ pinyin ra chữ Hán</small></button></div></div>
         <details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Cách chơi</summary>
-        <b>Phiên âm:</b> bong bóng hiện chữ Hán và nghĩa; gõ pinyin rồi bóng tự vỡ. Gõ số thanh (<span class="kbd">ni3hao3</span>) hay dấu (<span class="kbd">nǐhǎo</span>) đều được; <span class="kbd">v</span> thay cho ü. Dễ: không cần thanh; Vừa: cần thanh, thanh nhẹ tuỳ ý; Khó: đúng cả thanh nhẹ.<br>
-        <b>Chữ Hán:</b> bong bóng hiện pinyin và nghĩa; viết từng chữ vào khung theo đúng thứ tự nét. Dễ: có chữ mờ để tô; Vừa: hiện gợi ý sau 2 nét sai; Khó: không gợi ý.<br>
-        <b>Nghĩa Việt:</b> bong bóng chỉ hiện nghĩa tiếng Việt; nhớ ra từ rồi gõ pinyin, bóng vỡ và hiện chữ Hán. Từ đồng nghĩa trong cùng cấp đều được tính. Dễ: có thêm âm Hán Việt làm gợi ý.<br>
+        <b>Pinyin:</b> bong bóng hiện chữ Hán và nghĩa, gõ đúng pinyin thì bóng tự vỡ. Gõ số thanh (<span class="kbd">ni3hao3</span>) hay dấu (<span class="kbd">nǐhǎo</span>) đều được; <span class="kbd">v</span> thay cho ü. Dễ: không cần thanh; Vừa: cần thanh, thanh nhẹ tùy ý; Khó: đúng cả thanh nhẹ.<br>
+        <b>Chữ Hán:</b> bong bóng hiện pinyin và nghĩa, viết từng chữ vào khung theo đúng thứ tự nét. Bỏ qua một từ mất 1 mạng. Dễ: có chữ mờ để tô; Vừa: hiện gợi ý sau 2 nét sai; Khó: không gợi ý.<br>
+        <b>Nghĩa Việt:</b> bong bóng chỉ hiện nghĩa tiếng Việt, gõ đúng pinyin của từ thì bóng vỡ và hiện chữ Hán. Từ đồng nghĩa trong cùng cấp đều được tính. Dễ: có thêm âm Hán Việt làm gợi ý.<br>
         Vỡ liên tiếp để tăng combo (×2 từ 5 lần, tối đa ×5). Cứ 6 bóng vỡ lên một màn, bóng rơi nhanh hơn.</details>`,
       bestKeyOf: (v) => `rain:${std}:${v.mode}:${v.level}`,
       onStart: (v) => {
@@ -196,14 +196,14 @@
         <div class="rain-hud">
           <span class="hud-item"><small>ĐIỂM</small><b id="h-score">0</b></span>
           <span class="hud-item"><small>MÀN</small><b id="h-level">1</b></span>
-          <span class="hud-item"><small>COMBO</small><b id="h-combo">×1</b></span>
+          <span class="hud-item"><small>CHUỖI</small><b id="h-combo">×1</b></span>
           <span class="hud-lives" id="h-lives" aria-label="Mạng"></span>
           <span class="hud-tools"><button class="icon-btn" id="h-exit" aria-label="Thoát" title="Thoát">${ic("x")}</button><button class="icon-btn" id="h-sound" aria-label="Tắt/bật âm thanh">${ic(muted() ? "soundoff" : "soundon")}</button><button class="icon-btn" id="h-pause" aria-label="Tạm dừng">${ic("clock")}</button></span>
         </div>
         <div class="rain-stage" id="stage"><canvas id="cv"></canvas><div class="rain-msg" id="msg"></div></div>
         ${isHz
           ? `<div class="rain-pad"><div class="pad-info"><div id="pad-py" class="pad-py"></div><div id="pad-vi" class="muted small"></div><div id="pad-step" class="small"></div><button class="btn btn-sm" id="skip">Bỏ qua từ này</button></div><div class="writer-target pad" id="pad"></div></div>`
-          : `<div class="rain-input"><input id="ans" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" placeholder="${isVi ? "Nhớ ra từ rồi gõ pinyin, ví dụ ni3hao3" : "Gõ pinyin, ví dụ ni3hao3 hoặc nǐhǎo"}" aria-label="Gõ pinyin"><button class="btn" id="enter">Bắn</button></div>`}
+          : `<div class="rain-input"><input id="ans" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" placeholder="${isVi ? "Gõ pinyin, ví dụ ni3hao3" : "Gõ pinyin, ví dụ ni3hao3 hoặc nǐhǎo"}" aria-label="Gõ pinyin"><button class="btn" id="enter">Bắn</button></div>`}
         <p class="small muted center rain-foot">${esc(Practice.STD[std].long)} · cấp ${cfg.level} · ${words.length} từ · ${({ easy: "Dễ", normal: "Vừa", hard: "Khó" })[cfg.diff]} · <span class="kbd">Esc</span> tạm dừng</p>
       </div>`;
 
@@ -460,7 +460,7 @@
       if (writer) { try { writer.cancelQuiz(); } catch (e) {} }
       pad.innerHTML = "";
       const py = box.querySelector("#pad-py"), vi = box.querySelector("#pad-vi"), step = box.querySelector("#pad-step");
-      if (!hzTarget) { py.textContent = "…"; vi.textContent = "Chờ bong bóng tiếp theo"; step.textContent = ""; writer = null; pad.style.width = pad.style.height = padSize() + "px"; return; }
+      if (!hzTarget) { py.textContent = "…"; vi.textContent = "Đang chờ bong bóng tiếp theo"; step.textContent = ""; writer = null; pad.style.width = pad.style.height = padSize() + "px"; return; }
       const w = hzTarget.w, ch = w.hz[charIdx];
       py.textContent = w.py; vi.textContent = w.vi; step.innerHTML = `Chữ ${charIdx + 1}/${w.hz.length}${cfg.diff === "easy" ? " · tô theo chữ mờ" : ""}`;
       const sz = padSize();
@@ -523,6 +523,7 @@
       cancelAnimationFrame(raf);
       document.body.classList.remove("in-game");
       removeEventListener("resize", onResize);
+      if (vv) vv.removeEventListener("resize", onResize);
       document.removeEventListener("visibilitychange", onVis);
       if (writer) { try { writer.cancelQuiz(); } catch (e) {} }
     }
@@ -532,7 +533,7 @@
       if (S.over) return;
       S.over = true;
       (cleared ? SFX.level : SFX.over)();
-      banner(cleared ? "HẾT BONG BÓNG!" : "GAME OVER", true);
+      banner(cleared ? "HẾT BONG BÓNG!" : "HẾT MẠNG", true);
       const seconds = Math.round((performance.now() - S.started - S.pausedFor) / 1000);
       const total = S.popped + S.wrong.length;
       const modeName = isHz ? "chữ Hán" : isVi ? "nghĩa Việt" : "phiên âm";

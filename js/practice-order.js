@@ -81,12 +81,12 @@
     P().setup(box, {
       std,
       counts: [10, 15, 20],
-      intro: "Sắp xếp các cụm từ thành câu đúng. Kéo thả, hoặc bấm vào cụm để đưa lên dòng trả lời.",
-      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó và phím tắt</summary><b>Dễ:</b> 3–4 cụm, có bản dịch. <b>Vừa:</b> 4–6 cụm, bản dịch trong gợi ý. <b>Khó:</b> 5–8 cụm, không gợi ý.<br>Phím số chọn cụm, <span class="kbd">Backspace</span> bỏ cụm cuối, <span class="kbd">Enter</span> kiểm tra.</details>`,
+      intro: "Bấm vào cụm để đưa lên dòng trả lời, bấm lần nữa để bỏ ra. Mỗi câu đúng được 10 điểm.",
+      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó và phím tắt</summary><b>Dễ:</b> 3–4 cụm, có bản dịch. <b>Vừa:</b> 4–6 cụm, bản dịch trong gợi ý. <b>Khó:</b> 5–8 cụm, không gợi ý.<br>Phím <span class="kbd">1</span>–<span class="kbd">9</span> chọn cụm, <span class="kbd">Backspace</span> bỏ cụm cuối, <span class="kbd">Enter</span> kiểm tra.</details>`,
       bestKeyOf: (v) => `order:${std}:${v.level}:${v.diff}`,
       onStart: (v) => {
         const pool = itemsOf(std, v.level).filter((it) => fits(it, v.diff));
-        if (!pool.length) { toast("Cấp này chưa có câu cho độ khó này"); return; }
+        if (!pool.length) { toast("Cấp này chưa có bài ở độ khó đã chọn"); return; }
         session(box, std, v, shuffle(pool).slice(0, v.count));
       },
     });
@@ -108,7 +108,7 @@
       box.innerHTML = `<div class="tr-progress"><div class="row between small muted"><span>Câu ${i + 1}/${items.length}</span><span>${score} điểm</span></div><div class="progress"><span style="width:${(i / items.length) * 100}%"></span></div></div>
         <div class="card tr-card od-card">
           ${easy ? `<div class="muted od-vi">${esc(it.vi)}</div>` : normal ? `<div class="od-vi"><button class="btn btn-sm btn-ghost" id="hint">${ic("info")} Gợi ý nghĩa</button><span id="hintv" class="muted"></span></div>` : ""}
-          <div class="od-answer" id="ans" aria-label="Dòng trả lời"><span class="od-empty muted small">Kéo hoặc bấm các cụm bên dưới vào đây</span></div>
+          <div class="od-answer" id="ans" aria-label="Dòng trả lời"><span class="od-empty muted small">Kéo hoặc bấm các cụm bên dưới để xếp câu</span></div>
           <div class="od-bank" id="bank" aria-label="Các cụm từ"></div>
           <div class="row mt between"><span class="small muted kbd-hint"><span class="kbd">1–9</span> chọn cụm · <span class="kbd">Backspace</span> bỏ cụm cuối · <span class="kbd">Enter</span> kiểm tra</span>
             <span class="row"><button class="btn" id="reset">${ic("repeat")} Làm lại</button><button class="btn btn-primary" id="check">${ic("check")} Kiểm tra</button></span></div>
@@ -125,7 +125,7 @@
         box.querySelectorAll(".od-chip").forEach((c) => before.set(c.dataset.k, c.getBoundingClientRect()));
         if (from) before.set(String(from.k), from.rect);
         const chip = (k, n) => `<button type="button" class="od-chip zh" data-k="${k}">${n != null ? `<small>${n}</small>` : ""}${esc(it.chunks[k])}</button>`;
-        ans.innerHTML = (answer.length ? answer.map((k) => chip(k)).join("") : `<span class="od-empty muted small">Kéo hoặc bấm các cụm bên dưới vào đây</span>`) + (it.end ? `<span class="od-end zh">${esc(it.end)}</span>` : "");
+        ans.innerHTML = (answer.length ? answer.map((k) => chip(k)).join("") : `<span class="od-empty muted small">Kéo hoặc bấm các cụm bên dưới để xếp câu</span>`) + (it.end ? `<span class="od-end zh">${esc(it.end)}</span>` : "");
         const inBank = it.order.filter((k) => !answer.includes(k));
         bank.innerHTML = inBank.map((k, n) => chip(k, n + 1)).join("") || `<span class="muted small">Đã dùng hết các cụm</span>`;
         box.querySelectorAll(".od-chip").forEach((c) => {
@@ -204,12 +204,12 @@
       box.querySelector("#reset").onclick = () => { answer = []; render(); };
       const check = () => {
         if (done) return;
-        if (answer.length < it.n) { toast("Hãy xếp hết các cụm lên dòng trả lời", { type: "info" }); return; }
+        if (answer.length < it.n) { toast("Chưa xếp hết các cụm lên dòng trả lời", { type: "info" }); return; }
         done = true; unbind();
         const want = it.chunks, got = answer.map((k) => it.chunks[k]);
         const ok = got.join("") === want.join("");
         if (ok) { score += 10; right++; }
-        else wrong.push({ hz: it.zh, py: it.py, vi: it.vi, say: it.zh, note: `Bạn xếp: ${got.join(" ")}${it.end}` });
+        else wrong.push({ hz: it.zh, py: it.py, vi: it.vi, say: it.zh, note: `Đã xếp: ${got.join(" ")}${it.end}` });
         ans.querySelectorAll(".od-chip").forEach((c, n) => { c.classList.add(got[n] === want[n] ? "good" : "bad"); c.disabled = true; });
         bank.querySelectorAll(".od-chip").forEach((c) => (c.disabled = true));
         box.querySelector("#check").remove(); box.querySelector("#reset").remove();
@@ -220,7 +220,7 @@
             <div class="od-model zh">${want.map((c) => `<span>${esc(c)}</span>`).join("")}${esc(it.end)}</div>
             <div class="tr-zh-row"><div>${pyHtml(it.py)}</div>${speakBtn(it.zh)}</div>
             <div class="muted">${esc(it.vi)}</div>
-            ${!ok ? `<div class="small tr-why">Các cụm tô đỏ trên dòng trả lời là cụm đặt sai chỗ.</div>` : ""}
+            ${!ok ? `<div class="small tr-why">Cụm tô đỏ trên dòng trả lời là cụm đặt sai chỗ.</div>` : ""}
             <div class="small tr-key">Từ trọng tâm: <b class="zh">${esc(it.word.hz)}</b> ${pyHtml(it.word.py)} – ${esc(it.word.vi)}</div>
             <div class="row mt"><button class="btn btn-primary" id="next">${i + 1 < items.length ? "Câu tiếp" : "Xem kết quả"} ${ic("next")}</button></div>
           </div>`;

@@ -16,7 +16,7 @@
 {"hz":"连年","vi":"liền mấy năm, nhiều năm liên tiếp","hv":"liên niên","pos_vi":"phó từ","ex":["这里连年丰收。","Zhèlǐ liánnián fēngshōu.","Nơi đây được mùa nhiều năm liên tiếp."]}
 {"hz":"畜牧","vi":"chăn nuôi","hv":"súc mục","pos_vi":"danh từ, động từ","ex":["这个地区以畜牧业为主。","Zhège dìqū yǐ xùmùyè wéi zhǔ.","Vùng này chủ yếu làm nghề chăn nuôi."]}
 {"hz":"统筹兼顾","vi":"tính toán tổng thể, chiếu cố mọi mặt","hv":"thống trù kiêm cố","pos_vi":"thành ngữ","ex":["做计划要统筹兼顾。","Zuò jìhuà yào tǒngchóujiāngù.","Lập kế hoạch cần tính toán tổng thể mọi mặt."]}
-{"hz":"任重道远","vi":"gánh nặng đường xa, trách nhiệm nặng nề lâu dài","hv":"nhậm trọng đạo viễn","pos_vi":"thành ngữ","ex":["保护环境任重道远。","Bǎohù huánjìng rènzhòngdàoyuǎn.","Bảo vệ môi trường là trách nhiệm nặng nề và lâu dài."]}
+{"hz":"任重道远","vi":"gánh nặng đường xa, trách nhiệm nặng nề lâu dài","hv":"nhiệm trọng đạo viễn","pos_vi":"thành ngữ","ex":["保护环境任重道远。","Bǎohù huánjìng rènzhòngdàoyuǎn.","Bảo vệ môi trường là trách nhiệm nặng nề và lâu dài."]}
 {"hz":"清真","vi":"(thuộc) Hồi giáo; (đồ ăn) halal","hv":"thanh chân","pos_vi":"tính từ","ex":["附近有一家清真饭馆。","Fùjìn yǒu yì jiā qīngzhēn fànguǎn.","Gần đây có một quán ăn Hồi giáo."]}
 {"hz":"铜矿","vi":"mỏ đồng; quặng đồng","hv":"đồng khoáng","pos_vi":"danh từ","ex":["这座山里有铜矿。","Zhè zuò shān lǐ yǒu tóngkuàng.","Trong ngọn núi này có mỏ đồng."]}
 {"hz":"宁肯","vi":"thà, thà rằng","hv":"ninh khẳng","pos_vi":"phó từ","ex":["我宁肯走路，也不坐他的车。","Wǒ nìngkěn zǒulù, yě bú zuò tā de chē.","Tôi thà đi bộ còn hơn ngồi xe anh ta."]}
@@ -41,8 +41,8 @@
 {"hz":"知足常乐","vi":"biết đủ thì luôn vui","hv":"tri túc thường lạc","pos_vi":"thành ngữ","ex":["奶奶常说知足常乐。","Nǎinai cháng shuō zhīzúchánglè.","Bà thường nói biết đủ thì luôn vui."]}
 {"hz":"递增","vi":"tăng dần","hv":"đệ tăng","pos_vi":"động từ","ex":["游客人数逐年递增。","Yóukè rénshù zhúnián dìzēng.","Lượng du khách tăng dần qua từng năm."]}
 {"hz":"布告","vi":"bố cáo, thông báo (dán nơi công cộng)","hv":"bố cáo","pos_vi":"danh từ","ex":["门口贴着一张布告。","Ménkǒu tiēzhe yì zhāng bùgào.","Ở cửa có dán một tờ thông báo."]}
-{"hz":"急于求成","vi":"nóng vội muốn thành công ngay","hv":"cấp ư cầu thành","pos_vi":"thành ngữ","ex":["学语言不能急于求成。","Xué yǔyán bù néng jíyúqiúchéng.","Học ngoại ngữ không thể nóng vội."]}
-{"hz":"博大精深","vi":"rộng lớn và sâu sắc, uyên thâm","hv":"bác đại tinh thâm","pos_vi":"thành ngữ","ex":["中国文化博大精深。","Zhōngguó wénhuà bódàjīngshēn.","Văn hoá Trung Quốc rộng lớn và sâu sắc."]}
+{"hz":"急于求成","vi":"nóng vội muốn thành công ngay","hv":"cấp vu cầu thành","pos_vi":"thành ngữ","ex":["学语言不能急于求成。","Xué yǔyán bù néng jíyúqiúchéng.","Học ngoại ngữ không thể nóng vội."]}
+{"hz":"博大精深","vi":"rộng lớn và sâu sắc, uyên thâm","hv":"bác đại tinh thâm","pos_vi":"thành ngữ","ex":["中国文化博大精深。","Zhōngguó wénhuà bódàjīngshēn.","Văn hóa Trung Quốc rộng lớn và sâu sắc."]}
 {"hz":"喜闻乐见","vi":"được ưa chuộng, được mọi người yêu thích","hv":"hỉ văn lạc kiến","pos_vi":"thành ngữ","ex":["这是老百姓喜闻乐见的节目。","Zhè shì lǎobǎixìng xǐwénlèjiàn de jiémù.","Đây là chương trình được người dân yêu thích."]}
 {"hz":"波涛汹涌","vi":"sóng cuộn dữ dội, sóng to gió lớn","hv":"ba đào hung dũng","pos_vi":"thành ngữ","ex":["海面上波涛汹涌。","Hǎimiàn shàng bōtāoxiōngyǒng.","Mặt biển sóng cuộn dữ dội."]}
 {"hz":"空前绝后","vi":"có một không hai, trước nay chưa từng có","hv":"không tiền tuyệt hậu","pos_vi":"thành ngữ","ex":["这是一场空前绝后的演出。","Zhè shì yì chǎng kōngqiánjuéhòu de yǎnchū.","Đây là buổi biểu diễn có một không hai."]}
@@ -57,22 +57,22 @@
 {"hz":"继往开来","vi":"kế thừa quá khứ, mở lối tương lai","hv":"kế vãng khai lai","pos_vi":"thành ngữ","ex":["我们要继往开来，再创辉煌。","Wǒmen yào jìwǎngkāilái, zài chuàng huīhuáng.","Chúng ta phải kế thừa truyền thống, tiếp tục tạo nên thành tựu mới."]}
 {"hz":"苦尽甘来","vi":"hết khổ đến sướng, khổ tận cam lai","hv":"khổ tận cam lai","pos_vi":"thành ngữ","ex":["他们一家终于苦尽甘来了。","Tāmen yì jiā zhōngyú kǔjìngānlái le.","Cả nhà họ cuối cùng đã khổ tận cam lai."]}
 {"hz":"温带","vi":"ôn đới","hv":"ôn đới","pos_vi":"danh từ","ex":["这里属于温带气候。","Zhèlǐ shǔyú wēndài qìhòu.","Nơi đây thuộc khí hậu ôn đới."]}
-{"hz":"勤恳","vi":"cần cù, chăm chỉ tận tuỵ","hv":"cần khẩn","pos_vi":"tính từ","ex":["他工作一向很勤恳。","Tā gōngzuò yíxiàng hěn qínkěn.","Anh ấy xưa nay làm việc rất cần cù."]}
+{"hz":"勤恳","vi":"cần cù, chăm chỉ tận tụy","hv":"cần khẩn","pos_vi":"tính từ","ex":["他工作一向很勤恳。","Tā gōngzuò yíxiàng hěn qínkěn.","Anh ấy xưa nay làm việc rất cần cù."]}
 {"hz":"做东","vi":"làm chủ tiệc, đãi khách, bao (bữa ăn)","hv":"tố đông","pos_vi":"động từ","ex":["今天我做东，大家随便点。","Jīntiān wǒ zuòdōng, dàjiā suíbiàn diǎn.","Hôm nay tôi mời, mọi người cứ gọi thoải mái."]}
-{"hz":"通货","vi":"tiền tệ (lưu thông)","hv":"thông hoá","pos_vi":"danh từ","ex":["通货膨胀让物价上涨。","Tōnghuò péngzhàng ràng wùjià shàngzhǎng.","Lạm phát khiến giá cả tăng."]}
-{"hz":"俯仰","vi":"cúi xuống ngẩng lên; (nghĩa bóng) trong chớp mắt; tuỳ thời ứng xử","hv":"phủ ngưỡng","pos_vi":"danh từ","ex":["俯仰之间，十年过去了。","Fǔyǎng zhī jiān, shí nián guòqu le.","Chớp mắt một cái, mười năm đã trôi qua."]}
+{"hz":"通货","vi":"tiền tệ (lưu thông)","hv":"thông hóa","pos_vi":"danh từ","ex":["通货膨胀让物价上涨。","Tōnghuò péngzhàng ràng wùjià shàngzhǎng.","Lạm phát khiến giá cả tăng."]}
+{"hz":"俯仰","vi":"cúi xuống ngẩng lên; (nghĩa bóng) trong chớp mắt; tùy thời ứng xử","hv":"phủ ngưỡng","pos_vi":"danh từ","ex":["俯仰之间，十年过去了。","Fǔyǎng zhī jiān, shí nián guòqu le.","Chớp mắt một cái, mười năm đã trôi qua."]}
 {"hz":"丢三落四","vi":"đãng trí, quên trước quên sau","hv":"đâu tam lạc tứ","pos_vi":"thành ngữ","ex":["他总是丢三落四的。","Tā zǒngshì diūsānlàsì de.","Anh ấy lúc nào cũng quên trước quên sau."]}
 {"hz":"拔苗助长","vi":"nóng vội làm hỏng việc, đốt cháy giai đoạn (nhổ mạ cho mau lớn)","hv":"bạt miêu trợ trưởng","pos_vi":"thành ngữ","ex":["教育孩子不能拔苗助长。","Jiàoyù háizi bù néng bámiáozhùzhǎng.","Dạy con không thể nóng vội đốt cháy giai đoạn."]}
 {"hz":"糖葫芦","vi":"kẹo hồ lô (quả sơn tra bọc đường xiên que)","hv":"đường hồ lô","pos_vi":"danh từ","ex":["冬天的北京街头有卖糖葫芦的。","Dōngtiān de Běijīng jiētóu yǒu mài tánghúlu de.","Mùa đông trên phố Bắc Kinh có người bán kẹo hồ lô."]}
 {"hz":"碧玉","vi":"bích ngọc, ngọc xanh","hv":"bích ngọc","pos_vi":"danh từ","ex":["湖水像一块碧玉。","Húshuǐ xiàng yí kuài bìyù.","Mặt hồ như một khối ngọc bích."]}
-{"hz":"砖瓦","vi":"gạch ngói","hv":"chuyên ngoã","pos_vi":"danh từ","ex":["这些砖瓦是从旧房子拆下来的。","Zhèxiē zhuānwǎ shì cóng jiù fángzi chāi xiàlai de.","Số gạch ngói này được dỡ ra từ nhà cũ."]}
+{"hz":"砖瓦","vi":"gạch ngói","hv":"chuyên ngõa","pos_vi":"danh từ","ex":["这些砖瓦是从旧房子拆下来的。","Zhèxiē zhuānwǎ shì cóng jiù fángzi chāi xiàlai de.","Số gạch ngói này được dỡ ra từ nhà cũ."]}
 {"hz":"锦绣前程","vi":"tiền đồ rộng mở, tương lai tươi sáng","hv":"cẩm tú tiền trình","pos_vi":"thành ngữ","ex":["祝你有一个锦绣前程！","Zhù nǐ yǒu yí ge jǐnxiùqiánchéng!","Chúc bạn có một tương lai tươi sáng!"]}
 {"hz":"深情厚谊","vi":"tình cảm sâu nặng, tình hữu nghị thắm thiết","hv":"thâm tình hậu nghị","pos_vi":"thành ngữ","ex":["我永远不会忘记你们的深情厚谊。","Wǒ yǒngyuǎn bú huì wàngjì nǐmen de shēnqínghòuyì.","Tôi sẽ mãi không quên tình cảm sâu nặng của các bạn."]}
 {"hz":"重阳节","vi":"Tết Trùng cửu, Tết Trùng dương (mùng 9 tháng 9 âm lịch)","hv":"trùng dương tiết","pos_vi":"danh từ","ex":["重阳节人们去登高。","Chóngyángjié rénmen qù dēnggāo.","Tết Trùng cửu mọi người đi leo núi."]}
 {"hz":"飞禽走兽","vi":"chim muông thú vật","hv":"phi cầm tẩu thú","pos_vi":"thành ngữ","ex":["森林里有各种飞禽走兽。","Sēnlín lǐ yǒu gè zhǒng fēiqínzǒushòu.","Trong rừng có đủ loại chim muông thú vật."]}
-{"hz":"饱经沧桑","vi":"trải qua bao thăng trầm","hv":"bão kinh thương tang","pos_vi":"thành ngữ","ex":["这座古城饱经沧桑。","Zhè zuò gǔchéng bǎojīngcāngsāng.","Toà cổ thành này đã trải qua bao thăng trầm."]}
+{"hz":"饱经沧桑","vi":"trải qua bao thăng trầm","hv":"bão kinh thương tang","pos_vi":"thành ngữ","ex":["这座古城饱经沧桑。","Zhè zuò gǔchéng bǎojīngcāngsāng.","Tòa cổ thành này đã trải qua bao thăng trầm."]}
 {"hz":"啰唆","vi":"lải nhải, dài dòng; rườm rà, phiền phức","hv":"la toa","pos_vi":"tính từ, động từ","ex":["你别啰唆了，快说重点。","Nǐ bié luōsuo le, kuài shuō zhòngdiǎn.","Đừng lải nhải nữa, nói ngay vào trọng tâm đi."]}
-{"hz":"墨水儿","vi":"mực (nước) (khẩu ngữ, âm cuộn lưỡi)","hv":"mặc thuỷ nhi","pos_vi":"danh từ","ex":["我的钢笔没墨水儿了。","Wǒ de gāngbǐ méi mòshuǐr le.","Bút máy của tôi hết mực rồi."]}
+{"hz":"墨水儿","vi":"mực (nước) (khẩu ngữ, âm cuộn lưỡi)","hv":"mặc thủy nhi","pos_vi":"danh từ","ex":["我的钢笔没墨水儿了。","Wǒ de gāngbǐ méi mòshuǐr le.","Bút máy của tôi hết mực rồi."]}
 {"hz":"纽扣儿","vi":"cúc áo, khuy áo (khẩu ngữ)","hv":"nữu khấu nhi","pos_vi":"danh từ","ex":["你的纽扣儿掉了。","Nǐ de niǔkòur diào le.","Cúc áo của bạn rơi rồi."]}
 {"hz":"摊儿","vi":"quầy hàng, sạp (khẩu ngữ)","hv":"than nhi","pos_vi":"danh từ","ex":["他在路边摆了个水果摊儿。","Tā zài lùbiān bǎi le gè shuǐguǒ tānr.","Anh ấy bày một sạp hoa quả bên đường."]}
 {"hz":"招投标","vi":"đấu thầu (mời thầu và dự thầu)","hv":"chiêu đầu tiêu","pos_vi":"danh từ, động từ","ex":["这个项目要公开招投标。","Zhège xiàngmù yào gōngkāi zhāotóubiāo.","Dự án này phải đấu thầu công khai."]}
@@ -84,10 +84,10 @@
 {"hz":"人格","vi":"nhân cách, phẩm giá","hv":"nhân cách","pos_vi":"danh từ","ex":["我们应该尊重别人的人格。","Wǒmen yīnggāi zūnzhòng biérén de réngé.","Chúng ta nên tôn trọng phẩm giá của người khác."]}
 {"hz":"腐败","vi":"tham nhũng, hủ bại; thối rữa","hv":"hủ bại","pos_vi":"tính từ, danh từ","ex":["政府决心打击腐败。","Zhèngfǔ juéxīn dǎjī fǔbài.","Chính phủ quyết tâm chống tham nhũng."]}
 {"hz":"忠诚","vi":"trung thành; lòng trung thành","hv":"trung thành","pos_vi":"tính từ","ex":["他对朋友很忠诚。","Tā duì péngyou hěn zhōngchéng.","Anh ấy rất trung thành với bạn bè."]}
-{"hz":"鉴于","vi":"xét thấy, căn cứ vào, do","hv":"giám ư","pos_vi":"giới từ","ex":["鉴于天气原因，比赛推迟了。","Jiànyú tiānqì yuányīn, bǐsài tuīchí le.","Do thời tiết, trận đấu đã bị hoãn."]}
+{"hz":"鉴于","vi":"xét thấy, căn cứ vào, do","hv":"giám vu","pos_vi":"giới từ","ex":["鉴于天气原因，比赛推迟了。","Jiànyú tiānqì yuányīn, bǐsài tuīchí le.","Do thời tiết, trận đấu đã bị hoãn."]}
 {"hz":"局势","vi":"cục diện, tình hình, tình thế","hv":"cục thế","pos_vi":"danh từ","ex":["目前的局势很紧张。","Mùqián de júshì hěn jǐnzhāng.","Tình hình hiện tại rất căng thẳng."]}
-{"hz":"大厦","vi":"toà nhà lớn, cao ốc","hv":"đại hạ","pos_vi":"danh từ","ex":["这座大厦有五十层。","Zhè zuò dàshà yǒu wǔshí céng.","Toà cao ốc này có năm mươi tầng."]}
-{"hz":"隧道","vi":"đường hầm","hv":"toại đạo","pos_vi":"danh từ","ex":["火车穿过了一条长长的隧道。","Huǒchē chuānguò le yì tiáo chángcháng de suìdào.","Tàu hoả chạy qua một đường hầm dài."]}
+{"hz":"大厦","vi":"tòa nhà lớn, cao ốc","hv":"đại hạ","pos_vi":"danh từ","ex":["这座大厦有五十层。","Zhè zuò dàshà yǒu wǔshí céng.","Tòa cao ốc này có năm mươi tầng."]}
+{"hz":"隧道","vi":"đường hầm","hv":"toại đạo","pos_vi":"danh từ","ex":["火车穿过了一条长长的隧道。","Huǒchē chuānguò le yì tiáo chángcháng de suìdào.","Tàu hỏa chạy qua một đường hầm dài."]}
 {"hz":"抑制","vi":"kiềm chế, ức chế, kìm hãm","hv":"ức chế","pos_vi":"động từ","ex":["他抑制不住激动的心情。","Tā yìzhì bu zhù jīdòng de xīnqíng.","Anh ấy không kìm nén nổi sự xúc động."]}
 {"hz":"精心","vi":"tỉ mỉ, chu đáo, dày công","hv":"tinh tâm","pos_vi":"tính từ","ex":["这是妈妈精心准备的晚餐。","Zhè shì māma jīngxīn zhǔnbèi de wǎncān.","Đây là bữa tối mẹ dày công chuẩn bị."]}
 {"hz":"流氓","vi":"côn đồ, lưu manh; hành vi đồi bại","hv":"lưu manh","pos_vi":"danh từ","ex":["那几个流氓又来闹事了。","Nà jǐ ge liúmáng yòu lái nàoshì le.","Mấy tên côn đồ đó lại đến gây rối."]}

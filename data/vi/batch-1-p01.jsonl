@@ -18,7 +18,7 @@
 {"hz":"一些","vi":"một số, một ít, một vài","hv":"nhất ta","pos_vi":"lượng từ","ex":["我买了一些水果。","Wǒ mǎi le yìxiē shuǐguǒ.","Tôi đã mua một ít hoa quả."]}
 {"hz":"找到","vi":"tìm thấy, tìm được","hv":"trảo đáo","pos_vi":"động từ","ex":["我找到手机了。","Wǒ zhǎodào shǒujī le.","Tôi tìm thấy điện thoại rồi."]}
 {"hz":"手","vi":"tay, bàn tay; người làm một nghề (như 歌手 ca sĩ)","hv":"thủ","pos_vi":"danh từ","ex":["吃饭前要洗手。","Chīfàn qián yào xǐ shǒu.","Trước khi ăn phải rửa tay."]}
-{"hz":"这里","vi":"ở đây, chỗ này","hv":"giá lí","pos_vi":"đại từ","ex":["这里是我的家。","Zhèlǐ shì wǒ de jiā.","Đây là nhà tôi."]}
+{"hz":"这里","vi":"ở đây, chỗ này","hv":"giá lý","pos_vi":"đại từ","ex":["这里是我的家。","Zhèlǐ shì wǒ de jiā.","Đây là nhà tôi."]}
 {"hz":"出来","vi":"đi ra, ra (về phía người nói); hiện ra, lộ ra","hv":"xuất lai","pos_vi":"động từ","ex":["你快出来吧！","Nǐ kuài chūlái ba!","Bạn mau ra đây đi!"]}
 {"hz":"得到","vi":"nhận được, có được, đạt được","hv":"đắc đáo","pos_vi":"động từ","ex":["他得到了一个礼物。","Tā dédào le yí ge lǐwù.","Cậu ấy nhận được một món quà."]}
 {"hz":"那些","vi":"những … đó, những … kia","hv":"na ta","pos_vi":"đại từ","ex":["那些书是我的。","Nàxiē shū shì wǒ de.","Những cuốn sách kia là của tôi."]}
@@ -46,8 +46,8 @@
 {"hz":"子","vi":"(hậu tố danh từ, đọc nhẹ) như trong 桌子, 椅子, 孩子 (đọc zǐ: con, con cái; hạt)","hv":"tử","pos_vi":"danh từ, hậu tố","ex":["这个孩子很可爱。","Zhège háizi hěn kě'ài.","Đứa bé này rất dễ thương."]}
 {"hz":"杯","vi":"cốc, ly, chén; (lượng từ) cốc, ly","hv":"bôi","pos_vi":"lượng từ, danh từ","ex":["我要一杯水。","Wǒ yào yì bēi shuǐ.","Cho tôi một cốc nước."]}
 {"hz":"歌","vi":"bài hát, bài ca","hv":"ca","pos_vi":"danh từ","ex":["这首歌很好听。","Zhè shǒu gē hěn hǎotīng.","Bài hát này rất hay."]}
-{"hz":"哪里","vi":"ở đâu, đâu; (khiêm tốn khi được khen) đâu có","hv":"na lí","pos_vi":"đại từ","ex":["你住在哪里？","Nǐ zhù zài nǎlǐ?","Bạn sống ở đâu?"]}
-{"hz":"那里","vi":"ở đó, chỗ kia","hv":"na lí","pos_vi":"đại từ","ex":["那里有很多人。","Nàli yǒu hěn duō rén.","Ở đó có rất nhiều người."]}
+{"hz":"哪里","vi":"ở đâu, đâu; (khiêm tốn khi được khen) đâu có","hv":"na lý","pos_vi":"đại từ","ex":["你住在哪里？","Nǐ zhù zài nǎlǐ?","Bạn sống ở đâu?"]}
+{"hz":"那里","vi":"ở đó, chỗ kia","hv":"na lý","pos_vi":"đại từ","ex":["那里有很多人。","Nàli yǒu hěn duō rén.","Ở đó có rất nhiều người."]}
 {"hz":"飞","vi":"bay","hv":"phi","pos_vi":"động từ","ex":["鸟在天上飞。","Niǎo zài tiān shàng fēi.","Chim bay trên trời."]}
 {"hz":"出去","vi":"đi ra, ra ngoài","hv":"xuất khứ","pos_vi":"động từ","ex":["我出去一下。","Wǒ chūqù yíxià.","Tôi ra ngoài một lát."]}
 {"hz":"唱","vi":"hát","hv":"xướng","pos_vi":"động từ","ex":["她唱得很好听。","Tā chàng de hěn hǎotīng.","Cô ấy hát rất hay."]}
@@ -68,7 +68,7 @@
 {"hz":"房子","vi":"nhà, căn nhà","hv":"phòng tử","pos_vi":"danh từ","ex":["他们的房子很大。","Tāmen de fángzi hěn dà.","Nhà của họ rất rộng."]}
 {"hz":"山","vi":"núi","hv":"sơn","pos_vi":"danh từ","ex":["我们去爬山吧。","Wǒmen qù pá shān ba.","Chúng ta đi leo núi đi."]}
 {"hz":"常","vi":"thường, hay","hv":"thường","pos_vi":"phó từ","ex":["我常去那家饭馆。","Wǒ cháng qù nà jiā fànguǎn.","Tôi hay đến quán ăn đó."]}
-{"hz":"记","vi":"ghi, ghi lại; nhớ","hv":"kí","pos_vi":"động từ","ex":["请记下我的电话。","Qǐng jì xià wǒ de diànhuà.","Hãy ghi lại số điện thoại của tôi."]}
+{"hz":"记","vi":"ghi, ghi lại; nhớ","hv":"ký","pos_vi":"động từ","ex":["请记下我的电话。","Qǐng jì xià wǒ de diànhuà.","Hãy ghi lại số điện thoại của tôi."]}
 {"hz":"哥","vi":"anh trai, anh","hv":"ca","pos_vi":"danh từ","ex":["我哥在北京工作。","Wǒ gē zài Běijīng gōngzuò.","Anh tôi làm việc ở Bắc Kinh."]}
 {"hz":"爸","vi":"bố, ba","hv":"ba","pos_vi":"danh từ","ex":["我爸很高。","Wǒ bà hěn gāo.","Bố tôi rất cao."]}
 {"hz":"风","vi":"gió; phong cách, phong tục","hv":"phong","pos_vi":"danh từ","ex":["今天风很大。","Jīntiān fēng hěn dà.","Hôm nay gió to quá."]}

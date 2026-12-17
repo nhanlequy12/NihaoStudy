@@ -1,4 +1,4 @@
-// Thuật toán ôn tập ngắt quãng SM-2 (giống Anki), đơn giản hoá cho 4 mức: Quên / Khó / Tốt / Dễ
+// Thuật toán ôn tập ngắt quãng SM-2 (giống Anki), đơn giản hóa cho 4 mức: Quên / Khó / Tốt / Dễ
 // Dùng chung cho nhiều bộ thẻ: SRS (nhận biết từ) và WSRS (viết tay cả từ, kiểu Skritter)
 (function () {
   const DAY = 86400000;
@@ -57,8 +57,8 @@
       return {
         total: cards.length,
         due: cards.filter((c) => c.due <= t).length,
-        learning: cards.filter((c) => c.reps < 2).length,
-        young: cards.filter((c) => c.reps >= 2 && c.interval < 21).length,
+        learning: cards.filter((c) => !c.interval).length,
+        young: cards.filter((c) => c.interval > 0 && c.interval < 21).length,
         mature: cards.filter((c) => c.interval >= 21).length,
         forecast: [0, 1, 2, 3, 4, 5, 6].map((dd) => {
           const start = new Date(); start.setHours(0, 0, 0, 0); start.setDate(start.getDate() + dd);

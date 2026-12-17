@@ -4,10 +4,9 @@
 html.lk-on #rpop { display: none; }
 
 .lk-w { cursor: pointer; border-radius: 4px; transition: background 0.12s; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-@media (hover: hover) and (pointer: fine) { .lk-w:hover { background: var(--primary-soft); } }
+@media (hover: hover) and (pointer: fine) { .lk-w:hover { background: var(--surface-3); } }
 .lk-w.lk-miss { text-decoration: underline dotted var(--border-strong); text-underline-offset: 4px; }
-.lk-w:focus-visible, #rtext .rtok:focus-visible { outline: 2px solid var(--primary-text); outline-offset: 1px; }
-.lk-hl, .rtok.lk-hl { background: var(--primary-soft); color: var(--primary-text); box-shadow: 0 0 0 2px var(--primary-soft); }
+.lk-hl, .rtok.lk-hl { background: var(--gold-soft); color: var(--text); box-shadow: 0 0 0 2px var(--gold-soft); }
 
 .lk-pop {
   position: fixed; z-index: 110; width: min(360px, calc(100vw - 16px)); max-height: min(70vh, 520px); overflow-y: auto; overscroll-behavior: contain;

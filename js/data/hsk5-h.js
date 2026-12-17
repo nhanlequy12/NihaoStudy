@@ -414,7 +414,7 @@
     { hz: "克", py: "kè", hv: "khắc", vi: "gam", pos: "lượng từ", ex: ["请给我五百克糖。", "Qǐng gěi wǒ wǔbǎi kè táng.", "Cho tôi 500 gam đường."], l: 147 },
     { hz: "立方", py: "lìfāng", hv: "lập phương", vi: "lập phương, khối (立方米)", pos: "lượng từ", ex: ["这个房间有五十立方米。", "Zhège fángjiān yǒu wǔshí lìfāngmǐ.", "Căn phòng này có năm mươi mét khối."], l: 147 },
     { hz: "平方", py: "píngfāng", hv: "bình phương", vi: "bình phương, vuông (平方米)", pos: "lượng từ", ex: ["我家有一百平方米。", "Wǒ jiā yǒu yìbǎi píngfāngmǐ.", "Nhà tôi rộng một trăm mét vuông."], l: 147 },
-    { hz: "厘米", py: "límǐ", hv: "li mễ", vi: "xăng-ti-mét", pos: "lượng từ", ex: ["这张桌子长一百二十厘米。", "Zhè zhāng zhuōzi cháng yìbǎi èrshí límǐ.", "Cái bàn này dài 120 cm."], l: 147 },
+    { hz: "厘米", py: "límǐ", hv: "ly mễ", vi: "xăng-ti-mét", pos: "lượng từ", ex: ["这张桌子长一百二十厘米。", "Zhè zhāng zhuōzi cháng yìbǎi èrshí límǐ.", "Cái bàn này dài 120 cm."], l: 147 },
     // ---- Bài 148: Ngữ pháp: hư từ khác ----
     { hz: "唉", py: "āi", hv: "ai", vi: "ôi, haizz (thở dài); ừ (đáp lời)", pos: "thán từ", ex: ["唉，我又忘记带钥匙了。", "Āi, wǒ yòu wàngjì dài yàoshi le.", "Haizz, tôi lại quên mang chìa khóa."], l: 148 },
     { hz: "哈", py: "hā", hv: "cáp", vi: "ha (cười); à (vui mừng)", pos: "thán từ", ex: ["哈，我猜对了！", "Hā, wǒ cāi duì le!", "Ha, tôi đoán đúng rồi!"], l: 148 },

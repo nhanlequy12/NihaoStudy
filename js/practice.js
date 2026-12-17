@@ -6,19 +6,19 @@
   // ---------- Danh mục ----------
   // std: "hsk2" = HSK cũ (HSK 2.0, cấp 1–6 của web), "hsk3" = HSK 3.0 (đề cương 2025, cấp 1–6)
   const FEATURES = [
-    { key: "rain", icon: "bubbles", tone: 1, name: "Mưa từ vựng", desc: "Bắn vỡ bong bóng từ: gõ pinyin, viết chữ Hán hoặc nhớ từ theo nghĩa", std: ["hsk2"], badge: { hsk2: "HOT" } },
-    { key: "translate", icon: "translate", tone: 2, name: "Luyện dịch", desc: "Dịch câu Trung sang Việt, chấm theo ý chính", std: ["hsk2", "hsk3"] },
-    { key: "position", icon: "pin", tone: 3, name: "Chọn vị trí từ", desc: "Đặt từ cho sẵn vào đúng chỗ A · B · C · D", std: ["hsk2", "hsk3"], badge: { hsk2: "NEW", hsk3: "NEW" } },
-    { key: "dictation", icon: "headphones", tone: 4, name: "Chép chính tả", desc: "Nghe máy đọc rồi gõ lại chữ Hán hoặc pinyin", std: ["hsk2", "hsk3"], badge: { hsk2: "NEW" } },
-    { key: "order", icon: "sort", tone: 5, name: "Sắp xếp câu", desc: "Kéo thả các từ thành câu đúng", std: ["hsk2", "hsk3"] },
-    { key: "fix", icon: "bug", tone: 6, name: "Sửa câu sai", desc: "Tìm câu sai ngữ pháp và hiểu vì sao sai", std: ["hsk2", "hsk3"] },
+    { key: "rain", icon: "bubbles", tone: 1, name: "Mưa từ vựng", desc: "Gõ pinyin, viết chữ Hán hoặc nhớ từ theo nghĩa để bắn vỡ bong bóng", std: ["hsk2"], badge: { hsk2: "HOT" } },
+    { key: "translate", icon: "translate", tone: 2, name: "Luyện dịch", desc: "Dịch câu tiếng Trung sang tiếng Việt, chấm theo ý chính", std: ["hsk2", "hsk3"] },
+    { key: "position", icon: "pin", tone: 3, name: "Chọn vị trí từ", desc: "Đặt từ cho sẵn vào đúng vị trí A, B, C hoặc D trong câu", std: ["hsk2", "hsk3"], badge: { hsk2: "NEW", hsk3: "NEW" } },
+    { key: "dictation", icon: "headphones", tone: 4, name: "Chép chính tả", desc: "Nghe đọc từ hoặc câu, gõ lại bằng chữ Hán hoặc pinyin", std: ["hsk2", "hsk3"], badge: { hsk2: "NEW" } },
+    { key: "order", icon: "sort", tone: 5, name: "Sắp xếp câu", desc: "Kéo thả các cụm từ thành câu đúng", std: ["hsk2", "hsk3"] },
+    { key: "fix", icon: "bug", tone: 6, name: "Sửa câu sai", desc: "Tìm lỗi ngữ pháp, dùng từ và xem giải thích", std: ["hsk2", "hsk3"] },
     { key: "fill", icon: "blank", tone: 7, name: "Điền từ", desc: "Chọn hoặc gõ từ còn thiếu vào chỗ trống", std: ["hsk2", "hsk3"] },
-    { key: "qa", icon: "chat", tone: 8, name: "Hỏi đáp", desc: "Chọn câu đáp hợp với câu hỏi, luyện phản xạ", std: ["hsk2", "hsk3"] },
-    { key: "tones", icon: "soundon", tone: 1, name: "Cặp thanh điệu", desc: "Nghe từ hai âm tiết, chọn cặp thanh (2 + 3, 1 + 4…), xem ma trận cặp yếu", std: ["hsk2", "hsk3"], badge: { hsk2: "NEW", hsk3: "NEW" } },
-    { key: "hanviet", icon: "read", tone: 3, name: "Đoán nghĩa qua Hán Việt", desc: "Nhìn âm Hán Việt, đoán nghĩa tiếng Việt, xem từng chữ", std: ["hsk2", "hsk3"], badge: { hsk2: "NEW", hsk3: "NEW" } },
+    { key: "qa", icon: "chat", tone: 8, name: "Hỏi đáp", desc: "Chọn câu đáp hợp với câu hỏi để luyện phản xạ hội thoại", std: ["hsk2", "hsk3"] },
+    { key: "tones", icon: "soundon", tone: 1, name: "Cặp thanh điệu", desc: "Nghe từ hai âm tiết, chọn đúng cặp thanh và xem cặp hay sai", std: ["hsk2", "hsk3"], badge: { hsk2: "NEW", hsk3: "NEW" } },
+    { key: "hanviet", icon: "read", tone: 3, name: "Đoán nghĩa qua Hán Việt", desc: "Nhìn âm Hán Việt, chọn nghĩa tiếng Việt đúng", std: ["hsk2", "hsk3"], badge: { hsk2: "NEW", hsk3: "NEW" } },
   ];
   const STD = {
-    hsk2: { name: "HSK cũ", long: "HSK cũ (HSK 2.0)", levels: [1, 2, 3, 4, 5, 6] },
+    hsk2: { name: "HSK 2.0", long: "HSK 2.0", levels: [1, 2, 3, 4, 5, 6] },
     hsk3: { name: "HSK 3.0", long: "HSK 3.0 (đề cương 2025)", levels: [1, 2, 3, 4, 5, 6] },
   };
   const impl = {};
@@ -77,7 +77,7 @@
     return out;
   }
 
-  // ---------- Tiếng Việt: chuẩn hoá để so sánh ----------
+  // ---------- Tiếng Việt: chuẩn hóa để so sánh ----------
   const viNorm = (s) => String(s || "").normalize("NFC").toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, " ").replace(/\s+/g, " ").trim();
   const viBare = (s) => viNorm(s).normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d");
 
@@ -103,10 +103,10 @@
   const best = (k) => pstate().best[k] || 0;
   function addToNotebook(items, from) {
     pstate();
-    const nb = Store.state.notebook, have = new Set(nb.map((x) => x.hz + "|" + (x.note || "")));
+    const nb = Store.state.notebook, have = new Set(nb.map(Store.noteKey));
     let n = 0;
     items.forEach((it) => {
-      const key = it.hz + "|" + (it.note || "");
+      const key = Store.noteKey(it);
       if (have.has(key)) return;
       have.add(key);
       nb.unshift({ hz: it.hz, py: it.py || "", vi: it.vi || "", note: it.note || "", id: it.id || null, from, at: new Date().toISOString() });
@@ -159,11 +159,11 @@
   function hub() {
     const p = pstate();
     const last = p.history.slice(0, 5);
-    const html = `<h1>Luyện tập</h1><p class="subtitle">Chọn dạng bài và chuẩn HSK, rồi chọn cấp. Kết quả và câu sai được lưu lại để ôn.</p>
+    const html = `<h1>Luyện tập</h1><p class="subtitle">Chọn dạng bài, chuẩn HSK 2.0 hoặc 3.0 rồi chọn cấp. Kết quả tự động lưu, câu sai thêm được vào sổ tay.</p>
       <div class="pm-hub">${rowsHtml("card-row")}</div>
       <div class="grid grid-2 mt">
         <div class="card"><h3 style="margin-top:0">Lần luyện gần đây</h3>${last.length ? `<ul class="hist">${last.map((h) => `<li><span>${esc(h.title)}</span><span class="muted small">${new Date(h.at).toLocaleDateString("vi-VN")} · ${h.correct}/${h.total} · ${h.score} điểm</span></li>`).join("")}</ul>` : `<p class="muted small">Chưa có lần luyện nào.</p>`}</div>
-        <div class="card"><h3 style="margin-top:0">Sổ tay</h3><p class="muted small">${Store.state.notebook.length} mục đã lưu từ các bài luyện.</p><a class="btn" href="#/notebook">${ic("notebook")} Mở sổ tay</a> <a class="btn" href="#/exam">${ic("exam")} Thi thử</a></div>
+        <div class="card"><h3 style="margin-top:0">Sổ tay</h3><p class="muted small">${Store.state.notebook.length} mục đã lưu để ôn lại.</p><a class="btn" href="#/notebook">${ic("notebook")} Mở sổ tay</a> <a class="btn" href="#/exam">${ic("exam")} Thi thử</a></div>
       </div>`;
     return {
       html,
@@ -180,14 +180,14 @@
     const head = `<a class="backlink" href="#/practice">${ic("back")} Luyện tập</a>
       <div class="practice-head"><span class="pm-ic lg tone-${f.tone}">${ic(f.icon)}</span><div><div class="eyebrow">${STD[std].long}</div><h1 style="margin:0">${esc(nameIn(f, std))}</h1><p class="muted" style="margin:2px 0 0">${esc(f.desc)}</p></div></div>`;
     if (!ready(key)) {
-      return { html: `${head}<div class="card center empty mt"><div class="big-ic">${ic("clock")}</div><h2>Đang xây dựng</h2><p class="muted">Bài luyện này sẽ có trong bản cập nhật tới.</p><a class="btn" href="#/practice">Chọn bài khác</a></div>` };
+      return { html: `${head}<div class="card center empty mt"><div class="big-ic">${ic("clock")}</div><h2>Chưa có bài luyện này</h2><p class="muted">Phần này đang được soạn.</p><a class="btn" href="#/practice">Chọn bài khác</a></div>` };
     }
     return { html: `${head}<div id="pbox" class="mt"></div>`, after(el) { impl[key].run(std, el.querySelector("#pbox")); } };
   }
 
   // ---------- Khung chung: màn chọn cấp / số câu / độ khó ----------
   // opts: { std, counts:[..], extra: html, title }  → onStart({level, count, diff, ...form})
-  function setup(box, { std, counts = [10, 20, 30], levels, extra = "", bestKeyOf, onStart, intro = "" }) {
+  function setup(box, { std, counts = [10, 20, 30], countLabel = "Số câu", levels, extra = "", bestKeyOf, onStart, intro = "" }) {
     const st = STD[std];
     const saved = (pstate().last || {})[std] || {};
     const lv = saved.level && (levels || st.levels).includes(saved.level) ? saved.level : (levels || st.levels)[0];
@@ -196,7 +196,7 @@
     box.innerHTML = `<form class="card setup" id="setup">
       ${intro ? `<p class="muted" style="margin-top:0">${intro}</p>` : ""}
       <div class="setup-row"><div class="setup-label">Cấp ${st.name}</div><div class="chips" data-name="level">${(levels || st.levels).map((l) => `<button type="button" data-v="${l}" class="${l === lv ? "on" : ""}">${std === "hsk3" ? "" : "HSK "}${std === "hsk3" ? "Cấp " + l : l}<small>${wordsOf(std, l).length} từ</small></button>`).join("")}</div></div>
-      <div class="setup-row"><div class="setup-label">Số câu</div><div class="chips" data-name="count">${counts.map((c) => `<button type="button" data-v="${c}" class="${c === cnt0 ? "on" : ""}">${c}</button>`).join("")}</div></div>
+      <div class="setup-row"><div class="setup-label">${countLabel}</div><div class="chips" data-name="count">${counts.map((c) => `<button type="button" data-v="${c}" class="${c === cnt0 ? "on" : ""}">${c}</button>`).join("")}</div></div>
       <div class="setup-row"><div class="setup-label">Độ khó</div><div class="chips" data-name="diff">${[["easy", "Dễ"], ["normal", "Vừa"], ["hard", "Khó"]].map(([v, t]) => `<button type="button" data-v="${v}" class="${v === (saved.diff || "normal") ? "on" : ""}">${t}</button>`).join("")}</div></div>
       ${extra}
       <div class="setup-foot"><span class="muted small" id="bestline"></span><button class="btn btn-primary btn-lg" type="submit">${ic("play")} Bắt đầu</button></div></form>`;
@@ -228,16 +228,16 @@
     const mm = Math.floor(r.seconds / 60), ss = String(r.seconds % 60).padStart(2, "0");
     box.innerHTML = `<div class="card center result-card">
         <div class="big-ic">${ic(r.isBest ? "trophy" : "check")}</div>
-        <h2 style="margin:4px 0">${r.isBest ? "Kỷ lục mới!" : "Hoàn thành"}</h2>
+        <h2 style="margin:4px 0">${r.isBest ? "Điểm cao mới" : "Hoàn thành"}</h2>
         <div class="result-stats"><div><b>${r.score}</b><span>điểm</span></div><div><b>${r.correct}/${r.total}</b><span>đúng</span></div><div><b>${mm}:${ss}</b><span>thời gian</span></div></div>
       </div>
       ${r.wrong.length ? `<div class="card mt"><div class="row between"><h3 style="margin:0">Cần ôn lại (${r.wrong.length})</h3></div>
-        <ul class="wrong-list">${r.wrong.map((w) => `<li class="${w.hz.length > 6 ? "is-sent" : ""}"><span class="zh wl-hz">${esc(w.hz)}</span><span class="wl-body"><span>${pyHtml(w.py || "")}</span><span class="muted">${esc(w.vi || "")}</span>${w.note ? `<span class="small muted">${esc(w.note)}</span>` : ""}</span>${speakBtn(w.say || w.hz)}</li>`).join("")}</ul></div>` : `<p class="muted center mt">Không có câu sai nào.</p>`}
+        <ul class="wrong-list">${r.wrong.map((w) => `<li class="${w.hz.length > 6 ? "is-sent" : ""}"><span class="zh wl-hz">${esc(w.hz)}</span><span class="wl-body"><span>${pyHtml(w.py || "")}</span><span class="muted">${esc(w.vi || "")}</span>${w.note ? `<span class="small muted">${esc(w.note)}</span>` : ""}</span>${speakBtn(w.say || w.hz)}</li>`).join("")}</ul></div>` : `<p class="muted center mt">Đúng hết, không có mục cần ôn lại.</p>`}
       <div class="row mt result-actions">
-        ${r.wrong.length && r.onRetryWrong ? `<button class="btn btn-primary" id="retry">${ic("repeat")} Ôn lại câu sai</button>` : ""}
+        ${r.wrong.length && r.onRetryWrong ? `<button class="btn btn-primary" id="retry">${ic("repeat")} Làm lại câu sai</button>` : ""}
         ${r.wrong.length ? `<button class="btn" id="tonb">${ic("notebook")} Thêm vào sổ tay</button>` : ""}
-        <button class="btn" id="again">${ic("play")} Chơi lại</button>
-        <a class="btn btn-ghost" href="#/practice">Bài khác</a></div>`;
+        <button class="btn" id="again">${ic("play")} Luyện lượt mới</button>
+        <a class="btn btn-ghost" href="#/practice">Chọn bài khác</a></div>`;
     bindSpeak(box);
     const retry = box.querySelector("#retry"); if (retry) retry.onclick = r.onRetryWrong;
     const tonb = box.querySelector("#tonb"); if (tonb) tonb.onclick = () => { const n = addToNotebook(r.wrong, r.from); toast(n ? `Đã thêm ${n} mục vào sổ tay` : "Các mục này đã có trong sổ tay"); tonb.disabled = true; };
@@ -249,10 +249,10 @@
   function notebook() {
     pstate();
     const nb = Store.state.notebook;
-    const html = `<h1>Sổ tay</h1><p class="subtitle">Những từ và câu bạn lưu lại từ các bài luyện tập.</p>
-      ${nb.length ? `<div class="row mb"><button class="btn" id="nb-srs">${ic("plus")} Đưa các từ vào thẻ ôn tập</button></div>
-      <ul class="wrong-list card nb-list">${nb.map((w, i) => `<li><span class="zh wl-hz">${esc(w.hz)}</span><span class="wl-body"><span>${pyHtml(w.py)}</span><span class="muted">${esc(w.vi)}</span><span class="small muted">${esc(w.from || "")}${w.note ? " · " + esc(w.note) : ""}</span></span>${speakBtn(w.hz)}<button class="btn btn-icon btn-sm" data-del="${i}" aria-label="Xoá khỏi sổ tay" title="Xoá">${ic("x")}</button></li>`).join("")}</ul>`
-        : `<div class="card center empty"><div class="big-ic">${ic("notebook")}</div><h2>Sổ tay đang trống</h2><p class="muted">Sau mỗi bài luyện, bấm "Thêm vào sổ tay" để lưu các câu sai.</p><a class="btn btn-primary" href="#/practice">Đi luyện tập</a></div>`}`;
+    const html = `<h1>Sổ tay</h1><p class="subtitle">Từ và câu đã lưu khi luyện tập hoặc tra nhanh.</p>
+      ${nb.length ? `<div class="row mb"><button class="btn" id="nb-srs">${ic("plus")} Thêm từ vào thẻ ôn tập</button></div>
+      <ul class="wrong-list card nb-list">${nb.map((w, i) => `<li><span class="zh wl-hz">${esc(w.hz)}</span><span class="wl-body"><span>${pyHtml(w.py)}</span><span class="muted">${esc(w.vi)}</span><span class="small muted">${esc(w.from || "")}${w.note ? " · " + esc(w.note) : ""}</span></span>${speakBtn(w.hz)}<button class="btn btn-icon btn-sm" data-del="${i}" aria-label="Xóa khỏi sổ tay" title="Xóa">${ic("x")}</button></li>`).join("")}</ul>`
+        : `<div class="card center empty"><div class="big-ic">${ic("notebook")}</div><h2>Sổ tay đang trống</h2><p class="muted">Làm xong bài luyện, bấm "Thêm vào sổ tay" để lưu câu sai.</p><a class="btn btn-primary" href="#/practice">Chọn bài luyện tập</a></div>`}`;
     return {
       html,
       after(el) {
@@ -260,14 +260,14 @@
         el.querySelectorAll("[data-del]").forEach((b) => b.onclick = () => {
           const i = +b.dataset.del, item = nb[i];
           nb.splice(i, 1); Store.save(); App.route();
-          toast("Đã xoá khỏi sổ tay", { undo: () => { nb.splice(i, 0, item); Store.save(); App.route(); } });
+          toast("Đã xóa khỏi sổ tay", { undo: () => { nb.splice(i, 0, item); Store.save(); App.route(); } });
         });
         const s = el.querySelector("#nb-srs");
         if (s) s.onclick = () => {
           const ids = nb.map((w) => w.id || (VOCAB.find((v) => v.hz === w.hz) || {}).id || (H3.byHz(w.hz) || {}).id).filter(Boolean);
           const n = SRS.addWords([...new Set(ids)]);
           App.updateBadge();
-          toast(n ? `Đã thêm ${n} từ vào bộ thẻ ôn tập` : "Các từ này đã có trong bộ thẻ");
+          toast(n ? `Đã thêm ${n} từ vào thẻ ôn tập` : "Không có từ mới để thêm vào thẻ ôn tập");
         };
       },
     };

@@ -1,6 +1,6 @@
 // Luyện dịch: dịch câu tiếng Trung sang tiếng Việt, chấm theo ý chính.
 // Câu lấy từ câu ví dụ tự soạn của từng từ (HSK cũ: bài 1–149; HSK 3.0: đề cương 2025).
-// Máy chỉ chấm gần đúng (so ý chính với bản dịch mẫu), nên người học có thể tự xác nhận "Tôi dịch đúng ý".
+// Máy chỉ chấm gần đúng (so ý chính với bản dịch mẫu), nên người học có thể tự xác nhận bằng nút "Tính là đúng ý".
 (function () {
   const { esc, pyHtml, speakBtn, bindSpeak, shuffle } = Views.util;
   const P = () => Practice;
@@ -45,7 +45,7 @@
       if (!keyOk) why.push(`Chưa thấy nghĩa của từ trọng tâm ${item.word.hz} (${item.word.vi}).`);
       why.push(`Khớp ${hit.length}/${M.length} ý trong bản dịch mẫu.`);
     }
-    if (bare && ans) why.push("Bạn gõ không dấu nên máy so không dấu.");
+    if (bare && ans) why.push("Bản dịch gõ không dấu nên khi chấm cũng bỏ qua dấu.");
     return { verdict, recall, keyOk, hitSet: new Set(hit), bare, why };
   }
 
@@ -67,8 +67,8 @@
     P().setup(box, {
       std,
       counts: [10, 15, 20],
-      intro: "Dịch câu tiếng Trung sang tiếng Việt. Máy chấm theo ý chính nên dịch thoát ý vẫn được tính đúng.",
-      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó</summary><b>Dễ:</b> chọn bản dịch đúng trong 4 câu. <b>Vừa:</b> tự gõ bản dịch, có pinyin và nghĩa các từ trong câu. <b>Khó:</b> tự gõ, không có pinyin và gợi ý.<br>Gõ không dấu cũng được, máy sẽ so không dấu. Nếu bạn chắc mình dịch đúng ý mà máy chưa nhận, bấm "Tôi dịch đúng ý".</details>`,
+      intro: "Không cần dịch sát từng chữ, đủ ý chính là tính đúng. Đúng ý được 10 điểm, gần đúng được 5 điểm.",
+      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó</summary><b>Dễ:</b> chọn bản dịch đúng trong 4 câu. <b>Vừa:</b> tự gõ bản dịch, có pinyin và nghĩa các từ trong câu. <b>Khó:</b> tự gõ, không có pinyin và gợi ý.<br>Gõ không dấu cũng được. Dịch đúng ý mà máy chấm chưa đúng thì bấm "Tính là đúng ý".</details>`,
       bestKeyOf: (v) => `translate:${std}:${v.level}:${v.diff}`,
       onStart: (v) => {
         const pool = P().sentencesOf(std, v.level);
@@ -105,8 +105,8 @@
           ${!easy && !hard ? glossHtml(gl, it) : ""}
           ${easy
             ? `<div class="options" id="opts">${options(it).map((o, k) => `<button class="option vi-text" data-o="${esc(o)}"><span class="opt-key">${"ABCD"[k]}</span>${esc(o)}</button>`).join("")}</div>`
-            : `<label class="setup-label" for="tra" style="display:block;margin:14px 0 6px">Bản dịch của bạn</label><textarea id="tra" class="search tr-input" rows="2" placeholder="Gõ bản dịch tiếng Việt…" autocomplete="off"></textarea>
-               <div class="row mt between"><span class="small muted kbd-hint"><span class="kbd">Enter</span> để kiểm tra · <span class="kbd">Shift</span>+<span class="kbd">Enter</span> xuống dòng</span><button class="btn btn-primary" id="check">${ic("check")} Kiểm tra</button></div>`}
+            : `<label class="setup-label" for="tra" style="display:block;margin:14px 0 6px">Bản dịch tiếng Việt</label><textarea id="tra" class="search tr-input" rows="2" placeholder="Gõ bản dịch…" autocomplete="off"></textarea>
+               <div class="row mt between"><span class="small muted kbd-hint"><span class="kbd">Enter</span> kiểm tra · <span class="kbd">Shift</span>+<span class="kbd">Enter</span> xuống dòng</span><button class="btn btn-primary" id="check">${ic("check")} Kiểm tra</button></div>`}
           <div id="fb"></div>
         </div>`;
       bindSpeak(box);
@@ -122,7 +122,7 @@
       } else {
         const ta = box.querySelector("#tra");
         ta.focus();
-        const check = () => { if (box.querySelector("#next")) return; const ans = ta.value.trim(); if (!ans) { ta.focus(); toast("Hãy gõ bản dịch trước", { type: "info" }); return; } ta.readOnly = true; box.querySelector("#check").remove(); verdictOut(it, grade(it, ans), ans, gl); };
+        const check = () => { if (box.querySelector("#next")) return; const ans = ta.value.trim(); if (!ans) { ta.focus(); toast("Chưa gõ bản dịch", { type: "info" }); return; } ta.readOnly = true; box.querySelector("#check").remove(); verdictOut(it, grade(it, ans), ans, gl); };
         box.querySelector("#check").onclick = check;
         ta.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); const n = box.querySelector("#next"); n ? n.click() : check(); } });
         App.keyHandler = null;
@@ -140,7 +140,7 @@
       const cls = { right: "good", close: "mid", wrong: "bad" }[g.verdict];
       const pts = { right: 10, close: 5, wrong: 0 }[g.verdict];
       score += pts; if (g.verdict === "right") right++;
-      const rec = { hz: it.zh, py: it.py, vi: it.vi, say: it.zh, note: ans && cfg.diff !== "easy" ? `Bạn dịch: ${ans}` : ans ? `Bạn chọn: ${ans}` : "" };
+      const rec = { hz: it.zh, py: it.py, vi: it.vi, say: it.zh, note: ans && cfg.diff !== "easy" ? `Đã dịch: ${ans}` : ans ? `Đã chọn: ${ans}` : "" };
       if (g.verdict !== "right") wrong.push(rec);
       const py = box.querySelector("#trpy"); if (py) py.classList.remove("hidden");
       fb.innerHTML = `<div class="feedback ${cls} tr-fb">
@@ -149,12 +149,12 @@
           ${g.why && g.why.length ? `<ul class="small tr-why">${g.why.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
           <div class="small tr-key">Từ trọng tâm: <b class="zh">${esc(it.word.hz)}</b> ${pyHtml(it.word.py)} – ${esc(it.word.vi)}</div>
           ${cfg.diff !== "normal" ? `<details class="small"><summary>Từ trong câu</summary>${glossHtml(gl, it)}</details>` : ""}
-          <div class="row mt">${g.verdict !== "right" && cfg.diff !== "easy" ? `<button class="btn btn-sm" id="override">${ic("check")} Tôi dịch đúng ý</button>` : ""}<button class="btn btn-primary" id="next">${i + 1 < items.length ? "Câu tiếp" : "Xem kết quả"} ${ic("next")}</button></div>
+          <div class="row mt">${g.verdict !== "right" && cfg.diff !== "easy" ? `<button class="btn btn-sm" id="override">${ic("check")} Tính là đúng ý</button>` : ""}<button class="btn btn-primary" id="next">${i + 1 < items.length ? "Câu tiếp" : "Xem kết quả"} ${ic("next")}</button></div>
         </div>`;
       const ov = fb.querySelector("#override");
       if (ov) ov.onclick = () => {
         score += 10 - pts; right++; wrong.pop();
-        fb.querySelector(".tr-verdict").innerHTML = `<span class="pill green">Đúng ý (bạn tự xác nhận)</span><span class="small muted">+10 điểm</span>`;
+        fb.querySelector(".tr-verdict").innerHTML = `<span class="pill green">Đúng ý (tự xác nhận)</span><span class="small muted">+10 điểm</span>`;
         fb.querySelector(".tr-fb").classList.remove("bad", "mid"); fb.querySelector(".tr-fb").classList.add("good");
         ov.remove();
       };

@@ -64,7 +64,7 @@
   }
   function fixNote(it) {
     const f = fixOf(it);
-    if (f.del && f.ins) return `Đổi <b class="zh">${esc(f.del)}</b> → <b class="zh">${esc(f.ins)}</b>`;
+    if (f.del && f.ins) return `Đổi <b class="zh">${esc(f.del)}</b> thành <b class="zh">${esc(f.ins)}</b>`;
     if (f.del) return `Bỏ <b class="zh">${esc(f.del)}</b>`;
     return `Thêm <b class="zh">${esc(f.ins)}</b>`;
   }
@@ -76,8 +76,8 @@
     P().setup(box, {
       std,
       counts: [5, 10, 20],
-      intro: "Mỗi câu có đúng một lỗi ngữ pháp hoặc dùng từ. Tìm chỗ sai, rồi xem câu đã sửa và lời giải thích.",
-      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó</summary><b>Dễ:</b> câu chia thành 4 đoạn A–D, có gợi ý loại lỗi; chọn đoạn sai. <b>Vừa:</b> như Dễ nhưng không có gợi ý. <b>Khó:</b> 4 câu hoàn chỉnh, chọn câu sai.<br>Trên máy tính: bấm <span class="kbd">A</span>–<span class="kbd">D</span> hoặc <span class="kbd">1</span>–<span class="kbd">4</span> để chọn, <span class="kbd">Enter</span> sang câu tiếp.</details>`,
+      intro: "Mỗi câu sai chỉ có một lỗi. Chọn đúng được 10 điểm, trả lời xong có câu đã sửa và giải thích.",
+      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó</summary><b>Dễ:</b> câu chia thành 4 đoạn A–D, có gợi ý loại lỗi, chọn đoạn sai. <b>Vừa:</b> như Dễ, không có gợi ý. <b>Khó:</b> 4 câu hoàn chỉnh, chọn câu sai.<br>Phím <span class="kbd">A</span>–<span class="kbd">D</span> hoặc <span class="kbd">1</span>–<span class="kbd">4</span> để chọn, <span class="kbd">Enter</span> sang câu tiếp.</details>`,
       bestKeyOf: (v) => `${KEY}:${std}:${v.level}:${v.diff}`,
       onStart: (v) => {
         const pool = itemsOf(std, v.level);
@@ -136,9 +136,9 @@
 
     function feedback(it, ok, k, ans) {
       const fb = box.querySelector("#fb");
-      const picked = hard ? (ok ? "" : `Câu ${L4[k]} là câu đúng; câu sai là câu ${L4[ans]}.`) : (ok ? "" : `Bạn chọn đoạn ${L4[k]}; lỗi nằm ở đoạn ${L4[ans]}.`);
+      const picked = hard ? (ok ? "" : `Câu ${L4[k]} là câu đúng, câu sai là câu ${L4[ans]}.`) : (ok ? "" : `Đã chọn đoạn ${L4[k]}, lỗi nằm ở đoạn ${L4[ans]}.`);
       fb.innerHTML = `<div class="feedback tr-fb ${ok ? "good" : "bad"} fx-fb">
-          <div class="tr-verdict"><span class="pill ${ok ? "green" : "red"}">${ok ? "Chính xác" : "Chưa đúng"}</span><span class="small muted">+${ok ? 10 : 0} điểm</span>${picked ? `<span class="small fx-picked">${esc(picked)}</span>` : ""}</div>
+          <div class="tr-verdict"><span class="pill ${ok ? "green" : "red"}">${ok ? "Đúng" : "Chưa đúng"}</span><span class="small muted">+${ok ? 10 : 0} điểm</span>${picked ? `<span class="small fx-picked">${esc(picked)}</span>` : ""}</div>
           <div class="fx-line"><span class="fx-lab">Câu sai</span><span class="zh fx-zh">${wrongHtml(it)}</span></div>
           <div class="fx-line"><span class="fx-lab">Sửa lại</span><span class="fx-right"><span class="zh fx-zh">${correctHtml(it)}</span>${speakBtn(it.correct)}</span></div>
           <div class="fx-py">${pyHtml(it.py)}</div>

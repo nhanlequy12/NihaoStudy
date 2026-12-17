@@ -374,7 +374,7 @@
     { hz: "了解", py: "liǎojiě", hv: "liễu giải", vi: "hiểu rõ, tìm hiểu", pos: "động từ", ex: ["我很了解他。", "Wǒ hěn liǎojiě tā.", "Tôi rất hiểu anh ấy."], l: 40 },
     { hz: "认为", py: "rènwéi", hv: "nhận vi", vi: "cho rằng, nghĩ rằng", pos: "động từ", ex: ["我认为你是对的。", "Wǒ rènwéi nǐ shì duì de.", "Tôi cho rằng bạn đúng."], l: 40 },
     { hz: "以为", py: "yǐwéi", hv: "dĩ vi", vi: "cứ tưởng, tưởng rằng", pos: "động từ", ex: ["我以为今天是周末。", "Wǒ yǐwéi jīntiān shì zhōumò.", "Tôi cứ tưởng hôm nay là cuối tuần."], l: 40 },
-    { hz: "为什么", py: "wèishénme", hv: "vi thập ma", vi: "tại sao", pos: "đại từ", ex: ["你为什么不去？", "Nǐ wèishénme bú qù?", "Sao bạn không đi?"], l: 40 },
+    { hz: "为什么", py: "wèishénme", hv: "vị thập ma", vi: "tại sao", pos: "đại từ", ex: ["你为什么不去？", "Nǐ wèishénme bú qù?", "Sao bạn không đi?"], l: 40 },
     { hz: "啊", py: "a", hv: "a", vi: "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)", pos: "trợ từ, thán từ", ex: ["今天天气真好啊！", "Jīntiān tiānqì zhēn hǎo a!", "Hôm nay trời đẹp thật đấy!"], l: 40 },
 
     // ---- Bài 41: Tính từ & so sánh ----

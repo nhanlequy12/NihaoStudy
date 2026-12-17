@@ -13,7 +13,7 @@
 {"hz":"多元","vi":"đa dạng, đa nguyên","hv":"đa nguyên","pos_vi":"tính từ","ex":["这座城市的文化非常多元。","Zhè zuò chéngshì de wénhuà fēicháng duōyuán.","Văn hóa của thành phố này rất đa dạng."]}
 {"hz":"汤圆","vi":"bánh trôi, chè trôi nước (viên bột nếp có nhân)","hv":"thang viên","pos_vi":"danh từ","ex":["元宵节要吃汤圆。","Yuánxiāo Jié yào chī tāngyuán.","Tết Nguyên tiêu phải ăn bánh trôi."]}
 {"hz":"低碳","vi":"ít khí thải carbon, carbon thấp","hv":"đê thán","pos_vi":"tính từ","ex":["我们提倡低碳生活，多骑自行车。","Wǒmen tíchàng dītàn shēnghuó, duō qí zìxíngchē.","Chúng tôi khuyến khích lối sống ít carbon, đi xe đạp nhiều hơn."]}
-{"hz":"性价比","vi":"tỷ lệ giá cả – chất lượng, đáng đồng tiền","hv":"tính giá tỷ","pos_vi":"danh từ","ex":["这款手机的性价比很高。","Zhè kuǎn shǒujī de xìngjiàbǐ hěn gāo.","Mẫu điện thoại này rất đáng đồng tiền."]}
+{"hz":"性价比","vi":"tỉ lệ giá cả – chất lượng, đáng đồng tiền","hv":"tính giá tỉ","pos_vi":"danh từ","ex":["这款手机的性价比很高。","Zhè kuǎn shǒujī de xìngjiàbǐ hěn gāo.","Mẫu điện thoại này rất đáng đồng tiền."]}
 {"hz":"北美洲","vi":"Bắc Mỹ, châu Bắc Mỹ","hv":"bắc mỹ châu","pos_vi":"danh từ","ex":["加拿大位于北美洲。","Jiānádà wèiyú Běiměizhōu.","Canada nằm ở Bắc Mỹ."]}
 {"hz":"倍增","vi":"tăng gấp bội, tăng gấp đôi","hv":"bội tăng","pos_vi":"động từ","ex":["听了他的话，我信心倍增。","Tīngle tā de huà, wǒ xìnxīn bèizēng.","Nghe lời anh ấy, tôi tự tin lên gấp bội."]}
 {"hz":"不得","vi":"không được, không thể (cấm đoán)","hv":"bất đắc","pos_vi":"động từ","ex":["考试时不得使用手机。","Kǎoshì shí bùdé shǐyòng shǒujī.","Khi thi không được sử dụng điện thoại."]}
@@ -25,10 +25,10 @@
 {"hz":"出力","vi":"góp sức, bỏ sức","hv":"xuất lực","pos_vi":"động từ","ex":["大家有钱出钱，有力出力。","Dàjiā yǒu qián chū qián, yǒu lì chūlì.","Ai có của góp của, ai có sức góp sức."]}
 {"hz":"存储","vi":"lưu trữ, cất giữ","hv":"tồn trữ","pos_vi":"động từ","ex":["这些照片都存储在电脑里。","Zhèxiē zhàopiàn dōu cúnchǔ zài diànnǎo li.","Những bức ảnh này đều được lưu trong máy tính."]}
 {"hz":"打卡","vi":"chấm công; check-in (đến một địa điểm và chụp ảnh đăng mạng)","hv":"đả tạp","pos_vi":"động từ","ex":["我们每天上班都要打卡。","Wǒmen měitiān shàngbān dōu yào dǎkǎ.","Ngày nào đi làm chúng tôi cũng phải chấm công."]}
-{"hz":"大幅","vi":"mạnh, đáng kể, với biên độ lớn","hv":"đại phúc","pos_vi":"phó từ","ex":["今年公司的利润大幅增加。","Jīnnián gōngsī de lìrùn dàfú zēngjiā.","Năm nay lợi nhuận của công ty tăng mạnh."]}
+{"hz":"大幅","vi":"mạnh, đáng kể, với biên độ lớn","hv":"đại bức","pos_vi":"phó từ","ex":["今年公司的利润大幅增加。","Jīnnián gōngsī de lìrùn dàfú zēngjiā.","Năm nay lợi nhuận của công ty tăng mạnh."]}
 {"hz":"大洋洲","vi":"châu Đại Dương","hv":"đại dương châu","pos_vi":"danh từ","ex":["澳大利亚是大洋洲最大的国家。","Àodàlìyà shì Dàyángzhōu zuì dà de guójiā.","Úc là quốc gia lớn nhất châu Đại Dương."]}
 {"hz":"点击","vi":"nhấp chuột, bấm vào (click)","hv":"điểm kích","pos_vi":"động từ","ex":["请点击下面的链接。","Qǐng diǎnjī xiàmiàn de liànjiē.","Vui lòng nhấp vào đường link bên dưới."]}
-{"hz":"店铺","vi":"cửa hàng, cửa hiệu","hv":"điếm phô","pos_vi":"danh từ","ex":["这条街上有很多小店铺。","Zhè tiáo jiē shang yǒu hěn duō xiǎo diànpù.","Con phố này có nhiều cửa hàng nhỏ."]}
+{"hz":"店铺","vi":"cửa hàng, cửa hiệu","hv":"điếm phố","pos_vi":"danh từ","ex":["这条街上有很多小店铺。","Zhè tiáo jiē shang yǒu hěn duō xiǎo diànpù.","Con phố này có nhiều cửa hàng nhỏ."]}
 {"hz":"定制","vi":"đặt làm riêng, may đo, tùy chỉnh","hv":"định chế","pos_vi":"động từ","ex":["这套西装是专门定制的。","Zhè tào xīzhuāng shì zhuānmén dìngzhì de.","Bộ vest này được đặt may riêng."]}
 {"hz":"动漫","vi":"hoạt hình và truyện tranh (anime, manga)","hv":"động mạn","pos_vi":"danh từ","ex":["很多年轻人喜欢日本动漫。","Hěn duō niánqīngrén xǐhuan Rìběn dòngmàn.","Nhiều bạn trẻ thích anime Nhật Bản."]}
 {"hz":"对接","vi":"kết nối, ghép nối; tiếp nhận phối hợp","hv":"đối tiếp","pos_vi":"động từ","ex":["这个项目由小王负责对接。","Zhège xiàngmù yóu Xiǎo Wáng fùzé duìjiē.","Dự án này do Tiểu Vương phụ trách đầu mối liên hệ."]}

@@ -102,7 +102,7 @@
         ["冰箱 里 还 剩 两 个 鸡蛋", "Bīngxiāng lǐ hái shèng liǎng ge jīdàn.", "Trong tủ lạnh còn thừa hai quả trứng."],
         ["别 把 钱包 丢 了", "Bié bǎ qiánbāo diū le.", "Đừng làm mất ví."],
       ],
-      tips: "戴 (đới) dùng cho đồ đeo, đội: 戴帽子, 戴眼镜, 戴手表; còn mặc quần áo là 穿. 丢 là 'đánh mất' (丢了钱包), 扔 là 'chủ động vứt' (扔垃圾), 掉 thường là 'rơi, rụng' (掉在地上).",
+      tips: "戴 (đái) dùng cho đồ đeo, đội: 戴帽子, 戴眼镜, 戴手表; còn mặc quần áo là 穿. 丢 là 'đánh mất' (丢了钱包), 扔 là 'chủ động vứt' (扔垃圾), 掉 thường là 'rơi, rụng' (掉在地上).",
     },
     {
       id: 49, level: 4, icon: "推", title: "Động tác & sửa chữa", sub: "Động tác tay chân, va chạm, hỏng và sửa",
@@ -110,7 +110,7 @@
       grammar: [
         { pattern: "把 + Vật + 弄 + Kết quả", vi: "弄 là động từ 'làm' chung chung, kết quả đặt sau: 弄坏 làm hỏng, 弄丢 làm mất, 弄干净 làm sạch.", ex: ["谁把门弄坏了？", "Shéi bǎ mén nòng huài le?", "Ai làm hỏng cửa rồi?"] },
         { pattern: "不得不 + Động từ", vi: "'Buộc phải, không còn cách nào khác'. Mạnh hơn 得 (děi) và mang ý miễn cưỡng.", ex: ["椅子断了，我不得不修。", "Yǐzi duàn le, wǒ bùdébù xiū.", "Ghế gãy rồi, tôi buộc phải sửa."] },
-        { pattern: "竟然 + Động từ/Tính từ", vi: "Phó từ 'lại, không ngờ', diễn tả điều xảy ra ngoài dự đoán.", ex: ["新买的刀竟然破了。", "Xīn mǎi de dāo jìngrán pò le.", "Con dao mới mua không ngờ đã hỏng."] },
+        { pattern: "竟然 + Động từ/Tính từ", vi: "Phó từ 'lại, không ngờ', diễn tả điều xảy ra ngoài dự đoán.", ex: ["新买的刀竟然坏了。", "Xīn mǎi de dāo jìngrán huài le.", "Con dao mới mua không ngờ đã hỏng."] },
       ],
       dialogue: [
         ["A", "门推不开，你拉一下试试。", "Mén tuī bu kāi, nǐ lā yíxià shìshi.", "Cửa đẩy không mở, bạn kéo thử xem."],
@@ -286,7 +286,7 @@
     { hz: "洗衣机", py: "xǐyījī", hv: "tẩy y cơ", vi: "máy giặt", pos: "danh từ", ex: ["洗衣机坏了。", "Xǐyījī huài le.", "Máy giặt hỏng rồi."], l: 46 },
     { hz: "盒子", py: "hézi", hv: "hạp tử", vi: "hộp", pos: "danh từ", ex: ["盒子里有什么？", "Hézi lǐ yǒu shénme?", "Trong hộp có gì?"], l: 46 },
     { hz: "瓶子", py: "píngzi", hv: "bình tử", vi: "chai, lọ", pos: "danh từ", ex: ["瓶子里没有水了。", "Píngzi lǐ méiyǒu shuǐ le.", "Trong chai hết nước rồi."], l: 46 },
-    { hz: "垃圾桶", py: "lājītǒng", hv: "lạp cấp dũng", vi: "thùng rác", pos: "danh từ", ex: ["请扔进垃圾桶。", "Qǐng rēng jìn lājītǒng.", "Hãy vứt vào thùng rác."], l: 46 },
+    { hz: "垃圾桶", py: "lājītǒng", hv: "lạp ngập dũng", vi: "thùng rác", pos: "danh từ", ex: ["请扔进垃圾桶。", "Qǐng rēng jìn lājītǒng.", "Hãy vứt vào thùng rác."], l: 46 },
     { hz: "塑料袋", py: "sùliàodài", hv: "tố liệu đại", vi: "túi ni lông, túi nhựa", pos: "danh từ", ex: ["少用塑料袋。", "Shǎo yòng sùliàodài.", "Hãy dùng ít túi ni lông."], l: 46 },
     { hz: "袜子", py: "wàzi", hv: "miệt tử", vi: "tất, vớ", pos: "danh từ", ex: ["我买了三双袜子。", "Wǒ mǎi le sān shuāng wàzi.", "Tôi mua ba đôi tất."], l: 46 },
     { hz: "收拾", py: "shōushi", hv: "thu thập", vi: "dọn dẹp, thu dọn", pos: "động từ", ex: ["我在收拾行李。", "Wǒ zài shōushi xíngli.", "Tôi đang thu dọn hành lý."], l: 46 },
@@ -323,7 +323,7 @@
     { hz: "减肥", py: "jiǎnféi", hv: "giảm phì", vi: "giảm cân, giảm béo", pos: "động từ", ex: ["她最近在减肥。", "Tā zuìjìn zài jiǎnféi.", "Dạo này cô ấy đang giảm cân."], l: 48 },
     { hz: "擦", py: "cā", hv: "sát", vi: "lau, chùi, xoa", pos: "động từ", ex: ["请擦一下桌子。", "Qǐng cā yíxià zhuōzi.", "Hãy lau bàn một chút."], l: 48 },
     { hz: "脱", py: "tuō", hv: "thoát", vi: "cởi (quần áo, giày)", pos: "động từ", ex: ["进门请脱鞋。", "Jìn mén qǐng tuō xié.", "Vào nhà xin cởi giày."], l: 48 },
-    { hz: "戴", py: "dài", hv: "đới", vi: "đeo, đội", pos: "động từ", ex: ["他戴着眼镜。", "Tā dài zhe yǎnjìng.", "Anh ấy đeo kính."], l: 48 },
+    { hz: "戴", py: "dài", hv: "đái", vi: "đeo, đội", pos: "động từ", ex: ["他戴着眼镜。", "Tā dài zhe yǎnjìng.", "Anh ấy đeo kính."], l: 48 },
     { hz: "挂", py: "guà", hv: "quải", vi: "treo, móc; cúp (máy)", pos: "động từ", ex: ["把衣服挂起来。", "Bǎ yīfu guà qǐlai.", "Treo quần áo lên."], l: 48 },
     { hz: "扔", py: "rēng", hv: "nhưng", vi: "ném, vứt", pos: "động từ", ex: ["别扔垃圾！", "Bié rēng lājī!", "Đừng vứt rác!"], l: 48 },
     { hz: "丢", py: "diū", hv: "đâu", vi: "mất, đánh mất, vứt", pos: "động từ", ex: ["我的手机丢了。", "Wǒ de shǒujī diū le.", "Điện thoại của tôi mất rồi."], l: 48 },
@@ -348,7 +348,7 @@
     { hz: "修", py: "xiū", hv: "tu", vi: "sửa, sửa chữa", pos: "động từ", ex: ["他会修自行车。", "Tā huì xiū zìxíngchē.", "Anh ấy biết sửa xe đạp."], l: 49 },
     { hz: "弄", py: "nòng", hv: "lộng", vi: "làm, nghịch, xử lý", pos: "động từ", ex: ["谁把电脑弄坏了？", "Shéi bǎ diànnǎo nòng huài le?", "Ai làm hỏng máy tính rồi?"], l: 49 },
     { hz: "刀", py: "dāo", hv: "đao", vi: "dao", pos: "danh từ", ex: ["这把刀很快。", "Zhè bǎ dāo hěn kuài.", "Con dao này rất sắc."], l: 49 },
-    { hz: "干", py: "gàn", hv: "can", vi: "làm (việc), làm gì", pos: "động từ", ex: ["你在干什么？", "Nǐ zài gàn shénme?", "Bạn đang làm gì đấy?"], l: 49 },
+    { hz: "干", py: "gàn", hv: "cán", vi: "làm (việc), làm gì", pos: "động từ", ex: ["你在干什么？", "Nǐ zài gàn shénme?", "Bạn đang làm gì đấy?"], l: 49 },
 
     // ---- Bài 50: Cơ thể & sức khỏe ----
     { hz: "肚子", py: "dùzi", hv: "đỗ tử", vi: "bụng", pos: "danh từ", ex: ["我肚子疼。", "Wǒ dùzi téng.", "Tôi đau bụng."], l: 50 },

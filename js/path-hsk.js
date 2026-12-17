@@ -27,7 +27,7 @@
       ["Ăn uống, trang phục và nhà cửa", [89, 90, 91, 92, 93, 94, 309]],
       ["Thành phố, đi lại và thiên nhiên", [95, 96, 97, 98, 99, 308]],
       ["Khoa học, kỹ thuật và trường học", [100, 101, 102, 103, 104, 304]],
-      ["Ngôn ngữ, truyền thông và văn hoá", [105, 106, 107, 108, 109, 110]],
+      ["Ngôn ngữ, truyền thông và văn hóa", [105, 106, 107, 108, 109, 110]],
       ["Xã hội, nhà nước và kinh tế", [111, 112, 113, 114, 115, 116, 117, 118, 306]],
       ["Tính cách và cảm xúc", [119, 120, 121, 122, 123, 124]],
       ["Hành động, tư duy và phát triển", [125, 126, 127, 128, 129, 130, 131, 132, 133, 134]],
@@ -84,13 +84,13 @@
   }
 
   const PRACTICE = (N) => [
-    ["rain", "Mưa từ vựng", "Gõ pinyin hoặc chữ Hán để bắn vỡ bong bóng từ"],
+    ["rain", "Mưa từ vựng", "Gõ pinyin hoặc chữ Hán để làm vỡ bong bóng từ"],
     ["fill", "Điền từ", "Chọn từ còn thiếu trong câu"],
-    ["order", "Sắp xếp câu", "Kéo các từ thành câu đúng"],
+    ["order", "Sắp xếp câu", "Xếp các từ thành câu đúng"],
     ["dictation", "Chép chính tả", "Nghe rồi gõ lại chữ Hán hoặc pinyin"],
     ["qa", "Hỏi đáp", "Chọn câu đáp hợp với câu hỏi"],
     ...(N >= 3 ? [["position", "Chọn vị trí từ", "Đặt từ vào đúng chỗ trong câu"], ["fix", "Sửa câu sai", "Tìm câu sai ngữ pháp"], ["translate", "Luyện dịch", "Dịch câu Trung sang Việt"]] : []),
-  ].map(([key, label, desc]) => ({ key, href: `#/practice/${key}/hsk2`, label, desc: `${desc} · chọn HSK ${N}` }));
+  ].map(([key, label, desc]) => ({ key, href: `#/practice/${key}/hsk2`, label, desc: `${desc} · HSK ${N}` }));
 
   // chia theo số bài: mỗi chặng `size` bài, nhóm lẻ cuối dưới nửa chặng thì nhập vào chặng trước
   function groupBySize(lessons, size) {
@@ -139,7 +139,7 @@
     const parts = steps.filter((x) => x.kind === "part"), nRead = parts.filter((p) => p.reading).length;
     return {
       id: N, level: N, name: `Giai đoạn ${N}`, title: `HSK ${N}`, std: `HSK 2.0 cấp ${N}`, time: meta.time,
-      sub: `${lessons.length} bài HSK ${N} sẵn có, ${num(parts.reduce((a, p) => a + p.words.length, 0))} từ, ${lessons.reduce((a, l) => a + l.grammar.length, 0)} điểm ngữ pháp${nRead ? `, ${nRead} bài đọc` : ""}.${chang.length ? ` Gom thành ${chang.length} chặng${topics ? " theo chủ đề" : ""}, cuối mỗi chặng có bài ôn ngắn.` : ""}`,
+      sub: `${lessons.length} bài HSK ${N}, ${num(parts.reduce((a, p) => a + p.words.length, 0))} từ, ${lessons.reduce((a, l) => a + l.grammar.length, 0)} điểm ngữ pháp${nRead ? `, ${nRead} bài đọc` : ""}.${chang.length ? ` Chia thành ${chang.length} chặng${topics ? " theo chủ đề" : ""}, cuối mỗi chặng có bài ôn ngắn.` : ""}`,
       lessons: lessons.map((l) => l.id), steps, chang,
       practice: PRACTICE(N),
       test: { id: `s${N}-test`, title: `Kiểm tra tổng hợp Giai đoạn ${N}`, exam: N },

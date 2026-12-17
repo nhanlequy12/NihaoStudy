@@ -257,7 +257,7 @@
         ["我 需要 借 一 本 书", "Wǒ xūyào jiè yì běn shū.", "Tôi cần mượn một quyển sách."],
         ["你 选择 哪 种 包", "Nǐ xuǎnzé nǎ zhǒng bāo?", "Bạn chọn loại túi nào?"],
       ],
-      tips: "Số lớn tiếng Trung đếm theo vạn (万), không theo nghìn: 100.000 = 十万, 1.000.000 = 一百万. Người Việt hay nhầm 一万 là một triệu, hãy nhớ 万 = 10.000. 角 (giác) là 1/10 tệ, khẩu ngữ gọi 毛. 带 vừa là mang theo (带伞) vừa là dẫn (带孩子). 借 không phân biệt mượn hay cho mượn, cần nhìn 给 hoặc ngữ cảnh.",
+      tips: "Số lớn tiếng Trung đếm theo vạn (万), không theo nghìn: 100.000 = 十万, 1.000.000 = 一百万. Người Việt hay nhầm 一万 là một triệu; đúng ra 万 = 10.000. 角 (giác) là 1/10 tệ, khẩu ngữ gọi 毛. 带 vừa là mang theo (带伞) vừa là dẫn (带孩子). 借 không phân biệt mượn hay cho mượn, cần nhìn 给 hoặc ngữ cảnh.",
     },
   ];
   const vocab = [
@@ -281,10 +281,10 @@
     // ---- Bài 26: Ăn uống & bàn ăn ----
     { hz: "菜单", py: "càidān", hv: "thái đơn", vi: "thực đơn", pos: "danh từ", ex: ["请给我看看菜单。", "Qǐng gěi wǒ kànkan càidān.", "Cho tôi xem thực đơn với."], l: 26 },
     { hz: "蛋糕", py: "dàngāo", hv: "đản cao", vi: "bánh ngọt, bánh kem", pos: "danh từ", ex: ["生日蛋糕很好吃。", "Shēngrì dàngāo hěn hǎochī.", "Bánh sinh nhật rất ngon."], l: 26 },
-    { hz: "面包", py: "miànbāo", hv: "diện bao", vi: "bánh mì", pos: "danh từ", ex: ["早上我吃面包。", "Zǎoshang wǒ chī miànbāo.", "Buổi sáng tôi ăn bánh mì."], l: 26 },
-    { hz: "面条", py: "miàntiáo", hv: "diện điều", vi: "mì sợi, mì", pos: "danh từ", ex: ["我要一碗面条。", "Wǒ yào yì wǎn miàntiáo.", "Tôi muốn một bát mì."], l: 26 },
+    { hz: "面包", py: "miànbāo", hv: "miến bao", vi: "bánh mì", pos: "danh từ", ex: ["早上我吃面包。", "Zǎoshang wǒ chī miànbāo.", "Buổi sáng tôi ăn bánh mì."], l: 26 },
+    { hz: "面条", py: "miàntiáo", hv: "miến điều", vi: "mì sợi, mì", pos: "danh từ", ex: ["我要一碗面条。", "Wǒ yào yì wǎn miàntiáo.", "Tôi muốn một bát mì."], l: 26 },
     { hz: "果汁", py: "guǒzhī", hv: "quả trấp", vi: "nước ép trái cây", pos: "danh từ", ex: ["这杯果汁很甜。", "Zhè bēi guǒzhī hěn tián.", "Cốc nước ép này rất ngọt."], l: 26 },
-    { hz: "啤酒", py: "píjiǔ", hv: "tỳ tửu", vi: "bia", pos: "danh từ", ex: ["他不喝啤酒。", "Tā bù hē píjiǔ.", "Anh ấy không uống bia."], l: 26 },
+    { hz: "啤酒", py: "píjiǔ", hv: "tì tửu", vi: "bia", pos: "danh từ", ex: ["他不喝啤酒。", "Tā bù hē píjiǔ.", "Anh ấy không uống bia."], l: 26 },
     { hz: "葡萄", py: "pútao", hv: "bồ đào", vi: "nho", pos: "danh từ", ex: ["我买了一斤葡萄。", "Wǒ mǎi le yì jīn pútao.", "Tôi mua nửa cân nho."], l: 26 },
     { hz: "香蕉", py: "xiāngjiāo", hv: "hương tiêu", vi: "chuối", pos: "danh từ", ex: ["猴子爱吃香蕉。", "Hóuzi ài chī xiāngjiāo.", "Khỉ thích ăn chuối."], l: 26 },
     { hz: "糖", py: "táng", hv: "đường", vi: "đường, kẹo", pos: "danh từ", ex: ["咖啡里放点儿糖。", "Kāfēi lǐ fàng diǎnr táng.", "Cho chút đường vào cà phê."], l: 26 },
@@ -321,7 +321,7 @@
     { hz: "头发", py: "tóufa", hv: "đầu phát", vi: "tóc", pos: "danh từ", ex: ["她的头发是黑色的。", "Tā de tóufa shì hēisè de.", "Tóc cô ấy màu đen."], l: 28 },
     { hz: "脸", py: "liǎn", hv: "kiểm", vi: "mặt, khuôn mặt", pos: "danh từ", ex: ["他的脸红了。", "Tā de liǎn hóng le.", "Mặt anh ấy đỏ lên."], l: 28 },
     { hz: "矮", py: "ǎi", hv: "ải", vi: "thấp, lùn", pos: "tính từ", ex: ["弟弟比我矮。", "Dìdi bǐ wǒ ǎi.", "Em trai thấp hơn tôi."], l: 28 },
-    { hz: "胖", py: "pàng", hv: "bạn", vi: "béo, mập", pos: "tính từ", ex: ["这只猫太胖了。", "Zhè zhī māo tài pàng le.", "Con mèo này béo quá."], l: 28 },
+    { hz: "胖", py: "pàng", hv: "phán", vi: "béo, mập", pos: "tính từ", ex: ["这只猫太胖了。", "Zhè zhī māo tài pàng le.", "Con mèo này béo quá."], l: 28 },
     { hz: "瘦", py: "shòu", hv: "sấu", vi: "gầy, ốm", pos: "tính từ", ex: ["他最近瘦了很多。", "Tā zuìjìn shòu le hěn duō.", "Dạo này anh ấy gầy đi nhiều."], l: 28 },
     { hz: "可爱", py: "kě'ài", hv: "khả ái", vi: "đáng yêu, dễ thương", pos: "tính từ", ex: ["这个孩子真可爱。", "Zhège háizi zhēn kě'ài.", "Đứa bé này đáng yêu thật."], l: 28 },
     { hz: "像", py: "xiàng", hv: "tượng", vi: "giống, giống như", pos: "động từ", ex: ["女儿长得像妈妈。", "Nǚ'ér zhǎng de xiàng māma.", "Con gái trông giống mẹ."], l: 28 },
@@ -337,7 +337,7 @@
     { hz: "锻炼", py: "duànliàn", hv: "đoán luyện", vi: "rèn luyện, tập thể dục", pos: "động từ", ex: ["我每天锻炼一小时。", "Wǒ měitiān duànliàn yì xiǎoshí.", "Tôi tập thể dục một tiếng mỗi ngày."], l: 29 },
     { hz: "舒服", py: "shūfu", hv: "thư phục", vi: "dễ chịu, thoải mái", pos: "tính từ", ex: ["我今天不太舒服。", "Wǒ jīntiān bú tài shūfu.", "Hôm nay tôi không được khỏe."], l: 29 },
     { hz: "洗澡", py: "xǐzǎo", hv: "tẩy tháo", vi: "tắm", pos: "động từ", ex: ["他每天晚上洗澡。", "Tā měitiān wǎnshang xǐzǎo.", "Anh ấy tắm mỗi tối."], l: 29 },
-    { hz: "刷", py: "shuā", hv: "xoát", vi: "chải, đánh (răng), quẹt (thẻ)", pos: "động từ", ex: ["早上要刷牙。", "Zǎoshang yào shuā yá.", "Buổi sáng phải đánh răng."], l: 29 },
+    { hz: "刷", py: "shuā", hv: "loát", vi: "chải, đánh (răng), quẹt (thẻ)", pos: "động từ", ex: ["早上要刷牙。", "Zǎoshang yào shuā yá.", "Buổi sáng phải đánh răng."], l: 29 },
     { hz: "洗手间", py: "xǐshǒujiān", hv: "tẩy thủ gian", vi: "nhà vệ sinh", pos: "danh từ", ex: ["洗手间在哪儿？", "Xǐshǒujiān zài nǎr?", "Nhà vệ sinh ở đâu?"], l: 29 },
     { hz: "干净", py: "gānjìng", hv: "can tịnh", vi: "sạch sẽ", pos: "tính từ", ex: ["房间很干净。", "Fángjiān hěn gānjìng.", "Căn phòng rất sạch."], l: 29 },
     { hz: "打扫", py: "dǎsǎo", hv: "đả tảo", vi: "quét dọn, dọn dẹp", pos: "động từ", ex: ["周末我打扫房间。", "Zhōumò wǒ dǎsǎo fángjiān.", "Cuối tuần tôi dọn phòng."], l: 29 },
@@ -350,7 +350,7 @@
     { hz: "空调", py: "kōngtiáo", hv: "không điều", vi: "điều hòa, máy lạnh", pos: "danh từ", ex: ["太热了，开空调吧。", "Tài rè le, kāi kōngtiáo ba.", "Nóng quá, bật điều hòa đi."], l: 30 },
     { hz: "灯", py: "dēng", hv: "đăng", vi: "đèn", pos: "danh từ", ex: ["请把灯打开。", "Qǐng bǎ dēng dǎkāi.", "Hãy bật đèn lên."], l: 30 },
     { hz: "电梯", py: "diàntī", hv: "điện thê", vi: "thang máy", pos: "danh từ", ex: ["我们坐电梯上去。", "Wǒmen zuò diàntī shàngqù.", "Chúng ta đi thang máy lên."], l: 30 },
-    { hz: "层", py: "céng", hv: "tằng", vi: "tầng, lớp (lượng từ)", pos: "lượng từ", ex: ["这座楼有二十层。", "Zhè zuò lóu yǒu èrshí céng.", "Tòa nhà này có hai mươi tầng."], l: 30 },
+    { hz: "层", py: "céng", hv: "tầng", vi: "tầng, lớp (lượng từ)", pos: "lượng từ", ex: ["这座楼有二十层。", "Zhè zuò lóu yǒu èrshí céng.", "Tòa nhà này có hai mươi tầng."], l: 30 },
     { hz: "楼", py: "lóu", hv: "lâu", vi: "tòa nhà, tầng lầu", pos: "danh từ", ex: ["他住在三楼。", "Tā zhù zài sān lóu.", "Anh ấy ở tầng ba."], l: 30 },
     { hz: "花园", py: "huāyuán", hv: "hoa viên", vi: "vườn hoa, khu vườn", pos: "danh từ", ex: ["花园里有很多花。", "Huāyuán lǐ yǒu hěn duō huā.", "Trong vườn có nhiều hoa."], l: 30 },
     { hz: "搬", py: "bān", hv: "ban", vi: "chuyển, khiêng, dọn (nhà)", pos: "động từ", ex: ["我们下个月搬家。", "Wǒmen xià ge yuè bānjiā.", "Tháng sau chúng tôi chuyển nhà."], l: 30 },
@@ -388,7 +388,7 @@
     { hz: "司机", py: "sījī", hv: "tư cơ", vi: "tài xế, lái xe", pos: "danh từ", ex: ["司机开车很小心。", "Sījī kāi chē hěn xiǎoxīn.", "Tài xế lái xe rất cẩn thận."], l: 32 },
     { hz: "护照", py: "hùzhào", hv: "hộ chiếu", vi: "hộ chiếu", pos: "danh từ", ex: ["请给我看您的护照。", "Qǐng gěi wǒ kàn nín de hùzhào.", "Cho tôi xem hộ chiếu của ông."], l: 32 },
     { hz: "行李箱", py: "xínglixiāng", hv: "hành lý tương", vi: "vali, hòm hành lý", pos: "danh từ", ex: ["我的行李箱很重。", "Wǒ de xínglixiāng hěn zhòng.", "Vali của tôi rất nặng."], l: 32 },
-    { hz: "照相机", py: "zhàoxiàngjī", hv: "chiếu tương cơ", vi: "máy ảnh", pos: "danh từ", ex: ["这个照相机是新的。", "Zhège zhàoxiàngjī shì xīn de.", "Cái máy ảnh này là máy mới."], l: 32 },
+    { hz: "照相机", py: "zhàoxiàngjī", hv: "chiếu tướng cơ", vi: "máy ảnh", pos: "danh từ", ex: ["这个照相机是新的。", "Zhège zhàoxiàngjī shì xīn de.", "Cái máy ảnh này là máy mới."], l: 32 },
     { hz: "照片", py: "zhàopiàn", hv: "chiếu phiến", vi: "ảnh, tấm ảnh", pos: "danh từ", ex: ["这张照片很好看。", "Zhè zhāng zhàopiàn hěn hǎokàn.", "Bức ảnh này rất đẹp."], l: 32 },
     { hz: "爬山", py: "páshān", hv: "bà sơn", vi: "leo núi", pos: "động từ", ex: ["周末我们去爬山。", "Zhōumò wǒmen qù páshān.", "Cuối tuần chúng tôi đi leo núi."], l: 32 },
     { hz: "迟到", py: "chídào", hv: "trì đáo", vi: "đến muộn, trễ", pos: "động từ", ex: ["对不起，我迟到了。", "Duìbuqǐ, wǒ chídào le.", "Xin lỗi, tôi đến muộn."], l: 32 },
@@ -426,7 +426,7 @@
     { hz: "坏", py: "huài", hv: "hoại", vi: "hỏng, xấu", pos: "tính từ", ex: ["我的电脑坏了。", "Wǒ de diànnǎo huài le.", "Máy tính của tôi hỏng rồi."], l: 34 },
     { hz: "种", py: "zhǒng", hv: "chủng", vi: "loại, giống (lượng từ)", pos: "lượng từ", ex: ["这种水果很贵。", "Zhè zhǒng shuǐguǒ hěn guì.", "Loại trái cây này rất đắt."], l: 34 },
     { hz: "换", py: "huàn", hv: "hoán", vi: "đổi, thay", pos: "động từ", ex: ["我想换一件大的。", "Wǒ xiǎng huàn yí jiàn dà de.", "Tôi muốn đổi cái lớn hơn."], l: 34 },
-    { hz: "带", py: "dài", hv: "đái", vi: "mang theo, dẫn, dải", pos: "động từ", ex: ["别忘了带钱包。", "Bié wàng le dài qiánbāo.", "Đừng quên mang ví."], l: 34 },
+    { hz: "带", py: "dài", hv: "đới", vi: "mang theo, dẫn, dải", pos: "động từ", ex: ["别忘了带钱包。", "Bié wàng le dài qiánbāo.", "Đừng quên mang ví."], l: 34 },
   ];
   vocab.forEach((w, i) => { w.id = "w" + level + "_" + i; w.level = level; });
   window.VOCAB.push(...vocab);

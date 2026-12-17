@@ -86,8 +86,8 @@
   }
 
   const PRACTICE = (N) => [
-    ["rain", "Mưa từ vựng", "Gõ pinyin hoặc chữ Hán để bắn vỡ bong bóng từ"], ["fill", "Điền từ", "Chọn từ còn thiếu trong câu"],
-    ["order", "Sắp xếp câu", "Kéo các từ thành câu đúng"], ["dictation", "Chép chính tả", "Nghe rồi gõ lại chữ Hán hoặc pinyin"],
+    ["rain", "Mưa từ vựng", "Gõ pinyin hoặc chữ Hán để làm vỡ bong bóng từ"], ["fill", "Điền từ", "Chọn từ còn thiếu trong câu"],
+    ["order", "Sắp xếp câu", "Xếp các từ thành câu đúng"], ["dictation", "Chép chính tả", "Nghe rồi gõ lại chữ Hán hoặc pinyin"],
     ["qa", "Hỏi đáp", "Chọn câu đáp hợp với câu hỏi"],
     ...(N >= 3 ? [["position", "Chọn vị trí từ", "Đặt từ vào đúng chỗ trong câu"], ["fix", "Sửa câu sai", "Tìm câu sai ngữ pháp"], ["translate", "Luyện dịch", "Dịch câu Trung sang Việt"]] : []),
   ].map(([key, label, desc]) => ({ key, href: `#/practice/${key}/hsk3`, std: "hsk3", label, desc: `${desc} · HSK 3.0 cấp ${N}` }));
@@ -108,6 +108,6 @@
     st.steps.push(...steps);
     st.bridge = lessons.map((o) => o.L.id);
     st.bridgePractice = PRACTICE(N);
-    st.sub += ` Cuối giai đoạn có ${lessons.length} bài ${NAME} (${parts.reduce((a, p) => a + p.words.length, 0)} từ HSK 3.0 cấp ${N} chưa có trong HSK 2.0), không bắt buộc.`;
+    st.sub += ` Cuối giai đoạn có ${lessons.length} bài ${NAME} (${parts.reduce((a, p) => a + p.words.length, 0)} từ HSK 3.0 cấp ${N}), không bắt buộc.`;
   });
 })();

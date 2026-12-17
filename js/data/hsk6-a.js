@@ -364,7 +364,7 @@
     { hz: "知觉", py: "zhījué", hv: "tri giác", vi: "tri giác; cảm giác, ý thức", pos: "danh từ", ex: ["他昏迷了，失去了知觉。","Tā hūnmí le, shīqù le zhījué.","Anh ấy hôn mê, mất hết tri giác."], l: 153 },
     { hz: "指甲", py: "zhǐjia", hv: "chỉ giáp", vi: "móng tay", pos: "danh từ", ex: ["你的指甲太长了，该剪了。","Nǐ de zhǐjia tài cháng le, gāi jiǎn le.","Móng tay bạn dài quá rồi, nên cắt đi."], l: 153 },
     { hz: "皱纹", py: "zhòuwén", hv: "trứu văn", vi: "nếp nhăn", pos: "danh từ", ex: ["奶奶脸上有很多皱纹。","Nǎinai liǎn shàng yǒu hěn duō zhòuwén.","Trên mặt bà có nhiều nếp nhăn."], l: 153 },
-    { hz: "嘴唇", py: "zuǐchún", hv: "chuỷ thần", vi: "môi", pos: "danh từ", ex: ["天太干，我的嘴唇裂了。","Tiān tài gān, wǒ de zuǐchún liè le.","Trời hanh quá, môi tôi nứt nẻ rồi."], l: 153 },
+    { hz: "嘴唇", py: "zuǐchún", hv: "chủy thần", vi: "môi", pos: "danh từ", ex: ["天太干，我的嘴唇裂了。","Tiān tài gān, wǒ de zuǐchún liè le.","Trời hanh quá, môi tôi nứt nẻ rồi."], l: 153 },
     { hz: "挨", py: "āi", hv: "ai", vi: "kề, sát bên; lần lượt (āi); (ái) bị, chịu (đánh, mắng); chịu đựng", pos: "động từ", ex: ["我家挨着一个公园。","Wǒ jiā āizhe yí ge gōngyuán.","Nhà tôi sát bên một công viên."], l: 153 },
     { hz: "奔驰", py: "bēnchí", hv: "bôn trì", vi: "phi nhanh, lao vun vút; (Bēnchí) hãng xe Mercedes-Benz", pos: "danh từ riêng, động từ", ex: ["一列火车在田野上奔驰。","Yí liè huǒchē zài tiányě shang bēnchí.","Một đoàn tàu lao vun vút trên cánh đồng."], l: 153 },
     { hz: "蹦", py: "bèng", hv: "bính", vi: "nhảy, bật, nhảy cẫng", pos: "động từ", ex: ["孩子高兴得蹦了起来。","Háizi gāoxìng de bèng le qǐlai.","Đứa bé vui đến nhảy cẫng lên."], l: 153 },
@@ -504,7 +504,7 @@
     { hz: "患者", py: "huànzhě", hv: "hoạn giả", vi: "bệnh nhân, người bệnh", pos: "danh từ", ex: ["医生每天要看几十个患者。","Yīshēng měitiān yào kàn jǐ shí ge huànzhě.","Bác sĩ mỗi ngày phải khám mấy chục bệnh nhân."], l: 159 },
     { hz: "解剖", py: "jiěpōu", hv: "giải phẫu", vi: "giải phẫu, mổ xẻ; phân tích sâu", pos: "động từ", ex: ["学生们在实验室解剖青蛙。","Xuéshengmen zài shíyànshì jiěpōu qīngwā.","Học sinh mổ ếch trong phòng thí nghiệm."], l: 159 },
     { hz: "临床", py: "línchuáng", hv: "lâm sàng", vi: "lâm sàng (khám chữa trực tiếp cho người bệnh)", pos: "động từ, tính từ", ex: ["她是一名有经验的临床医生。","Tā shì yì míng yǒu jīngyàn de línchuáng yīshēng.","Cô ấy là một bác sĩ lâm sàng giàu kinh nghiệm."], l: 159 },
-    { hz: "麻醉", py: "mázuì", hv: "ma tuý", vi: "gây mê, gây tê; làm tê liệt (tinh thần)", pos: "động từ, danh từ", ex: ["手术前医生给他打了麻醉。","Shǒushù qián yīshēng gěi tā dǎ le mázuì.","Trước khi phẫu thuật bác sĩ đã gây mê cho anh ấy."], l: 159 },
+    { hz: "麻醉", py: "mázuì", hv: "ma túy", vi: "gây mê, gây tê; làm tê liệt (tinh thần)", pos: "động từ, danh từ", ex: ["手术前医生给他打了麻醉。","Shǒushù qián yīshēng gěi tā dǎ le mázuì.","Trước khi phẫu thuật bác sĩ đã gây mê cho anh ấy."], l: 159 },
     { hz: "脉搏", py: "màibó", hv: "mạch bác", vi: "mạch (đập); nhịp đập (của thời đại)", pos: "danh từ", ex: ["医生正在给他量脉搏。","Yīshēng zhèngzài gěi tā liáng màibó.","Bác sĩ đang bắt mạch cho anh ấy."], l: 159 },
     { hz: "免疫", py: "miǎnyì", hv: "miễn dịch", vi: "miễn dịch", pos: "động từ", ex: ["打疫苗可以让人对疾病免疫。","Dǎ yìmiáo kěyǐ ràng rén duì jíbìng miǎnyì.","Tiêm vắc-xin giúp con người miễn dịch với bệnh tật."], l: 159 },
   ];

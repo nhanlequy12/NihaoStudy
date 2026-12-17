@@ -7,7 +7,7 @@
   // ---------- Pinyin: phân tích, tách âm tiết ----------
   const MARK = {};
   "āáǎà|ēéěè|īíǐì|ōóǒò|ūúǔù|ǖǘǚǜ".split("|").forEach((g, i) => [...g].forEach((c, t) => (MARK[c] = ["a", "e", "i", "o", "u", "ü"][i] + (t + 1))));
-  const SYL_RE = /[bpmfdtnlgkhjqxzcsryw]?h?[aeiouü]+(?:ngr|nr|ng|n|r)?/g;
+  const SYL_RE = /[bpmfdtnlgkhjqxzcsryw]?h?[aeiouü]+(?:(?:ngr|nr|ng|n|r)(?![aeiouü]))?/g;
   // một cụm (không có dấu cách) → chữ cái + thanh theo vị trí; chữ số 1–5 là thanh của âm tiết đứng trước
   function analyze(str) {
     const s = String(str || "").normalize("NFC").toLowerCase().replace(/u:/g, "ü").replace(/v/g, "ü");
@@ -91,7 +91,7 @@
     let U = syllables(answer);
     // gõ liền không dấu cách (vd "xian" cho 西安): nếu chữ cái trùng khớp toàn bộ thì tách theo đáp án
     const a = analyze(String(answer || "").replace(/[\s'’\-，。！？、；：,.!?;:]+/g, ""));
-    if (a.letters === T.map((s) => s.l).join("") && U.length !== T.length) {
+    if (a.letters === T.map((s) => s.l).join("")) {
       let off = 0;
       U = T.map((s) => { let t = 5; for (let k = off; k < off + s.l.length; k++) if (a.tone[k]) t = a.tone[k]; off += s.l.length; return { l: s.l, t }; });
     }
@@ -100,7 +100,7 @@
     pairs.forEach(([i, j]) => { const ok = toneOk(T[i], U[j]); tState[i] = ok ? "ok" : "tone"; uState[j] = ok ? "ok" : "tone"; });
     const good = tState.filter((x) => x === "ok").length;
     const acc = T.length ? good / Math.max(T.length, U.length) : 0;
-    const toneErr = pairs.filter(([i, j]) => tState[i] === "tone").map(([i, j]) => `${T[i].hz} ${marked(T[i].l, T[i].t)} (bạn ghi ${marked(U[j].l, U[j].t)})`);
+    const toneErr = pairs.filter(([i, j]) => tState[i] === "tone").map(([i, j]) => `${T[i].hz} ${marked(T[i].l, T[i].t)} (đã gõ ${marked(U[j].l, U[j].t)})`);
     return { acc, right: good === T.length && U.length === T.length, mode: "pinyin", toneErr,
       want: T.map((s, i) => ({ text: marked(s.l, s.t), ok: tState[i] === "ok", tone: tState[i] === "tone" })),
       got: U.map((s, j) => ({ text: marked(s.l, s.t), ok: uState[j] === "ok", tone: uState[j] === "tone" })) };
@@ -132,14 +132,14 @@
     P().setup(box, {
       std,
       counts: [10, 15, 20],
-      intro: "Bấm nghe, máy đọc tiếng Trung, bạn gõ lại. Chấm từng chữ hoặc từng âm tiết và tô chỗ sai.",
+      intro: "Chấm từng chữ hoặc từng âm tiết và tô màu chỗ sai. Đúng hết được 10 điểm, đúng từ một nửa được điểm theo tỉ lệ.",
       extra: `<div class="setup-row"><div class="setup-label">Gõ bằng</div><div class="chips" data-name="mode"><button type="button" data-v="hanzi" class="${saved === "hanzi" ? "on" : ""}">Chữ Hán</button><button type="button" data-v="pinyin" class="${saved === "pinyin" ? "on" : ""}">Pinyin</button></div></div>
-        <details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó và cách gõ</summary><b>Dễ:</b> nghe từ đơn, có nghĩa và số chữ. <b>Vừa:</b> các câu ngắn hơn của cấp, nghĩa để trong gợi ý. <b>Khó:</b> các câu dài hơn, không gợi ý.<br>Pinyin gõ có dấu (nǐ hǎo) hoặc số (ni3 hao3) đều được, viết hoa hay có dấu cách cũng không sao; ü gõ v. Thanh nhẹ không cần ghi số.</details>`,
+        <details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó và cách gõ</summary><b>Dễ:</b> nghe từ đơn, có nghĩa và số chữ. <b>Vừa:</b> các câu ngắn hơn của cấp, nghĩa để trong gợi ý. <b>Khó:</b> các câu dài hơn, không gợi ý.<br>Pinyin gõ có dấu (nǐ hǎo) hoặc số (ni3 hao3) đều được, không phân biệt chữ hoa và dấu cách, ü gõ bằng v. Thanh nhẹ không cần ghi số.</details>`,
       bestKeyOf: (v) => `dictation:${std}:${v.level}:${v.diff}:${v.mode}`,
       onStart: (v) => {
         const p = P().pstate(); p.last = p.last || {}; p.last["dictation-mode"] = v.mode; Store.save();
         const pool = itemsOf(std, v.level, v.diff);
-        if (!pool.length) { toast("Cấp này chưa có nội dung cho độ khó này"); return; }
+        if (!pool.length) { toast("Cấp này chưa có bài ở độ khó đã chọn"); return; }
         session(box, std, v, shuffle(pool).slice(0, v.count));
       },
     });
@@ -164,10 +164,10 @@
       box.innerHTML = `<div class="tr-progress"><div class="row between small muted"><span>Câu ${i + 1}/${items.length}</span><span>${score} điểm</span></div><div class="progress"><span style="width:${(i / items.length) * 100}%"></span></div></div>
         <div class="card tr-card dc-card">
           <div class="dc-play">
-            <button class="btn btn-primary dc-big" id="play" aria-label="Nghe">${ic("headphones")}<span>Nghe</span></button>
+            <button class="btn dc-big" id="play" aria-label="Nghe">${ic("headphones")}<span>Nghe</span></button>
             <button class="btn" id="slow">${ic("soundon")} Nghe chậm</button>
           </div>
-          ${noVoice ? `<div class="dc-novoice small">${ic("info")} Trình duyệt này không có giọng đọc tiếng Trung. Bạn có thể bấm "Hiện ${pin ? "chữ Hán" : "pinyin"}" để luyện gõ.<button class="btn btn-sm" id="reveal">Hiện ${pin ? "chữ Hán" : "pinyin"}</button><span id="revealed" class="dc-revealed"></span></div>` : ""}
+          ${noVoice ? `<div class="dc-novoice small">${ic("info")} Trình duyệt chưa có giọng đọc tiếng Trung, nên dùng Edge hoặc Chrome. Bấm "Hiện ${pin ? "chữ Hán" : "pinyin"}" để vẫn luyện gõ được.<button class="btn btn-sm" id="reveal">Hiện ${pin ? "chữ Hán" : "pinyin"}</button><span id="revealed" class="dc-revealed"></span></div>` : ""}
           <div class="dc-hint small">
             ${easy ? `<span class="pill">${len(it.zh)} chữ</span> <span class="muted">${esc(String(it.vi).split(/[;；]/)[0])}</span>` : normal ? `<button class="btn btn-sm btn-ghost" id="hint">${ic("info")} Gợi ý nghĩa</button><span id="hintv" class="muted"></span>` : `<span class="muted">${len(it.zh)} chữ · không gợi ý</span>`}
           </div>
@@ -184,7 +184,7 @@
       const check = () => {
         if (box.querySelector("#next")) return;
         const ans = inp.value.trim();
-        if (!ans) { inp.focus(); toast("Hãy gõ những gì bạn nghe được", { type: "info" }); return; }
+        if (!ans) { inp.focus(); toast("Chưa gõ nội dung nghe được", { type: "info" }); return; }
         inp.readOnly = true; box.querySelector("#check").remove();
         feedback(it, pin ? gradePinyin(it, ans) : gradeHanzi(it, ans), ans);
       };
@@ -202,7 +202,7 @@
     function feedback(it, g, ans) {
       const pts = g.right ? 10 : g.acc >= 0.5 ? Math.floor(g.acc * 10) : 0;
       score += pts; if (g.right) right++;
-      else wrong.push({ hz: it.zh, py: it.py, vi: it.vi, say: it.zh, note: `Bạn gõ: ${ans}` });
+      else wrong.push({ hz: it.zh, py: it.py, vi: it.vi, say: it.zh, note: `Đã gõ: ${ans}` });
       const notes = [];
       if (!g.right) {
         if (g.mode === "pinyin" && g.toneErr.length) notes.push(`Sai thanh: ${g.toneErr.slice(0, 4).join(", ")}.`);
@@ -212,8 +212,8 @@
       }
       const fb = box.querySelector("#fb");
       fb.innerHTML = `<div class="feedback tr-fb ${g.right ? "good" : g.acc >= 0.5 ? "mid" : "bad"}">
-          <div class="tr-verdict"><span class="pill ${g.right ? "green" : g.acc >= 0.5 ? "gold" : "red"}">${g.right ? "Chính xác" : `Đúng ${Math.round(g.acc * 100)}%`}</span><span class="small muted">+${pts} điểm</span></div>
-          <div class="dc-cmp"><span class="small muted">Bạn gõ</span><div class="dc-line ${pin ? "" : "zh"}">${marks(g.got, "bad") || "—"}</div>
+          <div class="tr-verdict"><span class="pill ${g.right ? "green" : g.acc >= 0.5 ? "gold" : "red"}">${g.right ? "Đúng" : `Đúng ${Math.round(g.acc * 100)}%`}</span><span class="small muted">+${pts} điểm</span></div>
+          <div class="dc-cmp"><span class="small muted">Đã gõ</span><div class="dc-line ${pin ? "" : "zh"}">${marks(g.got, "bad") || "—"}</div>
             <span class="small muted">Đáp án</span><div class="dc-line ${pin ? "" : "zh"}">${marks(g.want, "miss")}</div></div>
           <div class="tr-zh-row"><div class="zh dc-full">${esc(it.zh)}</div>${speakBtn(it.zh)}</div>
           <div>${pyHtml(it.py)}</div><div class="muted">${esc(it.vi)}</div>

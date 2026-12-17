@@ -3,7 +3,7 @@
 .fl-sent { font-size: calc(1.7rem * var(--zh-scale)); line-height: 1.7; overflow-wrap: anywhere; }
 .fl-blank {
   display: inline-block; min-width: calc(var(--n, 2) * 1.15em + 0.5em); margin: 0 3px; padding: 0 4px;
-  border-bottom: 3px solid var(--primary); border-radius: 6px 6px 2px 2px; background: var(--primary-soft);
+  border-bottom: 3px solid var(--text); border-radius: 6px 6px 2px 2px; background: var(--surface-2);
   color: transparent; line-height: 1.25; vertical-align: baseline; user-select: none;
 }
 .fl-hit { background: var(--green-soft); color: var(--green); border-radius: 6px; padding: 0 3px; font-weight: 700; }

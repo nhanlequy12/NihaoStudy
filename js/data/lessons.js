@@ -27,7 +27,7 @@ window.LESSONS = [
       ["对不起", "Duìbuqǐ.", "Xin lỗi."],
       ["没关系", "Méi guānxi.", "Không sao."],
     ],
-    tips: "你好 (nǐ hǎo) đọc là 'ní hǎo' vì hai thanh 3 đi liền nhau. Người Việt hay đọc 谢谢 thành 'xiê xiê' với thanh ngang, hãy nhớ: xiè (thanh 4, rơi mạnh) + xie (thanh nhẹ).",
+    tips: "你好 (nǐ hǎo) đọc là 'ní hǎo' vì hai thanh 3 đi liền nhau. Người Việt hay đọc 谢谢 thành 'xiê xiê' với thanh ngang. Đọc đúng: xiè (thanh 4, rơi mạnh) + xie (thanh nhẹ).",
   },
   {
     id: 2, icon: "名", title: "Giới thiệu bản thân", sub: "Tên, quốc tịch, làm quen",
@@ -54,7 +54,7 @@ window.LESSONS = [
       ["认识 你 很 高兴", "Rènshi nǐ hěn gāoxìng.", "Rất vui được quen bạn."],
       ["我 学习 汉语", "Wǒ xuéxí Hànyǔ.", "Tôi học tiếng Trung."],
     ],
-    tips: "Lợi thế người Việt: rất nhiều từ có âm Hán Việt quen thuộc. 认识 = nhận thức, 高兴 = cao hứng, 名字 = danh tự. Khi học từ mới, hãy nhìn cột Hán Việt để nhớ nhanh hơn.",
+    tips: "Rất nhiều từ có âm Hán Việt quen thuộc: 认识 = nhận thức, 高兴 = cao hứng, 名字 = danh tự. Học từ mới nên nhìn thêm cột Hán Việt để nhớ nhanh hơn.",
   },
   {
     id: 3, icon: "三", title: "Số đếm & tuổi", sub: "Từ 0 đến 99, hỏi tuổi",
@@ -79,7 +79,7 @@ window.LESSONS = [
       ["我 有 三 个 朋友", "Wǒ yǒu sān ge péngyou.", "Tôi có ba người bạn."],
       ["他 十八 岁", "Tā shíbā suì.", "Anh ấy mười tám tuổi."],
     ],
-    tips: "Số tiếng Trung giống hệt số Hán Việt: nhất nhị tam tứ ngũ lục thất bát cửu thập. Bạn đã biết sẵn hệ thống đếm rồi! Chú ý 四 (sì) và 十 (shí): một cái lưỡi thẳng, một cái uốn lưỡi, thanh 4 và thanh 2.",
+    tips: "Số đếm trùng với số Hán Việt: nhất nhị tam tứ ngũ lục thất bát cửu thập. Chú ý 四 (sì) và 十 (shí): một cái lưỡi thẳng, một cái uốn lưỡi, thanh 4 và thanh 2.",
   },
   {
     id: 4, icon: "家", title: "Gia đình", sub: "Có / không có, lượng từ 个",
@@ -106,7 +106,7 @@ window.LESSONS = [
       ["他 有 一 个 儿子", "Tā yǒu yí ge érzi.", "Anh ấy có một con trai."],
       ["你 有 狗 吗", "Nǐ yǒu gǒu ma?", "Bạn có chó không?"],
     ],
-    tips: "Sai lầm kinh điển: nói 不有. Hãy nhớ 没有 (méiyǒu). Mẹo: 没 (một) phủ định cho 有 (hữu) và các việc đã xảy ra; 不 (bất) phủ định cho mọi thứ còn lại.",
+    tips: "Lỗi hay gặp: nói 不有. Phải nói 没有 (méiyǒu). Mẹo: 没 (một) phủ định cho 有 (hữu) và các việc đã xảy ra; 不 (bất) phủ định cho mọi thứ còn lại.",
   },
   {
     id: 5, icon: "日", title: "Thời gian", sub: "Ngày tháng, giờ giấc, thứ trong tuần",
@@ -133,7 +133,7 @@ window.LESSONS = [
       ["你 什么 时候 来", "Nǐ shénme shíhou lái?", "Khi nào bạn đến?"],
       ["现在 八 点 十 分钟", "Xiànzài bā diǎn shí fēn.", "Bây giờ 8 giờ 10 phút."],
     ],
-    tips: "Trong nói chuyện, ngày thường dùng 号 (hào) thay cho 日: 五月八号. Thứ tự thời gian tiếng Trung ngược với tiếng Việt: năm-tháng-ngày, giờ-phút.",
+    tips: "Trong nói chuyện, ngày thường dùng 号 (hào) thay cho 日: 五月八号. Ngày tháng xếp ngược với tiếng Việt: năm-tháng-ngày; giờ-phút thì giống.",
   },
   {
     id: 6, icon: "吃", title: "Ăn uống", sub: "Thích gì, muốn ăn gì",
@@ -193,16 +193,16 @@ window.LESSONS = [
     id: 8, icon: "买", title: "Mua sắm", sub: "Hỏi giá, mô tả đồ vật",
     goals: ["Hỏi giá tiền", "Mô tả to/nhỏ/đẹp", "Dùng 太...了 để cảm thán"],
     grammar: [
-      { pattern: "多少钱？", vi: "Hỏi giá. Trả lời: Số + 块 (钱). 块 là cách nói thường ngày của 元 (nguyên tệ).", ex: ["这个多少钱？二十块。", "Zhège duōshao qián? Èrshí kuài.", "Cái này bao nhiêu? Hai mươi đồng."] },
+      { pattern: "多少钱？", vi: "Hỏi giá. Trả lời: Số + 块 (钱). 块 là cách nói thường ngày của 元 (nguyên tệ).", ex: ["这个多少钱？二十块。", "Zhège duōshao qián? Èrshí kuài.", "Cái này bao nhiêu? Hai mươi tệ."] },
       { pattern: "太 + Tính từ + 了", vi: "Cảm thán 'quá'. 太贵了 = đắt quá, 太好了 = tốt quá.", ex: ["这件衣服太漂亮了！", "Zhè jiàn yīfu tài piàoliang le!", "Bộ này đẹp quá!"] },
       { pattern: "Tính từ + 的 + Danh từ", vi: "Tính từ bổ nghĩa đứng trước danh từ, thường kèm 的: 漂亮的衣服. Tính từ 1 âm tiết có thể bỏ 的: 大狗.", ex: ["我想买大的。", "Wǒ xiǎng mǎi dà de.", "Tôi muốn mua cái to."] },
       { pattern: "这些 / 那些", vi: "些 làm số nhiều cho 这/那: 这些书 = những cuốn sách này.", ex: ["这些东西多少钱？", "Zhèxiē dōngxi duōshao qián?", "Những đồ này bao nhiêu tiền?"] },
     ],
     dialogue: [
       ["A", "你好，我想买这个杯子。多少钱？", "Nǐ hǎo, wǒ xiǎng mǎi zhège bēizi. Duōshao qián?", "Chào, tôi muốn mua cái cốc này. Bao nhiêu tiền?"],
-      ["B", "十五块。", "Shíwǔ kuài.", "Mười lăm đồng."],
-      ["A", "太贵了！十块，好吗？", "Tài guì le! Shí kuài, hǎo ma?", "Đắt quá! Mười đồng được không?"],
-      ["B", "好，十块。", "Hǎo, shí kuài.", "Được, mười đồng."],
+      ["B", "十五块。", "Shíwǔ kuài.", "Mười lăm tệ."],
+      ["A", "太贵了！十块，好吗？", "Tài guì le! Shí kuài, hǎo ma?", "Đắt quá! Mười tệ được không?"],
+      ["B", "好，十块。", "Hǎo, shí kuài.", "Được, mười tệ."],
       ["A", "谢谢！", "Xièxie!", "Cảm ơn!"],
     ],
     sentences: [
@@ -213,7 +213,7 @@ window.LESSONS = [
       ["这 个 商店 很 大", "Zhège shāngdiàn hěn dà.", "Cửa hàng này rất lớn."],
       ["人 太 多 了", "Rén tài duō le.", "Người đông quá."],
     ],
-    tips: "Khi hỏi giá bạn sẽ nghe 块 (kuài) trong đời sống, còn 元 (yuán) trên hóa đơn. 2 đồng = 两块 (liǎng kuài), không nói 二块.",
+    tips: "Khi nói giá, khẩu ngữ dùng 块 (kuài), còn 元 (yuán) ghi trên hóa đơn. 2 tệ = 两块 (liǎng kuài), không nói 二块.",
   },
   {
     id: 9, icon: "去", title: "Đi lại & vị trí", sub: "Ở đâu, đi đâu, bằng gì",
@@ -295,7 +295,7 @@ window.LESSONS = [
       ["我 爱 我 的 家", "Wǒ ài wǒ de jiā.", "Tôi yêu gia đình tôi."],
       ["请 开 电视", "Qǐng kāi diànshì.", "Hãy bật tivi."],
     ],
-    tips: "电 (điện) ghép ra hàng loạt từ: 电脑 (não điện = máy tính), 电视 (thị điện = tivi), 电影 (ảnh điện = phim), 电话 (thoại điện = điện thoại). Học 1 chữ được 4 từ!",
+    tips: "电 (điện) ghép ra hàng loạt từ: 电脑 (não điện = máy tính), 电视 (thị điện = tivi), 电影 (ảnh điện = phim), 电话 (thoại điện = điện thoại). Học 1 chữ, nhớ được 4 từ.",
   },
   {
     id: 12, icon: "了", title: "Lịch sự & tổng ôn", sub: "都, 和, 了 và ôn toàn bộ HSK 1",
@@ -321,7 +321,7 @@ window.LESSONS = [
       ["下雨 了", "Xiàyǔ le.", "Mưa rồi."],
       ["他们 都 会 说 汉语", "Tāmen dōu huì shuō Hànyǔ.", "Họ đều biết nói tiếng Trung."],
     ],
-    tips: "Chúc mừng! Hoàn thành bài này là bạn đã học hết 150 từ HSK 1. Từ giờ hãy ôn tập SRS mỗi ngày, và bắt đầu nghe nội dung thật (podcast HSK 1, video cho người mới) ít nhất 10 phút/ngày.",
+    tips: "Xong bài này là học hết 150 từ HSK 1. Tiếp theo: vào Ôn tập mỗi ngày và bắt đầu nghe nội dung thật (podcast HSK 1, video cho người mới) ít nhất 10 phút/ngày.",
   },
 
   // ======== HSK 2: Bài 13–24 ========
@@ -467,7 +467,7 @@ window.LESSONS = [
       ["我 非常 累", "Wǒ fēicháng lèi.", "Tôi vô cùng mệt."],
       ["你 忙 吗", "Nǐ máng ma?", "Bạn bận không?"],
     ],
-    tips: "得 có ba cách đọc: de (trợ từ, bài này), dé (đạt được) và děi (phải). Ở HSK 2 bạn chỉ cần 得 de nối động từ với bổ ngữ. 非常 = phi thường, 最 = tối (như 'tối đa', 'tối ưu'): Hán Việt lại giúp bạn nhớ.",
+    tips: "得 có ba cách đọc: de (trợ từ, bài này), dé (đạt được) và děi (phải). Ở HSK 2 chỉ cần 得 de nối động từ với bổ ngữ. Nhớ qua Hán Việt: 非常 = phi thường, 最 = tối (như 'tối đa', 'tối ưu').",
   },
   {
     id: 18, icon: "课", title: "Lớp học & thi cử", sub: "Hỏi, trả lời, hiểu và biết",
@@ -641,7 +641,7 @@ window.LESSONS = [
       ["爸爸 在 看 报纸", "Bàba zài kàn bàozhǐ.", "Bố đang đọc báo."],
       ["我 的 房间 很 小", "Wǒ de fángjiān hěn xiǎo.", "Phòng tôi rất nhỏ."],
     ],
-    tips: "Khác tiếng Việt, 因为…所以… trong tiếng Trung thường dùng đủ cả cặp 'vì… cho nên…'. Hán Việt: 公司 = công ty (trùng luôn!), 手机 = thủ cơ (máy cầm tay), 报纸 = báo chỉ (giấy báo), 所以 = sở dĩ.",
+    tips: "Khác tiếng Việt, 因为…所以… trong tiếng Trung thường dùng đủ cả cặp 'vì… cho nên…'. Hán Việt: 公司 = công ty (trùng hoàn toàn), 手机 = thủ cơ (máy cầm tay), 报纸 = báo chỉ (giấy báo), 所以 = sở dĩ.",
   },
   {
     id: 24, icon: "雪", title: "Thời tiết & tổng ôn", sub: "着, 吧, 再, 可能 và ôn toàn bộ HSK 2",
@@ -670,7 +670,7 @@ window.LESSONS = [
       ["大家 好", "Dàjiā hǎo.", "Chào mọi người."],
       ["你 是 学生 吧", "Nǐ shì xuésheng ba?", "Bạn là học sinh nhỉ?"],
     ],
-    tips: "Chúc mừng, bạn đã học hết 300 từ HSK 1–2! 阴/晴 (âm/tình) là cặp từ cổ chỉ trời u ám và trời quang. Ba trợ từ hay nhầm: 了 (đã xảy ra / thay đổi), 过 (từng), 着 (đang ở trạng thái). Từ giờ hãy ôn SRS mỗi ngày và bắt đầu nghe hội thoại HSK 2 thật.",
+    tips: "Xong bài này là học hết 300 từ HSK 1–2. 阴/晴 (âm/tình) là cặp từ cổ chỉ trời u ám và trời quang. Ba trợ từ hay nhầm: 了 (đã xảy ra / thay đổi), 过 (từng), 着 (đang ở trạng thái). Tiếp theo: vào Ôn tập mỗi ngày và bắt đầu nghe hội thoại HSK 2 thật.",
   },
 ];
 
@@ -678,62 +678,62 @@ window.LESSONS = [
 window.ROADMAP = [
   {
     phase: 1, doneWhen: "tones", title: "Pinyin & thanh điệu", time: "Tuần 1–2 · 20–30 phút/ngày",
-    why: "Nền tảng phát âm. Học sai từ đầu sẽ rất khó sửa sau này. Người Việt có lợi thế lớn vì tiếng Việt cũng có thanh điệu.",
-    tasks: ["Nghe và bắt chước 21 thanh mẫu, 36 vận mẫu", "Luyện 4 thanh điệu + thanh nhẹ mỗi ngày 5 phút", "Làm bài 'Nghe đoán thanh điệu' đạt trên 80%", "Nắm quy tắc biến điệu: 不, 一, hai thanh 3"],
-    link: "#/pinyin", linkText: "Vào Pinyin Lab",
+    why: "Nền tảng phát âm, sai từ đầu rất khó sửa về sau. Tiếng Việt cũng có thanh điệu nên người Việt dễ làm quen hơn.",
+    tasks: ["Nghe và bắt chước 21 thanh mẫu, 36 vận mẫu", "Luyện 4 thanh điệu + thanh nhẹ mỗi ngày 5 phút", "Làm bài Luyện nghe thanh điệu đạt trên 80%", "Nắm quy tắc biến điệu: 不, 一, hai thanh 3"],
+    link: "#/pinyin", linkText: "Vào Pinyin",
   },
   {
     phase: 2, title: "Bộ thủ & chữ Hán cơ bản", time: "Tuần 2–4 · song song với giai đoạn 3",
-    why: "Chữ Hán không phải hình vẽ ngẫu nhiên. 40 bộ thủ phổ biến giúp bạn 'đọc' được cấu tạo của hầu hết chữ HSK 1-2 và nhớ lâu hơn.",
+    why: "40 bộ thủ thường gặp giúp nhận ra cấu tạo của hầu hết chữ HSK 1-2 và nhớ mặt chữ lâu hơn.",
     tasks: ["Học 40 bộ thủ thường gặp", "Luyện viết 3–5 chữ/ngày theo đúng thứ tự nét", "Để ý bộ thủ trong từ mới khi học bài"],
     link: "#/radicals", linkText: "Xem bộ thủ",
   },
   {
     phase: 3, lessons: [1, 12], title: "150 từ HSK 1 qua 12 bài học", time: "Tháng 1–2 · 5–8 từ mới/ngày",
     why: "HSK 1 là mục tiêu từ vựng đầu tiên. 150 từ nghe ít nhưng đủ để chào hỏi, giới thiệu, hỏi giá, hỏi đường. Học theo chủ đề + câu mẫu, không học từ rời rạc.",
-    tasks: ["Mỗi ngày: 1 phần bài học (10–15 phút)", "Làm bài tập cuối mỗi bài", "Từ học xong tự động vào bộ thẻ ôn tập", "Đọc to hội thoại theo giọng mẫu (shadowing)"],
+    tasks: ["Mỗi ngày: 1 phần bài học (10–15 phút)", "Làm bài tập cuối mỗi bài", "Từ học xong tự động vào bộ thẻ ôn tập", "Nói theo giọng mẫu của từng hội thoại"],
     link: "#/lessons", linkText: "Vào bài học",
   },
   {
     phase: 4, lessons: [13, 24], title: "150 từ HSK 2 qua 12 bài học", time: "Tháng 3–5 · 5–8 từ mới/ngày",
     why: "HSK 2 mở rộng lên 300 từ và thêm các điểm ngữ pháp cốt lõi: 过 (từng), 正在 (đang), 比 (so sánh), 得 (bổ ngữ), lượng từ 次/件/张, 因为…所以. Đủ để kể chuyện hằng ngày, hỏi đường, đi mua sắm, đi khám bệnh.",
-    tasks: ["Học bài 13–24 sau khi xong HSK 1", "Mỗi bài: từ vựng → ngữ pháp → hội thoại → luyện tập", "Chú ý ba trợ từ 了 / 过 / 着 và cặp 再 / 还", "Shadowing hội thoại dài hơn, che phần dịch"],
+    tasks: ["Học bài 13–24 sau khi xong HSK 1", "Mỗi bài: từ vựng → ngữ pháp → hội thoại → luyện tập", "Chú ý ba trợ từ 了 / 过 / 着 và cặp 再 / 还", "Nói theo hội thoại dài hơn, che phần dịch"],
     link: "#/lessons/2", linkText: "Vào bài học HSK 2",
   },
   {
     phase: 5, lessons: [25, 44], title: "300 từ HSK 3 qua 20 bài học", time: "Tháng 6–11 · 8–10 từ mới/ngày",
-    why: "HSK 3 (600 từ tích lũy) là mốc bạn bắt đầu 'sống' được bằng tiếng Trung: kể lại chuyện, so sánh, nêu lý do, mô tả người và vật. Ngữ pháp trọng tâm: 把, 被, 比, bổ ngữ kết quả/xu hướng/trạng thái, 越来越, 虽然…但是, 只要…就, 一边…一边.",
-    tasks: ["Học bài 25–44, mỗi ngày 1 bài hoặc nửa bài", "Bắt đầu đọc bài đọc ngắn HSK 3 (Du Chinese, The Chairman's Bao)", "Viết nhật ký 3 câu mỗi ngày với 把 / 比 / bổ ngữ", "Shadowing hội thoại không nhìn chữ"],
+    why: "HSK 3 (600 từ tích lũy) là mốc bắt đầu dùng được tiếng Trung hằng ngày: kể lại chuyện, so sánh, nêu lý do, mô tả người và vật. Ngữ pháp trọng tâm: 把, 被, 比, bổ ngữ kết quả/xu hướng/trạng thái, 越来越, 虽然…但是, 只要…就, 一边…一边.",
+    tasks: ["Học bài 25–44, mỗi ngày 1 bài hoặc nửa bài", "Bắt đầu đọc bài đọc ngắn HSK 3 (Du Chinese, The Chairman's Bao)", "Viết nhật ký 3 câu mỗi ngày với 把 / 比 / bổ ngữ", "Nói theo hội thoại không nhìn chữ"],
     link: "#/lessons/3", linkText: "Vào bài học HSK 3",
   },
   {
     phase: 6, lessons: [45, 84], title: "600 từ HSK 4 qua 40 bài học", time: "Tháng 12–24 · 8–10 từ mới/ngày",
     why: "HSK 4 (1.200 từ tích lũy) tương đương B1–B2: thảo luận ý kiến, kể kinh nghiệm, đọc báo đơn giản, xem phim có phụ đề Trung. Từ vựng chuyển sang trừu tượng (cảm xúc, xã hội, công việc) và nhiều từ gần nghĩa cần phân biệt. Ngữ pháp: 不管…都, 既然…就, 即使…也, 连…都, 是…的, 对…来说, 随着, 通过, 之一, 分之.",
-    tasks: ["Học bài 45–84; 6 bài cuối là ngữ pháp, nên học rải đều thay vì để cuối", "Đọc tips phân biệt từ gần nghĩa ở mỗi bài", "Nghe podcast tiếng Trung chậm 15 phút/ngày, xem phim phụ đề Trung", "Nói chuyện với người bản ngữ ít nhất 1 giờ/tuần"],
+    tasks: ["Học bài 45–84; 6 bài cuối là ngữ pháp, nên học rải đều thay vì để cuối", "Đọc Mẹo cho người Việt ở mỗi bài để phân biệt từ gần nghĩa", "Nghe podcast tiếng Trung chậm 15 phút/ngày, xem phim phụ đề Trung", "Nói chuyện với người bản ngữ ít nhất 1 giờ/tuần"],
     link: "#/lessons/4", linkText: "Vào bài học HSK 4",
   },
   {
     phase: 7, lessons: [85, 149], title: "1.300 từ HSK 5 qua 65 bài học", time: "Tháng 25–40 · 10–12 từ mới/ngày",
     why: "HSK 5 (2.500 từ tích lũy) tương đương B2–C1: đọc báo, tiểu thuyết đơn giản, xem phim không phụ đề, trình bày ý kiến có lập luận, viết đoạn văn 80 chữ. Từ vựng phần lớn là từ ghép hai âm tiết trừu tượng (xã hội, kinh tế, tâm lý, khoa học) và rất nhiều từ gần nghĩa; âm Hán Việt là lợi thế lớn nhất của người Việt ở cấp này. Ngữ pháp: 宁可…也, 与其…不如, 无论…都, 除非…否则, 以便, 以免, 反而, 居然, 未必, bổ ngữ phức hợp, câu 把/被 nâng cao.",
-    tasks: ["Học bài 85–149, mỗi ngày 1 bài hoặc nửa bài; 7 bài cuối là từ ngữ pháp, nên học rải đều", "Đọc bài đọc HSK 5 trong web và báo chí đơn giản (The Chairman's Bao, Du Chinese cấp Advanced)", "Mỗi tuần viết một đoạn 80–100 chữ dùng 5 từ mới (đề viết HSK 5)", "Nghe podcast tiếng Trung tốc độ thường, xem phim không phụ đề 20 phút/ngày"],
+    tasks: ["Học bài 85–149, mỗi ngày 1 bài hoặc nửa bài; 7 bài cuối là từ ngữ pháp, nên học rải đều", "Đọc bài đọc HSK 5 trong mục Đọc hiểu và báo chí đơn giản (The Chairman's Bao, Du Chinese cấp Advanced)", "Mỗi tuần viết một đoạn 80–100 chữ dùng 5 từ mới (đề viết HSK 5)", "Nghe podcast tiếng Trung tốc độ thường, xem phim không phụ đề 20 phút/ngày"],
     link: "#/lessons/5", linkText: "Vào bài học HSK 5",
   },
   {
     phase: 8, lessons: [150, 270], title: "2.500 từ HSK 6 qua 121 bài học", time: "Tháng 41–60 · 10–15 từ mới/ngày",
     why: "HSK 6 (5.000 từ tích lũy, danh sách chính thức sửa năm 2012) là cấp cao nhất của HSK 2.0, tương đương C1–C2: đọc báo, văn bản chuyên ngành, văn học; nghe phỏng vấn, bài giảng; viết tóm tắt 400 chữ (缩写). Nhiều thành ngữ, từ trang trọng và từ gần nghĩa; đề đọc có phần chọn câu sai ngữ pháp. Ngữ pháp: 倘若…就, 与其…不如, 即便…也, 何况, 以致, 从而, 固然…但, 尚且…何况, 非…不可, 就…而言, 鉴于.",
-    tasks: ["Học xong các bài «Bổ sung 2012» ở cuối HSK 1–5 trước (154 từ bản 2012 thêm vào)", "Học bài 150–270, mỗi ngày 1 bài; ghi chép thành ngữ vào sổ riêng", "Đọc 12 bài đọc HSK 6 trong web, rồi tập tóm tắt mỗi bài thành 1/3 độ dài (luyện 缩写)", "Làm thi thử HSK 6: chú ý phần chọn câu sai và phần viết tóm tắt"],
+    tasks: ["Học xong các bài «Bổ sung 2012» ở cuối HSK 1–5 trước (154 từ bản 2012 thêm vào)", "Học bài 150–270, mỗi ngày 1 bài; ghi chép thành ngữ vào sổ riêng", "Đọc 12 bài đọc HSK 6 trong mục Đọc hiểu, rồi tập tóm tắt mỗi bài thành 1/3 độ dài (luyện 缩写)", "Làm thi thử HSK 6: chú ý phần chọn câu sai và phần viết tóm tắt"],
     link: "#/lessons/6", linkText: "Vào bài học HSK 6",
   },
   {
     phase: 9, doneWhen: "srs", title: "Ôn tập ngắt quãng (SRS) mỗi ngày", time: "Từ ngày 1 · 5–10 phút/ngày, không bỏ ngày nào",
-    why: "Không có thói quen ôn tập thì học bao nhiêu cũng quên. Thuật toán ôn tập ngắt quãng (giống Anki) hiện thẻ ngay trước lúc bạn sắp quên, tiết kiệm 2–3 lần thời gian so với ôn tràn lan.",
-    tasks: ["Mở mục Ôn tập mỗi sáng", "Chấm thật lòng: Quên / Khó / Tốt / Dễ", "Giữ chuỗi ngày học (streak)"],
+    why: "Học mà không ôn thì nhanh quên. Thẻ khó hiện lại sớm, thẻ đã thuộc giãn ra dần nên đỡ mất thời gian ôn từ đã nhớ.",
+    tasks: ["Mở mục Ôn tập mỗi sáng", "Chấm đúng mức nhớ: Quên / Khó / Tốt / Dễ", "Giữ chuỗi ngày học"],
     link: "#/review", linkText: "Ôn tập ngay",
   },
   {
     phase: 10, title: "Nghe, nói & nội dung thật", time: "Tháng 2–3 trở đi · 15 phút/ngày",
-    why: "Từ vựng và ngữ pháp chỉ 'sống' khi bạn dùng. Nghe 3 lượt (không phụ đề → có phụ đề → không phụ đề), nói theo (shadowing), và tự ghi âm so với giọng mẫu.",
-    tasks: ["Luyện nói mỗi câu mẫu 3 lần với mục Luyện nói", "Nghe podcast/video đúng cấp độ đang học (gợi ý trong mục Lộ trình)", "Tự viết 3–5 câu mỗi ngày bằng từ đã học", "Tìm bạn trao đổi ngôn ngữ hoặc gia sư 1 giờ/tuần nếu có thể"],
+    why: "Từ vựng và ngữ pháp phải dùng mới nhớ. Nghe 3 lượt: không phụ đề, có phụ đề, rồi lại không phụ đề. Nói theo và ghi âm để so với giọng mẫu.",
+    tasks: ["Luyện nói mỗi câu mẫu 3 lần với mục Luyện nói", "Nghe podcast/video đúng cấp độ đang học (gợi ý ở cuối trang)", "Tự viết 3–5 câu mỗi ngày bằng từ đã học", "Tìm bạn trao đổi ngôn ngữ hoặc gia sư 1 giờ/tuần nếu có thể"],
     link: "#/speak", linkText: "Luyện nói",
   },
 ];
@@ -743,17 +743,17 @@ window.DAILY_ROUTINE = [
   { min: "0–8", what: "Ôn thẻ SRS đến hạn", route: "#/review", key: "review" },
   { min: "8–20", what: "Học phần bài học mới (từ vựng + ngữ pháp)", route: "#/lessons", key: "lesson" },
   { min: "20–25", what: "Luyện viết 3 chữ Hán", route: "#/write", key: "write" },
-  { min: "25–30", what: "Shadowing 5 câu mẫu / nghe thanh điệu", route: "#/speak", key: "speak" },
+  { min: "25–30", what: "Nói theo 5 câu mẫu hoặc nghe thanh điệu", route: "#/speak", key: "speak" },
 ];
 
 // Nguồn nghe/đọc miễn phí được nhiều bài đánh giá gợi ý cho người mới
 window.RESOURCES = [
-  { name: "HelloChinese", url: "https://www.hellochinese.cc", vi: "App bài học có cấu trúc tốt nhất cho người mới, có nhận dạng giọng nói. Dùng song song với web này." },
-  { name: "Pleco", url: "https://www.pleco.com", vi: "Từ điển Trung tốt nhất trên điện thoại, tra chữ bằng viết tay/camera. Miễn phí." },
+  { name: "HelloChinese", url: "https://www.hellochinese.cc", vi: "Bài học ngắn cho người mới, có nhận dạng giọng nói." },
+  { name: "Pleco", url: "https://www.pleco.com", vi: "Từ điển tiếng Trung trên điện thoại, tra bằng cách viết tay hoặc chụp ảnh." },
   { name: "Du Chinese", url: "https://www.duchinese.net", vi: "Bài đọc ngắn theo cấp độ từ HSK 1, có audio và dịch từng từ." },
   { name: "Chinese Zero to Hero (YouTube)", url: "https://www.youtube.com/@ChineseZeroToHero", vi: "Giảng HSK 1 từng bài, miễn phí." },
   { name: "Mandarin Corner (YouTube)", url: "https://www.youtube.com/@MandarinCorner", vi: "Video nghe thật, chậm, có phụ đề pinyin." },
-  { name: "Chinese Testing International", url: "https://www.chinesetest.cn/HSK", vi: "Trang chính thức của kỳ thi HSK: cấu trúc đề, đề mẫu kèm audio từng cấp. Luyện xong Thi thử trên web thì làm đề thật ở đây." },
+  { name: "Chinese Testing International", url: "https://www.chinesetest.cn/HSK", vi: "Trang chính thức của kỳ thi HSK: cấu trúc đề, đề mẫu kèm audio từng cấp. Luyện xong mục Thi thử thì làm đề mẫu chính thức ở đây." },
   { name: "Mandarin Bean – HSK test online", url: "https://mandarinbean.com/hsk-chinese-test-online/", vi: "Làm đề mẫu HSK 1–6 trực tuyến có audio, chấm ngay." },
-  { name: "Anki", url: "https://apps.ankiweb.net", vi: "Nếu muốn ôn trên điện thoại, xuất tiến độ từ web này rồi nhập vào Anki." },
+  { name: "Anki", url: "https://apps.ankiweb.net", vi: "Flashcard SRS trên điện thoại và máy tính, tự tạo thẻ hoặc tải bộ thẻ có sẵn." },
 ];

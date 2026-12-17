@@ -9,9 +9,13 @@
   const L4 = "ABCD";
   const HAN = /^[㐀-鿿]+$/;
 
-  // ---------- Chuẩn hoá ----------
+  // ---------- Chuẩn hóa ----------
   // bỏ phần trong ngoặc (thường là giải thích, không phải nghĩa chính), bỏ dấu câu, chữ thường
-  const nv = (s) => String(s || "").normalize("NFC").toLowerCase().replace(/\([^)]*\)/g, " ").replace(/[^\p{L}\s]/gu, " ").replace(/\s+/g, " ").trim();
+  // hoá/hóa, thuỷ/thủy, kĩ/kỹ là một âm: đưa về một cách viết trước khi so
+  const TONE = { oà: "òa", oá: "óa", oả: "ỏa", oã: "õa", oạ: "ọa", oè: "òe", oé: "óe", oẻ: "ỏe", oẽ: "õe", oẹ: "ọe", uỳ: "ùy", uý: "úy", uỷ: "ủy", uỹ: "ũy", uỵ: "ụy" };
+  const I_Y = { i: "y", ì: "ỳ", í: "ý", ỉ: "ỷ", ĩ: "ỹ", ị: "ỵ" };
+  const oneSpelling = (s) => s.replace(/(?<!q)(o[àáảãạèéẻẽẹ]|u[ỳýỷỹỵ])(?!\p{L})/gu, (m) => TONE[m]).replace(/(?<!\p{L})([hklmt])([iìíỉĩị])(?!\p{L})/gu, (_, c, v) => c + I_Y[v]);
+  const nv = (s) => oneSpelling(String(s || "").normalize("NFC").toLowerCase().replace(/\([^)]*\)/g, " ").replace(/[^\p{L}\s]/gu, " ").replace(/\s+/g, " ").trim());
   // nghĩa hiển thị: phần trước dấu chấm phẩy
   const meaning = (w) => String(w.vi || "").split(/[;；]/)[0].trim();
   // hư từ tiếng Việt không tính khi so hai nghĩa có trùng nhau không
@@ -129,7 +133,7 @@
     const st = document.createElement("style");
     st.id = "hvq-css";
     st.textContent = `.hvq-q{text-align:center}.hvq-hvbig{font-size:1.9rem;font-weight:700;letter-spacing:.01em}.hvq-hz{font-family:var(--font-zh);font-size:2.2rem;line-height:1.2}
-.hvq-break{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.hvq-ch{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:92px;max-width:180px;padding:8px 10px;border-radius:10px;background:var(--surface-2);text-align:center}
+.hvq-break{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.hvq-ch{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:92px;max-width:180px;padding:8px 10px;border-radius:10px;background:var(--surface);text-align:center}
 .hvq-c{font-size:1.6rem;line-height:1.2}.hvq-hv{font-weight:700}.hvq-hv.hit{color:var(--green)}.hvq-mean b{color:var(--green)}`;
     document.head.appendChild(st);
   }
@@ -150,8 +154,8 @@
       std,
       levels,
       counts: [10, 20, 30],
-      intro: "Xem âm Hán Việt của một từ rồi đoán nghĩa. Phần lớn từ Hán có âm Hán Việt quen thuộc với người Việt (经济 kinh tế, 图书馆 đồ thư quán → thư viện), nên nhớ âm Hán Việt là đoán được nghĩa.",
-      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó</summary><b>Dễ:</b> có chữ Hán, âm Hán Việt và pinyin. <b>Vừa:</b> chữ Hán và âm Hán Việt. <b>Khó:</b> chỉ có âm Hán Việt, chữ Hán hiện sau khi trả lời.<br>Sau mỗi câu, web tách từng chữ kèm âm Hán Việt và nghĩa riêng để bạn thấy vì sao đoán được.<br>Chỉ dùng từ mà âm Hán Việt gợi đúng nghĩa; từ dễ hiểu lầm (明白 minh bạch = hiểu, không phải «minh bạch») đã được loại.<br>Phím: <span class="kbd">1</span>–<span class="kbd">4</span> chọn · <span class="kbd">Space</span> nghe từ · <span class="kbd">Enter</span> câu tiếp.</details>`,
+      intro: "Nhiều từ tiếng Trung đoán được nghĩa nhờ âm Hán Việt: 经济 đọc là kinh tế, 图书馆 đọc là đồ thư quán, tức thư viện. Mỗi câu đúng được 10 điểm.",
+      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó</summary><b>Dễ:</b> có chữ Hán, âm Hán Việt và pinyin. <b>Vừa:</b> chữ Hán và âm Hán Việt. <b>Khó:</b> chỉ có âm Hán Việt, chữ Hán hiện sau khi trả lời.<br>Trả lời xong có phần tách từng chữ, kèm âm Hán Việt và nghĩa riêng.<br>Chỉ dùng từ mà âm Hán Việt gợi đúng nghĩa, đã bỏ từ dễ hiểu lầm như 明白 (minh bạch, nghĩa là hiểu).<br>Phím: <span class="kbd">1</span>–<span class="kbd">4</span> chọn · <span class="kbd">Space</span> nghe từ · <span class="kbd">Enter</span> câu tiếp.</details>`,
       bestKeyOf: (v) => `${KEY}:${std}:${v.level}:${v.diff}`,
       onStart: (v) => {
         const pool = poolOf(std, v.level);
@@ -210,19 +214,19 @@
         else if (j === k) b.classList.add("wrong");
       });
       if (ok) { score += 10; right++; }
-      else wrong.push({ hz: w.hz, py: w.py, vi: w.vi, id: w.id || null, note: `Hán Việt: ${w.hv} · bạn chọn «${pick.text}»` });
+      else wrong.push({ hz: w.hz, py: w.py, vi: w.vi, id: w.id || null, note: `Hán Việt: ${w.hv} · đã chọn «${pick.text}»` });
       box.querySelector("#hvq-q").innerHTML = `<div class="small muted">Âm Hán Việt</div><div class="hvq-hvbig">${esc(w.hv)}</div><div class="zh hvq-hz">${esc(w.hz)}</div><div>${pyHtml(w.py)}</div>`;
       const tip = it.hint.kind === "allow" ? `«${w.hv}» là từ Hán Việt có trong tiếng Việt${it.hint.why ? ` (${it.hint.why})` : ""}.`
         : it.hint.kind === "full" ? `Âm Hán Việt «${w.hv}» chính là từ tiếng Việt cùng nghĩa.`
         : `${it.hint.hits.length > 1 ? "Các âm" : "Âm"} ${it.hint.hits.map((x) => `«${x}»`).join(", ")} có ngay trong nghĩa tiếng Việt.`;
       const fb = box.querySelector("#fb");
       fb.innerHTML = `<div class="feedback tr-fb ${ok ? "good" : "bad"}">
-          <div class="tr-verdict"><span class="pill ${ok ? "green" : "red"}">${ok ? "Đúng rồi" : "Chưa đúng"}</span><span class="small muted">+${ok ? 10 : 0} điểm</span></div>
+          <div class="tr-verdict"><span class="pill ${ok ? "green" : "red"}">${ok ? "Đúng" : "Chưa đúng"}</span><span class="small muted">+${ok ? 10 : 0} điểm</span></div>
           <div class="hvq-mean"><span class="zh">${esc(w.hz)}</span> ${pyHtml(w.py)} ${speakBtn(w.hz)} – ${markMeaning(meaning(w), w)}</div>
           <p class="qa-explain">${ic("info")}<span>${esc(tip)}</span></p>
           <div class="small muted">${[...w.hz].length > 1 ? "Từng chữ" : "Chữ này"}</div>
           ${breakdownHtml(w)}
-          ${ok ? "" : `<p class="small muted" style="margin-bottom:0">Bạn chọn «${esc(pick.text)}» – đó là nghĩa của <span class="zh">${esc(pick.w.hz)}</span> (${esc(pick.w.hv || "")}).</p>`}
+          ${ok ? "" : `<p class="small muted" style="margin-bottom:0">Đã chọn «${esc(pick.text)}», nghĩa của <span class="zh">${esc(pick.w.hz)}</span> (${esc(pick.w.hv || "")}).</p>`}
           <div class="row mt"><button class="btn btn-primary" id="next">${i + 1 < items.length ? "Câu tiếp" : "Xem kết quả"} ${ic("next")}</button></div>
         </div>`;
       bindSpeak(fb);

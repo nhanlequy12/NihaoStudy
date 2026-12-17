@@ -15,7 +15,7 @@
 {"hz":"球场","vi":"sân bóng, sân thi đấu","hv":"cầu trường","pos_vi":"danh từ","ex":["我们在球场见。","Wǒmen zài qiúchǎng jiàn.","Hẹn gặp nhau ở sân bóng."]}
 {"hz":"住院","vi":"nằm viện, nhập viện","hv":"trú viện","pos_vi":"động từ","ex":["奶奶住院了。","Nǎinai zhùyuàn le.","Bà nội phải nằm viện rồi."]}
 {"hz":"教学","vi":"dạy học, giảng dạy; việc dạy và học","hv":"giáo học","pos_vi":"động từ, danh từ","ex":["他的教学方法很好。","Tā de jiàoxué fāngfǎ hěn hǎo.","Phương pháp giảng dạy của thầy ấy rất tốt."]}
-{"hz":"假期","vi":"kỳ nghỉ, thời gian nghỉ","hv":"giả kì","pos_vi":"danh từ","ex":["假期你去哪儿玩儿？","Jiàqī nǐ qù nǎr wánr?","Kỳ nghỉ bạn đi chơi đâu?"]}
+{"hz":"假期","vi":"kỳ nghỉ, thời gian nghỉ","hv":"giả kỳ","pos_vi":"danh từ","ex":["假期你去哪儿玩儿？","Jiàqī nǐ qù nǎr wánr?","Kỳ nghỉ bạn đi chơi đâu?"]}
 {"hz":"游客","vi":"du khách, khách du lịch","hv":"du khách","pos_vi":"danh từ","ex":["这里游客很多。","Zhèlǐ yóukè hěn duō.","Ở đây rất đông du khách."]}
 {"hz":"拿到","vi":"lấy được, nhận được","hv":"nã đáo","pos_vi":"động từ","ex":["我拿到签证了。","Wǒ nádào qiānzhèng le.","Tôi nhận được visa rồi."]}
 {"hz":"全家","vi":"cả nhà, toàn gia đình","hv":"toàn gia","pos_vi":"danh từ","ex":["我们全家去旅行。","Wǒmen quánjiā qù lǚxíng.","Cả nhà chúng tôi đi du lịch."]}
@@ -70,7 +70,7 @@
 {"hz":"体育馆","vi":"nhà thi đấu, nhà thể thao","hv":"thể dục quán","pos_vi":"danh từ","ex":["我们在体育馆打球。","Wǒmen zài tǐyùguǎn dǎ qiú.","Chúng tôi chơi bóng ở nhà thi đấu."]}
 {"hz":"老朋友","vi":"bạn cũ, bạn lâu năm","hv":"lão bằng hữu","pos_vi":"danh từ","ex":["他是我的老朋友。","Tā shì wǒ de lǎopéngyou.","Anh ấy là bạn lâu năm của tôi."]}
 {"hz":"走开","vi":"tránh ra, đi chỗ khác, bỏ đi","hv":"tẩu khai","pos_vi":"động từ","ex":["你走开，我很忙！","Nǐ zǒukāi, wǒ hěn máng!","Tránh ra đi, tôi đang bận!"]}
-{"hz":"笔记","vi":"ghi chép, bài ghi; ghi lại","hv":"bút kí","pos_vi":"danh từ","ex":["上课要做笔记。","Shàngkè yào zuò bǐjì.","Trong giờ học phải ghi chép."]}
+{"hz":"笔记","vi":"ghi chép, bài ghi; ghi lại","hv":"bút ký","pos_vi":"danh từ","ex":["上课要做笔记。","Shàngkè yào zuò bǐjì.","Trong giờ học phải ghi chép."]}
 {"hz":"外地","vi":"nơi khác, tỉnh khác, ngoại tỉnh","hv":"ngoại địa","pos_vi":"danh từ","ex":["他是外地人。","Tā shì wàidì rén.","Anh ấy là người nơi khác đến."]}
 {"hz":"休假","vi":"nghỉ phép; kỳ nghỉ","hv":"hưu giả","pos_vi":"động từ, danh từ","ex":["我下个月休假。","Wǒ xià ge yuè xiūjià.","Tháng sau tôi nghỉ phép."]}
 {"hz":"小声","vi":"nói khẽ, nhỏ tiếng","hv":"tiểu thanh","pos_vi":"phó từ","ex":["请小声说话。","Qǐng xiǎoshēng shuōhuà.","Xin hãy nói nhỏ."]}
@@ -86,7 +86,7 @@
 {"hz":"关机","vi":"tắt máy","hv":"quan cơ","pos_vi":"động từ","ex":["他的手机关机了。","Tā de shǒujī guānjī le.","Điện thoại anh ấy tắt máy rồi."]}
 {"hz":"班长","vi":"lớp trưởng; tiểu đội trưởng","hv":"ban trưởng","pos_vi":"danh từ","ex":["她是我们的班长。","Tā shì wǒmen de bānzhǎng.","Cô ấy là lớp trưởng của chúng tôi."]}
 {"hz":"常用","vi":"thường dùng, hay dùng","hv":"thường dụng","pos_vi":"tính từ","ex":["这是常用的词。","Zhè shì chángyòng de cí.","Đây là từ thường dùng."]}
-{"hz":"里头","vi":"bên trong, trong (khẩu ngữ)","hv":"lí đầu","pos_vi":"phương vị từ","ex":["盒子里头有什么？","Hézi lǐtou yǒu shénme?","Trong hộp có gì?"]}
+{"hz":"里头","vi":"bên trong, trong (khẩu ngữ)","hv":"lý đầu","pos_vi":"phương vị từ","ex":["盒子里头有什么？","Hézi lǐtou yǒu shénme?","Trong hộp có gì?"]}
 {"hz":"日报","vi":"nhật báo, báo ra hằng ngày","hv":"nhật báo","pos_vi":"danh từ","ex":["我爸爸每天看日报。","Wǒ bàba měitiān kàn rìbào.","Bố tôi ngày nào cũng đọc nhật báo."]}
 {"hz":"开学","vi":"khai giảng, bắt đầu năm học","hv":"khai học","pos_vi":"động từ","ex":["九月一号开学。","Jiǔ yuè yī hào kāixué.","Ngày mùng một tháng chín khai giảng."]}
 {"hz":"走进","vi":"bước vào, đi vào","hv":"tẩu tiến","pos_vi":"động từ","ex":["老师走进了教室。","Lǎoshī zǒujìn le jiàoshì.","Thầy giáo bước vào lớp."]}

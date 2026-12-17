@@ -11,10 +11,10 @@
 {"hz":"导航","vi":"dẫn đường, định vị; hoa tiêu","hv":"đạo hàng","pos_vi":"động từ, danh từ","ex":["开车时我习惯用手机导航。","Kāichē shí wǒ xíguàn yòng shǒujī dǎoháng.","Khi lái xe tôi quen dùng điện thoại để dẫn đường."]}
 {"hz":"挽回","vi":"cứu vãn, vãn hồi, lấy lại","hv":"vãn hồi","pos_vi":"động từ","ex":["他想挽回这段感情。","Tā xiǎng wǎnhuí zhè duàn gǎnqíng.","Anh ấy muốn cứu vãn mối tình này."]}
 {"hz":"三角","vi":"hình tam giác; lượng giác","hv":"tam giác","pos_vi":"danh từ","ex":["他在纸上画了一个三角。","Tā zài zhǐ shàng huà le yí ge sānjiǎo.","Cậu ấy vẽ một hình tam giác trên giấy."]}
-{"hz":"条约","vi":"hiệp ước, điều ước","hv":"điều ước","pos_vi":"danh từ","ex":["两国签订了和平条约。","Liǎng guó qiāndìng le hépíng tiáoyuē.","Hai nước đã ký hiệp ước hoà bình."]}
+{"hz":"条约","vi":"hiệp ước, điều ước","hv":"điều ước","pos_vi":"danh từ","ex":["两国签订了和平条约。","Liǎng guó qiāndìng le hépíng tiáoyuē.","Hai nước đã ký hiệp ước hòa bình."]}
 {"hz":"本能","vi":"bản năng; theo bản năng","hv":"bản năng","pos_vi":"danh từ, phó từ","ex":["他本能地往后退了一步。","Tā běnnéng de wǎng hòu tuì le yí bù.","Theo bản năng anh ấy lùi lại một bước."]}
-{"hz":"塑造","vi":"nặn, đắp; xây dựng, khắc hoạ (nhân vật, hình ảnh)","hv":"tố tạo","pos_vi":"động từ","ex":["作者成功地塑造了一个英雄形象。","Zuòzhě chénggōng de sùzào le yí ge yīngxióng xíngxiàng.","Tác giả đã khắc hoạ thành công hình tượng một người anh hùng."]}
-{"hz":"连锁","vi":"liên hoàn, dây chuyền; chuỗi (cửa hàng)","hv":"liên toả","pos_vi":"tính từ, động từ","ex":["这是一家连锁超市。","Zhè shì yì jiā liánsuǒ chāoshì.","Đây là một siêu thị thuộc chuỗi."]}
+{"hz":"塑造","vi":"nặn, đắp; xây dựng, khắc họa (nhân vật, hình ảnh)","hv":"tố tạo","pos_vi":"động từ","ex":["作者成功地塑造了一个英雄形象。","Zuòzhě chénggōng de sùzào le yí ge yīngxióng xíngxiàng.","Tác giả đã khắc họa thành công hình tượng một người anh hùng."]}
+{"hz":"连锁","vi":"liên hoàn, dây chuyền; chuỗi (cửa hàng)","hv":"liên tỏa","pos_vi":"tính từ, động từ","ex":["这是一家连锁超市。","Zhè shì yì jiā liánsuǒ chāoshì.","Đây là một siêu thị thuộc chuỗi."]}
 {"hz":"疲惫","vi":"mệt mỏi, kiệt sức","hv":"bì bại","pos_vi":"tính từ","ex":["下班后他感到十分疲惫。","Xiàbān hòu tā gǎndào shífēn píbèi.","Tan làm anh ấy cảm thấy vô cùng mệt mỏi."]}
 {"hz":"拧","vi":"vắt (khăn); véo; (nǐng) vặn (ốc, nắp); (nìng) bướng bỉnh","hv":"ninh","pos_vi":"động từ","ex":["把毛巾拧干。","Bǎ máojīn níng gān.","Vắt khô khăn mặt."]}
 {"hz":"莫名其妙","vi":"khó hiểu, chẳng hiểu ra sao, vô cớ","hv":"mạc danh kỳ diệu","pos_vi":"thành ngữ","ex":["他莫名其妙地生气了。","Tā mòmíngqímiào de shēngqì le.","Anh ấy tự dưng nổi giận chẳng rõ vì sao."]}
@@ -31,7 +31,7 @@
 {"hz":"刊登","vi":"đăng (báo, tạp chí)","hv":"san đăng","pos_vi":"động từ","ex":["他的文章刊登在报纸上。","Tā de wénzhāng kāndēng zài bàozhǐ shàng.","Bài viết của anh ấy được đăng trên báo."]}
 {"hz":"泄露","vi":"tiết lộ, để lộ, rò rỉ (thông tin)","hv":"tiết lộ","pos_vi":"động từ","ex":["请不要泄露客户的信息。","Qǐng búyào xièlòu kèhù de xìnxī.","Xin đừng làm lộ thông tin khách hàng."]}
 {"hz":"拖延","vi":"kéo dài, trì hoãn, dây dưa","hv":"tha diên","pos_vi":"động từ","ex":["这件事不能再拖延了。","Zhè jiàn shì bù néng zài tuōyán le.","Việc này không thể trì hoãn thêm nữa."]}
-{"hz":"文物","vi":"cổ vật, di vật văn hoá","hv":"văn vật","pos_vi":"danh từ","ex":["博物馆里有很多珍贵的文物。","Bówùguǎn lǐ yǒu hěn duō zhēnguì de wénwù.","Trong bảo tàng có nhiều cổ vật quý giá."]}
+{"hz":"文物","vi":"cổ vật, di vật văn hóa","hv":"văn vật","pos_vi":"danh từ","ex":["博物馆里有很多珍贵的文物。","Bówùguǎn lǐ yǒu hěn duō zhēnguì de wénwù.","Trong bảo tàng có nhiều cổ vật quý giá."]}
 {"hz":"昂贵","vi":"đắt đỏ","hv":"ngang quý","pos_vi":"tính từ","ex":["这里的房价非常昂贵。","Zhèlǐ de fángjià fēicháng ángguì.","Giá nhà ở đây rất đắt đỏ."]}
 {"hz":"卡通","vi":"phim hoạt hình, tranh hoạt hình","hv":"tạp thông","pos_vi":"danh từ","ex":["弟弟最喜欢看卡通片。","Dìdi zuì xǐhuan kàn kǎtōngpiàn.","Em trai thích xem phim hoạt hình nhất."]}
 {"hz":"生效","vi":"có hiệu lực","hv":"sinh hiệu","pos_vi":"động từ","ex":["新规定从下个月起生效。","Xīn guīdìng cóng xià ge yuè qǐ shēngxiào.","Quy định mới có hiệu lực từ tháng sau."]}
@@ -60,7 +60,7 @@
 {"hz":"着想","vi":"nghĩ cho, lo cho (người khác)","hv":"trước tưởng","pos_vi":"động từ","ex":["父母总是为孩子着想。","Fùmǔ zǒngshì wèi háizi zhuóxiǎng.","Cha mẹ luôn nghĩ cho con cái."]}
 {"hz":"颁发","vi":"ban hành; trao tặng, cấp (giấy tờ, giải thưởng)","hv":"ban phát","pos_vi":"động từ","ex":["校长给我们颁发了毕业证书。","Xiàozhǎng gěi wǒmen bānfā le bìyè zhèngshū.","Hiệu trưởng trao bằng tốt nghiệp cho chúng tôi."]}
 {"hz":"呼吁","vi":"kêu gọi, hô hào","hv":"hô dụ","pos_vi":"động từ","ex":["政府呼吁大家节约用水。","Zhèngfǔ hūyù dàjiā jiéyuē yòng shuǐ.","Chính phủ kêu gọi mọi người tiết kiệm nước."]}
-{"hz":"堕落","vi":"sa đoạ, truỵ lạc","hv":"đoạ lạc","pos_vi":"động từ","ex":["他交了坏朋友，慢慢堕落了。","Tā jiāo le huài péngyou, mànmàn duòluò le.","Anh ta kết bạn xấu rồi dần dần sa đoạ."]}
+{"hz":"堕落","vi":"sa đọa, trụy lạc","hv":"đọa lạc","pos_vi":"động từ","ex":["他交了坏朋友，慢慢堕落了。","Tā jiāo le huài péngyou, mànmàn duòluò le.","Anh ta kết bạn xấu rồi dần dần sa đọa."]}
 {"hz":"歹徒","vi":"kẻ xấu, kẻ gian, tên côn đồ","hv":"đãi đồ","pos_vi":"danh từ","ex":["歹徒抢走了她的包。","Dǎitú qiǎng zǒu le tā de bāo.","Kẻ gian đã cướp mất túi của cô ấy."]}
 {"hz":"野蛮","vi":"dã man, man rợ; thô bạo","hv":"dã man","pos_vi":"tính từ","ex":["这种行为太野蛮了。","Zhè zhǒng xíngwéi tài yěmán le.","Hành vi này thật quá thô bạo."]}
 {"hz":"敞开","vi":"mở toang, mở rộng; thoải mái, không hạn chế","hv":"sưởng khai","pos_vi":"động từ","ex":["他敞开大门欢迎客人。","Tā chǎngkāi dàmén huānyíng kèrén.","Ông ấy mở toang cửa đón khách."]}
@@ -87,4 +87,4 @@
 {"hz":"塌","vi":"sập, đổ; sụp, xệ xuống","hv":"tháp","pos_vi":"động từ","ex":["大雨把老房子冲塌了。","Dàyǔ bǎ lǎo fángzi chōng tā le.","Mưa lớn làm sập căn nhà cũ."]}
 {"hz":"打仗","vi":"đánh trận, đánh nhau, chiến tranh","hv":"đả trượng","pos_vi":"động từ","ex":["那个年代到处都在打仗。","Nàge niándài dàochù dōu zài dǎzhàng.","Thời đó đâu đâu cũng có chiến tranh."]}
 {"hz":"把手","vi":"tay nắm, tay cầm, quả đấm cửa; bắt tay","hv":"bả thủ","pos_vi":"danh từ","ex":["门把手坏了。","Mén bǎshou huài le.","Tay nắm cửa hỏng rồi."]}
-{"hz":"和解","vi":"hoà giải, làm lành","hv":"hoà giải","pos_vi":"động từ","ex":["他们俩终于和解了。","Tāmen liǎ zhōngyú héjiě le.","Hai người họ cuối cùng đã làm lành."]}
+{"hz":"和解","vi":"hòa giải, làm lành","hv":"hòa giải","pos_vi":"động từ","ex":["他们俩终于和解了。","Tāmen liǎ zhōngyú héjiě le.","Hai người họ cuối cùng đã làm lành."]}

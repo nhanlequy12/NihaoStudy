@@ -51,9 +51,10 @@ Tệp CSV lưu dạng UTF-8 có BOM nên mở thẳng bằng Excel không lỗi 
 | `src` | nguồn của từng trường, ví dụ `cap=de-cuong-2025;en=cc-cedict;vi=cvdict;hv=tu-ghep-tung-chu` | |
 
 **Âm Hán Việt tự ghép** (`hv_src = tu-ghep`) lấy âm của từng chữ theo thứ tự ưu tiên:
+0. `data/vi/hanviet-words.json`: âm đã rà cho cả từ, dùng khi ghép từng chữ ra sai (苦难 khổ nạn, 牡丹 mẫu đơn).
 1. Âm gặp nhiều nhất của chữ đó trong hơn 7.000 từ Nǐ hǎo đã biên soạn.
-2. `data/vi/hanviet-chars.json`: âm tự soạn cho 353 chữ còn lại.
-3. Unihan `kVietnamese`, chỉ dùng khi hai cách trên không có.
+2. `data/vi/hanviet-chars.json`: âm tự soạn cho chữ chưa gặp.
+3. Unihan `kVietnamese`, chỉ dùng khi các cách trên không có. Nguồn này lẫn âm Nôm (涯 rượi, 蒜 tỏi), nên có chữ mới là phải rà.
 
 Chữ nhiều âm (ví dụ 行 hành/hàng) có thể bị ghép sai, cần rà lại.
 
@@ -127,4 +128,4 @@ python3 data/scripts/check_stage0.py
    ```
 3. Build lại bằng lệnh 2 và lệnh 3. Từ bạn soạn sẽ được ưu tiên hơn CVDICT.
 
-Âm Hán Việt cho chữ lẻ thì sửa trong `data/vi/hanviet-chars.json`.
+Âm Hán Việt cho chữ lẻ thì sửa trong `data/vi/hanviet-chars.json`, cho cả từ thì sửa trong `data/vi/hanviet-words.json`.

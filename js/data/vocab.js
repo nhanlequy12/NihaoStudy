@@ -2,7 +2,7 @@
 // hz: chữ Hán | py: pinyin | hv: âm Hán Việt | vi: nghĩa | pos: từ loại | ex: ví dụ [zh, pinyin, vi] | l: bài học
 window.VOCAB = [
   // ---- Bài 1: Chào hỏi ----
-  { hz: "你", py: "nǐ", hv: "nễ", vi: "bạn, anh, chị (ngôi 2)", pos: "đại từ", ex: ["你好！", "Nǐ hǎo!", "Chào bạn!"], l: 1 },
+  { hz: "你", py: "nǐ", hv: "nhĩ", vi: "bạn, anh, chị (ngôi 2)", pos: "đại từ", ex: ["你好！", "Nǐ hǎo!", "Chào bạn!"], l: 1 },
   { hz: "好", py: "hǎo", hv: "hảo", vi: "tốt, khỏe, được", pos: "tính từ", ex: ["我很好。", "Wǒ hěn hǎo.", "Tôi rất khỏe."], l: 1 },
   { hz: "我", py: "wǒ", hv: "ngã", vi: "tôi, mình", pos: "đại từ", ex: ["我是学生。", "Wǒ shì xuésheng.", "Tôi là học sinh."], l: 1 },
   { hz: "我们", py: "wǒmen", hv: "ngã môn", vi: "chúng tôi, chúng ta", pos: "đại từ", ex: ["我们是朋友。", "Wǒmen shì péngyou.", "Chúng tôi là bạn."], l: 1 },
@@ -128,7 +128,7 @@ window.VOCAB = [
   { hz: "来", py: "lái", hv: "lai", vi: "đến, tới", pos: "động từ", ex: ["请来我家。", "Qǐng lái wǒ jiā.", "Mời đến nhà tôi."], l: 9 },
   { hz: "回", py: "huí", hv: "hồi", vi: "về, trở về", pos: "động từ", ex: ["我回家了。", "Wǒ huí jiā le.", "Tôi về nhà rồi."], l: 9 },
   { hz: "在", py: "zài", hv: "tại", vi: "ở, tại; đang", pos: "động từ / giới từ", ex: ["他在家。", "Tā zài jiā.", "Anh ấy ở nhà."], l: 9 },
-  { hz: "哪", py: "nǎ", hv: "ná", vi: "nào, đâu", pos: "đại từ", ex: ["你去哪儿？", "Nǐ qù nǎr?", "Bạn đi đâu?"], l: 9 },
+  { hz: "哪", py: "nǎ", hv: "na", vi: "nào, đâu", pos: "đại từ", ex: ["你去哪儿？", "Nǐ qù nǎr?", "Bạn đi đâu?"], l: 9 },
   { hz: "里", py: "lǐ", hv: "lý", vi: "trong, bên trong", pos: "danh từ", ex: ["书在桌子里。", "Shū zài zhuōzi lǐ.", "Sách ở trong bàn."], l: 9 },
   { hz: "前面", py: "qiánmiàn", hv: "tiền diện", vi: "phía trước", pos: "danh từ", ex: ["医院在前面。", "Yīyuàn zài qiánmiàn.", "Bệnh viện ở phía trước."], l: 9 },
   { hz: "后面", py: "hòumian", hv: "hậu diện", vi: "phía sau", pos: "danh từ", ex: ["学校在商店后面。", "Xuéxiào zài shāngdiàn hòumian.", "Trường ở sau cửa hàng."], l: 9 },
@@ -236,7 +236,7 @@ window.VOCAB = [
   { hz: "便宜", py: "piányi", hv: "tiện nghi", vi: "rẻ", pos: "tính từ", ex: ["这个很便宜。", "Zhège hěn piányi.", "Cái này rất rẻ."], l: 16 },
 
   // ---- Bài 17: So sánh & mô tả ----
-  { hz: "比", py: "bǐ", hv: "tỷ", vi: "so với, hơn", pos: "giới từ", ex: ["他比我高。", "Tā bǐ wǒ gāo.", "Anh ấy cao hơn tôi."], l: 17 },
+  { hz: "比", py: "bǐ", hv: "tỉ", vi: "so với, hơn", pos: "giới từ", ex: ["他比我高。", "Tā bǐ wǒ gāo.", "Anh ấy cao hơn tôi."], l: 17 },
   { hz: "得", py: "de", hv: "đắc", vi: "trợ từ nối động từ với bổ ngữ mức độ (说得很好)", pos: "trợ từ", ex: ["他说得很好。", "Tā shuō de hěn hǎo.", "Anh ấy nói rất hay."], l: 17 },
   { hz: "最", py: "zuì", hv: "tối", vi: "nhất", pos: "phó từ", ex: ["我最喜欢苹果。", "Wǒ zuì xǐhuan píngguǒ.", "Tôi thích táo nhất."], l: 17 },
   { hz: "高", py: "gāo", hv: "cao", vi: "cao", pos: "tính từ", ex: ["我哥哥很高。", "Wǒ gēge hěn gāo.", "Anh tôi rất cao."], l: 17 },
@@ -246,7 +246,7 @@ window.VOCAB = [
   { hz: "真", py: "zhēn", hv: "chân", vi: "thật, thật là", pos: "phó từ", ex: ["今天真热！", "Jīntiān zhēn rè!", "Hôm nay nóng thật!"], l: 17 },
   { hz: "非常", py: "fēicháng", hv: "phi thường", vi: "vô cùng, rất", pos: "phó từ", ex: ["我非常喜欢这里。", "Wǒ fēicháng xǐhuan zhèli.", "Tôi vô cùng thích nơi này."], l: 17 },
   { hz: "觉得", py: "juéde", hv: "giác đắc", vi: "cảm thấy, thấy rằng", pos: "động từ", ex: ["我觉得这个菜很好吃。", "Wǒ juéde zhège cài hěn hǎochī.", "Tôi thấy món này rất ngon."], l: 17 },
-  { hz: "累", py: "lèi", hv: "luỵ", vi: "mệt", pos: "tính từ", ex: ["我今天很累。", "Wǒ jīntiān hěn lèi.", "Hôm nay tôi rất mệt."], l: 17 },
+  { hz: "累", py: "lèi", hv: "lụy", vi: "mệt", pos: "tính từ", ex: ["我今天很累。", "Wǒ jīntiān hěn lèi.", "Hôm nay tôi rất mệt."], l: 17 },
   { hz: "忙", py: "máng", hv: "mang", vi: "bận", pos: "tính từ", ex: ["你忙吗？", "Nǐ máng ma?", "Bạn bận không?"], l: 17 },
 
   // ---- Bài 18: Lớp học & thi cử ----

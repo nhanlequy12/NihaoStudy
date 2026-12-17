@@ -114,7 +114,7 @@
     function draw() {
       const rows = SYLLABLES.filter((r) => r[1] === cur);
       box.innerHTML = `<div class="tabs syl-ini" role="tablist" aria-label="Phụ âm đầu">${INI.map((k) => `<button role="tab" aria-selected="${k === cur}" class="${k === cur ? "active" : ""}" data-ini="${k}">${k || "Không có"}</button>`).join("")}</div>
-        <p class="small muted">${rows.length} âm tiết ${cur ? `bắt đầu bằng <b>${cur}</b>` : "không có phụ âm đầu"}. Bấm ô để nghe; ô có từ ví dụ là chữ nhiều cách đọc, máy đọc cả từ cho đúng âm.</p>
+        <p class="small muted">${rows.length} âm tiết ${cur ? `bắt đầu bằng <b>${cur}</b>` : "không có phụ âm đầu"}. Bấm vào ô để nghe. Chữ có nhiều cách đọc thì nghe cả từ ví dụ cho đúng âm.</p>
         <div class="syl-grid">${rows.map((r) => `<div class="syl-card"><div class="syl-head">${esc(r[0])}</div><div class="syl-tones">${r[3].map((c, t) => c
           ? `<button class="syl-cell" data-say="${esc(cellSay(c))}" data-info="${esc(`${c[0]} ${r[2][t]}${c[1] ? ` · trong ${c[1]} ${c[2]}` : c[3] ? ` · ${c[3]}` : ""}`)}"><span class="t${t + 1}">${esc(r[2][t])}</span><span class="zh">${esc(c[0])}</span></button>`
           : `<span class="syl-cell empty" title="Không có chữ HSK đọc ${esc(r[2][t])}"><span class="t${t + 1}">${esc(r[2][t])}</span><span class="zh">·</span></span>`).join("")}</div></div>`).join("")}</div>
@@ -190,7 +190,7 @@
     function render() {
       if (i >= list.length) {
         App.keyHandler = null;
-        if (mode === "practice") { box.innerHTML = `<div class="card center"><h3 style="margin:0 0 6px">Xong vòng luyện: ${correct}/${list.length} câu đúng</h3><p class="muted small">Luyện tập không tính điểm. Khi thấy chắc tay, làm Kiểm tra nhanh để mở bài sau.</p><button class="btn btn-primary" id="again">Luyện lại</button></div>`; box.querySelector("#again").onclick = () => runQuiz(box, items, { mode }); return; }
+        if (mode === "practice") { box.innerHTML = `<div class="card center"><h3 style="margin:0 0 6px">Xong lượt luyện: ${correct}/${list.length} câu đúng</h3><p class="muted small">Phần luyện không tính điểm. Làm Kiểm tra nhanh để mở bài sau.</p><button class="btn btn-primary" id="again">Luyện lại</button></div>`; box.querySelector("#again").onclick = () => runQuiz(box, items, { mode }); return; }
         return onFinish(Math.round((correct / list.length) * 100), correct, list.length, results);
       }
       const q = list[i]; answered = false;
@@ -201,7 +201,7 @@
         : q.kind === "order" ? `<div class="sub">${pyHtml(q.sub)}</div>`
         : "";
       const body = q.kind === "order"
-        ? `<div class="tiles" id="answer"></div><p class="small muted center" style="margin:6px">Bấm vào từ để chuyển lên / xuống</p><div class="tiles" id="bank">${q.tokens.map((t, k) => `<button class="tile zh" data-k="${k}">${esc(t)}</button>`).join("")}</div>
+        ? `<div class="tiles" id="answer"></div><p class="small muted center" style="margin:6px">Bấm vào từ để đưa lên dòng đáp án, bấm lại để bỏ xuống</p><div class="tiles" id="bank">${q.tokens.map((t, k) => `<button class="tile zh" data-k="${k}">${esc(t)}</button>`).join("")}</div>
           <div class="row mt center"><button class="btn btn-primary" id="check">Kiểm tra</button></div>`
         : `<div class="options">${q.opts.map((o, k) => `<button class="option ${q.kind === "listen" ? "py-opt" : q.kind === "char" ? "zh" : "vi-text"}" data-k="${k}"><span class="kbd-hint">${k + 1}</span>${q.kind === "listen" ? pyHtml(o) : esc(o)}</button>`).join("")}</div>`;
       box.innerHTML = `<div class="quiz-progress">${list.map((_, k) => `<span class="${k < i ? (results[k] ? "ok" : "bad") : k === i ? "cur" : ""}"></span>`).join("")}</div>
@@ -275,7 +275,7 @@
         ${grid}${lines}
         <text x="356" y="${Y(5) - 14}" class="tc-axis" text-anchor="end">vạch dưới = trường độ</text>
       </svg>
-      <figcaption class="small"><b>Cao độ</b> (trục dọc) chia 5 bậc, 1 thấp nhất, 5 cao nhất; con số dưới tên thanh là bậc đầu → cuối. <b>Trường độ</b> (vạch màu bên dưới) là độ dài tương đối khi đọc riêng một âm: thanh 3 dài nhất, thanh 4 ngắn và dứt khoát, thanh 1 và thanh 2 ở giữa. Thanh nhẹ rất ngắn, cao hay thấp tùy thanh đứng trước. Trong câu, thanh 3 thường chỉ đọc nửa đầu (21).</figcaption>
+      <figcaption class="small"><b>Cao độ</b> (trục dọc) chia 5 bậc, bậc 1 thấp nhất, bậc 5 cao nhất. Số dưới tên thanh là các bậc giọng đi qua, ví dụ 35 là lên từ bậc 3 đến bậc 5. <b>Trường độ</b> (vạch màu bên dưới) là độ dài tương đối khi đọc riêng một âm: thanh 3 dài nhất, thanh 4 ngắn và dứt khoát, thanh 1 và thanh 2 ở giữa. Thanh nhẹ rất ngắn, cao hay thấp tùy thanh đứng trước. Trong câu, thanh 3 thường chỉ đọc nửa đầu (21).</figcaption>
     </figure>`;
   }
 
@@ -288,7 +288,7 @@
       case "toneChart": return toneChart();
       case "tones": return `<div class="grid grid-3 path-tones">${PINYIN.tones.map((t) => `<div class="card tone-card"><div class="mark t${t.n}">${t.mark}</div>
           <svg viewBox="0 0 100 70" aria-hidden="true"><line x1="5" y1="10" x2="5" y2="65" stroke="var(--border)"/><line x1="5" y1="65" x2="95" y2="65" stroke="var(--border)"/><path d="${t.path}" stroke="var(--tone${t.n})" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
-          <b>${esc(t.name)}</b><p class="small" style="margin:6px 0">${esc(t.desc)}</p><p class="small muted" style="margin:0 0 8px"><b>Người Việt:</b> ${esc(t.vi)}</p>
+          <b>${esc(t.name)}</b><p class="small" style="margin:6px 0">${esc(t.desc)}</p><p class="small muted" style="margin:0 0 8px"><b>Cách đọc:</b> ${esc(t.vi)}</p>
           <div class="row center">${t.ex.map((e) => `<button class="btn btn-sm" data-say="${esc(e.split(" ")[1])}">${esc(e)}</button>`).join("")}</div></div>`).join("")}</div>`;
       case "toneRules": return `<div class="grid grid-2">${PINYIN.toneRules.map((r) => `<div class="grammar"><div class="pattern">${esc(r.title)}</div><div class="small">${esc(r.body)}</div></div>`).join("")}</div>`;
       case "pinyin": {
@@ -296,7 +296,7 @@
         return `<div class="py-list">${list.map((x) => { const say = x.ex.split(" ")[1] || x.ex; return `<button class="py-row" data-say="${esc(say)}"><span class="py">${esc(x.py)}</span><span class="zh">${esc(x.ex)}</span><span class="small muted">${esc(x.vi)}</span>${ic("volume")}</button>`; }).join("")}</div>`;
       }
       case "table": return `<div class="table-wrap"><table class="plain-table"><thead><tr>${b.head.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${b.rows.map((r) => `<tr>${r.map((c, k) => `<td class="${k === 0 && /[一-鿿㇀-㇯丨-丶𠃍]/u.test(c) && c.length <= 2 ? "zh big" : ""}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
-      case "strokes": return `<h3>Bảy quy tắc thứ tự nét</h3><div class="grid grid-2">${b.items.map(([rule, ch]) => `<a class="card lesson-card" href="#/write/${encodeURIComponent(ch)}"><div class="lesson-icon">${esc(ch)}</div><div class="lesson-body"><div class="lesson-title">${esc(rule)}</div><div class="lesson-meta">Bấm để xem hoạt hình và tập viết ${esc(ch)}</div></div></a>`).join("")}</div>`;
+      case "strokes": return `<h3>Bảy quy tắc thứ tự nét</h3><div class="grid grid-2">${b.items.map(([rule, ch]) => `<a class="card lesson-card" href="#/write/${encodeURIComponent(ch)}"><div class="lesson-icon">${esc(ch)}</div><div class="lesson-body"><div class="lesson-title">${esc(rule)}</div><div class="lesson-meta">Xem hoạt hình từng nét và tập viết ${esc(ch)}</div></div></a>`).join("")}</div>`;
       case "radicals": return `<div class="grid grid-2">${RADICALS.slice(0, b.n).map((r) => `<div class="card radical-card"><div class="r">${esc(r.r.split(" ")[0])}</div><div style="flex:1"><div><b>${esc(r.r)}</b> · <span class="t${toneOf(r.py)}">${esc(r.py)}</span> · <span class="hv">${esc(r.hv)}</span> · ${esc(r.vi)}</div><div class="exs">${esc(r.ex)}</div></div>${speakBtn(r.r.split(" ")[0])}</div>`).join("")}</div>`;
       case "syllables": return `<div class="card" id="syl-box"></div>`;
       case "typing": return `<h3>Gõ thử</h3><p class="small muted">Bật bộ gõ tiếng Trung, nghe rồi gõ lại từ vào ô. Gõ đúng chữ Hán là ô chuyển xanh.</p><div class="stack typing">${b.items.map((hz) => { const w = vocabOf(hz); return `<label class="typing-row"><span class="typing-q">${speakBtn(hz)}<span><b>${esc(w.vi)}</b><details class="small muted"><summary>Gợi ý</summary>${pyHtml(w.py)} · gõ «${esc(plain(w.py).replace(/ü/g, "v").replace(/\s/g, "").toLowerCase())}»</details></span></span><input class="search zh" data-want="${esc(hz)}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" lang="zh-CN" aria-label="Gõ chữ Hán của: ${esc(w.vi)}"><span class="typing-ok" aria-hidden="true">${ic("check")}</span></label>`; }).join("")}</div>`;
@@ -305,7 +305,7 @@
   }
 
   function wordsTable(words) {
-    return `<table class="vocab-table"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Hán Việt</th><th>Nghĩa</th><th>Ví dụ</th><th></th></tr></thead><tbody>
+    return `<table class="vocab-table"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Hán Việt</th><th>Nghĩa</th><th>Ví dụ</th><th><span class="sr-only">Nghe</span></th></tr></thead><tbody>
       ${words.map((w) => `<tr><td class="hz">${esc(w.hz)}</td><td class="py">${pyHtml(w.py)}</td><td class="hv">${esc(w.hv)}</td><td>${esc(w.vi)}<br><span class="small muted">${esc(w.pos)}</span></td><td class="small"><span class="zh">${esc(w.ex[0])}</span><br><span class="muted">${pyHtml(w.ex[1])}</span><br>${esc(w.ex[2])}</td><td><div class="stack word-actions">${speakBtn(w.hz, "btn btn-sm", "Từ")}<a class="btn btn-sm" href="#/write/${encodeURIComponent(w.hz[0])}" title="Luyện viết chữ này">${ic("pen")}<span>Viết</span></a></div></td></tr>`).join("")}</tbody></table>`;
   }
 
@@ -342,8 +342,8 @@
     const n = next(), began = started();
     const card = (st) => {
       const done = stageDone(st), open = stageOpen(st) || ps().placed > st.id, cur = !done && n && n.stage === st;
-      const total = totalOf(st), d = doneCount(st), nParts = req(st).filter((x) => x.kind === "part").length, nBridge = st.steps.filter((x) => x.opt && x.kind === "part").length;
-      const desc = st.id === 0 ? `${st.sub} ${st.steps.length} bài + kiểm tra tổng hợp.` : `${st.sub} ${nParts} phần 15–30 phút + kiểm tra tổng hợp dạng đề HSK ${st.id}${nBridge ? ` + ${nBridge} phần Bù HSK 3.0` : ""}.`;
+      const total = totalOf(st), d = doneCount(st), nParts = req(st).filter((x) => x.kind === "part").length;
+      const desc = st.id === 0 ? `${st.sub} ${st.steps.length} bài và một bài kiểm tra tổng hợp.` : `${st.sub} ${nParts} phần 15–30 phút và một bài kiểm tra tổng hợp dạng đề HSK ${st.id}.`;
       return `<li class="stage ${done ? "done" : cur ? "current" : open ? "" : "locked"}">
           <a class="card stage-card" href="#/path/${st.id}">
             <div class="stage-num">${done ? ic("check") : open ? st.id : ic("lock")}</div>
@@ -354,17 +354,17 @@
           </a></li>`;
     };
     const html = `<h1>Bắt đầu học</h1>
-      <p class="subtitle">Lộ trình đi từng bước từ con số 0: phát âm trước, rồi từ vựng theo cấp HSK. Mỗi bài 15–30 phút, gồm phần học, luyện tập và kiểm tra nhanh; đạt từ ${PASS}% thì mở bài tiếp theo. Từ đã học tự vào bộ thẻ ôn tập ngắt quãng.</p>
+      <p class="subtitle">Lộ trình từ con số 0: học phát âm trước, sau đó học từ vựng theo cấp HSK. Mỗi bài 15–30 phút gồm phần học, luyện tập và kiểm tra nhanh. Đúng từ ${PASS}% để mở bài tiếp theo, từ mới được thêm vào bộ thẻ ôn tập.</p>
       <div class="card start-cta">
-        <div><div class="eyebrow">${n ? (began ? "Đang học" : "Bắt đầu từ đây") : "Đã đi hết lộ trình"}</div>
-          <h2 style="margin:4px 0 0">${n ? esc(n.label) : "Ôn tập và thi thử để giữ vững HSK 6"}</h2></div>
+        <div><div class="eyebrow">${n ? (began ? "Đang học" : "Bài đầu tiên") : "Đã học hết lộ trình"}</div>
+          <h2 style="margin:4px 0 0">${n ? esc(n.label) : "Ôn tập và thi thử HSK 6"}</h2></div>
         <div class="row">${n ? `<a class="btn btn-primary btn-lg" href="${n.href}">${ic("play")} ${began ? "Tiếp tục học" : "Bắt đầu Bài 1"}</a>` : `<a class="btn btn-primary btn-lg" href="#/exam">${ic("exam")} Thi thử HSK</a>`}
           ${!began ? `<a class="btn btn-lg" href="#/start/test">${ic("target")} Kiểm tra đầu vào</a>` : ""}</div>
-        ${!began ? `<p class="small muted" style="margin:0">Đã biết pinyin hoặc đã học tiếng Trung? Làm kiểm tra đầu vào (5–15 phút, không bắt buộc) để được xếp lên đúng giai đoạn.</p>` : ""}
+        ${!began ? `<p class="small muted" style="margin:0">Đã biết pinyin hoặc từng học tiếng Trung thì làm kiểm tra đầu vào để xếp giai đoạn phù hợp (5–15 phút, không bắt buộc).</p>` : ""}
       </div>
       <h2>Các giai đoạn</h2>
       <ol class="stage-list">${STAGES.map(card).join("")}</ol>
-      <p class="small muted">Giai đoạn 1–6 chia các bài học HSK 2.0 sẵn có thành phần nhỏ; bài HSK đã hoàn thành trước đây được tính là xong mọi phần của bài. Học theo HSK 3.0 (đề cương 2025)? Xem <a href="#/lessons/h3">bài bổ sung HSK 3.0</a> và <a href="#/words">từ vựng theo cấp</a>.</p>`;
+      <p class="small muted">Giai đoạn 1–6 chia các bài học HSK 2.0 thành phần nhỏ. Bài HSK đã hoàn thành trước đây được tính là xong mọi phần. Học theo HSK 3.0 (đề cương 2025) thì xem thêm <a href="#/lessons/h3">bài bổ sung HSK 3.0</a> và <a href="#/words">từ vựng theo cấp</a>.</p>`;
     return { html };
   }
 
@@ -382,7 +382,7 @@
           <div class="lesson-icon">${esc(x.icon)}</div>
           <div class="lesson-body"><div class="lesson-title">Bài ${i + 1}: ${esc(x.title)}</div>
             <div class="lesson-meta">${ic("clock")} ${x.min} phút${b != null ? ` · điểm cao nhất ${b}%` : ""}${!open ? ` · cần đạt ${PASS}% bài trước` : ""}</div></div>
-          ${done ? `<span class="pill green">Xong</span>` : isCur ? `<span class="pill primary">Học tiếp</span>` : ""}
+          ${done ? `<span class="pill green">Xong</span>` : isCur ? `<span class="pill">Học tiếp</span>` : ""}
         ${open ? `</a>` : `</div>`}</li>`;
     };
     const tOpen = unlocked(st, st.steps.length) && st.steps.every((x) => isDone(x.id) || ps().placed > st.id), tDone = isDone(st.test.id);
@@ -390,8 +390,8 @@
       <div class="eyebrow">${esc(st.name)} · ${esc(st.std)}</div><h1>${esc(st.title)}</h1>
       <p class="subtitle">${esc(st.sub)} ${st.steps.length} bài nhỏ và một bài kiểm tra tổng hợp, dự kiến ${esc(st.time)}.</p>
       <div class="card mb"><div class="row between small"><b>Tiến độ giai đoạn</b><span>${d}/${total}</span></div><div class="progress green mt"><span style="width:${(d / total) * 100}%"></span></div>
-        ${n && n.stage === st ? `<a class="btn btn-sm mt" href="${n.href}">${ic("play")} Tiếp tục: ${n.i < st.steps.length ? `Bài ${n.i + 1}` : "Kiểm tra tổng hợp"}</a>` : ""}</div>
-      ${due ? `<div class="tip">${ic("repeat")} Có <b>${due}</b> thẻ từ vựng đến hạn ôn. Ôn trước khi học bài mới để nhớ lâu hơn. <a href="#/review">Ôn ngay</a></div>` : ""}
+        ${n && n.stage === st ? `<a class="btn btn-primary mt" href="${n.href}">${ic("play")} Tiếp tục: ${n.i < st.steps.length ? `Bài ${n.i + 1}` : "Kiểm tra tổng hợp"}</a>` : ""}</div>
+      ${due ? `<div class="tip">${ic("repeat")} Có <b>${due}</b> thẻ từ vựng đến hạn, nên ôn trước khi học bài mới. <a href="#/review">Ôn ngay</a></div>` : ""}
       <ol class="steps">${st.steps.map(item).join("")}
         <li class="step ${tDone ? "done" : tOpen ? "open" : "locked"} ${n && n.stage === st && n.i === st.steps.length ? "current" : ""}">
           <span class="step-dot" aria-hidden="true">${tDone ? ic("check") : tOpen ? ic("trophy") : ic("lock")}</span>
@@ -407,12 +407,12 @@
   // ---------- Một bài nhỏ ----------
   function step(id, tab = "learn") {
     const st = stageOf(id);
-    if (!st) return { html: `<p>Không tìm thấy bài.</p>` };
+    if (!st) return { html: `<div class="card center empty"><h2>Không tìm thấy bài</h2><p class="muted">Bài này không có trong lộ trình.</p><a class="btn btn-primary" href="#/start">Về trang Bắt đầu học</a></div>` };
     if (id === st.test.id) return st.test.exam ? examTest(st) : stageTest(st);
     const i = idx().at.get(id), x = st.steps[i];
     if (!unlocked(st, i)) {
       const back = `<a href="#/path/${st.id}" class="backlink">${ic("back")} ${esc(st.name)}</a>`;
-      if (!stageOpen(st)) return { html: `${back}<div class="card center empty"><div class="big-ic">${ic("lock")}</div><h2>${esc(st.name)} chưa mở</h2><p class="muted">Đạt từ ${PASS}% kiểm tra tổng hợp Giai đoạn ${st.id - 1}, hoặc làm kiểm tra đầu vào để được xếp lên giai đoạn này.</p><div class="row center"><a class="btn btn-primary" href="#/path/${st.id - 1}">Về Giai đoạn ${st.id - 1}</a><a class="btn" href="#/start/test">Kiểm tra đầu vào</a></div></div>` };
+      if (!stageOpen(st)) return { html: `${back}<div class="card center empty"><div class="big-ic">${ic("lock")}</div><h2>${esc(st.name)} chưa mở</h2><p class="muted">Đạt từ ${PASS}% kiểm tra tổng hợp Giai đoạn ${st.id - 1} để mở, hoặc làm kiểm tra đầu vào để xếp giai đoạn.</p><div class="row center"><a class="btn btn-primary" href="#/path/${st.id - 1}">Về Giai đoạn ${st.id - 1}</a><a class="btn" href="#/start/test">Kiểm tra đầu vào</a></div></div>` };
       const prev = st.steps[i - 1], short = (y, k) => (y.kind ? y.label : `Bài ${k + 1}`);
       return { html: `${back}<div class="card center empty"><div class="big-ic">${ic("lock")}</div><h2>${esc(short(x, i))} chưa mở</h2><p class="muted">Hoàn thành ${esc(stepName(prev, i - 1))} với điểm từ ${PASS}% trở lên để mở bài này.</p><a class="btn btn-primary" href="#/step/${prev.id}">Học ${esc(short(prev, i - 1))}</a></div>` };
     }
@@ -424,13 +424,13 @@
     let body = "";
     if (tab === "learn") {
       body = x.blocks.map(block).join("") +
-        `<h2>Từ vựng mới</h2><p class="small muted">${words.length} từ HSK dùng làm ví dụ cho bài. Qua bài thì các từ này vào bộ thẻ ôn tập.</p>${wordsTable(words)}
+        `<h2>Từ vựng mới</h2><p class="small muted">${words.length} từ HSK dùng làm ví dụ trong bài. Đạt Kiểm tra nhanh thì các từ này được thêm vào bộ thẻ ôn tập.</p>${wordsTable(words)}
         <h2>Mẫu câu</h2>${x.sentences.map(vocabOf).filter(Boolean).map((w) => sentenceHtml(w.ex[0], w.ex[1], w.ex[2])).join("")}`;
     } else if (tab === "practice") {
-      body = `<h3>Luyện nhanh trong bài</h3><p class="small muted">Các câu nghe và trắc nghiệm của bài, làm bao nhiêu lần cũng được, không tính điểm.</p><div id="pq"></div>
-        <h3>Luyện thêm bằng công cụ có sẵn</h3><div class="grid grid-2">${x.practice.map((p) => `<a class="card lesson-card" href="${p.href}"><div class="lesson-icon">${ic("target")}</div><div class="lesson-body"><div class="lesson-title">${esc(p.label)}</div><div class="lesson-meta">${esc(p.desc)}</div></div></a>`).join("")}</div>`;
+      body = `<h3>Luyện nhanh trong bài</h3><p class="small muted">Câu nghe và trắc nghiệm của bài, làm bao nhiêu lần cũng được, không tính điểm.</p><div id="pq"></div>
+        <h3>Luyện thêm</h3><div class="grid grid-2">${x.practice.map((p) => `<a class="card lesson-card" href="${p.href}"><div class="lesson-icon">${ic("target")}</div><div class="lesson-body"><div class="lesson-title">${esc(p.label)}</div><div class="lesson-meta">${esc(p.desc)}</div></div></a>`).join("")}</div>`;
     } else {
-      body = `<p class="small muted">${x.quiz.length} câu. Đạt từ ${PASS}% để hoàn thành bài${i + 1 < st.steps.length ? ` và mở Bài ${i + 2}` : " và mở bài kiểm tra tổng hợp"}. Phím tắt: 1–4 chọn, Enter sang câu, Space nghe lại.</p><div id="quiz"></div>`;
+      body = `<p class="small muted">${x.quiz.length} câu. Đạt từ ${PASS}% để hoàn thành bài${i + 1 < st.steps.length ? ` và mở Bài ${i + 2}` : " và mở bài kiểm tra tổng hợp"}. Phím tắt: 1–4 chọn đáp án, Enter sang câu tiếp, Space nghe lại.</p><div id="quiz"></div>`;
     }
     const ti = tabs.findIndex((t) => t[0] === tab), nextTab = tabs[ti + 1], prevTab = tabs[ti - 1];
     const html = `<a href="#/path/${st.id}" class="backlink">${ic("back")} ${esc(st.name)} · ${esc(st.title)}</a>
@@ -458,7 +458,7 @@
               const r = saveResult(x.id, pct, false, words);
               const nx = st.steps[i + 1];
               box.innerHTML = `<div class="card center"><div class="result-ic ${r.pass ? "ok" : ""}">${ic(r.pass ? "trophy" : "repeat")}</div><h2 style="margin:6px 0">${pct}% · ${c}/${n} câu đúng</h2>
-                <p class="muted">${r.pass ? `Bạn đã hoàn thành Bài ${i + 1}.${r.added ? ` ${r.added} từ mới đã vào bộ thẻ ôn tập; hệ thống sẽ nhắc ôn đúng lúc bạn sắp quên.` : ""}${nx ? ` Bài ${i + 2} đã mở.` : " Bài kiểm tra tổng hợp đã mở."}` : `Cần đạt ${PASS}% để mở bài sau. Xem lại phần Học hoặc Luyện tập rồi thử lại.`}</p>
+                <p class="muted">${r.pass ? `Hoàn thành Bài ${i + 1}.${r.added ? ` Đã thêm ${r.added} từ mới vào bộ thẻ ôn tập, thẻ đến hạn hiện ở mục Ôn tập.` : ""}${nx ? ` Bài ${i + 2} đã mở.` : " Bài kiểm tra tổng hợp đã mở."}` : `Cần đạt ${PASS}% để mở bài sau. Xem lại phần Học hoặc Luyện tập rồi làm lại.`}</p>
                 <div class="row center"><button class="btn" id="again">Làm lại</button>${r.pass ? `<a class="btn btn-primary" href="${nx ? `#/step/${nx.id}` : `#/step/${st.test.id}`}">${nx ? `Bài ${i + 2}: ${esc(nx.title)}` : "Làm kiểm tra tổng hợp"} ${ic("next")}</a>` : `<a class="btn btn-primary" href="#/step/${x.id}/learn">Xem lại bài</a>`}</div></div>`;
               box.querySelector("#again").onclick = go;
             },
@@ -472,7 +472,7 @@
   // ---------- Kiểm tra tổng hợp cuối giai đoạn (mô phỏng đề HSK: Nghe + Đọc) ----------
   function stageTest(st) {
     const open = st.steps.every((x) => isDone(x.id)) || ps().placed > st.id;
-    if (!open) return { html: `<a href="#/path/${st.id}" class="backlink">${ic("back")} ${esc(st.name)}</a><div class="card center empty"><div class="big-ic">${ic("lock")}</div><h2>Chưa mở</h2><p class="muted">Hoàn thành cả ${st.steps.length} bài của ${esc(st.name)} để làm bài kiểm tra tổng hợp.</p><a class="btn btn-primary" href="#/path/${st.id}">Về danh sách bài</a></div>` };
+    if (!open) return { html: `<a href="#/path/${st.id}" class="backlink">${ic("back")} ${esc(st.name)}</a><div class="card center empty"><div class="big-ic">${ic("lock")}</div><h2>Kiểm tra tổng hợp chưa mở</h2><p class="muted">Hoàn thành cả ${st.steps.length} bài của ${esc(st.name)} để mở bài kiểm tra tổng hợp.</p><a class="btn btn-primary" href="#/path/${st.id}">Về danh sách bài</a></div>` };
     const all = st.steps.flatMap((x) => x.quiz.map((q) => ({ q, x })));
     const listen = shuffle(all.filter((o) => o.q.t === "tone" || o.q.t === "listen" || o.q.t === "syl")).slice(0, st.test.listen);
     const read = shuffle(all.filter((o) => o.q.t === "mcq" || o.q.t === "word" || o.q.t === "radical")).slice(0, st.test.read);
@@ -480,7 +480,7 @@
     const sections = [{ name: "Phần 1 · Nghe (听力)", from: 0, to: listen.length }, { name: "Phần 2 · Đọc (阅读)", from: listen.length, to: items.length }];
     const html = `<a href="#/path/${st.id}" class="backlink">${ic("back")} ${esc(st.name)} · ${esc(st.title)}</a>
       <div class="eyebrow">${esc(st.name)} · khoảng ${st.test.min} phút</div><h1>${esc(st.test.title)}</h1>
-      <p class="subtitle">Mô phỏng cách ra đề HSK: phần Nghe ${listen.length} câu (thanh điệu, pinyin), phần Đọc ${read.length} câu (quy tắc, chữ, bộ thủ). Câu hỏi lấy ngẫu nhiên từ ${st.steps.length} bài, mỗi lần làm một đề khác. Đạt từ ${PASS}% để hoàn thành giai đoạn.</p>
+      <p class="subtitle">Chia phần như đề HSK: Nghe ${listen.length} câu (thanh điệu, pinyin), Đọc ${read.length} câu (quy tắc, chữ, bộ thủ). Câu hỏi lấy ngẫu nhiên từ ${st.steps.length} bài, mỗi lần làm là một đề khác. Đạt từ ${PASS}% để hoàn thành giai đoạn.</p>
       <div id="quiz"></div>`;
     return {
       html,
@@ -493,7 +493,7 @@
             App.setFocus(false);
             const r = saveResult(st.test.id, pct, true);
             box.innerHTML = `<div class="card center"><div class="result-ic ${r.pass ? "ok" : ""}">${ic(r.pass ? "trophy" : "repeat")}</div><h2 style="margin:6px 0">${pct}% · ${c}/${n} câu đúng</h2>
-              <p class="muted">${r.pass ? `Chúc mừng, bạn đã hoàn thành ${esc(st.name)} · ${esc(st.title)}! Giờ bạn đã đọc được pinyin, biết viết và gõ chữ Hán. Bước tiếp theo là từ vựng HSK 1.` : `Cần đạt ${PASS}%. Xem lại các bài có điểm thấp rồi làm lại; mỗi lần là một đề mới.`}</p>
+              <p class="muted">${r.pass ? `Hoàn thành ${esc(st.name)} · ${esc(st.title)}. Tiếp theo là từ vựng HSK 1 ở Giai đoạn 1.` : `Cần đạt ${PASS}%. Xem lại các bài có điểm thấp rồi làm lại, mỗi lần là một đề khác.`}</p>
               <div class="row center"><button class="btn" id="again">Làm đề khác</button>${r.pass ? `<a class="btn btn-primary" href="#/path/1">Vào Giai đoạn 1 · HSK 1 ${ic("next")}</a>` : `<a class="btn btn-primary" href="#/path/${st.id}">Về danh sách bài</a>`}</div></div>`;
             box.querySelector("#again").onclick = () => App.route();
           },
@@ -524,7 +524,7 @@
         <div class="card step-card lesson-row"><div class="lesson-icon">${esc(L.icon)}</div>
           <div class="lesson-body"><div class="lesson-title">${esc(parts[0].lessonName)}: ${esc(L.title)}</div>
             <div class="part-chips">${parts.map(chip).join("")}${R ? (doneAll ? `<a class="part-chip read" href="#/read/${R.id}">${ic("read")}Bài đọc</a>` : `<span class="part-chip locked" title="Mở khi xong bài">${ic("read")}Bài đọc</span>`) : ""}</div></div>
-          ${doneAll ? `<span class="pill green">Xong</span>` : isCur ? `<span class="pill primary">Học tiếp</span>` : ""}</div></li>`;
+          ${doneAll ? `<span class="pill green">Xong</span>` : isCur ? `<span class="pill">Học tiếp</span>` : ""}</div></li>`;
     };
     const reviewRow = (x) => {
       const k = pos.get(x.id), done = isDone(x.id), op = unlocked(st, k), b = best(x.id), isC = cur && cur.i === k;
@@ -533,7 +533,7 @@
         ${op ? `<a class="card step-card" href="#/step/${x.id}">` : `<div class="card step-card" aria-disabled="true">`}
           <div class="lesson-icon">${esc(x.icon)}</div>
           <div class="lesson-body"><div class="lesson-title">${esc(x.title)}</div><div class="lesson-meta">${ic("clock")} ${x.min} phút · ${x.n} câu ôn ${x.lessons.length} bài của chặng${b != null ? ` · điểm cao nhất ${b}%` : ""}${!op ? " · mở khi xong các phần của chặng" : ""}</div></div>
-          ${done ? `<span class="pill green">Xong</span>` : isC ? `<span class="pill primary">Học tiếp</span>` : ""}
+          ${done ? `<span class="pill green">Xong</span>` : isC ? `<span class="pill">Học tiếp</span>` : ""}
         ${op ? `</a>` : `</div>`}</li>`;
     };
     const rows = (ids) => {
@@ -569,17 +569,17 @@
       // Giai đoạn 1–3 không chia chặng: các phần Bù HSK 3.0 (không bắt buộc) thành một khối riêng sau bài HSK 2.0, trước kiểm tra tổng hợp
       const bd = bridge.filter((x) => isDone(x.id)).length;
       const bridgeBlock = bridge.length ? `<h2>Bù HSK 3.0 <span class="muted small">${st.bridge.length} bài bổ sung · ${bd === bridge.length ? "xong" : `${bd}/${bridge.length} phần`} · không bắt buộc</span></h2>
-        <p class="small muted">Từ và ngữ pháp HSK 3.0 cấp ${st.level} chưa có trong các bài HSK 2.0 cùng cấp; nên học trước kỳ thi HSK 3.0 (từ 13/12/2026). Không cần xong các phần này để mở kiểm tra tổng hợp.</p>
+        <p class="small muted">Từ và ngữ pháp HSK 3.0 cấp ${st.level}, phần lớn chưa có trong các bài HSK 2.0 cùng cấp, nên học nếu thi HSK 3.0 (áp dụng từ 13/12/2026). Không cần xong các phần này để mở kiểm tra tổng hợp.</p>
         <ol class="steps">${rows(bridge.map((x) => x.id))}</ol>` : "";
       list = `<ol class="steps">${rows(req(st).map((x) => x.id))}</ol>${bridgeBlock}<ol class="steps mt">${testRow}</ol>`;
     }
     const html = `<a href="#/start" class="backlink">${ic("back")} Bắt đầu học</a>
       <div class="eyebrow">${esc(st.name)} · ${esc(st.std)}</div><h1>${esc(st.title)}</h1>
-      <p class="subtitle">${esc(st.sub)} Chia thành ${nParts} phần nhỏ 15–30 phút${nRev ? `, ${nRev} bài ôn chặng` : ""} và một bài kiểm tra tổng hợp dạng đề HSK${nBridge ? `; thêm ${nBridge} phần Bù HSK 3.0 không bắt buộc` : ""}, dự kiến ${esc(st.time)}.</p>
-      ${!open ? `<div class="warn">${ic("lock")} Giai đoạn này chưa mở. Đạt từ ${PASS}% <a href="#/path/${st.id - 1}">kiểm tra tổng hợp Giai đoạn ${st.id - 1}</a> hoặc làm <a href="#/start/test">kiểm tra đầu vào</a> để mở. Vẫn xem được bài gốc ở <a href="#/lessons/${st.level}">Bài học HSK ${st.level}</a>.</div>` : ""}
+      <p class="subtitle">${esc(st.sub)} Gồm ${nParts} phần 15–30 phút${nRev ? `, ${nRev} bài ôn chặng` : ""} và một bài kiểm tra tổng hợp dạng đề HSK${nBridge ? `, thêm ${nBridge} phần Bù HSK 3.0` : ""}. Dự kiến ${esc(st.time)}.</p>
+      ${!open ? `<div class="warn">${ic("lock")} Giai đoạn này chưa mở. Đạt từ ${PASS}% <a href="#/path/${st.id - 1}">kiểm tra tổng hợp Giai đoạn ${st.id - 1}</a> hoặc làm <a href="#/start/test">kiểm tra đầu vào</a> để mở. Bài gốc vẫn xem được ở <a href="#/lessons/${st.level}">Bài học HSK ${st.level}</a>.</div>` : ""}
       <div class="card mb"><div class="row between small"><b>Tiến độ giai đoạn</b><span>${d}/${total}</span></div><div class="progress green mt"><span style="width:${(d / total) * 100}%"></span></div>
-        ${cur ? `<a class="btn btn-sm mt" href="${cur.href}">${ic("play")} Tiếp tục: ${esc(cur.i < st.steps.length ? stepName(st.steps[cur.i], cur.i) : "Kiểm tra tổng hợp")}</a>` : ""}</div>
-      ${due ? `<div class="tip">${ic("repeat")} Có <b>${due}</b> thẻ từ vựng đến hạn ôn. Ôn trước khi học bài mới để nhớ lâu hơn. <a href="#/review">Ôn ngay</a></div>` : ""}
+        ${cur ? `<a class="btn btn-primary mt" href="${cur.href}">${ic("play")} Tiếp tục: ${esc(cur.i < st.steps.length ? stepName(st.steps[cur.i], cur.i) : "Kiểm tra tổng hợp")}</a>` : ""}</div>
+      ${due ? `<div class="tip">${ic("repeat")} Có <b>${due}</b> thẻ từ vựng đến hạn, nên ôn trước khi học bài mới. <a href="#/review">Ôn ngay</a></div>` : ""}
       ${list}`;
     return { html };
   }
@@ -587,7 +587,7 @@
   // ---------- Giai đoạn 1–6: một phần nhỏ của bài HSK ----------
   function resultCard(box, r, pct, c, n, text, nextBtn, again, backHref) {
     box.innerHTML = `<div class="card center"><div class="result-ic ${r.pass ? "ok" : ""}">${ic(r.pass ? "trophy" : "repeat")}</div><h2 style="margin:6px 0">${pct}% · ${c}/${n} câu đúng</h2>
-      <p class="muted">${r.pass ? text : `Cần đạt ${PASS}% để mở bài sau. Xem lại phần Học hoặc Luyện tập rồi thử lại.`}</p>
+      <p class="muted">${r.pass ? text : `Cần đạt ${PASS}% để mở bài sau. Xem lại phần Học hoặc Luyện tập rồi làm lại.`}</p>
       <div class="row center"><button class="btn" id="again">Làm lại</button>${r.pass ? nextBtn : `<a class="btn btn-primary" href="${backHref}">Xem lại bài</a>`}</div></div>`;
     box.querySelector("#again").onclick = again;
   }
@@ -604,21 +604,21 @@
     const R = x.reading && READINGS.find((r) => r.id === x.reading);
     let body = "";
     if (tab === "learn") {
-      body = `<p class="small muted">${esc(x.lessonName)} chia ${x.of} phần; phần này có ${words.length} từ${x.grammar.length ? `, ${x.grammar.length} điểm ngữ pháp` : ""}${x.dialogue ? ", hội thoại và câu mẫu của bài" : ""}. Bài gốc đầy đủ: <a href="#/lesson/${L.id}">${esc(x.lessonName)}</a>.</p>
-        <h2>Từ vựng</h2><div class="row between mb"><span class="small muted">Qua Kiểm tra nhanh thì các từ này vào bộ thẻ ôn tập và bộ thẻ luyện viết.</span><button class="btn btn-sm" id="play-all">${ic("volume")} Nghe tất cả</button></div>${wordsTable(words)}
+      body = `<p class="small muted">${esc(x.lessonName)} chia ${x.of} phần. Phần này có ${words.length} từ${x.grammar.length ? `, ${x.grammar.length} điểm ngữ pháp` : ""}${x.dialogue ? ", hội thoại và câu mẫu của bài" : ""}. Xem cả bài: <a href="#/lesson/${L.id}">${esc(x.lessonName)}</a>.</p>
+        <h2>Từ vựng</h2><div class="row between mb"><span class="small muted">Đạt Kiểm tra nhanh thì các từ này được thêm vào bộ thẻ ôn tập và luyện viết.</span><button class="btn btn-sm" id="play-all">${ic("volume")} Nghe tất cả</button></div>${wordsTable(words)}
         ${x.grammar.length ? `<h2>Ngữ pháp</h2>${x.grammar.map((k) => { const g = L.grammar[k]; return `<div class="grammar"><div class="pattern">${esc(g.pattern)}</div><div class="small">${esc(g.vi)}</div><div class="ex">${sentenceHtml(g.ex[0], g.ex[1], g.ex[2])}</div></div>`; }).join("")}` : ""}
         ${x.tips && L.tips ? `<div class="tip"><b>Mẹo cho người Việt:</b> ${esc(L.tips)}</div>` : ""}
         ${x.dialogue ? `<h2>Hội thoại</h2><div class="row mb"><button class="btn btn-sm" id="play-dialog">${ic("play")} Nghe cả đoạn</button><button class="btn btn-sm" id="toggle-vi">Ẩn/hiện dịch</button></div><div id="dialog">${L.dialogue.map((dl) => sentenceHtml(dl[1], dl[2], dl[3], dl[0])).join("")}</div>` : ""}
         ${x.sentences.length ? `<h2>Câu mẫu</h2>${x.sentences.map((k) => { const s = L.sentences[k]; return sentenceHtml(s[0].replace(/ /g, ""), s[1], s[2]); }).join("")}` : ""}
-        ${R ? `<h2>Bài đọc</h2>${lessonDone ? `<a class="card lesson-card" href="#/read/${R.id}"><div class="lesson-icon">${ic("read")}</div><div class="lesson-body"><div class="lesson-title">${esc(R.title)}</div><div class="lesson-meta">Đã mở · đoạn văn chỉ dùng từ đã học, kèm 3 câu hỏi</div></div></a>`
-          : `<div class="card lesson-card" aria-disabled="true"><div class="lesson-icon">${ic("lock")}</div><div class="lesson-body"><div class="lesson-title">${esc(R.title)}</div><div class="lesson-meta">Mở khi bạn qua Kiểm tra nhanh của phần này (xong cả bài)</div></div></div>`}` : ""}`;
+        ${R ? `<h2>Bài đọc</h2>${lessonDone ? `<a class="card lesson-card" href="#/read/${R.id}"><div class="lesson-icon">${ic("read")}</div><div class="lesson-body"><div class="lesson-title">${esc(R.title)}</div><div class="lesson-meta">Đã mở · đoạn văn dùng từ đã học, kèm 3 câu hỏi</div></div></a>`
+          : `<div class="card lesson-card" aria-disabled="true"><div class="lesson-icon">${ic("lock")}</div><div class="lesson-body"><div class="lesson-title">${esc(R.title)}</div><div class="lesson-meta">Mở khi đạt Kiểm tra nhanh ở mọi phần của bài</div></div></div>`}` : ""}`;
     } else if (tab === "practice") {
-      body = `<h3>Luyện nhanh trong phần</h3><p class="small muted">Các từ của phần này với dạng câu khác Kiểm tra nhanh; làm bao nhiêu lần cũng được, không tính điểm.</p><div id="pq"></div>
-        <h3>Luyện thêm bằng công cụ có sẵn</h3><p class="small muted">Mở công cụ với ${x.h3 ? `HSK 3.0 cấp ${st.level}` : `cấp HSK ${st.level}`} chọn sẵn; công cụ dùng từ và câu của cả cấp.</p>
+      body = `<h3>Luyện nhanh trong phần</h3><p class="small muted">Từ của phần này, hỏi theo dạng câu khác Kiểm tra nhanh. Làm bao nhiêu lần cũng được, không tính điểm.</p><div id="pq"></div>
+        <h3>Luyện thêm</h3><p class="small muted">Đã chọn sẵn ${x.h3 ? `HSK 3.0 cấp ${st.level}` : `HSK ${st.level}`}, bài luyện dùng từ và câu của cả cấp.</p>
         <div class="grid grid-2">${((x.h3 && st.bridgePractice) || st.practice).map((p) => `<a class="card lesson-card" href="${p.href}" data-plevel="${st.level}" data-pstd="${p.std || "hsk2"}"><div class="lesson-icon">${ic("target")}</div><div class="lesson-body"><div class="lesson-title">${esc(p.label)}</div><div class="lesson-meta">${esc(p.desc)}</div></div></a>`).join("")}
           <a class="card lesson-card" href="#/lesson/${L.id}/quiz"><div class="lesson-icon">${esc(L.icon)}</div><div class="lesson-body"><div class="lesson-title">Luyện tập bài gốc</div><div class="lesson-meta">Bài luyện cuối ${esc(x.lessonName)} (cả bài)</div></div></a></div>`;
     } else {
-      body = `<p class="small muted">${x.quiz.length} câu. Đạt từ ${PASS}% để hoàn thành phần này${i + 1 < st.steps.length ? ` và mở ${esc(stepName(st.steps[i + 1], i + 1))}` : " và mở bài kiểm tra tổng hợp"}. Phím tắt: 1–4 chọn, Enter kiểm tra / sang câu, Space nghe lại.</p><div id="quiz"></div>`;
+      body = `<p class="small muted">${x.quiz.length} câu. Đạt từ ${PASS}% để hoàn thành phần này${i + 1 < st.steps.length ? ` và mở ${esc(stepName(st.steps[i + 1], i + 1))}` : " và mở bài kiểm tra tổng hợp"}. Phím tắt: 1–4 chọn đáp án, Enter kiểm tra hoặc sang câu tiếp, Space nghe lại.</p><div id="quiz"></div>`;
     }
     const ti = tabs.findIndex((t) => t[0] === tab), nextTab = tabs[ti + 1], prevTab = tabs[ti - 1];
     const html = `<a href="#/path/${st.id}" class="backlink">${ic("back")} ${esc(st.name)} · ${esc(st.title)}</a>
@@ -653,7 +653,7 @@
               const r = saveResult(x.id, pct, false, words);
               const lessonNow = r.lessonNow, nx = st.steps[i + 1];
               resultCard(box, r, pct, c, n,
-                `Bạn đã hoàn thành ${esc(x.label)}.${r.added ? ` ${r.added} từ mới đã vào bộ thẻ ôn tập và bộ thẻ luyện viết.` : ""}${lessonNow ? ` ${esc(x.lessonName)} được đánh dấu hoàn thành.` : ""}${R && r.pass && Store.state.completedLessons.includes(L.id) ? ` Bài đọc «${esc(R.title)}» đã mở.` : ""} ${nx ? `${esc(stepName(nx, i + 1))} đã mở.` : "Bài kiểm tra tổng hợp đã mở."}`,
+                `Hoàn thành ${esc(x.label)}.${r.added ? ` Đã thêm ${r.added} từ mới vào bộ thẻ ôn tập và luyện viết.` : ""}${lessonNow ? ` ${esc(x.lessonName)} được đánh dấu hoàn thành.` : ""}${R && r.pass && Store.state.completedLessons.includes(L.id) ? ` Bài đọc «${esc(R.title)}» đã mở.` : ""} ${nx ? `${esc(stepName(nx, i + 1))} đã mở.` : "Bài kiểm tra tổng hợp đã mở."}`,
                 (R ? `<a class="btn" href="#/read/${R.id}">${ic("read")} Bài đọc</a>` : "") + nextBtnOf(st, i), go, `#/step/${x.id}/learn`);
             },
           });
@@ -668,7 +668,7 @@
     const pool = x.parts.flatMap((pid) => idx().step.get(pid).quiz);
     const html = `<a href="#/path/${st.id}" class="backlink">${ic("back")} ${esc(st.name)} · ${esc(st.title)}</a>
       <div class="eyebrow">${esc(st.name)} · khoảng ${x.min} phút${isDone(x.id) ? ` · Đã hoàn thành (${best(x.id)}%)` : ""}</div><h1>${esc(x.title)}</h1>
-      <p class="subtitle">${x.n} câu lấy ngẫu nhiên từ ${x.lessons.length} bài của chặng (${esc(x.label.replace(/^[^·]+· /, ""))}): nghĩa từ, chọn chữ, nghe và sắp xếp câu. Đạt từ ${PASS}% để mở chặng tiếp theo; mỗi lần làm là một đề khác.</p>
+      <p class="subtitle">${x.n} câu lấy ngẫu nhiên từ ${x.lessons.length} bài của chặng (${esc(x.label.replace(/^[^·]+· /, ""))}): nghĩa từ, chọn chữ, nghe và sắp xếp câu. Đạt từ ${PASS}% để mở chặng tiếp theo, mỗi lần làm là một đề khác.</p>
       <div id="quiz"></div>`;
     return {
       html,
@@ -677,7 +677,7 @@
         const go = () => runQuiz(box, shuffle(pool).slice(0, x.n).map((q) => expand(q, x, st)), {
           onFinish(pct, c, n) {
             const r = saveResult(x.id, pct, false);
-            resultCard(box, r, pct, c, n, `Bạn đã ôn xong ${esc(x.title)}.${st.steps[i + 1] ? ` ${esc(stepName(st.steps[i + 1], i + 1))} đã mở.` : " Bài kiểm tra tổng hợp đã mở."}`, nextBtnOf(st, i), go, `#/path/${st.id}`);
+            resultCard(box, r, pct, c, n, `Hoàn thành ${esc(x.title)}.${st.steps[i + 1] ? ` ${esc(stepName(st.steps[i + 1], i + 1))} đã mở.` : " Bài kiểm tra tổng hợp đã mở."}`, nextBtnOf(st, i), go, `#/path/${st.id}`);
           },
         });
         go();
@@ -688,14 +688,14 @@
   // ---------- Giai đoạn 1–6: kiểm tra tổng hợp bằng đề thi thử HSK 2.0 (js/exam.js) ----------
   function examTest(st) {
     const lv = st.test.exam, sp = EXAM_SPEC[lv], back = `<a href="#/path/${st.id}" class="backlink">${ic("back")} ${esc(st.name)} · ${esc(st.title)}</a>`;
-    if (!testOpen(st)) return { html: `${back}<div class="card center empty"><div class="big-ic">${ic("lock")}</div><h2>Chưa mở</h2><p class="muted">Hoàn thành mọi phần của ${esc(st.name)} để làm bài kiểm tra tổng hợp.</p><a class="btn btn-primary" href="#/path/${st.id}">Về danh sách bài</a></div>` };
+    if (!testOpen(st)) return { html: `${back}<div class="card center empty"><div class="big-ic">${ic("lock")}</div><h2>Kiểm tra tổng hợp chưa mở</h2><p class="muted">Hoàn thành mọi phần của ${esc(st.name)} để mở bài kiểm tra tổng hợp.</p><a class="btn btn-primary" href="#/path/${st.id}">Về danh sách bài</a></div>` };
     const hist = examsOf(lv).slice().reverse().slice(0, 8), done = isDone(st.test.id), nextSt = STAGES.find((s) => s.id === st.id + 1);
     const need = Math.ceil((sp.total * PASS) / 100);
     const html = `${back}<div class="eyebrow">${esc(st.name)} · ${sp.minutes} phút</div><h1>${esc(st.test.title)}</h1>
-      <p class="subtitle">Một đề ${esc(sp.name)} sinh ngẫu nhiên theo đúng cấu trúc đề chính thức: ${sp.questions} câu, ${sp.minutes} phút, gồm ${sp.sections.map((s) => `${s.vi.toLowerCase()} ${s.parts.reduce((a, p) => a + p.n, 0)} câu`).join(", ")}. Đạt từ ${PASS}% tổng điểm (${need}/${sp.total}) để hoàn thành giai đoạn${nextSt ? ` và mở ${esc(nextSt.name)}` : ""}; mốc đậu của đề thật là ${sp.pass}/${sp.total}. Kết quả lưu vào lịch sử thi thử.</p>
-      ${done ? `<div class="tip">${ic("trophy")} Bạn đã đạt bài kiểm tra này (cao nhất ${best(st.test.id)}%).${nextSt ? ` <a href="#/path/${nextSt.id}">Vào ${esc(nextSt.name)} · ${esc(nextSt.title)}</a>` : ""}</div>` : ""}
+      <p class="subtitle">Đề ${esc(sp.name)} ghép câu hỏi ngẫu nhiên theo cấu trúc đề chính thức: ${sp.questions} câu, ${sp.minutes} phút, gồm ${sp.sections.map((s) => `${s.vi.toLowerCase()} ${s.parts.reduce((a, p) => a + p.n, 0)} câu`).join(", ")}. Đạt từ ${PASS}% tổng điểm (${need}/${sp.total}) để hoàn thành giai đoạn${nextSt ? ` và mở ${esc(nextSt.name)}` : ""}, mốc đậu của đề thật là ${sp.pass}/${sp.total}. Kết quả lưu vào lịch sử thi thử.</p>
+      ${done ? `<div class="tip">${ic("trophy")} Đã đạt bài kiểm tra này (cao nhất ${best(st.test.id)}%).${nextSt ? ` <a href="#/path/${nextSt.id}">Vào ${esc(nextSt.name)} · ${esc(nextSt.title)}</a>` : ""}</div>` : ""}
       <div class="row mt"><a class="btn btn-primary btn-lg" href="#/exam/${lv}">${ic("exam")} Vào thi ${esc(sp.name)}</a><a class="btn btn-lg" href="#/path/${st.id}">Về danh sách bài</a></div>
-      <div class="card mt"><h3 style="margin-top:0">Các lần thi ${esc(sp.name)}</h3>${hist.length ? `<table class="vocab-table"><thead><tr><th>Ngày</th><th>Điểm</th><th>Tỉ lệ</th><th></th></tr></thead><tbody>${hist.map((h) => `<tr><td>${esc(h.date)}</td><td><b>${h.total}</b>/${h.max}</td><td>${examPct(h)}%</td><td>${examPct(h) >= PASS ? `<span class="pill green">Đạt lộ trình</span>` : `<span class="pill">Chưa đạt</span>`}</td></tr>`).join("")}</tbody></table>` : `<p class="small muted">Chưa có lần thi nào.</p>`}</div>`;
+      <div class="card mt"><h3 style="margin-top:0">Các lần thi ${esc(sp.name)}</h3>${hist.length ? `<div class="table-wrap"><table class="plain-table"><thead><tr><th>Ngày</th><th>Điểm</th><th>Tỉ lệ</th><th><span class="sr-only">Kết quả</span></th></tr></thead><tbody>${hist.map((h) => `<tr><td>${esc(h.date)}</td><td><b>${h.total}</b>/${h.max}</td><td>${examPct(h)}%</td><td>${examPct(h) >= PASS ? `<span class="pill green">Đạt lộ trình</span>` : `<span class="pill">Chưa đạt</span>`}</td></tr>`).join("")}</tbody></table></div>` : `<p class="small muted">Chưa có lần thi nào.</p>`}</div>`;
     return { html };
   }
   // Ghi chú trên trang kết quả thi thử (views-exam.js) cho người đang học theo lộ trình
@@ -703,7 +703,7 @@
     const st = STAGES.find((s) => s.test.exam === level);
     if (!st || !started()) return "";
     const pct = r.max ? Math.round((r.total / r.max) * 100) : 0, nextSt = STAGES.find((s) => s.id === st.id + 1);
-    return `<div class="tip mt" style="text-align:left">${ic("map")} <b>Lộ trình · ${esc(st.name)}:</b> ${pct}% tổng điểm. ${pct >= PASS ? `Đã đạt kiểm tra tổng hợp${nextSt ? `, ${esc(nextSt.name)} đã mở. <a href="#/path/${nextSt.id}">Vào ${esc(nextSt.name)}</a>` : "."}` : isDone(st.test.id) ? `Bạn đã đạt bài kiểm tra này ở lần thi trước. <a href="#/path/${st.id}">Về ${esc(st.name)}</a>` : `Cần ${PASS}% để hoàn thành giai đoạn. <a href="#/path/${st.id}">Về ${esc(st.name)}</a>`}</div>`;
+    return `<div class="tip mt" style="text-align:left">${ic("map")} <b>Lộ trình · ${esc(st.name)}:</b> ${pct}% tổng điểm. ${pct >= PASS ? `Đã đạt kiểm tra tổng hợp${nextSt ? `, ${esc(nextSt.name)} đã mở. <a href="#/path/${nextSt.id}">Vào ${esc(nextSt.name)}</a>` : "."}` : isDone(st.test.id) ? `Đã đạt bài kiểm tra này ở lần thi trước. <a href="#/path/${st.id}">Về ${esc(st.name)}</a>` : `Cần ${PASS}% để hoàn thành giai đoạn. <a href="#/path/${st.id}">Về ${esc(st.name)}</a>`}</div>`;
   }
 
   // ---------- Kiểm tra đầu vào (tùy chọn) ----------
@@ -715,7 +715,7 @@
     const levels = STAGES.filter((s) => s.id > 0);
     const wordQ = (s) => shuffle(s.lessons.flatMap((l) => idx().lw.get(l) || [])).slice(0, PER).map((w) => expand({ t: "mean", id: w.id }, null, s));
     const html = `<a href="#/start" class="backlink">${ic("back")} Bắt đầu học</a><h1>Kiểm tra đầu vào</h1>
-      <p class="subtitle">Khoảng 5–15 phút: 8 câu nghe pinyin và thanh điệu, sau đó mỗi cấp HSK ${PER} câu từ vựng, lên dần từ HSK 1. Đúng từ ${PASS}% thì sang cấp tiếp theo, chưa đạt thì dừng. Không biết thì cứ đoán, kết quả chỉ để gợi ý chỗ bắt đầu.</p><div id="quiz"></div>`;
+      <p class="subtitle">Khoảng 5–15 phút, gồm 8 câu nghe pinyin và thanh điệu, sau đó mỗi cấp HSK ${PER} câu từ vựng, bắt đầu từ HSK 1. Đúng từ ${PASS}% thì sang cấp tiếp theo, chưa đạt thì dừng. Kết quả chỉ để gợi ý chỗ bắt đầu.</p><div id="quiz"></div>`;
     return {
       html,
       after(el) {
@@ -734,10 +734,10 @@
           let passed = 0; for (const x of res) { if (x.pct >= PASS) passed = x.s.id; else break; }
           const skip = pa >= PASS, target = skip ? Math.min(passed + 1, levels[levels.length - 1].id) : 0, tg = STAGES.find((s) => s.id === target);
           box.innerHTML = `<div class="card"><h2 style="margin-top:0">Kết quả: pinyin ${pa}%${res.map((x) => ` · HSK ${x.s.level} ${x.pct}%`).join("")}</h2>
-            <p>${!skip ? `Nên học <b>Giai đoạn 0 · Nhập môn</b> trước: chỉ 1–2 tuần nhưng giúp bạn phát âm đúng ngay từ đầu.${passed ? ` Bạn đã biết khá nhiều từ đến HSK ${passed}: khi qua Nhập môn, làm lại kiểm tra này để được xếp lên.` : ""}`
-              : target === 1 ? `Bạn đã nghe và đọc pinyin khá chắc. Bạn có thể <b>bỏ qua Giai đoạn 0</b> và bắt đầu từ HSK 1; các bài Nhập môn vẫn mở để xem lại khi cần.`
-              : `Bạn đã nắm pinyin và từ vựng đến HSK ${passed}. Bạn có thể bắt đầu từ <b>${esc(tg.name)} · ${esc(tg.title)}</b>; các giai đoạn trước vẫn mở để xem lại, từ của chúng không tự vào bộ thẻ.`}</p>
-            <div class="row">${skip ? `<button class="btn btn-primary" id="place">${target === 1 ? "Bỏ qua Nhập môn, vào HSK 1" : `Vào ${esc(tg.name)} · ${esc(tg.title)}`}</button><a class="btn" href="#/path/0">Vẫn học từ Nhập môn</a>` : `<a class="btn btn-primary" href="#/step/s0-1">Bắt đầu Bài 1</a>`}</div></div>`;
+            <p>${!skip ? `Nên học <b>Giai đoạn 0 · Nhập môn</b> trước (1–2 tuần) để phát âm đúng từ đầu.${passed ? ` Phần từ vựng đạt đến HSK ${passed}, học xong Nhập môn thì làm lại kiểm tra này để xếp lên giai đoạn sau.` : ""}`
+              : target === 1 ? `Đạt phần pinyin, có thể <b>bỏ qua Giai đoạn 0</b> và bắt đầu từ HSK 1. Các bài Nhập môn vẫn mở để xem lại khi cần.`
+              : `Đạt phần pinyin và từ vựng đến HSK ${passed}, có thể bắt đầu từ <b>${esc(tg.name)} · ${esc(tg.title)}</b>. Các giai đoạn trước vẫn mở để xem lại, từ ở đó không tự thêm vào bộ thẻ.`}</p>
+            <div class="row">${skip ? `<button class="btn btn-primary" id="place">${target === 1 ? "Bỏ qua Nhập môn, vào HSK 1" : `Vào ${esc(tg.name)} · ${esc(tg.title)}`}</button><a class="btn" href="#/path/0">Học từ Nhập môn</a>` : `<a class="btn btn-primary" href="#/step/s0-1">Bắt đầu Bài 1</a>`}</div></div>`;
           const pl = box.querySelector("#place");
           if (pl) pl.onclick = () => { ps().placed = Math.max(ps().placed || 0, target); Store.save(); location.hash = `#/path/${target}`; };
         }

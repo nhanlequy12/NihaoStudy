@@ -169,7 +169,7 @@
       const host = [...hz].length === 1 ? hostOf(hz) : null;
       html = `<div class="lk-head"><div class="lk-hz zh" id="lk-hd" lang="zh-CN">${esc(hz)}</div><div class="lk-meta"><div class="muted">Chưa có trong dữ liệu</div></div>
         <button type="button" class="btn btn-icon btn-sm lk-x" data-lk="close" aria-label="Đóng">${ic("x")}</button></div>
-        ${host ? `<p class="lk-vi">Chữ này có trong từ <button type="button" class="lk-link zh" data-lk-go="${esc(host.hz)}">${esc(host.hz)}</button> <span class="muted">(${pyHtml(host.py)}: ${esc(host.vi)})</span></p>` : `<p class="lk-vi muted small">Bạn vẫn có thể nghe và luyện viết chữ này.</p>`}
+        ${host ? `<p class="lk-vi">Chữ này có trong từ <button type="button" class="lk-link zh" data-lk-go="${esc(host.hz)}">${esc(host.hz)}</button> <span class="muted">(${pyHtml(host.py)}: ${esc(host.vi)})</span></p>` : `<p class="lk-vi muted small">Vẫn nghe và luyện viết được chữ này.</p>`}
         <div class="lk-actions">${say}${write}${dict}</div>`;
     } else {
       const chars = [...w.hz];
@@ -341,7 +341,7 @@
     const card = document.createElement("div");
     card.className = "card mt";
     card.innerHTML = `<h3 style="margin-top:0">Tra nhanh khi chạm vào chữ</h3>
-      <label class="row" style="gap:10px;align-items:center"><input type="checkbox" id="lk-setting" ${enabled() ? "checked" : ""}> <span>Chạm vào chữ Hán trong bài đọc, hội thoại, câu ví dụ và từ điển để xem pinyin, Hán Việt, nghĩa. Luôn tắt trong bài kiểm tra và luyện tập.</span></label>`;
+      <label class="row" style="gap:10px;flex-wrap:nowrap;align-items:center"><input type="checkbox" style="flex-shrink:0" id="lk-setting" ${enabled() ? "checked" : ""}> <span>Chạm vào chữ Hán trong bài đọc, hội thoại, câu ví dụ và từ điển để xem pinyin, Hán Việt, nghĩa. Luôn tắt trong bài kiểm tra và luyện tập.</span></label>`;
     view.appendChild(card);
     card.querySelector("#lk-setting").onchange = (e) => { setEnabled(e.target.checked); toast(e.target.checked ? "Đã bật tra nhanh" : "Đã tắt tra nhanh"); };
   }

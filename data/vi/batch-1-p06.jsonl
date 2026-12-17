@@ -6,7 +6,7 @@
 {"hz":"全年","vi":"cả năm, suốt năm","hv":"toàn niên","pos_vi":"danh từ","ex":["这里全年都很热。","Zhèlǐ quánnián dōu hěn rè.","Ở đây nóng quanh năm."]}
 {"hz":"那会儿","vi":"lúc đó, hồi ấy (khẩu ngữ)","hv":"na hội nhi","pos_vi":"đại từ","ex":["那会儿我还没结婚。","Nàhuìr wǒ hái méi jiéhūn.","Hồi đó tôi chưa lấy vợ."]}
 {"hz":"外卖","vi":"đồ ăn mang đi, đồ ăn giao tận nơi; gọi đồ ăn","hv":"ngoại mại","pos_vi":"danh từ, động từ","ex":["今晚我们叫外卖吧。","Jīnwǎn wǒmen jiào wàimài ba.","Tối nay mình gọi đồ ăn ngoài đi."]}
-{"hz":"方便面","vi":"mì ăn liền, mì tôm","hv":"phương tiện diện","pos_vi":"danh từ","ex":["别老吃方便面。","Bié lǎo chī fāngbiànmiàn.","Đừng ăn mì tôm suốt thế."]}
+{"hz":"方便面","vi":"mì ăn liền, mì tôm","hv":"phương tiện miến","pos_vi":"danh từ","ex":["别老吃方便面。","Bié lǎo chī fāngbiànmiàn.","Đừng ăn mì tôm suốt thế."]}
 {"hz":"球鞋","vi":"giày thể thao","hv":"cầu hài","pos_vi":"danh từ","ex":["我买了一双新球鞋。","Wǒ mǎi le yì shuāng xīn qiúxié.","Tôi mua một đôi giày thể thao mới."]}
 {"hz":"交朋友","vi":"kết bạn","hv":"giao bằng hữu","pos_vi":"động từ","ex":["我想跟你交朋友。","Wǒ xiǎng gēn nǐ jiāo péngyou.","Tôi muốn kết bạn với bạn."]}
 {"hz":"一路顺风","vi":"thượng lộ bình an, đi đường thuận lợi (lời chúc)","hv":"nhất lộ thuận phong","pos_vi":"thành ngữ","ex":["祝你一路顺风！","Zhù nǐ yílù shùnfēng!","Chúc bạn lên đường thuận lợi!"]}
@@ -68,7 +68,7 @@
 {"hz":"极了","vi":"cực kỳ, hết sức, vô cùng (sau tính từ)","hv":"cực liễu","pos_vi":"trợ từ","ex":["这里的菜好吃极了！","Zhèlǐ de cài hǎochī jíle!","Đồ ăn ở đây ngon tuyệt!"]}
 {"hz":"下来","vi":"xuống (về phía người nói); (sau động từ) xuống, lại, tiếp tục","hv":"hạ lai","pos_vi":"động từ","ex":["你快下来吧！","Nǐ kuài xiàlai ba!","Bạn mau xuống đây đi!"]}
 {"hz":"区","vi":"khu, khu vực; quận","hv":"khu","pos_vi":"danh từ","ex":["我住在海淀区。","Wǒ zhù zài Hǎidiàn qū.","Tôi sống ở quận Hải Điến."]}
-{"hz":"里面","vi":"bên trong, phía trong","hv":"lí diện","pos_vi":"phương vị từ","ex":["里面有人吗？","Lǐmiàn yǒu rén ma?","Bên trong có ai không?"]}
+{"hz":"里面","vi":"bên trong, phía trong","hv":"lý diện","pos_vi":"phương vị từ","ex":["里面有人吗？","Lǐmiàn yǒu rén ma?","Bên trong có ai không?"]}
 {"hz":"按","vi":"ấn, bấm; theo, dựa theo","hv":"án","pos_vi":"động từ, giới từ","ex":["请按这个按钮。","Qǐng àn zhège ànniǔ.","Xin hãy bấm nút này."]}
 {"hz":"线","vi":"sợi, chỉ, dây; đường, tuyến","hv":"tuyến","pos_vi":"danh từ, lượng từ","ex":["地铁二号线到这儿。","Dìtiě èr hào xiàn dào zhèr.","Tàu điện ngầm tuyến số hai tới đây."]}
 {"hz":"伤","vi":"vết thương; làm bị thương, tổn thương","hv":"thương","pos_vi":"danh từ, động từ","ex":["他的腿受伤了。","Tā de tuǐ shòushāng le.","Chân anh ấy bị thương rồi."]}

@@ -15,13 +15,14 @@ Mọi giá trị dưới đây là biến CSS trong `css/tokens.css` (`:root` v�
 | `--primary` (đỏ son) | Chỉ cho **một** hành động chính mỗi màn hình, huy hiệu đếm thẻ |
 | `--green` / `--danger` / `--gold` / `--blue` | Đúng, sai, đang học/nhắc nhở, thông tin |
 | `--tone1`…`--tone5` | Màu thanh điệu của pinyin (1 xanh dương, 2 xanh lá, 3 tím, 4 đỏ, nhẹ xám đậm) |
-| `--hero-from`, `--hero-to`, `--hero-ink`, `--hero-sub` | Khối giới thiệu trang chủ; bản tối dịu hơn, không đỏ chói |
+| `--hero-from`, `--hero-to`, `--hero-ink`, `--hero-sub` | Khối kêu gọi cuối trang giới thiệu |
+| `--selected`, `--on-selected` | Mục đang chọn: tab, chip, đáp án đã chọn, số câu, nút cài đặt |
 
 Giao diện sáng/tối: người dùng chọn trong thanh bên hoặc Cài đặt; lần đầu theo hệ điều hành. Thanh trạng thái điện thoại (`theme-color`) đổi theo.
 
 ## Chữ
 
-- Giao diện: **Be Vietnam Pro**. Chữ Hán: **Noto Sans SC** (`.zh`), chữ Khải cho trang trí (`.zh-serif`).
+- Giao diện: **Be Vietnam Pro**, đậm tối đa 700. Link phông con chứa ǎ ǐ ǒ ǔ ǚ phải đứng trước link phông chính. Chữ Hán: **Noto Sans SC** (`.zh`), chữ Khải cho trang trí (`.zh-serif`).
 - Cỡ chữ Hán nhân với `--zh-scale` (Cài đặt → Cỡ chữ Hán: 1 / 1,2 / 1,4).
 - Tiêu đề `text-wrap: balance`; đoạn mô tả tối đa ~68 ký tự một dòng.
 
@@ -50,7 +51,7 @@ Bộ icon nét mảnh 24×24 vẽ riêng trong `js/ui.js`, nét 1,8, gọi bằn
 
 - **Máy tính**: thanh bên 3 nhóm. *Học*: Trang chủ, Bài học, Từ vựng, Hội thoại, Đọc hiểu, Bộ thủ, Pinyin, Lộ trình. *Luyện*: Luyện tập (menu bung ra), Ôn tập, Luyện viết, Luyện nói, Thi thử. *Công cụ*: Sổ tay, Từ điển, Cài đặt, Nguồn dữ liệu.
 - **Điện thoại**: thanh tab 5 mục (Trang chủ, Học, Ôn tập, Luyện tập, Thêm). Các trang nhóm Học có **dải chip** ở đầu trang: Bài học · Từ vựng · Hội thoại · Đọc hiểu · Bộ thủ · Pinyin.
-- **Luyện tập**: 8 dạng bài, mỗi dòng có lựa chọn HSK 2.0 / HSK 3.0; chuẩn dùng gần nhất được nhớ lại.
+- **Luyện tập**: 10 dạng bài, mỗi dòng có lựa chọn HSK 2.0 / HSK 3.0; chuẩn dùng gần nhất được nhớ lại.
 
 ## Chuyển động
 

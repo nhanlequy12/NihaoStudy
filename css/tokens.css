@@ -38,6 +38,8 @@
   --radius-sm: 12px;
   --radius: 16px;
   --radius-lg: 22px;
+  /* Đang chọn (tab, chip, đáp án đã chọn): nền mực ở mọi nơi; đỏ son chỉ cho nút chính */
+  --selected: var(--text); --on-selected: var(--bg);
   /* Khoảng cách: thang 4px */
   --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px;
   /* Khối giới thiệu trang chủ */
@@ -48,6 +50,7 @@
   --font: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-zh: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-zh-serif: "KaiTi", "STKaiti", "Kaiti SC", "Noto Sans SC", serif;
+  --font-mix: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; /* chữ Việt, pinyin lẫn chữ Hán trong một dòng */
   --zh-scale: 1;
   --sidebar-w: 248px;
   --topbar-h: 56px;

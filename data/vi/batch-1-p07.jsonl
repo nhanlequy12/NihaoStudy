@@ -12,7 +12,7 @@
 {"hz":"皮","vi":"da, vỏ; da thuộc; (trẻ con) nghịch ngợm","hv":"bì","pos_vi":"danh từ, tính từ","ex":["苹果皮也可以吃。","Píngguǒ pí yě kěyǐ chī.","Vỏ táo cũng ăn được."]}
 {"hz":"代","vi":"thay, thay thế, thay mặt; đời, thế hệ; thời đại","hv":"đại","pos_vi":"động từ, danh từ","ex":["请代我问好。","Qǐng dài wǒ wènhǎo.","Cho tôi gửi lời hỏi thăm."]}
 {"hz":"下面","vi":"phía dưới, bên dưới; tiếp theo, sau đây","hv":"hạ diện","pos_vi":"phương vị từ","ex":["下面请王老师讲话。","Xiàmiàn qǐng Wáng lǎoshī jiǎnghuà.","Tiếp theo xin mời thầy Vương phát biểu."]}
-{"hz":"期","vi":"kỳ, thời kỳ, thời hạn; (lượng từ cho số báo, khóa học) kỳ, số","hv":"kì","pos_vi":"danh từ, lượng từ","ex":["这本杂志一个月出一期。","Zhè běn zázhì yí ge yuè chū yì qī.","Tạp chí này mỗi tháng ra một số."]}
+{"hz":"期","vi":"kỳ, thời kỳ, thời hạn; (lượng từ cho số báo, khóa học) kỳ, số","hv":"kỳ","pos_vi":"danh từ, lượng từ","ex":["这本杂志一个月出一期。","Zhè běn zázhì yí ge yuè chū yì qī.","Tạp chí này mỗi tháng ra một số."]}
 {"hz":"调","vi":"điều động, chuyển (công tác); giọng, điệu; (đọc tiáo: điều chỉnh, pha trộn)","hv":"điều","pos_vi":"động từ, danh từ","ex":["他被调到北京了。","Tā bèi diào dào Běijīng le.","Anh ấy được điều đến Bắc Kinh rồi."]}
 {"hz":"美好","vi":"tốt đẹp, đẹp đẽ","hv":"mỹ hảo","pos_vi":"tính từ","ex":["祝你有美好的一天！","Zhù nǐ yǒu měihǎo de yì tiān!","Chúc bạn một ngày tốt đẹp!"]}
 {"hz":"抓住","vi":"nắm chặt, tóm được, bắt được; nắm bắt (cơ hội)","hv":"trảo trú","pos_vi":"động từ","ex":["要抓住这个机会。","Yào zhuāzhù zhège jīhuì.","Phải nắm lấy cơ hội này."]}
@@ -92,7 +92,7 @@
 {"hz":"福","vi":"phúc, hạnh phúc, may mắn","hv":"phúc","pos_vi":"danh từ","ex":["春节门上贴福字。","Chūnjié mén shàng tiē fú zì.","Tết dán chữ Phúc lên cửa."]}
 {"hz":"补","vi":"vá, sửa; bù, bổ sung; bồi bổ","hv":"bổ","pos_vi":"động từ","ex":["我要补一下课。","Wǒ yào bǔ yíxià kè.","Tôi phải học bù một chút."]}
 {"hz":"赶到","vi":"vội đến, chạy đến kịp","hv":"cản đáo","pos_vi":"động từ","ex":["他及时赶到了。","Tā jíshí gǎndào le.","Anh ấy đã đến kịp lúc."]}
-{"hz":"长期","vi":"lâu dài, dài hạn","hv":"trường kì","pos_vi":"tính từ","ex":["这是一个长期计划。","Zhè shì yí ge chángqī jìhuà.","Đây là một kế hoạch dài hạn."]}
+{"hz":"长期","vi":"lâu dài, dài hạn","hv":"trường kỳ","pos_vi":"tính từ","ex":["这是一个长期计划。","Zhè shì yí ge chángqī jìhuà.","Đây là một kế hoạch dài hạn."]}
 {"hz":"相比","vi":"so với, so sánh","hv":"tương tỉ","pos_vi":"động từ","ex":["和去年相比，今年更热。","Hé qùnián xiāngbǐ, jīnnián gèng rè.","So với năm ngoái, năm nay nóng hơn."]}
 {"hz":"深入","vi":"đi sâu vào; sâu sắc, thấu đáo","hv":"thâm nhập","pos_vi":"động từ, tính từ","ex":["我们要深入了解学生。","Wǒmen yào shēnrù liǎojiě xuésheng.","Chúng ta cần hiểu sâu về học sinh."]}
 {"hz":"情感","vi":"tình cảm, cảm xúc","hv":"tình cảm","pos_vi":"danh từ","ex":["他很少表达情感。","Tā hěn shǎo biǎodá qínggǎn.","Anh ấy ít khi bày tỏ cảm xúc."]}

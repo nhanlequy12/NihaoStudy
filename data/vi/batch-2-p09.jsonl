@@ -56,14 +56,14 @@
 {"hz":"对应","vi":"tương ứng, đối ứng","hv":"đối ứng","pos_vi":"động từ, tính từ","ex":["这个汉语词没有完全对应的越南语词。","Zhège Hànyǔ cí méiyǒu wánquán duìyìng de Yuènányǔ cí.","Từ tiếng Trung này không có từ tiếng Việt tương ứng hoàn toàn."]}
 {"hz":"明亮","vi":"sáng sủa, sáng ngời","hv":"minh lượng","pos_vi":"tính từ","ex":["新教室又大又明亮。","Xīn jiàoshì yòu dà yòu míngliàng.","Phòng học mới vừa rộng vừa sáng sủa."]}
 {"hz":"总数","vi":"tổng số","hv":"tổng số","pos_vi":"danh từ","ex":["参加比赛的人总数是两百。","Cānjiā bǐsài de rén zǒngshù shì liǎngbǎi.","Tổng số người tham gia cuộc thi là hai trăm."]}
-{"hz":"大于","vi":"lớn hơn","hv":"đại ư","pos_vi":"động từ","ex":["五大于三。","Wǔ dàyú sān.","Năm lớn hơn ba."]}
+{"hz":"大于","vi":"lớn hơn","hv":"đại vu","pos_vi":"động từ","ex":["五大于三。","Wǔ dàyú sān.","Năm lớn hơn ba."]}
 {"hz":"迷信","vi":"mê tín; tin mù quáng","hv":"mê tín","pos_vi":"danh từ, động từ","ex":["我奶奶有点儿迷信。","Wǒ nǎinai yǒudiǎnr míxìn.","Bà tôi hơi mê tín."]}
 {"hz":"水库","vi":"hồ chứa nước, đập nước","hv":"thủy khố","pos_vi":"danh từ","ex":["这个水库给全城供水。","Zhège shuǐkù gěi quán chéng gōngshuǐ.","Hồ chứa này cung cấp nước cho cả thành phố."]}
 {"hz":"成效","vi":"hiệu quả, kết quả","hv":"thành hiệu","pos_vi":"danh từ","ex":["新方法很有成效。","Xīn fāngfǎ hěn yǒu chéngxiào.","Phương pháp mới rất có hiệu quả."]}
 {"hz":"保养","vi":"bảo dưỡng; giữ gìn sức khỏe, chăm sóc (da)","hv":"bảo dưỡng","pos_vi":"động từ","ex":["汽车要定期保养。","Qìchē yào dìngqī bǎoyǎng.","Ô tô phải bảo dưỡng định kỳ."]}
 {"hz":"转让","vi":"chuyển nhượng, sang nhượng","hv":"chuyển nhượng","pos_vi":"động từ","ex":["这家店要转让了。","Zhè jiā diàn yào zhuǎnràng le.","Cửa hàng này sắp sang nhượng."]}
 {"hz":"动员","vi":"động viên, vận động, huy động","hv":"động viên","pos_vi":"động từ","ex":["学校动员学生参加植树活动。","Xuéxiào dòngyuán xuésheng cānjiā zhíshù huódòng.","Nhà trường vận động học sinh tham gia hoạt động trồng cây."]}
-{"hz":"火腿","vi":"giăm bông, thịt dăm bông","hv":"hỏa thối","pos_vi":"danh từ","ex":["早饭我吃了一个火腿三明治。","Zǎofàn wǒ chī le yí ge huǒtuǐ sānmíngzhì.","Bữa sáng tôi ăn một chiếc bánh mì kẹp giăm bông."]}
+{"hz":"火腿","vi":"giăm bông, thịt dăm bông","hv":"hỏa thoái","pos_vi":"danh từ","ex":["早饭我吃了一个火腿三明治。","Zǎofàn wǒ chī le yí ge huǒtuǐ sānmíngzhì.","Bữa sáng tôi ăn một chiếc bánh mì kẹp giăm bông."]}
 {"hz":"工艺","vi":"thủ công mỹ nghệ; công nghệ, quy trình sản xuất","hv":"công nghệ","pos_vi":"danh từ","ex":["这件工艺品是手工做的。","Zhè jiàn gōngyìpǐn shì shǒugōng zuò de.","Món đồ mỹ nghệ này được làm bằng tay."]}
 {"hz":"神情","vi":"thần sắc, vẻ mặt","hv":"thần tình","pos_vi":"danh từ","ex":["他的神情看起来很紧张。","Tā de shénqíng kàn qǐlai hěn jǐnzhāng.","Vẻ mặt anh ấy trông rất căng thẳng."]}
 {"hz":"增多","vi":"tăng thêm, nhiều lên","hv":"tăng đa","pos_vi":"động từ","ex":["来这里旅游的人逐渐增多了。","Lái zhèlǐ lǚyóu de rén zhújiàn zēngduō le.","Người đến đây du lịch ngày càng nhiều lên."]}
@@ -77,7 +77,7 @@
 {"hz":"配套","vi":"đồng bộ, thành bộ; phối hợp đồng bộ","hv":"phối sáo","pos_vi":"tính từ, động từ","ex":["这个小区的配套设施很完善。","Zhège xiǎoqū de pèitào shèshī hěn wánshàn.","Tiện ích đồng bộ của khu dân cư này rất hoàn chỉnh."]}
 {"hz":"公式","vi":"công thức","hv":"công thức","pos_vi":"danh từ","ex":["这道题要用这个公式来算。","Zhè dào tí yào yòng zhège gōngshì lái suàn.","Bài này phải dùng công thức này để tính."]}
 {"hz":"驾照","vi":"bằng lái xe","hv":"giá chiếu","pos_vi":"danh từ","ex":["我去年考到了驾照。","Wǒ qùnián kǎo dào le jiàzhào.","Năm ngoái tôi đã thi đỗ bằng lái xe."]}
-{"hz":"水分","vi":"lượng nước, độ ẩm; (nghĩa bóng) phần phóng đại, thổi phồng","hv":"thủy phân","pos_vi":"danh từ","ex":["这种水果水分很多。","Zhè zhǒng shuǐguǒ shuǐfèn hěn duō.","Loại trái cây này rất nhiều nước."]}
+{"hz":"水分","vi":"lượng nước, độ ẩm; (nghĩa bóng) phần phóng đại, thổi phồng","hv":"thủy phần","pos_vi":"danh từ","ex":["这种水果水分很多。","Zhè zhǒng shuǐguǒ shuǐfèn hěn duō.","Loại trái cây này rất nhiều nước."]}
 {"hz":"辈","vi":"thế hệ, lớp, bậc; đời (lượng từ)","hv":"bối","pos_vi":"danh từ, lượng từ","ex":["我和他是同一辈的人。","Wǒ hé tā shì tóng yí bèi de rén.","Tôi và anh ấy là người cùng thế hệ."]}
 {"hz":"单一","vi":"đơn nhất, đơn điệu, chỉ một","hv":"đơn nhất","pos_vi":"tính từ","ex":["他的饮食太单一了。","Tā de yǐnshí tài dānyī le.","Chế độ ăn của anh ấy quá đơn điệu."]}
 {"hz":"治理","vi":"cai trị, quản lý; xử lý, khắc phục (ô nhiễm…)","hv":"trị lý","pos_vi":"động từ","ex":["政府正在治理这条河的污染。","Zhèngfǔ zhèngzài zhìlǐ zhè tiáo hé de wūrǎn.","Chính phủ đang xử lý ô nhiễm của con sông này."]}

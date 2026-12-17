@@ -390,7 +390,7 @@
     return errs;
   }
 
-  // ---------- Pinyin: chấp nhận "ni3" và "nǐ" (cần đúng thanh; thanh nhẹ tuỳ ý; 一/不 nhận cả thanh gốc lẫn biến điệu) ----------
+  // ---------- Pinyin: chấp nhận "ni3" và "nǐ" (cần đúng thanh; thanh nhẹ tùy ý; 一/不 nhận cả thanh gốc lẫn biến điệu) ----------
   const MARK = {};
   "āáǎà|ēéěè|īíǐì|ōóǒò|ūúǔù|ǖǘǚǜ".split("|").forEach((g, i) => [...g].forEach((c, t) => (MARK[c] = ["a", "e", "i", "o", "u", "ü"][i] + (t + 1))));
   function analyze(str) {
@@ -404,7 +404,7 @@
     }
     return { letters, tone };
   }
-  const SYL_RE = /[bpmfdtnlgkhjqxzcsryw]?h?[aeiouü]+(?:ngr|nr|ng|n|r)?/g;
+  const SYL_RE = /[bpmfdtnlgkhjqxzcsryw]?h?[aeiouü]+(?:(?:ngr|nr|ng|n|r)(?![aeiouü]))?/g;
   function pyTarget(w) {
     let letters = "";
     const spans = [], tone = {};
@@ -450,7 +450,7 @@
     const c = catOf(o);
     const g = gloss1(o);
     if (c === "m") return `lượng từ «${g}», không dùng cho danh từ trong câu này.`;
-    return `nghĩa là «${g}», đặt vào câu thì không hợp nghĩa.`;
+    return `nghĩa là «${g}», không hợp nghĩa câu này.`;
   };
   function filled(it, cls) { return `${esc(it.before)}<mark class="fl-hit ${cls || ""}">${esc(it.hz)}</mark>${esc(it.after)}`; }
 
@@ -460,8 +460,8 @@
     P().setup(box, {
       std,
       counts: [10, 15, 20],
-      intro: "Mỗi câu thiếu một từ. Chọn hoặc gõ từ còn thiếu vào chỗ trống.",
-      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó</summary><b>Dễ:</b> chọn 1 trong 4 từ, có nghĩa của câu và pinyin của từng từ. <b>Vừa:</b> chọn 1 trong 4 từ chỉ có chữ Hán, nghĩa câu để trong gợi ý. <b>Khó:</b> tự gõ từ còn thiếu bằng chữ Hán hoặc pinyin, có nghĩa của câu.<br>Pinyin gõ số thanh (<span class="kbd">xue2xi2</span>) hay dấu (<span class="kbd">xuéxí</span>) đều được, <span class="kbd">v</span> thay cho ü. Chọn bằng phím A–D hoặc 1–4, <span class="kbd">Enter</span> để qua câu.</details>`,
+      intro: "Câu lấy từ ví dụ trong từ vựng của cấp đã chọn, mỗi câu khuyết một từ. Mỗi câu đúng được 10 điểm.",
+      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó</summary><b>Dễ:</b> chọn 1 trong 4 từ, có nghĩa của câu và pinyin của từng từ. <b>Vừa:</b> chọn 1 trong 4 từ chỉ có chữ Hán, nghĩa câu để trong gợi ý. <b>Khó:</b> tự gõ từ còn thiếu bằng chữ Hán hoặc pinyin, có nghĩa của câu.<br>Pinyin gõ số thanh (<span class="kbd">xue2xi2</span>) hay dấu (<span class="kbd">xuéxí</span>) đều được, <span class="kbd">v</span> thay cho ü. Phím <span class="kbd">A</span>–<span class="kbd">D</span> hoặc <span class="kbd">1</span>–<span class="kbd">4</span> để chọn, <span class="kbd">Enter</span> sang câu tiếp.</details>`,
       bestKeyOf: (v) => `fill:${std}:${v.level}:${v.diff}`,
       onStart: (v) => {
         const pool = itemsOf(std, v.level);
@@ -501,7 +501,7 @@
         const check = () => {
           if (box.querySelector("#next")) return;
           const v = inp.value.trim();
-          if (!v) { inp.focus(); toast("Hãy gõ từ còn thiếu trước", { type: "info" }); return; }
+          if (!v) { inp.focus(); toast("Chưa gõ từ còn thiếu", { type: "info" }); return; }
           inp.readOnly = true; box.querySelector("#check").disabled = true;
           const j = judgeTyped(v, it);
           verdict(it, j.ok, j);
@@ -533,7 +533,7 @@
       const ans = it.opts[0];
       let note = "";
       if (!ok) {
-        note = info.picked ? `Bạn chọn ${info.picked}, đúng là ${it.hz}` : `Bạn gõ «${info.typed}», đúng là ${it.hz}`;
+        note = info.picked ? `Đã chọn ${info.picked}, đúng là ${it.hz}` : `Đã gõ «${info.typed}», đúng là ${it.hz}`;
         wrong.push({ hz: it.zh, py: it.py, vi: it.vi, say: it.zh, note });
       }
       const sent = box.querySelector("#flsent");
@@ -541,11 +541,11 @@
       const hint = box.querySelector(".fl-hint"); if (hint) hint.open = true;
       let typedLine = "";
       if (hard && !ok) {
-        if (info.kind === "py" && info.tone) typedLine = `Bạn gõ đúng âm nhưng chưa đúng thanh. Pinyin của từ: ${esc(ans.py)}.`;
+        if (info.kind === "py" && info.tone) typedLine = `Đúng âm nhưng sai hoặc thiếu thanh. Pinyin đúng: ${esc(ans.py)}.`;
         else if (info.kind === "hz") {
           const tw = info.typed && P().lookup(info.typed);
-          typedLine = tw ? `Bạn gõ ${esc(tw.hz)} (${esc(tw.py)} – ${esc(gloss1(tw))}); câu này cần đúng từ ${esc(it.hz)}.` : `Bạn gõ «${esc(info.typed)}»; câu này cần từ ${esc(it.hz)}.`;
-        } else typedLine = `Bạn gõ «${esc(info.typed)}»; câu này cần từ ${esc(it.hz)} (${esc(ans.py)}).`;
+          typedLine = tw ? `Đã gõ ${esc(tw.hz)} (${esc(tw.py)}, ${esc(gloss1(tw))}), câu này cần từ ${esc(it.hz)}.` : `Đã gõ «${esc(info.typed)}», câu này cần từ ${esc(it.hz)}.`;
+        } else typedLine = `Đã gõ «${esc(info.typed)}», câu này cần từ ${esc(it.hz)} (${esc(ans.py)}).`;
       } else if (hard && ok && info.kind === "py") typedLine = `Chữ Hán: ${esc(it.hz)}.`;
       const ds = it.opts.slice(1);
       const fb = box.querySelector("#fb");

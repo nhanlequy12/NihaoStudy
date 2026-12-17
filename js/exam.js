@@ -70,7 +70,7 @@
         { key: "listening", name: "一、听力", vi: "Nghe hiểu", minutes: 30, parts: [
           { name: "第一部分", vi: "Nghe một đoạn ngắn, phán đoán nhận định ★ đúng (✓) hay sai (✗). Chỉ phát một lần.", type: "l_tf_long", n: 10 },
           { name: "第二部分", vi: "Nghe hội thoại hai câu và câu hỏi, chọn đáp án đúng trong 4 lựa chọn.", type: "l_dialog_q", n: 15 },
-          { name: "第三部分", vi: "Nghe hội thoại hoặc đoạn văn dài, chọn câu đúng với nội dung.", type: "l_dialog_long", n: 20 },
+          { name: "第三部分", vi: "Nghe hội thoại dài, chọn câu đúng với nội dung. Đề thật có thêm đoạn văn.", type: "l_dialog_long", n: 20 },
         ] },
         { key: "reading", name: "二、阅读", vi: "Đọc hiểu", minutes: 40, parts: [
           { name: "第一部分", vi: "Chọn từ trong nhóm A–F điền vào chỗ trống.", type: "r_cloze", n: 10 },
@@ -79,7 +79,7 @@
         ] },
         { key: "writing", name: "三、书写", vi: "Viết", minutes: 25, parts: [
           { name: "第一部分", vi: "Sắp xếp các từ cho sẵn thành câu đúng.", type: "w_order", n: 10 },
-          { name: "第二部分", vi: "Dùng từ cho sẵn viết một câu. Đề thật kèm tranh và do giám khảo chấm; ở đây máy chỉ kiểm tra sơ bộ.", type: "w_sentence", n: 5 },
+          { name: "第二部分", vi: "Dùng từ cho sẵn viết một câu. Đề thật kèm tranh và do giám khảo chấm, ở đây máy chỉ kiểm tra sơ bộ.", type: "w_sentence", n: 5 },
         ] },
       ],
     },
@@ -88,16 +88,16 @@
       sections: [
         { key: "listening", name: "一、听力", vi: "Nghe hiểu", minutes: 30, parts: [
           { name: "第一部分", vi: "Nghe hội thoại ngắn và câu hỏi, chọn đáp án đúng trong 4 lựa chọn. Chỉ phát một lần.", type: "l_dialog_q", n: 20 },
-          { name: "第二部分", vi: "Nghe hội thoại dài hoặc đoạn độc thoại, chọn câu đúng với nội dung.", type: "l_dialog_long", n: 25 },
+          { name: "第二部分", vi: "Nghe hội thoại dài, chọn câu đúng với nội dung. Đề thật có thêm đoạn độc thoại.", type: "l_dialog_long", n: 25 },
         ] },
         { key: "reading", name: "二、阅读", vi: "Đọc hiểu", minutes: 45, parts: [
-          { name: "第一部分", vi: "Chọn từ thích hợp điền vào chỗ trống trong đoạn văn (nhóm đáp án dùng chung).", type: "r_cloze", n: 15 },
+          { name: "第一部分", vi: "Chọn từ trong nhóm A–F điền vào chỗ trống của từng câu. Đề thật điền vào đoạn văn.", type: "r_cloze", n: 15 },
           { name: "第二部分", vi: "Đọc đoạn văn ngắn, chọn câu phù hợp với nội dung.", type: "r_passage", n: 10 },
           { name: "第三部分", vi: "Đọc đoạn văn dài, trả lời câu hỏi theo nội dung.", type: "r_passage", n: 20 },
         ] },
         { key: "writing", name: "三、书写", vi: "Viết", minutes: 40, parts: [
           { name: "第一部分", vi: "Sắp xếp các từ cho sẵn thành câu đúng.", type: "w_order", n: 8 },
-          { name: "第二部分", vi: "Viết đoạn văn khoảng 80 chữ: câu 99 dùng đủ 5 từ cho sẵn; câu 100 đề thật cho một bức tranh, ở đây thay bằng một chủ đề kèm từ gợi ý. Máy chỉ kiểm tra độ dài và từ bắt buộc; đề thật do giám khảo chấm.", type: "w_paragraph", n: 2 },
+          { name: "第二部分", vi: "Viết đoạn văn khoảng 80 chữ: câu 99 dùng đủ 5 từ cho sẵn; câu 100 viết theo chủ đề kèm từ gợi ý (đề thật cho một bức tranh). Máy chỉ kiểm tra độ dài và từ bắt buộc, đề thật do giám khảo chấm.", type: "w_paragraph", n: 2 },
         ] },
       ],
     },
@@ -106,9 +106,9 @@
       name: "HSK 6", total: 300, pass: 180, plays: 1, choices: 4, questions: 101, minutes: 135,
       sections: [
         { key: "listening", name: "一、听力", vi: "Nghe hiểu", minutes: 35, parts: [
-          { name: "第一部分", vi: "Nghe một đoạn ngắn, chọn câu đúng với nội dung trong 4 lựa chọn. Chỉ phát một lần.", type: "l_dialog_long", n: 15 },
-          { name: "第二部分", vi: "Nghe phỏng vấn (đề thật 3 bài, mỗi bài 5 câu hỏi), chọn đáp án đúng. Ở đây dùng hội thoại dài của bài học.", type: "l_dialog_long", n: 15 },
-          { name: "第三部分", vi: "Nghe đoạn văn dài, chọn câu đúng với nội dung.", type: "l_dialog_long", n: 20 },
+          { name: "第一部分", vi: "Nghe một đoạn hội thoại, chọn câu đúng với nội dung trong 4 lựa chọn. Chỉ phát một lần. Đề thật dùng đoạn văn ngắn.", type: "l_dialog_long", n: 15 },
+          { name: "第二部分", vi: "Nghe phỏng vấn (đề thật 3 bài, mỗi bài 5 câu hỏi), chọn đáp án đúng. Ở đây dùng hội thoại trong bài học.", type: "l_dialog_long", n: 15 },
+          { name: "第三部分", vi: "Nghe hội thoại dài, chọn câu đúng với nội dung. Đề thật dùng đoạn văn dài.", type: "l_dialog_long", n: 20 },
         ] },
         { key: "reading", name: "二、阅读", vi: "Đọc hiểu", minutes: 50, parts: [
           { name: "第一部分", vi: "Chọn câu có lỗi sai (语病) trong 4 câu A–D.", type: "r_error", n: 10 },
@@ -117,7 +117,7 @@
           { name: "第四部分", vi: "Đọc đoạn văn dài, trả lời câu hỏi theo nội dung.", type: "r_passage", n: 20 },
         ] },
         { key: "writing", name: "三、书写", vi: "Viết", minutes: 45, parts: [
-          { name: "第一部分", vi: "缩写: đọc bài trong 10 phút (không ghi chép), bài sẽ ẩn đi; rồi viết tóm tắt khoảng 400 chữ, tự đặt tiêu đề, không thêm ý của mình. Đề thật 1.000 chữ và do giám khảo chấm; máy chỉ kiểm tra độ dài và ý chính.", type: "w_summary", n: 1 },
+          { name: "第一部分", vi: "缩写: đọc bài trong 10 phút (không ghi chép), sau đó bài ẩn đi và viết tóm tắt, tự đặt tiêu đề, không thêm ý riêng. Đề thật đọc 1.000 chữ, viết khoảng 400 chữ và do giám khảo chấm. Ở đây bài ngắn hơn, máy chỉ kiểm tra độ dài và ý chính.", type: "w_summary", n: 1 },
         ] },
       ],
     },

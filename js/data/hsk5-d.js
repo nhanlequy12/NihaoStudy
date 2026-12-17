@@ -373,7 +373,7 @@
     { hz: "妇女", py: "fùnǚ", hv: "phụ nữ", vi: "phụ nữ", pos: "danh từ", ex: ["三月八日是妇女节。", "Sān yuè bā rì shì Fùnǚjié.", "Ngày 8 tháng 3 là ngày Phụ nữ."], l: 115 },
     // ---- Bài 116: Công việc & nghề nghiệp ----
     { hz: "打工", py: "dǎgōng", hv: "đả công", vi: "làm thuê, làm thêm", pos: "động từ", ex: ["放假的时候我在饭店打工。", "Fàngjià de shíhou wǒ zài fàndiàn dǎgōng.", "Lúc được nghỉ, tôi làm thêm ở nhà hàng."], l: 116 },
-    { hz: "干活儿", py: "gànhuór", hv: "can hoạt nhi", vi: "làm việc, làm lụng (khẩu ngữ)", pos: "động từ", ex: ["他干活儿又快又好。", "Tā gànhuór yòu kuài yòu hǎo.", "Anh ấy làm việc vừa nhanh vừa tốt."], l: 116 },
+    { hz: "干活儿", py: "gànhuór", hv: "cán hoạt nhi", vi: "làm việc, làm lụng (khẩu ngữ)", pos: "động từ", ex: ["他干活儿又快又好。", "Tā gànhuór yòu kuài yòu hǎo.", "Anh ấy làm việc vừa nhanh vừa tốt."], l: 116 },
     { hz: "劳动", py: "láodòng", hv: "lao động", vi: "lao động", pos: "động từ", ex: ["五月一日是劳动节。", "Wǔ yuè yī rì shì Láodòngjié.", "Ngày 1 tháng 5 là ngày Quốc tế Lao động."], l: 116 },
     { hz: "辞职", py: "cízhí", hv: "từ chức", vi: "từ chức, xin nghỉ việc", pos: "động từ", ex: ["他上个月辞职了。", "Tā shàng ge yuè cízhí le.", "Tháng trước anh ấy đã nghỉ việc."], l: 116 },
     { hz: "退休", py: "tuìxiū", hv: "thoái hưu", vi: "nghỉ hưu", pos: "động từ", ex: ["我父亲六十岁退休。", "Wǒ fùqīn liùshí suì tuìxiū.", "Bố tôi nghỉ hưu năm 60 tuổi."], l: 116 },

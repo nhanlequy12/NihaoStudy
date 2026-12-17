@@ -271,7 +271,7 @@
     { hz: "符合", py: "fúhé", hv: "phù hợp", vi: "phù hợp, đúng với", pos: "động từ", ex: ["他符合公司的要求。", "Tā fúhé gōngsī de yāoqiú.", "Anh ấy phù hợp yêu cầu của công ty."], l: 75 },
     { hz: "标准", py: "biāozhǔn", hv: "tiêu chuẩn", vi: "tiêu chuẩn, chuẩn", pos: "danh từ, tính từ", ex: ["他的发音很标准。", "Tā de fāyīn hěn biāozhǔn.", "Phát âm của anh ấy rất chuẩn."], l: 75 },
     { hz: "责任", py: "zérèn", hv: "trách nhiệm", vi: "trách nhiệm", pos: "danh từ", ex: ["这是我的责任。", "Zhè shì wǒ de zérèn.", "Đây là trách nhiệm của tôi."], l: 75 },
-    { hz: "骗", py: "piàn", hv: "phiến", vi: "lừa, lừa gạt", pos: "động từ", ex: ["你别骗我！", "Nǐ bié piàn wǒ!", "Bạn đừng lừa tôi!"], l: 75 },
+    { hz: "骗", py: "piàn", hv: "biển", vi: "lừa, lừa gạt", pos: "động từ", ex: ["你别骗我！", "Nǐ bié piàn wǒ!", "Bạn đừng lừa tôi!"], l: 75 },
     { hz: "安全", py: "ānquán", hv: "an toàn", vi: "an toàn", pos: "tính từ, danh từ", ex: ["开车要注意安全。", "Kāichē yào zhùyì ānquán.", "Lái xe phải chú ý an toàn."], l: 75 },
     { hz: "危险", py: "wēixiǎn", hv: "nguy hiểm", vi: "nguy hiểm", pos: "tính từ, danh từ", ex: ["一个人去很危险。", "Yí ge rén qù hěn wēixiǎn.", "Đi một mình rất nguy hiểm."], l: 75 },
 
@@ -316,7 +316,7 @@
     { hz: "超过", py: "chāoguò", hv: "siêu quá", vi: "vượt quá, hơn", pos: "động từ", ex: ["人数超过了一百。", "Rénshù chāoguò le yìbǎi.", "Số người đã vượt quá một trăm."], l: 78 },
     { hz: "差不多", py: "chàbuduō", hv: "sai bất đa", vi: "gần như, xấp xỉ, tạm được", pos: "phó từ, tính từ", ex: ["我们差不多高。", "Wǒmen chàbuduō gāo.", "Chúng tôi cao gần bằng nhau."], l: 78 },
     { hz: "至少", py: "zhìshǎo", hv: "chí thiểu", vi: "ít nhất", pos: "phó từ", ex: ["每天至少学一个小时。", "Měi tiān zhìshǎo xué yí ge xiǎoshí.", "Mỗi ngày học ít nhất một tiếng."], l: 78 },
-    { hz: "够", py: "gòu", hv: "cú", vi: "đủ", pos: "động từ, phó từ", ex: ["钱够不够？", "Qián gòu bu gòu?", "Tiền có đủ không?"], l: 78 },
+    { hz: "够", py: "gòu", hv: "cấu", vi: "đủ", pos: "động từ, phó từ", ex: ["钱够不够？", "Qián gòu bu gòu?", "Tiền có đủ không?"], l: 78 },
     { hz: "部分", py: "bùfen", hv: "bộ phận", vi: "phần, bộ phận", pos: "danh từ", ex: ["大部分人都来了。", "Dà bùfen rén dōu lái le.", "Phần lớn mọi người đã đến."], l: 78 },
     { hz: "全部", py: "quánbù", hv: "toàn bộ", vi: "toàn bộ, tất cả", pos: "danh từ, phó từ", ex: ["我全部都看完了。", "Wǒ quánbù dōu kàn wán le.", "Tôi đã xem hết toàn bộ."], l: 78 },
     { hz: "所有", py: "suǒyǒu", hv: "sở hữu", vi: "tất cả, mọi", pos: "tính từ", ex: ["所有的学生都到了。", "Suǒyǒu de xuésheng dōu dào le.", "Tất cả học sinh đều đã đến."], l: 78 },

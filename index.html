@@ -7,11 +7,13 @@
     // Khách mới (chưa có tiến độ, không phải app đã cài, không mở thẳng một trang con) xem trang giới thiệu trước
     try { if (!location.hash && !localStorage.getItem("nihaostudy.v1") && !navigator.standalone && !matchMedia("(display-mode: standalone)").matches) location.replace("gioi-thieu.html"); } catch (e) { /* không đọc được localStorage thì vào thẳng app */ }
   </script>
-  <title>Nǐ hǎo – Học tiếng Trung từ số 0</title>
-  <meta name="description" content="Web tự học tiếng Trung cho người Việt từ con số 0: Pinyin, thanh điệu, bộ thủ, 5.000 từ HSK 2.0 cấp 1–6 (danh sách chính thức 2012) trong 279 bài học, 5.334 từ HSK 3.0 (đề cương 2025) cấp 1–6, ôn tập ngắt quãng, luyện viết, luyện nói, thi thử HSK 2.0 và đề luyện HSK 3.0 có giải thích.">
+  <title>Nǐ hǎo: Học tiếng Trung từ con số 0</title>
+  <meta name="description" content="Tự học tiếng Trung từ con số 0 cho người Việt: pinyin, thanh điệu, bộ thủ, 5.000 từ HSK 2.0 cấp 1–6 (danh sách chính thức 2012) trong 279 bài học, 5.334 từ HSK 3.0 (đề cương 2025) cấp 1–6, ôn tập ngắt quãng, luyện viết, luyện nói, thi thử HSK 2.0 và đề luyện HSK 3.0 có giải thích.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Phông con có ǎ ǐ ǒ ǔ ǖ ǘ ǚ ǜ phải đứng TRƯỚC tệp chính: bản chia nhỏ của Google thiếu các chữ này (ghép từ chữ gốc và dấu) -->
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&text=aeioumn%C3%BCAEIOU%CC%80%CC%81%CC%84%CC%88%CC%8C&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f5f1">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141210">
   <meta name="color-scheme" content="light dark">

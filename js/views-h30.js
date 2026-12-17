@@ -16,9 +16,9 @@
       const ws = H3.byLevel(lv), n = learnedIn(ws);
       return `<a href="#/words/${lv}" class="h3-bar"><span class="small"><b>Cấp ${lv}</b> <span class="muted">${n}/${ws.length}</span></span><div class="progress"><span style="width:${ws.length ? (n / ws.length) * 100 : 0}%"></span></div></a>`;
     }).join("");
-    return `<div class="card mt"><div class="row between"><div><div class="eyebrow">HSK 3.0 · đề cương 2025</div><h3 style="margin:4px 0 0">${d > 0 ? `Còn ${d} ngày đến kỳ thi HSK 3.0 đầu tiên (13/12/2026)` : d === 0 ? "Hôm nay là kỳ thi HSK 3.0 đầu tiên!" : "HSK 3.0 đã chính thức áp dụng"}</h3></div>
+    return `<div class="card mt"><div class="row between"><div><div class="eyebrow">HSK 3.0 · đề cương 2025</div><h3 style="margin:4px 0 0">${d > 0 ? `Còn ${d} ngày đến kỳ thi HSK 3.0 đầu tiên (13/12/2026)` : d === 0 ? "Hôm nay là kỳ thi HSK 3.0 đầu tiên" : "HSK 3.0 đã chính thức áp dụng"}</h3></div>
       <div class="row h3-actions"><a class="btn btn-sm" href="#/words">Từ vựng 3.0</a><a class="btn btn-sm" href="#/lessons/h3">Bài bổ sung</a><a class="btn btn-sm" href="#/exam">Đề luyện 3.0</a></div></div>
-      <p class="small muted" style="margin:8px 0 10px">Số từ HSK 3.0 đã vào bộ thẻ ôn tập, theo từng cấp. Từ đã học ở các bài HSK 2.0 được tính luôn.</p>
+      <p class="small muted" style="margin:8px 0 10px">Số từ HSK 3.0 đã có trong bộ thẻ ôn tập, theo từng cấp. Từ đã học ở các bài HSK 2.0 cũng được tính.</p>
       <div class="h3-bars">${bars}</div></div>`;
   }
 
@@ -29,10 +29,10 @@
     H3.lessons.forEach((L) => { (byLv[L.level] = byLv[L.level] || []).push(L); });
     const card = (L) => { const done = s.completedLessons.includes(L.id); return `
       <a class="card lesson-card ${done ? "done" : ""}" href="#/lesson/${L.id}"><div class="lesson-icon">${done ? "✓" : esc(L.icon)}</div><div class="lesson-body"><div class="lesson-title">Bài ${L.no}: ${esc(L.title)}</div><div class="lesson-meta">${esc(L.sub)} · ${L.words.length} từ · ${L.grammar.length} ngữ pháp</div></div>${done ? `<span class="pill green">Xong</span>` : ""}</a>`; };
-    const html = `<a href="#/lessons" class="backlink">← Bài học HSK 2.0</a><h1>Bài bổ sung HSK 3.0</h1>
-      <p class="subtitle">Đề thi HSK 3.0 (từ 13/12/2026) dùng danh sách từ của đề cương 2025. ${H3.lessons.reduce((a, L) => a + L.words.length, 0)} từ cấp 1–4 của đề cương chưa có trong 149 bài HSK 2.0 nên được dạy ở ${H3.lessons.length} bài dưới đây. Nên học bài HSK 2.0 cùng cấp trước, rồi học bài bổ sung. Hoàn thành bài (đạt 70%) thì từ vào bộ thẻ ôn tập như bình thường.</p>
+    const html = `<a href="#/lessons" class="backlink">${ic("back")} Bài học HSK 2.0</a><h1>Bài bổ sung HSK 3.0</h1>
+      <p class="subtitle">Đề thi HSK 3.0 (từ 13/12/2026) dùng danh sách từ của đề cương 2025. ${H3.lessons.reduce((a, L) => a + L.words.length, 0)} từ cấp 1–4 chưa có trong 149 bài chính HSK 2.0 cấp 1–5 được dạy ở ${H3.lessons.length} bài bổ sung dưới đây. Nên học bài HSK 2.0 cùng cấp trước. Hoàn thành bài (đạt 70%) thì từ được thêm vào bộ thẻ ôn tập.</p>
       ${Object.keys(byLv).map((lv) => `<h2>HSK 3.0 cấp ${lv} <span class="muted small">${byLv[lv].filter((L) => s.completedLessons.includes(L.id)).length}/${byLv[lv].length} bài</span></h2><div class="grid grid-2">${byLv[lv].map(card).join("")}</div>`).join("")}
-      <p class="small muted mt">Cấp 5–6 chưa có bài bổ sung; xem và thêm từ vào thẻ ở trang <a href="#/words/5">Từ vựng HSK 3.0</a>.</p>`;
+      <p class="small muted mt">Cấp 5–6 chưa có bài bổ sung, xem và thêm từ vào thẻ ở trang <a href="#/words/5">Từ vựng HSK 3.0</a>.</p>`;
     return { html };
   }
 
@@ -48,10 +48,10 @@
     const strip = (x) => String(x || "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ü/g, "u").toLowerCase();
     const html = `<div class="row between page-head"><h1 style="margin:0">Từ vựng</h1>
         <div class="segmented" role="tablist" aria-label="Chuẩn HSK"><a role="tab" href="#/words/1" aria-selected="${!h2}" class="${h2 ? "" : "active"}">HSK 3.0</a><a role="tab" href="#/words/hsk2/1" aria-selected="${h2}" class="${h2 ? "active" : ""}">HSK 2.0</a></div></div>
-      <p class="subtitle">${h2 ? "Từ vựng HSK 2.0 của các bài học, xếp theo cấp của bài (danh sách 2010 và phần bổ sung 2012). Mỗi cấp chỉ gồm từ mới của cấp đó; vài chục từ được dạy sớm hơn cấp chính thức nên nằm ở cấp thấp hơn, và có thêm một số từ dạy kèm trong bài như 哪儿, 没有." : "Danh sách từ theo đề cương thi HSK 2025 (CLEC), dùng cho kỳ thi HSK 3.0 từ 13/12/2026. Mỗi cấp chỉ gồm từ mới của cấp đó. Nghĩa, âm Hán Việt và câu ví dụ do Nǐ hǎo biên soạn."}</p>
+      <p class="subtitle">${h2 ? "Từ vựng HSK 2.0 trong các bài học, xếp theo cấp của bài (danh sách 2010 và phần bổ sung 2012). Mỗi cấp chỉ gồm từ mới của cấp đó. Vài chục từ dạy sớm hơn cấp chính thức nên nằm ở cấp thấp hơn, kèm một số từ dạy thêm trong bài như 哪儿, 没有." : "Danh sách từ theo đề cương thi HSK 2025 (CLEC), dùng cho kỳ thi HSK 3.0 từ 13/12/2026. Mỗi cấp chỉ gồm từ mới của cấp đó. Nghĩa, âm Hán Việt và câu ví dụ do Nǐ hǎo biên soạn."}</p>
       <div class="tabs">${[1, 2, 3, 4, 5, 6].map((n) => { const ws = byLv(n); return `<button class="${n === level ? "active" : ""}" data-lv="${n}">Cấp ${n} <span class="muted small">${learnedIn(ws)}/${ws.length}</span></button>`; }).join("")}${h2 ? "" : `<button class="${level === 7 ? "active" : ""}" data-lv="7">Cấp 7–9</button>`}</div>
-      ${level === 7 ? `<div class="tip mb"><b>Cấp 7–9</b> (5.562 từ) hiện chỉ để tra cứu, chưa thêm vào bộ thẻ được. Từ có nhãn <span class="pill gold">CVDICT</span> lấy nghĩa từ từ điển mở CVDICT (dịch máy từ CC-CEDICT, giấy phép CC BY-SA 4.0), chưa được Nǐ hǎo biên tập và chưa có câu ví dụ.</div>` : ""}
-      <div class="row mb filter-bar ${level === 7 ? "hidden" : ""}"><input class="search" id="q" placeholder="Lọc theo chữ Hán, pinyin, Hán Việt, nghĩa…" style="flex:1"><select id="f"><option value="all">Tất cả</option><option value="new">Chưa học</option><option value="known">Đã trong thẻ</option></select><button class="btn" id="add10">+ 10 từ chưa học vào thẻ</button></div>
+      ${level === 7 ? `<div class="tip mb"><b>Cấp 7–9</b> (5.562 từ) hiện chỉ để tra cứu, chưa thêm được vào bộ thẻ. Từ có nhãn <span class="pill gold">CVDICT</span> lấy nghĩa từ từ điển mở CVDICT (dịch máy từ CC-CEDICT, giấy phép CC BY-SA 4.0), chưa được Nǐ hǎo biên tập và chưa có câu ví dụ.</div>` : ""}
+      <div class="row mb filter-bar ${level === 7 ? "hidden" : ""}"><input class="search" id="q" placeholder="Lọc theo chữ Hán, pinyin, Hán Việt, nghĩa…" style="flex:1"><select id="f" aria-label="Lọc theo trạng thái"><option value="all">Tất cả</option><option value="new">Chưa học</option><option value="known">Đã trong thẻ</option></select><button class="btn" id="add10">${ic("plus")} Thêm 10 từ chưa học vào thẻ</button></div>
       <div id="res"></div>`;
     return {
       html,
@@ -67,7 +67,7 @@
           if (t) list = list.filter((w) => w.hz.includes(raw) || strip(w.py).replace(/[\s']/g, "").includes(t.replace(/\s/g, "")) || strip(w.hv).includes(t) || strip(w.vi).includes(t));
           const shown = list.slice(0, 200);
           res.innerHTML = `<p class="small muted">${list.length} từ${list.length > 200 ? " (hiện 200 đầu, gõ để lọc)" : ""}</p>
-            <div class="table-wrap"><table class="vocab-table"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Hán Việt</th><th>Nghĩa</th><th>Ví dụ</th><th>Bài</th><th></th></tr></thead><tbody>${shown.map((w) => `<tr>
+            <div class="table-wrap"><table class="vocab-table"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Hán Việt</th><th>Nghĩa</th><th>Ví dụ</th><th>Bài</th><th><span class="sr-only">Thao tác</span></th></tr></thead><tbody>${shown.map((w) => `<tr>
               <td class="hz">${esc(w.hz)}</td><td class="py">${pyHtml(w.py)}</td><td class="hv">${esc(w.hv)}</td><td>${esc(w.vi)}${w.cv ? ` <span class="pill gold" title="Nghĩa từ CVDICT (CC BY-SA 4.0), chưa biên tập">CVDICT</span>` : ""}<br><span class="small muted">${esc(w.pos)}</span></td>
               <td class="small">${w.ex && w.ex[0] ? `<span class="zh">${esc(w.ex[0])}</span><br><span class="muted">${pyHtml(w.ex[1])}</span><br>${esc(w.ex[2])}` : ""}</td><td>${lessonCell(w)}</td>
               <td><div class="row">${speakBtn(w.hz, "btn btn-sm", "Nghe")}<a class="btn btn-sm" href="#/write/${encodeURIComponent(w.hz[0])}">${ic("pen")}<span>Viết</span></a>${!w.id ? "" : Store.state.cards[w.id] ? `<span class="pill green" title="Đã trong bộ thẻ">${ic("check")} Trong thẻ</span>` : `<button class="btn btn-sm" data-add="${esc(w.id)}">${ic("plus")} Thẻ</button>`}</div></td></tr>`).join("")}</tbody></table></div>`;
@@ -98,11 +98,11 @@
   function examCards() {
     const hist = (Store.state.exams3 || []).slice().reverse().slice(0, 8);
     const levels = [1, 2, 3, 4, 5, 6];
-    return `<div class="card mb"><div class="row between"><div><div class="eyebrow">Mới · HSK 3.0 (đề cương 2025)</div><h2 style="margin:4px 0">Đề luyện cố định có giải thích</h2></div>
-      <span class="small muted">Thi lần đầu: 13/12/2026</span></div>
-      <p class="small muted">Mỗi cấp một đề tự biên soạn theo đúng cấu trúc đề mẫu HSK 3.0 của CLEC: số phần, số câu, thời gian. Câu nào cũng có giải thích tiếng Việt, kết quả thống kê lỗi theo kỹ năng. CLEC chưa công bố thang điểm và điểm đạt của cấp 1–6, nên web chấm theo tỷ lệ đúng.</p>
+    return `<div class="card mb"><div class="row between"><div><div class="eyebrow">HSK 3.0 (đề cương 2025)</div><h2 style="margin:4px 0">Đề luyện HSK 3.0 có giải thích</h2></div>
+      <span class="small muted">HSK 3.0 áp dụng từ 13/12/2026</span></div>
+      <p class="small muted">Mỗi cấp một đề cố định, tự biên soạn theo cấu trúc đề mẫu HSK 3.0 của CLEC (số phần, số câu, thời gian). Câu nào cũng có giải thích tiếng Việt, kết quả thống kê lỗi theo kỹ năng. CLEC chưa công bố thang điểm và điểm đạt của cấp 1–6 nên chỉ tính tỉ lệ câu đúng.</p>
       <div class="grid grid-3">${levels.map((lv) => `<a class="card lesson-card" href="#/exam/h3-${lv}"><div class="lesson-icon">${lv}</div><div class="lesson-body"><div class="lesson-title">HSK 3.0 · Cấp ${lv}</div><div class="lesson-meta">${["40 câu · ~40′", "60 câu · ~60′", "70 câu · ~83′", "70 câu · ~85′", "72 câu · ~110′", "82 câu · ~125′"][lv - 1]}</div></div></a>`).join("")}</div>
-      ${hist.length ? `<h3>Lịch sử đề luyện 3.0</h3><table class="vocab-table"><thead><tr><th>Ngày</th><th>Đề</th><th>Nghe</th><th>Đọc</th><th>Viết</th><th>Đúng</th></tr></thead><tbody>${hist.map((h) => `<tr><td>${esc(h.date)}</td><td>Cấp ${h.level}</td>${["listening", "reading", "writing"].map((k) => { const x = h.sections.find((s) => s.key === k); return `<td>${x ? `${x.correct}/${x.total}` : "–"}</td>`; }).join("")}<td><b>${h.pct}%</b></td></tr>`).join("")}</tbody></table>` : ""}
+      ${hist.length ? `<h3>Lịch sử đề luyện 3.0</h3><div class="table-wrap"><table class="plain-table exam-hist"><thead><tr><th>Ngày</th><th>Đề</th><th class="part">Nghe</th><th class="part">Đọc</th><th class="part">Viết</th><th>Đúng</th></tr></thead><tbody>${hist.map((h) => `<tr><td>${esc(h.date)}</td><td>Cấp ${h.level}</td>${["listening", "reading", "writing"].map((k) => { const x = h.sections.find((s) => s.key === k); return `<td class="part">${x ? `${x.correct}/${x.total}` : "–"}</td>`; }).join("")}<td><b>${h.pct}%</b></td></tr>`).join("")}</tbody></table></div>` : ""}
     </div>`;
   }
 
@@ -116,10 +116,10 @@
         H3.loadExams().then((list) => {
           const E = list.find((e) => +e.level === level);
           if (!E) { box.innerHTML = `<div class="card">Chưa có đề cho cấp này.</div>`; return; }
-          if (!cur || cur.exam.id !== E.id) start(E, box, true);
+          if (!cur || cur.exam.id !== E.id || !cur.secEnd) start(E, box, true); // secEnd = 0: mới xem giới thiệu, chưa bấm bắt đầu
           else if (cur.finished) results(box);
           else { render(box); tick(box); }
-        }).catch(() => { box.innerHTML = `<div class="card">Không tải được tệp đề <code>js/data/h30-exams.js</code>.</div>`; });
+        }).catch(() => { box.innerHTML = `<div class="card">Không tải được đề. Kiểm tra kết nối mạng rồi mở lại trang.</div>`; });
       },
     };
   }
@@ -136,9 +136,9 @@
     const sec = E.sections;
     box.innerHTML = `<div class="card"><div class="eyebrow">${esc(E.format)}</div><h1 style="margin:4px 0">${esc(E.title)}</h1>
       <p class="muted">${cur.items.length} câu · khoảng ${E.minutes_total} phút. ${esc(E.scoring_note || "")}</p>
-      <table class="vocab-table"><thead><tr><th>Phần</th><th>Số câu</th><th>Thời gian</th><th>Các dạng câu</th></tr></thead><tbody>${sec.map((s, si) => `<tr><td><b>${esc(s.name_zh)}</b> ${esc(s.name_vi)}</td><td>${cur.items.filter((x) => x.si === si).length}</td><td>${s.minutes} phút</td><td class="small">${s.parts.map((p) => `第${p.part}部分: ${esc(p.instruction_vi)}`).join("<br>")}</td></tr>`).join("")}</tbody></table>
-      <ul class="small muted"><li>Mỗi phần có đồng hồ riêng; hết giờ sẽ tự chuyển phần. Phần nghe dùng giọng đọc của trình duyệt, nghe tối đa số lần ghi ở từng câu.</li><li>Tranh trong đề thật được thay bằng mô tả tiếng Việt.</li><li>Câu viết đoạn văn không chấm tự động: sau khi nộp, bạn so với bài mẫu và tiêu chí rồi tự đánh dấu Đạt / Chưa đạt.</li></ul>
-      <div class="row"><button class="btn btn-primary btn-lg" id="go">Bắt đầu làm bài</button><label class="small"><input type="checkbox" id="py" ${cur.showPy ? "checked" : ""}> Hiện pinyin</label></div></div>`;
+      <ul class="small muted"><li>Mỗi phần có đồng hồ riêng, hết giờ tự chuyển phần. Phần nghe dùng giọng đọc của trình duyệt, số lần nghe ghi ở từng câu.</li><li>Tranh trong đề thật được thay bằng mô tả tiếng Việt.</li><li>Câu viết câu và viết đoạn văn không chấm tự động: nộp bài xong, so với bài mẫu và tiêu chí rồi tự đánh dấu Đạt hoặc Chưa đạt.</li></ul>
+      <div class="row exam-go"><button class="btn btn-primary btn-lg" id="go">Bắt đầu làm bài</button><label class="small"><input type="checkbox" id="py" ${cur.showPy ? "checked" : ""}> Hiện pinyin</label></div>
+      <div class="table-wrap"><table class="plain-table exam-plan flat"><thead><tr><th>Phần</th><th>Số câu</th><th>Thời gian</th><th>Các dạng câu</th></tr></thead><tbody>${sec.map((s, si) => `<tr><td><b>${esc(s.name_zh)}</b> ${esc(s.name_vi)}</td><td>${cur.items.filter((x) => x.si === si).length}<span class="unit"> câu</span></td><td>${s.minutes} phút</td><td class="small">${s.parts.map((p) => `第${p.part}部分: ${esc(p.instruction_vi)}`).join("<br>")}</td></tr>`).join("")}</tbody></table></div></div>`;
     box.querySelector("#py").onchange = (e) => (cur.showPy = e.target.checked);
     box.querySelector("#go").onclick = () => { beginSection(0); render(box); tick(box); };
   }
@@ -178,7 +178,7 @@
     let i = 0;
     const go = () => { if (i < lines.length) TTS.speak(lines[i++], { onend: () => setTimeout(go, 450) }); };
     go();
-    if (btn) { btn.innerHTML = `${ic("volume")} Nghe (${max - cur.plays[x.gkey]} lần còn lại)`; btn.disabled = cur.plays[x.gkey] >= max; }
+    if (btn) { btn.innerHTML = `${ic("volume")} Nghe (còn ${max - cur.plays[x.gkey]} lần)`; btn.disabled = cur.plays[x.gkey] >= max; }
   }
 
   function render(box) {
@@ -189,8 +189,8 @@
     const ans = cur.answers[it.no];
     const max = x.part.plays || 1, used = cur.plays[x.gkey] || 0;
     let body = `<div class="small muted mb">第${x.part.part}部分 · ${esc(x.part.instruction_vi)}</div>`;
-    if (g.audio) body += `<div class="row mb"><button class="btn" id="play" ${used >= max ? "disabled" : ""}>${ic("volume")} Nghe (${max - used} lần còn lại)</button></div>`;
-    if (g.image_vi) body += `<div class="pool-box">🖼 <i>${esc(g.image_vi)}</i></div>`;
+    if (g.audio) body += `<div class="row mb"><button class="btn" id="play" ${used >= max ? "disabled" : ""}>${ic("volume")} Nghe (còn ${max - used} lần)</button></div>`;
+    if (g.image_vi) body += `<div class="pool-box"><b>Tranh:</b> <i>${esc(g.image_vi)}</i></div>`;
     if (g.passage) body += `<div class="passage zh" style="white-space:pre-line">${esc(g.passage)}</div>`;
     if (it.stem) body += `<div class="exam-stem ${CJK.test(it.stem) ? "zh" : ""}">${esc(it.stem)}${cur.showPy && it.stem_py ? `<div class="small muted" style="font-size:1rem">${esc(it.stem_py)}</div>` : ""}</div>`;
     if (isChoice(it)) {
@@ -205,10 +205,10 @@
     const answered = (y) => cur.answers[y.it.no] != null && cur.answers[y.it.no] !== "";
     const posInSec = inSec.indexOf(x);
     box.innerHTML = `<div class="card"><div class="row between"><div><div class="eyebrow">${esc(E.title)}</div><h2 style="margin:2px 0">${esc(sec.name_zh)} · ${esc(sec.name_vi)} <span class="muted small">câu ${it.no}</span></h2></div>
-        <div class="row"><label class="small"><input type="checkbox" id="py" ${cur.showPy ? "checked" : ""}> Pinyin</label><span class="timer" id="timer">${mmss(cur.secEnd - Date.now())}</span></div></div>
+        <div class="row exam-go"><label class="small"><input type="checkbox" id="py" ${cur.showPy ? "checked" : ""}> Pinyin</label><span class="timer" id="timer">${mmss(cur.secEnd - Date.now())}</span></div></div>
       <div class="exam-body mt">${body}</div>
-      <div class="row between mt"><button class="btn" id="prev" ${posInSec <= 0 ? "disabled" : ""}>← Câu trước</button>
-        ${posInSec < inSec.length - 1 ? `<button class="btn btn-primary" id="next">Câu sau →</button>` : `<button class="btn btn-primary" id="submit">${cur.si + 1 < E.sections.length ? "Nộp phần này, sang phần sau" : "Nộp bài"}</button>`}</div>
+      <div class="row between mt"><button class="btn" id="prev" ${posInSec <= 0 ? "disabled" : ""}>${ic("back")} Câu trước</button>
+        ${posInSec < inSec.length - 1 ? `<button class="btn btn-primary" id="next">Câu tiếp ${ic("next")}</button>` : `<button class="btn btn-primary" id="submit">${cur.si + 1 < E.sections.length ? "Nộp phần này" : "Nộp bài"}</button>`}</div>
       <div class="qnav">${inSec.map((y) => `<button class="${answered(y) ? "done" : ""} ${y === x ? "cur" : ""}" data-no="${y.it.no}">${y.it.no}</button>`).join("")}</div></div>`;
     const go = (i) => { cur.idx = i; render(box); };
     box.querySelector("#py").onchange = (e) => { cur.showPy = e.target.checked; render(box); };
@@ -221,7 +221,7 @@
     const sb = box.querySelector("#submit");
     if (sb) sb.onclick = async () => {
       const left = inSec.filter((y) => !answered(y)).length;
-      if (left && !(await uiConfirm(`Còn <b>${left} câu</b> chưa làm trong phần này. Nộp rồi sẽ không quay lại được.`, { title: "Nộp phần này?", okText: "Nộp", cancelText: "Làm tiếp" }))) return;
+      if (left && !(await uiConfirm(`Còn <b>${left} câu</b> chưa làm trong phần này. Nộp rồi thì không quay lại được.`, { title: "Nộp phần này?", okText: "Nộp", cancelText: "Làm tiếp" }))) return;
       nextSection(box);
     };
     box.querySelectorAll("[data-no]").forEach((b) => b.onclick = () => go(cur.items.findIndex((y) => y.it.no === +b.dataset.no)));
@@ -269,12 +269,12 @@
     const fmt = (x, v) => v == null || v === "" ? "<i>bỏ trống</i>" : isChoice(x.it) ? `${LET[v]}. ${esc(x.it.options[v])}` : esc(v);
     const rev = (filter) => cur.items.filter(filter).map((x) => {
       const it = x.it, ok2 = grade(x), auto = isAuto(x);
-      return `<div class="card mb ${!ok2 ? "wrong" : ""}" style="${!ok2 ? "border-left:4px solid var(--primary)" : ""}">
+      return `<div class="card mb ${!ok2 ? "wrong" : ""}" style="${!ok2 ? "border-left:4px solid var(--danger)" : ""}">
         <div class="row between"><b>Câu ${it.no}</b><span class="pill ${ok2 ? "green" : auto ? "red" : "gold"}">${ok2 ? "Đúng" : auto ? "Sai" : "Tự chấm"}</span></div>
         ${x.g.audio ? `<div class="small"><b>Lời nghe:</b> <span class="zh">${x.g.audio.map((l) => (l[0] ? esc(l[0]) + "：" : "") + esc(l[1])).join(" ")}</span> ${speakBtn(x.g.audio.map((l) => l[1]).join(""))}</div>` : ""}
-        ${x.g.image_vi ? `<div class="small muted">🖼 ${esc(x.g.image_vi)}</div>` : ""}
+        ${x.g.image_vi ? `<div class="small muted"><b>Tranh:</b> ${esc(x.g.image_vi)}</div>` : ""}
         ${it.stem ? `<div class="zh mt">${esc(it.stem)}</div>` : ""}
-        <div class="small mt">Bạn trả lời: ${fmt(x, cur.answers[it.no])}${isChoice(it) ? ` · Đáp án: <b>${LET[it.answer]}. ${esc(it.options[it.answer])}</b>` : ""}</div>
+        <div class="small mt">Trả lời: ${fmt(x, cur.answers[it.no])}${isChoice(it) ? ` · Đáp án: <b>${LET[it.answer]}. ${esc(it.options[it.answer])}</b>` : ""}</div>
         ${it.sample_answer ? `<div class="small mt"><b>Bài mẫu:</b> <span class="zh" style="white-space:pre-line">${esc(it.sample_answer)}</span></div>` : ""}
         ${it.rubric_vi ? `<div class="small muted mt"><b>Tiêu chí:</b> ${esc(it.rubric_vi)}</div>` : ""}
         ${!auto ? `<div class="row mt"><span class="small">Tự đánh giá:</span><button class="btn btn-sm ${cur.self[it.no] === true ? "btn-primary" : ""}" data-self="${it.no}" data-v="1">Đạt</button><button class="btn btn-sm ${cur.self[it.no] === false ? "btn-primary" : ""}" data-self="${it.no}" data-v="0">Chưa đạt</button></div>` : ""}
@@ -310,14 +310,14 @@
       ["Hanzi Writer (David Chanin)", "Thư viện hoạt hình và kiểm tra nét khi luyện viết", "MIT", "Tải từ CDN, giữ nguyên thông báo bản quyền.", "https://hanziwriter.org"],
     ];
     const html = `<h1>Nguồn dữ liệu và giấy phép</h1>
-      <p class="subtitle">Nǐ hǎo dùng các bộ dữ liệu mở dưới đây, tải trực tiếp từ nơi phát hành (không crawl website). Nghĩa tiếng Việt có nhãn Nǐ hǎo, âm Hán Việt, câu ví dụ, 149 bài học, ${H3.lessons.length} bài bổ sung HSK 3.0, bài đọc và các đề luyện do Nǐ hǎo tự biên soạn. Đề luyện chỉ theo cấu trúc đề chính thức, không sao chép câu hỏi của bất kỳ đề hay website nào.</p>
+      <p class="subtitle">Nǐ hǎo dùng các bộ dữ liệu mở dưới đây, tải trực tiếp từ nơi phát hành (không thu thập từ website khác). Nghĩa tiếng Việt có nhãn Nǐ hǎo, âm Hán Việt, câu ví dụ, ${LESSONS.length} bài học HSK 2.0, ${H3.lessons.length} bài bổ sung HSK 3.0, bài đọc và các đề luyện do Nǐ hǎo tự biên soạn. Đề luyện chỉ theo cấu trúc đề chính thức, không sao chép câu hỏi của bất kỳ đề hay website nào.</p>
       <div class="card"><table class="vocab-table"><thead><tr><th>Nguồn</th><th>Dùng cho</th><th>Giấy phép</th><th>Nghĩa vụ khi dùng</th></tr></thead><tbody>${rows.map((r) => `<tr><td><a href="${r[4]}" target="_blank" rel="noopener">${esc(r[0])}</a></td><td class="small">${esc(r[1])}</td><td class="small"><b>${esc(r[2])}</b></td><td class="small">${esc(r[3])}</td></tr>`).join("")}</tbody></table></div>
       <div class="card mt"><h3 style="margin-top:0">CC BY-SA 4.0 nghĩa là gì?</h3>
         <ul class="small"><li><b>BY – Ghi công:</b> ghi tên nguồn (CC-CEDICT, CVDICT), dẫn link tới giấy phép và nói rõ có chỉnh sửa hay không.</li>
-        <li><b>SA – Chia sẻ tương tự:</b> nếu bạn phát hành lại dữ liệu có chứa phần lấy từ nguồn này (kể cả khi đã chỉnh sửa, ghép với dữ liệu khác trong cùng tệp), bản đó cũng phải theo CC BY-SA 4.0.</li>
+        <li><b>SA – Chia sẻ tương tự:</b> khi phát hành lại dữ liệu có chứa phần lấy từ nguồn này (kể cả khi đã chỉnh sửa, ghép với dữ liệu khác trong cùng tệp), bản đó cũng phải theo CC BY-SA 4.0.</li>
         <li>Được dùng cả cho mục đích thương mại. Không được thêm điều khoản hạn chế người khác dùng lại.</li></ul>
         <p class="small muted">Vì vậy nghĩa tiếng Anh (CC-CEDICT) và nghĩa CVDICT nằm trong các tệp được đánh dấu riêng; phần do Nǐ hǎo tự soạn có thể tách ra bằng lệnh <code>python3 data/scripts/build_dataset.py --no-cedict</code>. Văn bản giấy phép: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.vi" target="_blank" rel="noopener">CC BY-SA 4.0 (tiếng Việt)</a>.</p></div>
-      <div class="card mt"><h3 style="margin-top:0">Dữ liệu trên web này</h3>
+      <div class="card mt"><h3 style="margin-top:0">Dữ liệu đang dùng</h3>
         <ul class="small"><li><code>js/data/h30-words.js</code> (HSK 3.0 cấp 1–6): nghĩa, Hán Việt, câu ví dụ do Nǐ hǎo biên soạn; danh sách từ theo đề cương 2025.</li>
         <li><code>js/data/h30-words-79.js</code> (cấp 7–9): có nghĩa từ CVDICT nên tệp này theo <b>CC BY-SA 4.0</b>.</li>
         <li>Bộ dữ liệu đầy đủ (JSON/CSV theo cấp, danh sách từ thiếu nghĩa) và cách build lại nằm trong thư mục <code>data/</code> của mã nguồn, xem <code>data/README.md</code>.</li></ul>

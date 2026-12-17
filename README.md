@@ -53,7 +53,7 @@ Nguyên tắc rút ra từ research:
 ## Tính năng
 
 - Trang chủ: streak, số từ đã học, thẻ đến hạn, tiến độ từng cấp HSK, thói quen 30 phút/ngày tự tích, bản đồ hoạt động 8 tuần.
-- Pinyin Lab: bảng thanh mẫu/vận mẫu nghe được, giải thích theo tiếng Việt, luyện nghe thanh điệu, cặp âm dễ nhầm.
+- Pinyin: bảng thanh mẫu/vận mẫu nghe được, giải thích theo tiếng Việt, luyện nghe thanh điệu, cặp âm dễ nhầm.
 - 279 bài học HSK 2.0 cấp 1–6 (5.000 từ: 149 bài cấp 1–5, 9 bài bổ sung bản 2012, 121 bài cấp 6), chia tab theo cấp: pinyin tô màu theo thanh, Hán Việt, câu ví dụ, 3–4 điểm ngữ pháp/bài, hội thoại, mẹo cho người Việt, bài tập 4 dạng (chọn nghĩa, chọn chữ, nghe chọn, ghép câu). Đạt 70% thì từ vào bộ thẻ.
 - Ôn tập SRS: 6 kiểu mặt trước: chữ Hán, tiếng Việt, nghe, **câu che từ (cloze)**, **gõ pinyin**, **chọn thanh điệu**. Hai kiểu nhập liệu chấm tự động, trả lời sai thì chỉ được chấm Quên/Khó. Có danh sách từ hay quên nhất. Phím tắt Space, 1–4, Enter.
 - Luyện viết kiểu Skritter: **bộ thẻ viết tay riêng** (SM-2) cho cả từ nhiều chữ, viết từ trí nhớ không có khung, máy đếm nét sai và gợi ý mức chấm; dùng gợi ý thì tối đa Khó, xem đáp án thì Quên. Tab Luyện từng chữ giữ hoạt hình nét và tự viết.

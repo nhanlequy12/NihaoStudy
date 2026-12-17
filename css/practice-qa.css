@@ -1,7 +1,7 @@
 /* Luyện tập: Hỏi đáp */
 .qa-card { padding: 22px; }
 .qa-turn { display: flex; gap: 12px; align-items: flex-start; }
-.qa-av { flex: 0 0 40px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--primary-soft); color: var(--primary); }
+.qa-av { flex: 0 0 40px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-3); color: var(--text-2); }
 .qa-av .ic { width: 20px; height: 20px; }
 .qa-bubble { flex: 1; min-width: 0; padding: 14px 16px; border-radius: 4px 16px 16px 16px; background: var(--surface-2); border: 1px solid var(--border); }
 .qa-qrow { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
@@ -35,7 +35,7 @@
 .qa-lbody { flex: 1; min-width: 0; }
 .qa-lzh { font-size: calc(1.2rem * var(--zh-scale)); line-height: 1.45; overflow-wrap: anywhere; }
 .qa-lbody .qa-py, .qa-lbody .qa-vi { font-size: 0.92rem; }
-.qa-tag { flex: 0 0 auto; margin-top: 3px; padding: 2px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+.qa-tag { flex: 0 0 auto; margin-top: 3px; padding: 2px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; background: var(--surface-3); color: var(--text-2); }
 .qa-tag.ok { background: var(--green-soft); color: var(--green); }
 .qa-explain { display: flex; gap: 8px; align-items: flex-start; margin: 10px 0 6px; }
 .qa-explain .ic, .qa-why .ic { flex: 0 0 auto; width: 18px; height: 18px; margin-top: 2px; }

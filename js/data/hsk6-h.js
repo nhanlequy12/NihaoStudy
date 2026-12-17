@@ -117,7 +117,7 @@
         ["这 部 小说 写出 了 复杂 的 人性","Zhè bù xiǎoshuō xiěchū le fùzá de rénxìng.","Cuốn tiểu thuyết này khắc họa được nhân tính phức tạp."],
         ["他 从小 就 能 分清 是非","Tā cóngxiǎo jiù néng fēnqīng shìfēi.","Từ nhỏ cậu ấy đã biết phân biệt phải trái."],
       ],
-      tips: "人道 (nhân đạo) là đối xử có tình người, 人性 (nhân tính) là bản tính con người, 人格 (nhân cách) là phẩm giá, tư cách: 没有人性 = vô nhân tính, 侮辱人格 = xúc phạm nhân cách. 忠诚 (trung thành) dùng với người, tổ quốc, sự nghiệp; 忠实 ngoài 'trung thành' (忠实观众) còn là 'đúng với sự thật, nguyên bản' (忠实于原文). 正经 đọc zhèngjing: 'đứng đắn, nghiêm túc'; 正气 là khí chất ngay thẳng; 正义 là chính nghĩa, công lý. 是非 vừa là 'phải trái' vừa là 'thị phi, chuyện rắc rối' (搬弄是非 đơm đặt chuyện). 无赖 là kẻ vô lại, 无耻 là vô liêm sỉ — đều là từ chê rất nặng.",
+      tips: "人道 (nhân đạo) là đối xử có tình người, 人性 (nhân tính) là bản tính con người, 人格 (nhân cách) là phẩm giá, tư cách: 没有人性 = vô nhân tính, 侮辱人格 = xúc phạm nhân cách. 忠诚 (trung thành) dùng với người, tổ quốc, sự nghiệp; 忠实 ngoài 'trung thành' (忠实观众) còn là 'đúng với sự thật, nguyên bản' (忠实于原文). 正经 đọc zhèngjing: 'đứng đắn, nghiêm túc'; 正气 là khí chất ngay thẳng; 正义 là chính nghĩa, công lý. 是非 vừa là 'phải trái' vừa là 'thị phi, chuyện rắc rối' (搬弄是非 đơm đặt chuyện). 无赖 là kẻ vô lại, 无耻 là vô liêm sỉ, đều là từ chê rất nặng.",
     },
     {
       id: 224, level: 6, icon: "朗", title: "Tính cách tốt (1)", sub: "Điềm tĩnh, hài hước, quả quyết, cởi mở, bao dung",
@@ -205,7 +205,7 @@
         ["做人 要 有 宽广 的 胸怀","Zuòrén yào yǒu kuānguǎng de xiōnghuái.","Làm người phải có tấm lòng rộng lượng."],
         ["我们 要 勇于 面对 困难","Wǒmen yào yǒngyú miànduì kùnnan.","Chúng ta phải dám đối mặt với khó khăn."],
       ],
-      tips: "意志 (ý chí) là sức mạnh tinh thần nói chung (意志坚强); 毅力 (nghị lực) là sự bền bỉ theo đuổi lâu dài (有毅力); 志气 (chí khí) là chí hướng, lòng tự tôn không chịu thua kém. 争气 nghĩa 'cố gắng cho bằng người, làm rạng mặt' — 真争气 là lời khen rất hay dùng của bố mẹ. 镇定 và 镇静 gần như đồng nghĩa (giữ bình tĩnh); 镇静 còn dùng trong y học (镇静剂 thuốc an thần). 执着 trong tiếng Việt 'chấp trước' thiên về nghĩa xấu (cố chấp), nhưng tiếng Trung hiện đại thường dùng để khen 'kiên trì theo đuổi'. 踊跃 (dũng dược) thường dùng cho số đông hăng hái tham gia (踊跃报名, 踊跃发言).",
+      tips: "意志 (ý chí) là sức mạnh tinh thần nói chung (意志坚强); 毅力 (nghị lực) là sự bền bỉ theo đuổi lâu dài (有毅力); 志气 (chí khí) là chí hướng, lòng tự tôn không chịu thua kém. 争气 nghĩa 'cố gắng cho bằng người, làm rạng mặt'; 真争气 là lời khen rất hay dùng của bố mẹ. 镇定 và 镇静 gần như đồng nghĩa (giữ bình tĩnh); 镇静 còn dùng trong y học (镇静剂 thuốc an thần). 执着 trong tiếng Việt 'chấp trước' thiên về nghĩa xấu (cố chấp), nhưng tiếng Trung hiện đại thường dùng để khen 'kiên trì theo đuổi'. 踊跃 (dũng dược) thường dùng cho số đông hăng hái tham gia (踊跃报名, 踊跃发言).",
     },
     {
       id: 227, level: 6, icon: "霸", title: "Tính xấu (1)", sub: "Ngang ngược, bảo thủ, cẩu thả, cố chấp, lười biếng",
@@ -292,7 +292,7 @@
         ["每个 人 都 有 很 大 的 潜力","Měi ge rén dōu yǒu hěn dà de qiánlì.","Mỗi người đều có tiềm năng rất lớn."],
         ["学 外语 有 什么 窍门 吗","Xué wàiyǔ yǒu shénme qiàomén ma?","Học ngoại ngữ có mẹo gì không?"],
       ],
-      tips: "本事 đọc běnshi là 'bản lĩnh, tài cán' (有本事), khác hẳn nghĩa 'bản sự' trong tiếng Việt. 才干 thiên về năng lực làm việc, quản lý; 才能 là tài năng nói chung. 高明 (cao minh) khen cách làm, tay nghề hay người giỏi (医术高明, 高明的办法), còn 高超 (cao siêu) khen kỹ thuật, nghệ thuật đạt mức điêu luyện (技术高超) — khác nghĩa 'cao siêu, khó hiểu' của tiếng Việt. 灵敏 là nhạy (giác quan, máy móc), 敏锐 là nhạy bén (ánh mắt, tư duy). 拿手 là sở trường: 拿手菜 món tủ, 拿手好戏 tiết mục ruột. 埋没 (mai một) trong tiếng Trung chủ yếu nói tài năng 'bị vùi lấp, không được phát hiện'.",
+      tips: "本事 đọc běnshi là 'bản lĩnh, tài cán' (有本事), khác hẳn nghĩa 'bản sự' trong tiếng Việt. 才干 thiên về năng lực làm việc, quản lý; 才能 là tài năng nói chung. 高明 (cao minh) khen cách làm, tay nghề hay người giỏi (医术高明, 高明的办法), còn 高超 (cao siêu) khen kỹ thuật, nghệ thuật đạt mức điêu luyện (技术高超), khác nghĩa 'cao siêu, khó hiểu' của tiếng Việt. 灵敏 là nhạy (giác quan, máy móc), 敏锐 là nhạy bén (ánh mắt, tư duy). 拿手 là sở trường: 拿手菜 món tủ, 拿手好戏 tiết mục ruột. 埋没 (mai một) trong tiếng Trung chủ yếu nói tài năng 'bị vùi lấp, không được phát hiện'.",
     },
   ];
   const vocab = [
@@ -343,7 +343,7 @@
     { hz: "纯洁", py: "chúnjié", hv: "thuần khiết", vi: "trong sáng, thuần khiết; làm trong sạch", pos: "tính từ, động từ", ex: ["孩子的心灵很纯洁。","Háizi de xīnlíng hěn chúnjié.","Tâm hồn trẻ thơ rất trong sáng."], l: 222 },
     { hz: "慈善", py: "císhàn", hv: "từ thiện", vi: "từ thiện; nhân từ, thương người", pos: "tính từ", ex: ["她每年都参加慈善活动。","Tā měi nián dōu cānjiā císhàn huódòng.","Năm nào cô ấy cũng tham gia hoạt động từ thiện."], l: 222 },
     { hz: "端正", py: "duānzhèng", hv: "đoan chính", vi: "ngay ngắn; đứng đắn, đúng đắn; uốn nắn, chỉnh đốn", pos: "tính từ, động từ", ex: ["你要端正学习态度。","Nǐ yào duānzhèng xuéxí tàidu.","Bạn phải chỉnh đốn thái độ học tập."], l: 222 },
-    { hz: "堕落", py: "duòluò", hv: "đoạ lạc", vi: "sa đoạ, truỵ lạc", pos: "động từ", ex: ["他交了坏朋友，慢慢堕落了。","Tā jiāo le huài péngyou, mànmàn duòluò le.","Anh ta kết bạn xấu rồi dần dần sa đoạ."], l: 222 },
+    { hz: "堕落", py: "duòluò", hv: "đọa lạc", vi: "sa đọa, trụy lạc", pos: "động từ", ex: ["他交了坏朋友，慢慢堕落了。","Tā jiāo le huài péngyou, mànmàn duòluò le.","Anh ta kết bạn xấu rồi dần dần sa đọa."], l: 222 },
     { hz: "奉献", py: "fèngxiàn", hv: "phụng hiến", vi: "cống hiến, hiến dâng; sự cống hiến", pos: "động từ, danh từ", ex: ["她把一生都奉献给了教育。","Tā bǎ yìshēng dōu fèngxiàn gěi le jiàoyù.","Bà ấy đã cống hiến cả đời cho giáo dục."], l: 222 },
     { hz: "腐朽", py: "fǔxiǔ", hv: "hủ hủ", vi: "mục nát; hủ bại, suy đồi", pos: "tính từ", ex: ["这根木头已经腐朽了。","Zhè gēn mùtou yǐjīng fǔxiǔ le.","Khúc gỗ này đã mục nát."], l: 222 },
     { hz: "高尚", py: "gāoshàng", hv: "cao thượng", vi: "cao thượng, cao quý", pos: "tính từ", ex: ["帮助别人是一种高尚的行为。","Bāngzhù biérén shì yì zhǒng gāoshàng de xíngwéi.","Giúp đỡ người khác là một hành động cao thượng."], l: 222 },
@@ -424,7 +424,7 @@
     { hz: "胸怀", py: "xiōnghuái", hv: "hung hoài", vi: "tấm lòng, lòng dạ; ôm ấp, mang trong lòng", pos: "danh từ, động từ", ex: ["他是一个胸怀宽广的人。","Tā shì yí ge xiōnghuái kuānguǎng de rén.","Anh ấy là người có tấm lòng rộng lượng."], l: 226 },
     { hz: "意志", py: "yìzhì", hv: "ý chí", vi: "ý chí, nghị lực", pos: "danh từ", ex: ["他凭着坚强的意志战胜了疾病。","Tā píng zhe jiānqiáng de yìzhì zhànshèng le jíbìng.","Nhờ ý chí kiên cường, anh ấy đã chiến thắng bệnh tật."], l: 226 },
     { hz: "毅力", py: "yìlì", hv: "nghị lực", vi: "nghị lực, ý chí bền bỉ", pos: "danh từ", ex: ["学好外语需要毅力。","Xué hǎo wàiyǔ xūyào yìlì.","Học giỏi ngoại ngữ cần có nghị lực."], l: 226 },
-    { hz: "勇于", py: "yǒngyú", hv: "dũng ư", vi: "dám, can đảm (làm gì)", pos: "động từ", ex: ["我们要勇于承认错误。","Wǒmen yào yǒngyú chéngrèn cuòwù.","Chúng ta phải dám thừa nhận sai lầm."], l: 226 },
+    { hz: "勇于", py: "yǒngyú", hv: "dũng vu", vi: "dám, can đảm (làm gì)", pos: "động từ", ex: ["我们要勇于承认错误。","Wǒmen yào yǒngyú chéngrèn cuòwù.","Chúng ta phải dám thừa nhận sai lầm."], l: 226 },
     { hz: "踊跃", py: "yǒngyuè", hv: "dũng dược", vi: "hăng hái, sôi nổi, tích cực", pos: "tính từ", ex: ["大家踊跃报名参加比赛。","Dàjiā yǒngyuè bàomíng cānjiā bǐsài.","Mọi người hăng hái đăng ký tham gia cuộc thi."], l: 226 },
     { hz: "扎实", py: "zhāshi", hv: "trát thực", vi: "vững chắc, chắc chắn; thiết thực, chắc chắn (làm việc)", pos: "tính từ", ex: ["他的基础知识很扎实。","Tā de jīchǔ zhīshi hěn zhāshi.","Kiến thức cơ bản của anh ấy rất vững."], l: 226 },
     { hz: "镇定", py: "zhèndìng", hv: "trấn định", vi: "bình tĩnh, điềm tĩnh", pos: "tính từ, động từ", ex: ["遇到危险要保持镇定。","Yùdào wēixiǎn yào bǎochí zhèndìng.","Gặp nguy hiểm phải giữ bình tĩnh."], l: 226 },
@@ -457,7 +457,7 @@
     { hz: "冷酷", py: "lěngkù", hv: "lãnh khốc", vi: "lạnh lùng, tàn nhẫn", pos: "tính từ", ex: ["他是一个冷酷的人。","Tā shì yí ge lěngkù de rén.","Hắn là một kẻ lạnh lùng tàn nhẫn."], l: 227 },
     { hz: "吝啬", py: "lìnsè", hv: "lận sắc", vi: "keo kiệt, bủn xỉn", pos: "tính từ", ex: ["他很吝啬，从来不请客。","Tā hěn lìnsè, cónglái bù qǐngkè.","Anh ta rất keo kiệt, chưa bao giờ mời ai."], l: 228 },
     { hz: "盲目", py: "mángmù", hv: "manh mục", vi: "mù quáng", pos: "tính từ", ex: ["不要盲目跟风。","Búyào mángmù gēnfēng.","Đừng chạy theo trào lưu một cách mù quáng."], l: 228 },
-    { hz: "任性", py: "rènxìng", hv: "nhậm tính", vi: "tuỳ hứng, bướng bỉnh, ngang bướng", pos: "tính từ", ex: ["你不能这么任性。","Nǐ bù néng zhème rènxìng.","Con không được bướng bỉnh như vậy."], l: 228 },
+    { hz: "任性", py: "rènxìng", hv: "nhậm tính", vi: "tùy hứng, bướng bỉnh, ngang bướng", pos: "tính từ", ex: ["你不能这么任性。","Nǐ bù néng zhème rènxìng.","Con không được bướng bỉnh như vậy."], l: 228 },
     { hz: "神气", py: "shénqì", hv: "thần khí", vi: "vẻ mặt, thần sắc; oai vệ, đắc ý; vênh váo", pos: "tính từ, danh từ", ex: ["他穿上新衣服，显得很神气。","Tā chuān shàng xīn yīfu, xiǎnde hěn shénqì.","Mặc quần áo mới vào trông cậu ấy rất oai."], l: 228 },
     { hz: "贪婪", py: "tānlán", hv: "tham lam", vi: "tham lam, thèm khát", pos: "tính từ", ex: ["他用贪婪的眼光看着那些钱。","Tā yòng tānlán de yǎnguāng kàn zhe nàxiē qián.","Hắn nhìn đống tiền bằng ánh mắt thèm khát."], l: 228 },
     { hz: "挑剔", py: "tiāoti", hv: "khiêu thích", vi: "kén chọn, khó tính, bới lông tìm vết", pos: "tính từ, động từ", ex: ["她吃东西很挑剔。","Tā chī dōngxi hěn tiāoti.","Cô ấy ăn uống rất kén chọn."], l: 228 },

@@ -4,7 +4,7 @@
   const DAY = 86400000;
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmt = (n) => Number(n || 0).toLocaleString("vi-VN");
-  // Khoá ngày giống Store.today() (ISO, theo UTC) để khớp với nhật ký Store.state.log
+  // Khóa ngày giống Store.today() (ISO, theo UTC) để khớp với nhật ký Store.state.log
   const dayKey = (back) => new Date(Date.now() - back * DAY).toISOString().slice(0, 10);
   const ddmm = (k) => `${+k.slice(8, 10)}/${+k.slice(5, 7)}`;
   // Cấp HSK 2.0 của một từ (giống views.js)
@@ -45,22 +45,22 @@
   }
 
   // ---------- Từng khối ----------
-  function tile(value, label, sub, color) {
-    return `<div class="card stat"><div class="stat-value"${color ? ` style="color:var(${color})"` : ""}>${value}</div><div class="stat-label">${label}</div>${sub ? `<div class="st-sub">${sub}</div>` : ""}</div>`;
+  function tile(value, label, sub) {
+    return `<div class="card stat"><div class="stat-value">${value}</div><div class="stat-label">${label}</div>${sub ? `<div class="st-sub">${sub}</div>` : ""}</div>`;
   }
 
   function deckCard(split, wsplit) {
     const seg = (sp) => {
       if (!sp.total) return `<div class="st-stack is-empty" aria-hidden="true"></div>`;
-      return `<div class="st-stack" role="img" aria-label="${sp.new} mới, ${sp.learning} đang học, ${sp.mature} đã thuộc trên ${sp.total} thẻ">${[["new", "gold"], ["learning", "blue"], ["mature", "green"]].map(([k, c]) => sp[k] ? `<span class="${c}" style="flex-grow:${sp[k]}" title="${sp[k]} thẻ"></span>` : "").join("")}</div>`;
+      return `<div class="st-stack" role="img" aria-label="${sp.new} mới học, ${sp.learning} đang ôn, ${sp.mature} đã thuộc trên ${sp.total} thẻ">${[["new", "gold"], ["learning", "blue"], ["mature", "green"]].map(([k, c]) => sp[k] ? `<span class="${c}" style="flex-grow:${sp[k]}" title="${sp[k]} thẻ"></span>` : "").join("")}</div>`;
     };
-    const legend = (sp) => `<div class="row small st-legend"><span class="pill gold">Mới ${sp.new}</span><span class="pill blue">Đang học ${sp.learning}</span><span class="pill green">Đã thuộc ${sp.mature}</span></div>`;
+    const legend = (sp) => `<div class="row small st-legend"><span class="pill gold">Mới học ${sp.new}</span><span class="pill blue">Đang ôn ${sp.learning}</span><span class="pill green">Đã thuộc ${sp.mature}</span></div>`;
     return `<div class="card">
-      <div class="row between"><h3 style="margin:0">Bộ thẻ nhận biết</h3><span class="small muted">${fmt(split.total)} thẻ</span></div>
+      <div class="row between"><h3 style="margin:0">Bộ thẻ ôn tập</h3><span class="small muted">${fmt(split.total)} thẻ</span></div>
       <div class="mt">${seg(split)}</div>${legend(split)}
-      <div class="row between mt"><h3 style="margin:0">Bộ thẻ viết tay</h3><span class="small muted">${fmt(wsplit.total)} thẻ</span></div>
+      <div class="row between mt"><h3 style="margin:0">Bộ thẻ viết</h3><span class="small muted">${fmt(wsplit.total)} thẻ</span></div>
       <div class="mt">${seg(wsplit)}</div>${legend(wsplit)}
-      <p class="small muted st-note">Theo khoảng cách tới lần ôn sau: <b>Mới</b> = chưa nhớ được lần nào hoặc vừa quên (0 ngày), <b>Đang học</b> = 1–${MATURE - 1} ngày, <b>Đã thuộc</b> = từ ${MATURE} ngày trở lên.</p>
+      <p class="small muted st-note">Theo khoảng cách tới lần ôn sau: <b>Mới học</b> = chưa nhớ được lần nào hoặc vừa quên (0 ngày), <b>Đang ôn</b> = 1–${MATURE - 1} ngày, <b>Đã thuộc</b> = từ ${MATURE} ngày trở lên.</p>
     </div>`;
   }
 
@@ -81,16 +81,16 @@
     const label = (i) => { if (i === 0) return "Nay"; const d = new Date(start + i * DAY + 12 * 3600000); return String(d.getDate()); };
     const full = (i) => { const d = new Date(start + i * DAY + 12 * 3600000); return i === 0 ? "Hôm nay" : `${d.getDate()}/${d.getMonth() + 1}`; };
     const total = r.out.reduce((a, b) => a + b, 0) + w.out.reduce((a, b) => a + b, 0);
-    const aria = "Số thẻ đến hạn 14 ngày tới: " + r.out.map((n, i) => `${full(i)} ${n} nhận biết, ${w.out[i]} viết`).join("; ");
+    const aria = "Số thẻ đến hạn 14 ngày tới: " + r.out.map((n, i) => `${full(i)} ${n} thẻ ôn tập, ${w.out[i]} thẻ viết`).join("; ");
     const cols = r.out.map((n, i) => {
       const m = w.out[i];
-      return `<div class="st-col" title="${full(i)}: ${n} thẻ nhận biết, ${m} thẻ viết"><div class="st-bar"><span class="w" style="height:${(m / mx) * 100}%"></span><span class="r" style="height:${(n / mx) * 100}%"></span></div><small${i === 0 ? ' class="st-now"' : ""}>${label(i)}</small></div>`;
+      return `<div class="st-col" title="${full(i)}: ${n} thẻ ôn tập, ${m} thẻ viết"><div class="st-bar"><span class="w" style="height:${(m / mx) * 100}%"></span><span class="r" style="height:${(n / mx) * 100}%"></span></div><small${i === 0 ? ' class="st-now"' : ""}>${label(i)}</small></div>`;
     }).join("");
     return `<div class="card">
       <div class="row between"><h3 style="margin:0">Dự báo ôn tập 14 ngày</h3><span class="small muted">cao nhất ${mx} thẻ/ngày</span></div>
-      <div class="row small mt st-legend"><span><i class="st-key r"></i>Nhận biết</span><span><i class="st-key w"></i>Viết tay</span>${r.overdue + w.overdue ? `<span class="pill red">Quá hạn từ trước: ${r.overdue + w.overdue}</span>` : ""}</div>
+      <div class="row small mt st-legend"><span><i class="st-key r"></i>Thẻ ôn tập</span><span><i class="st-key w"></i>Thẻ viết</span>${r.overdue + w.overdue ? `<span class="pill red">Quá hạn từ trước: ${r.overdue + w.overdue}</span>` : ""}</div>
       ${total ? `<div class="st-forecast mt" role="img" aria-label="${esc(aria)}">${cols}</div>` : `<p class="small muted">Chưa có thẻ nào đến hạn trong 14 ngày tới.</p>`}
-      <p class="small muted st-note">Cột «Nay» gồm cả thẻ quá hạn. Ôn ngay: <a href="#/review">nhận biết</a> · <a href="#/write">viết tay</a>.</p>
+      <p class="small muted st-note">Cột «Nay» gồm cả thẻ quá hạn. Ôn ngay: <a href="#/review">thẻ ôn tập</a> · <a href="#/write">thẻ viết</a>.</p>
     </div>`;
   }
 
@@ -112,7 +112,7 @@
     const spark = `<div class="st-mini" role="img" aria-label="Lượt ôn mỗi ngày trong 30 ngày qua, tổng ${sum} lượt">${daily.map((d) => `<span title="${ddmm(d.k)}: ${d.n} lượt ôn" style="height:${d.n ? Math.max(6, (d.n / mx) * 100) : 0}%"></span>`).join("")}</div>`;
     return `<div class="card">
       <div class="row between"><h3 style="margin:0">Tỉ lệ nhớ 30 ngày</h3>${enough ? `<span class="st-big" style="color:var(--green)">${all}%</span>` : ""}</div>
-      ${enough ? `<div class="mt">${meter("Nhận biết", ok, bad)}${meter("Viết tay", wok, wbad)}</div>` : `<p class="small muted mt"><b>Chưa đủ dữ liệu.</b> Nǐ hǎo ghi lại đúng/sai của từng lượt ôn kể từ phiên bản này; cần ít nhất 10 lượt để tính tỉ lệ (hiện có ${ok + wok + bad + wbad}).</p>`}
+      ${enough ? `<div class="mt">${meter("Thẻ ôn tập", ok, bad)}${meter("Thẻ viết", wok, wbad)}</div>` : `<p class="small muted mt"><b>Chưa đủ dữ liệu.</b> Cần ít nhất 10 lượt ôn có ghi đúng/sai để tính tỉ lệ (hiện có ${ok + wok + bad + wbad}).</p>`}
       <div class="row between small mt"><span>Lượt ôn mỗi ngày</span><span class="muted">${fmt(sum)} lượt / 30 ngày</span></div>
       ${spark}
       <p class="small muted st-note">Đúng = chấm Khó, Tốt hoặc Dễ; sai = Quên. Tỉ lệ 80–90% là vừa sức.</p>
@@ -151,28 +151,29 @@
 
   // Đường điểm thi thử của một cấp: SVG kích thước cố định (không méo), vạch đứt là mốc đậu 60%
   function sparkline(pts, title) {
+    const mark = pts[0].pass !== null; // đề 3.0 chưa có mốc đậu: không vẽ vạch 60%
     const W = 240, H = 64, P = 8, R = 34, n = pts.length; // R: lề phải chừa chỗ cho nhãn 60%
     const x = (i) => (n === 1 ? (W - R) / 2 : P + (i * (W - R - P)) / (n - 1));
     const y = (p) => H - P - (Math.max(0, Math.min(100, p)) / 100) * (H - 2 * P);
     const line = pts.map((p, i) => `${i ? "L" : "M"}${x(i).toFixed(1)} ${y(p.pct).toFixed(1)}`).join(" ");
     return `<svg class="st-spark" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(title)}"><title>${esc(title)}</title>
-      <line class="pass" x1="0" x2="${W - R + 6}" y1="${y(60)}" y2="${y(60)}"/><text class="pass-t" x="${W}" y="${y(60) + 3}" text-anchor="end">60%</text>
+      ${mark ? `<line class="pass" x1="0" x2="${W - R + 6}" y1="${y(60)}" y2="${y(60)}"/><text class="pass-t" x="${W}" y="${y(60) + 3}" text-anchor="end">60%</text>` : ""}
       ${n > 1 ? `<path class="ln" d="${line}"/>` : ""}
-      ${pts.map((p, i) => `<circle class="${p.pass ? "ok" : "no"}" cx="${x(i).toFixed(1)}" cy="${y(p.pct).toFixed(1)}" r="3.5"><title>${esc(p.date)}: ${p.pct}%</title></circle>`).join("")}</svg>`;
+      ${pts.map((p, i) => `<circle class="${p.pass === null || p.pass ? "ok" : "no"}" cx="${x(i).toFixed(1)}" cy="${y(p.pct).toFixed(1)}" r="3.5"><title>${esc(p.date)}: ${p.pct}%</title></circle>`).join("")}</svg>`;
   }
 
   function examsCard(s) {
     const groups = [];
     const add = (key, name, list, href) => { if (list.length) groups.push({ key, name, list: list.slice(-20), count: list.length, href }); };
     [1, 2, 3, 4, 5, 6].forEach((lv) => add("2-" + lv, `HSK ${lv} · 2.0`, (s.exams || []).filter((e) => e.level === lv && e.max).map((e) => ({ date: e.date, pct: Math.round((e.total / e.max) * 100), pass: !!e.pass, label: `${e.total}/${e.max}` })), `#/exam/${lv}`));
-    [1, 2, 3, 4, 5, 6].forEach((lv) => add("3-" + lv, `HSK ${lv} · 3.0`, (s.exams3 || []).filter((e) => e.level === lv).map((e) => ({ date: e.date, pct: e.pct || 0, pass: (e.pct || 0) >= 60, label: `${e.pct || 0}%` })), "#/exam"));
+    [1, 2, 3, 4, 5, 6].forEach((lv) => add("3-" + lv, `HSK ${lv} · 3.0`, (s.exams3 || []).filter((e) => e.level === lv).map((e) => ({ date: e.date, pct: e.pct || 0, pass: null, label: `${e.pct || 0}%` })), "#/exam"));
     const body = groups.length ? `<div class="st-exams">${groups.map((g) => {
       const last = g.list[g.list.length - 1], best = Math.max(...g.list.map((p) => p.pct));
-      const title = `${g.name}: ${g.count} lần thi, gần nhất ${last.pct}% (${last.date}), cao nhất ${best}%, mốc đậu 60%`;
+      const title = `${g.name}: ${g.count} lần thi, gần nhất ${last.pct}% (${last.date}), cao nhất ${best}%${last.pass === null ? "" : ", mốc đậu 60%"}`;
       return `<div class="st-exam"><div class="row between small"><b>${esc(g.name)}</b><span class="muted">${g.count} lần</span></div>${sparkline(g.list, title)}
-        <div class="row between small"><span>Gần nhất <b>${esc(last.label)}</b> ${last.pass ? `<span class="pill green">Đậu</span>` : `<span class="pill">Chưa đậu</span>`}</span><span class="muted">cao nhất ${best}%</span></div></div>`;
-    }).join("")}</div>` : `<p class="small muted">Chưa có lần thi thử nào. <a href="#/exam">Thi thử</a> sau khi học xong một cấp để biết mình còn yếu phần nào.</p>`;
-    return `<div class="card"><div class="row between"><h3 style="margin:0">Lịch sử thi thử</h3><span class="small muted">điểm theo % tổng điểm</span></div><div class="mt">${body}</div></div>`;
+        <div class="row between small"><span>Gần nhất <b>${esc(last.label)}</b> ${last.pass === null ? "" : last.pass ? `<span class="pill green">Đậu</span>` : `<span class="pill">Chưa đậu</span>`}</span><span class="muted">cao nhất ${best}%</span></div></div>`;
+    }).join("")}</div>` : `<p class="small muted">Chưa có lần thi thử nào. <a href="#/exam">Thi thử</a> sau khi học xong một cấp để biết phần nào còn yếu.</p>`;
+    return `<div class="card"><div class="row between"><h3 style="margin:0">Lịch sử thi thử</h3><span class="small muted">HSK 2.0: % tổng điểm · HSK 3.0: % câu đúng</span></div><div class="mt">${body}</div></div>`;
   }
 
   // Lịch 12 tháng: mỗi cột là một tuần (Thứ Hai → Chủ Nhật); trên điện thoại chỉ hiện 26 tuần gần nhất
@@ -210,7 +211,7 @@
 
   function hardestCard(s) {
     const pick = (deck, kind) => Object.entries(deck || {}).filter(([, c]) => c.lapses > 0 || c.ef < 2.5).map(([id, c]) => ({ id, c, kind }));
-    const list = pick(s.cards, "Nhận biết").concat(pick(s.writeCards, "Viết"))
+    const list = pick(s.cards, "Thẻ ôn tập").concat(pick(s.writeCards, "Viết"))
       .sort((a, b) => b.c.lapses - a.c.lapses || a.c.ef - b.c.ef)
       .map((x) => Object.assign(x, { w: window.vocabById ? vocabById(x.id) : null }))
       .filter((x) => x.w).slice(0, 10);
@@ -219,7 +220,7 @@
     const body = list.length ? `<ol class="st-hard">${list.map(({ w, c, kind }) => `<li><a href="${href(w)}" title="Mở bài có từ ${esc(w.hz)}">
         <span class="zh st-hz">${esc(w.hz)}</span><span class="st-hard-body"><span class="py">${py(w.py)}</span><span class="small">${esc(w.vi)}</span></span>
         <span class="st-hard-meta small"><span class="pill ${c.lapses >= 3 ? "red" : "gold"}">quên ${c.lapses} lần</span><span class="muted">độ dễ ${c.ef.toFixed(2)}${kind === "Viết" ? " · viết" : ""}</span></span></a></li>`).join("")}</ol>`
-      : `<p class="small muted">Chưa có từ nào bị quên. Từ nào bạn chấm «Quên» hoặc «Khó» nhiều sẽ hiện ở đây.</p>`;
+      : `<p class="small muted">Chưa có từ nào bị quên. Từ hay bị chấm «Quên» hoặc «Khó» sẽ hiện ở đây.</p>`;
     return `<div class="card"><div class="row between"><h3 style="margin:0">Từ khó nhất</h3><span class="small muted">theo số lần quên, rồi độ dễ thấp</span></div><div class="mt">${body}</div></div>`;
   }
 
@@ -234,14 +235,14 @@
     const fresh = !split.total && !wsplit.total && !done && !days && !(s.exams || []).length && !(s.exams3 || []).length;
 
     const html = `<h1>Thống kê</h1>
-      <p class="subtitle">Bạn đã học được bao nhiêu, ngày mai cần ôn bao nhiêu thẻ, từ nào hay quên. Số liệu chỉ lưu trên trình duyệt này.</p>
-      ${fresh ? `<div class="card center st-empty"><h3 style="margin-top:0">Chưa có gì để thống kê</h3><p class="small muted">Học xong bài đầu tiên là các biểu đồ dưới đây bắt đầu có số liệu.</p><a class="btn btn-primary" href="#/start">${ic("play")} Bắt đầu học</a></div>` : ""}
+      <p class="subtitle">Số từ đã học, số thẻ cần ôn sắp tới và các từ hay quên. Số liệu chỉ lưu trên trình duyệt này.</p>
+      ${fresh ? `<div class="card center st-empty"><h3 style="margin-top:0">Chưa có gì để thống kê</h3><p class="small muted">Các biểu đồ bên dưới có số liệu sau khi học xong bài đầu tiên.</p><a class="btn btn-primary" href="#/start">${ic("play")} Bắt đầu học</a></div>` : ""}
       <div class="grid st-tiles${fresh ? " mt" : ""}">
         ${tile(fmt(split.total), "từ trong bộ thẻ", `${fmt(split.mature)} đã thuộc`)}
-        ${tile(fmt(wsplit.total), "thẻ viết tay", `${fmt(wsplit.mature)} đã thuộc`)}
+        ${tile(fmt(wsplit.total), "thẻ viết", `${fmt(wsplit.mature)} đã thuộc`)}
         ${tile(fmt(done), "bài học đã xong", steps ? `${fmt(steps)} bài nhỏ lộ trình` : "")}
-        ${tile(`${cur}<small> / ${best}</small>`, "ngày liên tiếp", "hiện tại / dài nhất", cur ? "--primary-text" : "")}
-        ${tile(fmt(s.xp), "điểm kinh nghiệm", "", "--gold-text")}
+        ${tile(`${cur}<small> / ${best}</small>`, "ngày liên tiếp", "hiện tại / dài nhất")}
+        ${tile(fmt(s.xp), "điểm kinh nghiệm")}
         ${tile(fmt(days), "ngày đã học", s.createdAt ? `từ ${ddmm(s.createdAt)}/${s.createdAt.slice(0, 4)}` : "")}
       </div>
       <div class="grid grid-2 mt">${deckCard(split, wsplit)}${forecastCard()}</div>

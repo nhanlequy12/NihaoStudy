@@ -87,7 +87,7 @@
   }
 
   // ---------- Gộp tiến độ từ máy khác ----------
-  // Thẻ: giữ bản được ôn gần nhất (last); hoà thì bản nhiều lần ôn hơn
+  // Thẻ: giữ bản được ôn gần nhất (last); hòa thì bản nhiều lần ôn hơn
   const cardTime = (c) => c.last || 0;
   function mergeDeck(a = {}, b = {}, info) {
     const out = Object.assign({}, a);
@@ -99,11 +99,13 @@
     });
     return out;
   }
-  // Hợp hai danh sách, bỏ trùng theo khoá
+  // Hợp hai danh sách, bỏ trùng theo khóa
+  // ghi chú lưu từ bản cũ viết "bạn chọn …", bản mới "đã chọn …": coi là một mục
+  const noteKey = (x) => x.hz + "|" + (x.note || "").replace(/bạn (?=chọn|gõ|ghi|xếp|dịch)/gi, "đã ").toLowerCase();
   const unionBy = (a = [], b = [], key) => { const seen = new Set(a.map(key)), out = a.slice(); b.forEach((x) => { const k = key(x); if (!seen.has(k)) { seen.add(k); out.push(x); } }); return out; };
   const sig = (x) => JSON.stringify(x);
   const byDate = (x, y) => String(x.date || "").localeCompare(String(y.date || ""));
-  // Gộp theo khoá: f(x, y) quyết định khi cả hai bên cùng có
+  // Gộp theo khóa: f(x, y) quyết định khi cả hai bên cùng có
   const mergeMap = (a = {}, b = {}, f) => { const out = Object.assign({}, a); Object.keys(b).forEach((k) => { out[k] = k in a ? f(a[k], b[k]) : b[k]; }); return out; };
   const maxFields = (x = {}, y = {}) => mergeMap(x, y, (u, v) => (num(u) && num(v) ? Math.max(u, v) : u || v));
   const minDate = (u, v) => (!u ? v : !v ? u : u < v ? u : v);
@@ -116,7 +118,7 @@
 
   function mergeStates(a, b) {
     const info = { added: 0, updated: 0, lessons: 0, steps: 0 };
-    const m = Object.assign({}, b, a); // khoá lạ chỉ có ở máy kia vẫn được giữ
+    const m = Object.assign({}, b, a); // khóa lạ chỉ có ở máy kia vẫn được giữ
     m.cards = mergeDeck(a.cards, b.cards, info);
     m.writeCards = mergeDeck(a.writeCards, b.writeCards, info);
     m.completedLessons = unionBy(a.completedLessons, b.completedLessons, String);
@@ -143,7 +145,7 @@
         last: Object.assign({}, xb.last, xa.last),
       });
     }
-    if (a.notebook || b.notebook) m.notebook = unionBy(a.notebook, b.notebook, (x) => x.hz + "|" + (x.note || "")).sort((x, y) => String(y.at || "").localeCompare(String(x.at || "")));
+    if (a.notebook || b.notebook) m.notebook = unionBy(a.notebook, b.notebook, noteKey).sort((x, y) => String(y.at || "").localeCompare(String(x.at || "")));
     // Chuỗi ngày: bên học gần nhất; cùng ngày thì chuỗi dài hơn
     const sa = a.streak || {}, sb = b.streak || {};
     m.streak = (sb.last || "") > (sa.last || "") || (sb.last === sa.last && (sb.count || 0) > (sa.count || 0)) ? sb : sa;
@@ -168,7 +170,7 @@
   const toB64 = (bytes) => { let s = ""; for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000)); return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); };
   const fromB64 = (str) => { const b = atob(str.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((str.length + 3) % 4)); const out = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) out[i] = b.charCodeAt(i); return out; };
   const pipe = (bytes, stream) => new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer().then((buf) => new Uint8Array(buf));
-  // Tiền tố cho biết cách mã hoá: NH1z = gzip, NH1j = JSON thường (trình duyệt không có CompressionStream)
+  // Tiền tố cho biết cách mã hóa: NH1z = gzip, NH1j = JSON thường (trình duyệt không có CompressionStream)
   async function toCode() {
     const bytes = new TextEncoder().encode(JSON.stringify(state));
     if (typeof CompressionStream === "function") {
@@ -202,6 +204,7 @@
   function reset() { state = defaults(); save(); }
 
   window.Store = {
+    noteKey,
     get state() { return state; },
     save, today, logToday, addXp, touchStreak, streakAlive, markRoutine, exportJSON, importJSON, mergeJSON, mergeStates, toCode, fromCode, summary, reset,
   };

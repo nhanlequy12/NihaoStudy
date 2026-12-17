@@ -53,9 +53,9 @@
   {
    "set": "HSK 3.0 (2025) cấp 7–9",
    "words": 5562,
-   "vi_nihao": 1946,
-   "vi_cvdict": 3606,
-   "vi_missing": 10
+   "vi_nihao": 1982,
+   "vi_cvdict": 3580,
+   "vi_missing": 0
   },
   {
    "set": "HSK 2.0 cấp 1",
@@ -144,9 +144,9 @@
   {
    "set": "HSK 3.0 (2021) cấp 7–9",
    "words": 5606,
-   "vi_nihao": 2014,
-   "vi_cvdict": 3578,
-   "vi_missing": 14
+   "vi_nihao": 2037,
+   "vi_cvdict": 3557,
+   "vi_missing": 12
   }
  ]
 }

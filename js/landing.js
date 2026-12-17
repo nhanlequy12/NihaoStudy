@@ -122,7 +122,7 @@
       const opts = $$("[data-opt]", el), fb = $("[data-fb]", el), again = $("[data-again]", el), tone = $("[data-reveal-tone]", el);
       const ask = fb.textContent;
       let done = false;
-      // đúng: khoá đáp án, tô màu thanh, hiện «Làm lại»; làm lại thì ngược lại
+      // đúng: khóa đáp án, tô màu thanh, hiện «Làm lại»; làm lại thì ngược lại
       const setDone = (on) => {
         done = on;
         opts.forEach((o) => { o.classList.remove("correct", "wrong"); o.setAttribute("aria-disabled", on); });

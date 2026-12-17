@@ -16,7 +16,7 @@
 {"hz":"上来","vi":"đi lên (về phía người nói); (sau động từ) được, ra","hv":"thượng lai","pos_vi":"động từ","ex":["你上来看看吧。","Nǐ shànglái kànkan ba.","Bạn lên đây xem thử đi."]}
 {"hz":"才能","vi":"tài năng, năng lực; (才 + 能) mới có thể","hv":"tài năng","pos_vi":"danh từ","ex":["他很有音乐才能。","Tā hěn yǒu yīnyuè cáinéng.","Anh ấy rất có tài năng âm nhạc."]}
 {"hz":"西部","vi":"miền tây, phía tây","hv":"tây bộ","pos_vi":"danh từ","ex":["他去西部工作了。","Tā qù xībù gōngzuò le.","Anh ấy đã đi làm ở miền tây."]}
-{"hz":"采用","vi":"áp dụng, sử dụng, chọn dùng","hv":"thải dụng","pos_vi":"động từ","ex":["我们采用了新方法。","Wǒmen cǎiyòng le xīn fāngfǎ.","Chúng tôi đã áp dụng phương pháp mới."]}
+{"hz":"采用","vi":"áp dụng, sử dụng, chọn dùng","hv":"thái dụng","pos_vi":"động từ","ex":["我们采用了新方法。","Wǒmen cǎiyòng le xīn fāngfǎ.","Chúng tôi đã áp dụng phương pháp mới."]}
 {"hz":"改造","vi":"cải tạo, cải tổ","hv":"cải tạo","pos_vi":"động từ","ex":["这条老街正在改造。","Zhè tiáo lǎo jiē zhèngzài gǎizào.","Con phố cũ này đang được cải tạo."]}
 {"hz":"应当","vi":"nên, phải","hv":"ưng đương","pos_vi":"động từ","ex":["你应当早点儿休息。","Nǐ yīngdāng zǎo diǎnr xiūxi.","Bạn nên nghỉ ngơi sớm một chút."]}
 {"hz":"不论","vi":"bất luận, dù, cho dù","hv":"bất luận","pos_vi":"liên từ","ex":["不论多忙，他都来看我。","Búlùn duō máng, tā dōu lái kàn wǒ.","Dù bận đến đâu, anh ấy cũng đến thăm tôi."]}
@@ -59,7 +59,7 @@
 {"hz":"没用","vi":"vô dụng, vô ích, không có tác dụng","hv":"một dụng","pos_vi":"tính từ","ex":["哭也没用。","Kū yě méiyòng.","Khóc cũng chẳng ích gì."]}
 {"hz":"另一方面","vi":"mặt khác","hv":"lánh nhất phương diện","pos_vi":"liên từ","ex":["另一方面，价格也太高。","Lìng yì fāngmiàn, jiàgé yě tài gāo.","Mặt khác, giá cũng quá cao."]}
 {"hz":"排名","vi":"xếp hạng; thứ hạng","hv":"bài danh","pos_vi":"động từ, danh từ","ex":["他在班里排名第一。","Tā zài bān lǐ páimíng dì-yī.","Cậu ấy xếp hạng nhất lớp."]}
-{"hz":"行李","vi":"hành lý","hv":"hành lí","pos_vi":"danh từ","ex":["你的行李太多了。","Nǐ de xíngli tài duō le.","Hành lý của bạn nhiều quá."]}
+{"hz":"行李","vi":"hành lý","hv":"hành lý","pos_vi":"danh từ","ex":["你的行李太多了。","Nǐ de xíngli tài duō le.","Hành lý của bạn nhiều quá."]}
 {"hz":"东部","vi":"miền đông, phía đông","hv":"đông bộ","pos_vi":"danh từ","ex":["中国东部有很多城市。","Zhōngguó dōngbù yǒu hěn duō chéngshì.","Miền đông Trung Quốc có rất nhiều thành phố."]}
 {"hz":"家属","vi":"người nhà, thân nhân","hv":"gia thuộc","pos_vi":"danh từ","ex":["病人家属请在外面等。","Bìngrén jiāshǔ qǐng zài wàimiàn děng.","Người nhà bệnh nhân vui lòng đợi bên ngoài."]}
 {"hz":"传来","vi":"vọng đến, truyền đến (âm thanh, tin tức)","hv":"truyền lai","pos_vi":"động từ","ex":["外面传来了歌声。","Wàimiàn chuánlái le gēshēng.","Bên ngoài vọng vào tiếng hát."]}
@@ -76,7 +76,7 @@
 {"hz":"旅馆","vi":"nhà nghỉ, khách sạn (nhỏ)","hv":"lữ quán","pos_vi":"danh từ","ex":["我们住在一家小旅馆。","Wǒmen zhù zài yì jiā xiǎo lǚguǎn.","Chúng tôi ở một nhà nghỉ nhỏ."]}
 {"hz":"志愿者","vi":"tình nguyện viên","hv":"chí nguyện giả","pos_vi":"danh từ","ex":["我想当志愿者。","Wǒ xiǎng dāng zhìyuànzhě.","Tôi muốn làm tình nguyện viên."]}
 {"hz":"人工","vi":"nhân tạo; sức người, thủ công; nhân công","hv":"nhân công","pos_vi":"tính từ, danh từ","ex":["这是一个人工湖。","Zhè shì yí ge réngōng hú.","Đây là một hồ nhân tạo."]}
-{"hz":"短期","vi":"ngắn hạn","hv":"đoản kì","pos_vi":"tính từ","ex":["我报了一个短期班。","Wǒ bào le yí ge duǎnqī bān.","Tôi đã đăng ký một lớp ngắn hạn."]}
+{"hz":"短期","vi":"ngắn hạn","hv":"đoản kỳ","pos_vi":"tính từ","ex":["我报了一个短期班。","Wǒ bào le yí ge duǎnqī bān.","Tôi đã đăng ký một lớp ngắn hạn."]}
 {"hz":"全场","vi":"toàn bộ khán giả, cả hội trường; toàn trận","hv":"toàn trường","pos_vi":"danh từ","ex":["全场观众都站了起来。","Quánchǎng guānzhòng dōu zhàn le qǐlai.","Toàn bộ khán giả đều đứng dậy."]}
 {"hz":"价钱","vi":"giá, giá tiền","hv":"giá tiền","pos_vi":"danh từ","ex":["这个价钱太贵了。","Zhège jiàqian tài guì le.","Giá này đắt quá."]}
 {"hz":"共有","vi":"tổng cộng có, có tất cả; chung","hv":"cộng hữu","pos_vi":"động từ","ex":["我们班共有三十人。","Wǒmen bān gòngyǒu sānshí rén.","Lớp chúng tôi có tất cả ba mươi người."]}
@@ -94,7 +94,7 @@
 {"hz":"认出","vi":"nhận ra","hv":"nhận xuất","pos_vi":"động từ","ex":["我一眼就认出了他。","Wǒ yì yǎn jiù rènchū le tā.","Tôi nhận ra anh ấy ngay từ cái nhìn đầu tiên."]}
 {"hz":"规范","vi":"quy phạm, tiêu chuẩn; chuẩn mực, đúng quy cách; chuẩn hóa","hv":"quy phạm","pos_vi":"danh từ, tính từ, động từ","ex":["你的发音很规范。","Nǐ de fāyīn hěn guīfàn.","Phát âm của bạn rất chuẩn."]}
 {"hz":"可乐","vi":"nước ngọt cola, coca","hv":"khả lạc","pos_vi":"danh từ","ex":["我要一杯可乐。","Wǒ yào yì bēi kělè.","Cho tôi một ly coca."]}
-{"hz":"近期","vi":"thời gian gần đây; sắp tới, trong thời gian tới","hv":"cận kì","pos_vi":"danh từ","ex":["我近期很忙。","Wǒ jìnqī hěn máng.","Dạo gần đây tôi rất bận."]}
+{"hz":"近期","vi":"thời gian gần đây; sắp tới, trong thời gian tới","hv":"cận kỳ","pos_vi":"danh từ","ex":["我近期很忙。","Wǒ jìnqī hěn máng.","Dạo gần đây tôi rất bận."]}
 {"hz":"自主","vi":"tự chủ, tự quyết","hv":"tự chủ","pos_vi":"động từ, tính từ","ex":["孩子要学会自主学习。","Háizi yào xuéhuì zìzhǔ xuéxí.","Trẻ phải học cách tự học."]}
 {"hz":"歌迷","vi":"người hâm mộ ca sĩ, fan âm nhạc","hv":"ca mê","pos_vi":"danh từ","ex":["很多歌迷在等她。","Hěn duō gēmí zài děng tā.","Rất nhiều fan đang đợi cô ấy."]}
 {"hz":"民间","vi":"dân gian; phi chính phủ, tư nhân","hv":"dân gian","pos_vi":"danh từ","ex":["这是一个民间故事。","Zhè shì yí ge mínjiān gùshi.","Đây là một câu chuyện dân gian."]}

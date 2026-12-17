@@ -24,7 +24,7 @@
 {"hz":"外界","vi":"bên ngoài, thế giới bên ngoài, giới bên ngoài","hv":"ngoại giới","pos_vi":"danh từ","ex":["他很少和外界联系。","Tā hěn shǎo hé wàijiè liánxì.","Ông ấy rất ít liên hệ với bên ngoài."]}
 {"hz":"带有","vi":"mang, có (đặc điểm, tính chất)","hv":"đới hữu","pos_vi":"động từ","ex":["他说话带有一点儿南方口音。","Tā shuōhuà dàiyǒu yìdiǎnr nánfāng kǒuyīn.","Anh ấy nói chuyện có chút giọng miền Nam."]}
 {"hz":"漫长","vi":"dài đằng đẵng, lâu dài","hv":"mạn trường","pos_vi":"tính từ","ex":["北方的冬天又冷又漫长。","Běifāng de dōngtiān yòu lěng yòu màncháng.","Mùa đông miền Bắc vừa lạnh vừa dài đằng đẵng."]}
-{"hz":"喜剧","vi":"hài kịch, phim hài","hv":"hỷ kịch","pos_vi":"danh từ","ex":["我喜欢看喜剧电影。","Wǒ xǐhuan kàn xǐjù diànyǐng.","Tôi thích xem phim hài."]}
+{"hz":"喜剧","vi":"hài kịch, phim hài","hv":"hỉ kịch","pos_vi":"danh từ","ex":["我喜欢看喜剧电影。","Wǒ xǐhuan kàn xǐjù diànyǐng.","Tôi thích xem phim hài."]}
 {"hz":"签约","vi":"ký hợp đồng, ký kết","hv":"thiêm ước","pos_vi":"động từ","ex":["他和一家大公司签约了。","Tā hé yì jiā dà gōngsī qiānyuē le.","Anh ấy đã ký hợp đồng với một công ty lớn."]}
 {"hz":"群体","vi":"quần thể, tập thể, nhóm (người)","hv":"quần thể","pos_vi":"danh từ","ex":["老年人是一个需要关心的群体。","Lǎoniánrén shì yí ge xūyào guānxīn de qúntǐ.","Người cao tuổi là nhóm người cần được quan tâm."]}
 {"hz":"城里","vi":"trong thành phố, trên phố","hv":"thành lý","pos_vi":"danh từ","ex":["他每个周末都进城里买东西。","Tā měi ge zhōumò dōu jìn chénglǐ mǎi dōngxi.","Cuối tuần nào ông ấy cũng lên phố mua đồ."]}
@@ -55,16 +55,16 @@
 {"hz":"指甲","vi":"móng tay","hv":"chỉ giáp","pos_vi":"danh từ","ex":["你的指甲太长了，该剪了。","Nǐ de zhǐjia tài cháng le, gāi jiǎn le.","Móng tay bạn dài quá rồi, nên cắt đi."]}
 {"hz":"体力","vi":"thể lực, sức lực","hv":"thể lực","pos_vi":"danh từ","ex":["爬山很需要体力。","Pá shān hěn xūyào tǐlì.","Leo núi rất cần thể lực."]}
 {"hz":"气体","vi":"chất khí, khí","hv":"khí thể","pos_vi":"danh từ","ex":["这种气体没有颜色也没有味道。","Zhè zhǒng qìtǐ méiyǒu yánsè yě méiyǒu wèidào.","Loại khí này không màu cũng không mùi."]}
-{"hz":"层次","vi":"tầng lớp, cấp độ; trình tự, bố cục","hv":"tằng thứ","pos_vi":"danh từ","ex":["这篇文章层次很清楚。","Zhè piān wénzhāng céngcì hěn qīngchu.","Bài văn này bố cục rất rõ ràng."]}
+{"hz":"层次","vi":"tầng lớp, cấp độ; trình tự, bố cục","hv":"tầng thứ","pos_vi":"danh từ","ex":["这篇文章层次很清楚。","Zhè piān wénzhāng céngcì hěn qīngchu.","Bài văn này bố cục rất rõ ràng."]}
 {"hz":"国民","vi":"quốc dân, công dân, người dân một nước","hv":"quốc dân","pos_vi":"danh từ","ex":["政府要提高国民的生活水平。","Zhèngfǔ yào tígāo guómín de shēnghuó shuǐpíng.","Chính phủ cần nâng cao mức sống của người dân."]}
 {"hz":"视为","vi":"coi là, xem như","hv":"thị vi","pos_vi":"động từ","ex":["他把老师视为自己的父亲。","Tā bǎ lǎoshī shìwéi zìjǐ de fùqīn.","Anh ấy coi thầy giáo như cha mình."]}
-{"hz":"低于","vi":"thấp hơn, dưới","hv":"đê ư","pos_vi":"động từ","ex":["今天的气温低于零度。","Jīntiān de qìwēn dīyú líng dù.","Nhiệt độ hôm nay dưới không độ."]}
+{"hz":"低于","vi":"thấp hơn, dưới","hv":"đê vu","pos_vi":"động từ","ex":["今天的气温低于零度。","Jīntiān de qìwēn dīyú líng dù.","Nhiệt độ hôm nay dưới không độ."]}
 {"hz":"注重","vi":"chú trọng, coi trọng","hv":"chú trọng","pos_vi":"động từ","ex":["这家公司很注重产品质量。","Zhè jiā gōngsī hěn zhùzhòng chǎnpǐn zhìliàng.","Công ty này rất chú trọng chất lượng sản phẩm."]}
 {"hz":"夜间","vi":"ban đêm, về đêm","hv":"dạ gian","pos_vi":"danh từ","ex":["夜间开车要特别小心。","Yèjiān kāi chē yào tèbié xiǎoxīn.","Lái xe ban đêm phải đặc biệt cẩn thận."]}
 {"hz":"会谈","vi":"hội đàm, cuộc hội đàm","hv":"hội đàm","pos_vi":"động từ, danh từ","ex":["两国领导人举行了会谈。","Liǎng guó lǐngdǎorén jǔxíng le huìtán.","Lãnh đạo hai nước đã tiến hành hội đàm."]}
 {"hz":"传达","vi":"truyền đạt, chuyển lời","hv":"truyền đạt","pos_vi":"động từ","ex":["请把我的意思传达给他。","Qǐng bǎ wǒ de yìsi chuándá gěi tā.","Xin chuyển ý của tôi đến anh ấy."]}
 {"hz":"终止","vi":"chấm dứt, đình chỉ","hv":"chung chỉ","pos_vi":"động từ","ex":["双方决定终止合作。","Shuāngfāng juédìng zhōngzhǐ hézuò.","Hai bên quyết định chấm dứt hợp tác."]}
-{"hz":"彩票","vi":"vé số, xổ số","hv":"thải phiếu","pos_vi":"danh từ","ex":["他每个星期都买彩票。","Tā měi ge xīngqī dōu mǎi cǎipiào.","Tuần nào anh ấy cũng mua vé số."]}
+{"hz":"彩票","vi":"vé số, xổ số","hv":"thái phiếu","pos_vi":"danh từ","ex":["他每个星期都买彩票。","Tā měi ge xīngqī dōu mǎi cǎipiào.","Tuần nào anh ấy cũng mua vé số."]}
 {"hz":"法规","vi":"pháp quy, văn bản pháp luật","hv":"pháp quy","pos_vi":"danh từ","ex":["我们要遵守交通法规。","Wǒmen yào zūnshǒu jiāotōng fǎguī.","Chúng ta phải tuân thủ luật lệ giao thông."]}
 {"hz":"阻碍","vi":"cản trở, ngăn trở; trở ngại","hv":"trở ngại","pos_vi":"động từ, danh từ","ex":["坏天气阻碍了救援工作。","Huài tiānqì zǔ'ài le jiùyuán gōngzuò.","Thời tiết xấu đã cản trở công tác cứu hộ."]}
 {"hz":"近来","vi":"gần đây, dạo này","hv":"cận lai","pos_vi":"phó từ, danh từ","ex":["你近来身体怎么样？","Nǐ jìnlái shēntǐ zěnmeyàng?","Dạo này sức khỏe bạn thế nào?"]}

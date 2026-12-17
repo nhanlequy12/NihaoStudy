@@ -51,6 +51,8 @@
     const learnKey = LEARN_OF[name] && !(name === "read" && parts[1]) ? LEARN_OF[name] : null;
     view.innerHTML = (learnKey ? learnNav(learnKey) : "") + r.html;
     if (r.after) r.after(view);
+    // trang không có h2: báo h3 là cấp 2 để trình đọc màn hình không bị nhảy cấp
+    if (!view.querySelector("h2")) view.querySelectorAll("h3").forEach((h) => h.setAttribute("aria-level", "2"));
     // mục đang xem trong dải "Học" luôn nằm trong tầm nhìn
     const ln = view.querySelector(".learn-nav"), la = ln && ln.querySelector(".active");
     if (la && ln.scrollWidth > ln.clientWidth) ln.scrollLeft = la.offsetLeft - ln.offsetLeft - (ln.clientWidth - la.offsetWidth) / 2;
@@ -66,7 +68,7 @@
     const tab = TAB_OF[name] || "more";
     document.querySelectorAll(".tabbar [data-tab]").forEach((a) => a.classList.toggle("active", a.dataset.tab === tab));
     const h1 = view.querySelector("h1");
-    document.title = (h1 && name ? h1.textContent.trim() + " · " : "") + "Nǐ hǎo – Học tiếng Trung từ số 0";
+    document.title = (h1 && name ? h1.textContent.trim() + " · " : "") + "Nǐ hǎo: Học tiếng Trung từ con số 0";
     App.updateBadge();
   }
 
@@ -92,9 +94,9 @@
     }
   }
 
-  // Dải tab quá dài thì cuộn ngang: làm mờ mép phải và đưa tab đang chọn vào giữa
+  // Dải tab, dải số câu quá dài thì cuộn ngang: làm mờ mép phải và đưa mục đang chọn vào giữa
   function fitTabs(root) {
-    root.querySelectorAll(".tabs").forEach((t) => {
+    root.querySelectorAll(".tabs, .qnav").forEach((t) => {
       const upd = () => {
         const sc = t.scrollWidth > t.clientWidth + 2;
         t.classList.toggle("scrollable", sc);
@@ -103,7 +105,7 @@
       if (!t._fit) {
         t._fit = true;
         t.addEventListener("scroll", upd, { passive: true });
-        const a = t.querySelector(".active");
+        const a = t.querySelector(".active, .cur");
         if (a && t.scrollWidth > t.clientWidth) t.scrollLeft = a.offsetLeft - t.offsetLeft - (t.clientWidth - a.offsetWidth) / 2;
       }
       upd();
@@ -129,6 +131,7 @@
     document.querySelectorAll(".theme-toggle use").forEach((u) => u.setAttribute("href", dark ? "#i-sun" : "#i-moon"));
     const lbl = document.querySelector("#theme-toggle span");
     if (lbl) lbl.textContent = dark ? "Giao diện sáng" : "Giao diện tối";
+    ["light", "dark"].forEach((x) => { const b = document.getElementById(x); if (b) b.setAttribute("aria-pressed", x === t); }); // hai nút ở Cài đặt
     // màu thanh trạng thái theo giao diện đang chọn (có thể khác giao diện của hệ điều hành)
     document.querySelectorAll('meta[name="theme-color"]').forEach((m) => (m.content = dark ? "#141210" : "#f7f5f1"));
   }

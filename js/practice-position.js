@@ -131,7 +131,7 @@
     const near = (arr) => shuffleR(arr, r).sort((x, y) => (Math.abs(x - correct) > 4) - (Math.abs(y - correct) > 4));
     const before = near(pool.filter((b) => b < correct)), after = near(pool.filter((b) => b > correct));
     const lo = Math.max(0, 3 - after.length), hi = Math.min(3, before.length);
-    // chọn vị trí đáp án đang ít nhất trong cấp này (cnt), hoà thì theo hạt giống
+    // chọn vị trí đáp án đang ít nhất trong cấp này (cnt), hòa thì theo hạt giống
     let j = -1;
     if (fixedJ != null) { if (fixedJ < lo || fixedJ > hi) return null; j = fixedJ; }
     else for (let x = lo; x <= hi; x++) if (j < 0 || cnt[x] < cnt[j] || (cnt[x] === cnt[j] && r() < 0.5)) j = x;
@@ -204,8 +204,8 @@
     P().setup(box, {
       std,
       counts: [10, 15, 20],
-      intro: "Mỗi câu thiếu một từ. Chọn chỗ A, B, C hoặc D để đặt từ cho đúng ngữ pháp.",
-      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó</summary><b>Dễ:</b> có pinyin, nghĩa của từ và bản dịch câu. <b>Vừa:</b> có pinyin và nghĩa của từ. <b>Khó:</b> chỉ có chữ Hán.<br>Bấm vào chữ cái trong câu hoặc dùng phím A–D, 1–4.</details>`,
+      intro: "Mỗi câu đúng được 10 điểm. Trả lời xong có giải thích vị trí của từ.",
+      extra: `<details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó</summary><b>Dễ:</b> có pinyin, nghĩa của từ và bản dịch câu. <b>Vừa:</b> có pinyin và nghĩa của từ. <b>Khó:</b> chỉ có chữ Hán.<br>Bấm vào chữ cái trong câu hoặc phím <span class="kbd">A</span>–<span class="kbd">D</span>, <span class="kbd">1</span>–<span class="kbd">4</span> để chọn, <span class="kbd">Enter</span> sang câu tiếp.</details>`,
       bestKeyOf: (v) => `position:${std}:${v.level}:${v.diff}`,
       onStart: (v) => {
         const pool = itemsOf(std, v.level);
@@ -255,7 +255,7 @@
         if (ok) { score += 10; right++; }
         box.querySelector("#pssent").innerHTML = sentHtml(it, k);
         box.querySelectorAll(".ps-opt").forEach((b) => { const j = +b.dataset.k; b.disabled = true; if (j === it.answer) b.classList.add("correct"); else if (j === k) b.classList.add("wrong"); });
-        if (!ok) wrong.push({ hz: it.zh, py: it.py, vi: it.vi, say: it.zh, note: `Đặt ${it.hz}: bạn chọn ${L4[k]}, đúng là ${L4[it.answer]}` });
+        if (!ok) wrong.push({ hz: it.zh, py: it.py, vi: it.vi, say: it.zh, note: `Đặt ${it.hz}: đã chọn ${L4[k]}, đúng là ${L4[it.answer]}` });
         const ex = explain(it);
         const fb = box.querySelector("#fb");
         fb.innerHTML = `<div class="feedback tr-fb ${ok ? "good" : "bad"}">

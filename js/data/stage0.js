@@ -19,17 +19,17 @@ window.STAGES.push({
       id: "s0-1", title: "Bốn thanh điệu và thanh nhẹ", icon: "声", min: 20,
       goals: ["Nghe và phân biệt 4 thanh điệu", "Biết đọc thanh nhẹ", "Đọc đúng số đếm 1–10"],
       blocks: [
-        { t: "p", text: "Tiếng Trung phổ thông có **4 thanh điệu** và **thanh nhẹ**. Cùng một âm «ma» nhưng đổi thanh là đổi nghĩa: mā 妈 (mẹ), mǎ 马 (ngựa), mà 骂 (mắng). Người Việt có lợi thế vì tiếng Việt cũng có thanh, chỉ cần tránh đọc thanh 4 thành dấu nặng ngắn và thanh 3 thành dấu hỏi quá dài." },
+        { t: "p", text: "Tiếng Trung phổ thông có **4 thanh điệu** và **thanh nhẹ**. Cùng một âm «ma» nhưng đổi thanh là đổi nghĩa: mā 妈 (mẹ), mǎ 马 (ngựa), mà 骂 (mắng). Tiếng Việt cũng có thanh nên người Việt dễ bắt nhịp. Hai lỗi hay gặp là đọc nghẹn thanh 4 như dấu nặng và kéo dài thanh 3 như dấu hỏi." },
         { t: "tones" },
         { t: "toneChart" },
-        { t: "tip", text: "Vừa đọc vừa vẽ đường thanh bằng tay trong không khí: thanh 1 kẻ ngang cao, thanh 2 đưa lên, thanh 3 võng xuống, thanh 4 chém xuống." },
-        { t: "p", text: "Trên web, pinyin được tô màu theo thanh: <span class=\"t1\">thanh 1</span>, <span class=\"t2\">thanh 2</span>, <span class=\"t3\">thanh 3</span>, <span class=\"t4\">thanh 4</span>, <span class=\"t5\">thanh nhẹ</span>. Thanh nhẹ không có dấu, thường ở âm tiết sau: māma, bàba." },
+        { t: "tip", text: "Vừa đọc vừa đưa tay theo đường thanh: thanh 1 kẻ ngang ở trên cao, thanh 2 đưa lên, thanh 3 võng xuống, thanh 4 chém xuống." },
+        { t: "p", text: "Pinyin trong bài được tô màu theo thanh: <span class=\"t1\">thanh 1</span>, <span class=\"t2\">thanh 2</span>, <span class=\"t3\">thanh 3</span>, <span class=\"t4\">thanh 4</span>, <span class=\"t5\">thanh nhẹ</span>. Thanh nhẹ không có dấu, thường ở âm tiết sau: māma, bàba." },
       ],
       words: ["八", "五", "九", "十", "妈妈", "爸爸"],
       sentences: ["妈妈", "爸爸"],
       practice: [
-        { href: "#/pinyin/drill", label: "Luyện nghe thanh điệu", desc: "Nghe một âm, chọn thanh đúng. Làm tới khi đúng liền 10 câu." },
-        { href: "#/pinyin/tones", label: "Pinyin Lab · Thanh điệu", desc: "Xem lại đường thanh và nghe ví dụ." },
+        { href: "#/pinyin/drill", label: "Luyện nghe thanh điệu", desc: "Nghe một âm, chọn thanh đúng. Nên luyện đến khi đúng liền 10 câu." },
+        { href: "#/pinyin/tones", label: "Pinyin · Thanh điệu", desc: "Xem lại đường thanh và nghe ví dụ." },
       ],
       quiz: [
         { t: "tone", say: "八", py: "bā" }, { t: "tone", say: "七", py: "qī" }, { t: "tone", say: "三", py: "sān" },
@@ -53,7 +53,7 @@ window.STAGES.push({
       words: ["一", "二", "我", "鱼", "去", "女儿"],
       sentences: ["我", "去"],
       practice: [
-        { href: "#/pinyin/finals", label: "Pinyin Lab · Vận mẫu", desc: "Bấm từng ô để nghe, đọc theo." },
+        { href: "#/pinyin/finals", label: "Pinyin · Vận mẫu", desc: "Bấm từng ô để nghe, đọc theo." },
         { href: "#/pinyin/pairs", label: "Âm dễ nhầm", desc: "Nghe cặp nǚ – nǔ và các cặp khác." },
       ],
       quiz: [
@@ -80,7 +80,7 @@ window.STAGES.push({
       words: ["你", "他", "大", "来", "哥哥", "看", "喝", "好", "飞机"],
       sentences: ["你", "他", "喝"],
       practice: [
-        { href: "#/pinyin/initials", label: "Pinyin Lab · Thanh mẫu", desc: "Nghe 21 phụ âm đầu kèm ví dụ." },
+        { href: "#/pinyin/initials", label: "Pinyin · Thanh mẫu", desc: "Nghe 21 phụ âm đầu kèm ví dụ." },
         { href: "#/pinyin/pairs", label: "Âm dễ nhầm", desc: "Cặp bā – pā, dà – tà, gē – kē." },
       ],
       quiz: [
@@ -102,7 +102,7 @@ window.STAGES.push({
       id: "s0-4", title: "Phụ âm j q x · zh ch sh r · z c s", icon: "舌", min: 25,
       goals: ["Đọc đúng 10 phụ âm đầu nhóm 2", "Phân biệt lưỡi uốn (zh ch sh) và lưỡi thẳng (z c s)"],
       blocks: [
-        { t: "p", text: "Nhóm này chia theo vị trí lưỡi: **j q x** mặt lưỡi áp sát răng dưới, luôn đi với i hoặc ü; **zh ch sh r** đầu lưỡi uốn cong lên; **z c s** đầu lưỡi thẳng chạm sau răng trên. q, ch, c là âm bật hơi." },
+        { t: "p", text: "Nhóm này chia theo vị trí lưỡi: **j q x** đầu lưỡi chạm sau răng dưới, mặt lưỡi nâng sát vòm miệng, luôn đi với i hoặc ü; **zh ch sh r** đầu lưỡi uốn cong lên; **z c s** đầu lưỡi thẳng, sát mặt sau răng trên. q, ch, c là âm bật hơi." },
         { t: "pinyin", key: "initials", only: ["j", "q", "x", "zh", "ch", "sh", "r", "z", "c", "s"] },
         { t: "rule", title: "Chữ i sau z c s, zh ch sh r", text: "Sau 7 phụ âm này, i không đọc là «i» mà là «ư» nhẹ: zì 字, sì 四, shì 是, chī 吃, rì 日. Sau j q x thì i vẫn là «i»: qī 七, xī 西." },
         { t: "rule", title: "Ba bộ ba dễ nhầm", text: "j – zh – z · q – ch – c · x – sh – s. Ví dụ jī – zhī – zī, qī – chī – cī, xī – shī – sī." },
@@ -110,7 +110,7 @@ window.STAGES.push({
       words: ["家", "七", "谢谢", "中国", "吃", "是", "四", "字", "菜", "热"],
       sentences: ["谢谢", "是", "热"],
       practice: [
-        { href: "#/pinyin/initials", label: "Pinyin Lab · Thanh mẫu", desc: "Nghe lại từng âm, chú ý vị trí lưỡi." },
+        { href: "#/pinyin/initials", label: "Pinyin · Thanh mẫu", desc: "Nghe lại từng âm, chú ý vị trí lưỡi." },
         { href: "#/pinyin/pairs", label: "Âm dễ nhầm", desc: "Cặp sì – shì, zì – cì, zài – zhài." },
       ],
       quiz: [
@@ -140,7 +140,7 @@ window.STAGES.push({
       words: ["三", "人", "您", "冷", "上", "六", "对", "快", "小", "学生", "两", "远"],
       sentences: ["您", "冷", "对"],
       practice: [
-        { href: "#/pinyin/finals", label: "Pinyin Lab · Vận mẫu", desc: "Nghe đủ 36 vần, đọc theo." },
+        { href: "#/pinyin/finals", label: "Pinyin · Vận mẫu", desc: "Nghe đủ 36 vần, đọc theo." },
       ],
       quiz: [
         { t: "listen", say: "三", a: "sān", o: ["sāng", "sēn", "shān"] },
@@ -164,15 +164,15 @@ window.STAGES.push({
       id: "s0-6", title: "Biến điệu và thanh nhẹ trong câu", icon: "变", min: 20,
       goals: ["Đọc đúng hai thanh 3 liền nhau", "Biết 不 và 一 đổi thanh khi nào", "Nói được câu chào, cảm ơn, xin lỗi"],
       blocks: [
-        { t: "p", text: "Khi nói liền, một số thanh thay đổi theo âm đứng sau. Có bốn quy tắc cần nhớ ngay từ đầu:" },
+        { t: "p", text: "Khi nói liền, một số thanh thay đổi theo âm đứng sau. Bốn quy tắc cần nhớ:" },
         { t: "toneRules" },
-        { t: "tip", text: "Trên web, 不 và 一 được ghi đúng thanh khi đọc (bú shì, yìqǐ). Riêng hai thanh 3 liền nhau vẫn ghi dấu gốc (nǐ hǎo, kěyǐ), bạn tự đọc thanh đầu thành thanh 2." },
+        { t: "tip", text: "Pinyin của 不 và 一 trong bài đã ghi theo thanh khi đọc (bú shì, yìqǐ). Riêng hai thanh 3 liền nhau vẫn ghi dấu gốc (nǐ hǎo, kěyǐ), khi đọc phải tự đổi thanh đầu thành thanh 2." },
       ],
       words: ["不", "不客气", "一起", "再见", "可以", "对不起", "没关系"],
       sentences: ["不客气", "对不起", "没关系", "再见"],
       practice: [
-        { href: "#/pinyin/tones", label: "Pinyin Lab · Quy tắc biến điệu", desc: "Đọc lại bốn quy tắc và nghe ví dụ." },
-        { href: "#/speak", label: "Luyện nói", desc: "Đọc theo câu mẫu, máy nhận dạng xem bạn nói rõ chưa." },
+        { href: "#/pinyin/tones", label: "Pinyin · Quy tắc biến điệu", desc: "Đọc lại bốn quy tắc và nghe ví dụ." },
+        { href: "#/speak", label: "Luyện nói", desc: "Đọc theo câu mẫu, xem câu máy nghe được và phần trăm khớp." },
       ],
       quiz: [
         { t: "mcq", q: "«你好» (nǐ + hǎo) khi nói đọc thế nào?", a: "ní hǎo", o: ["nǐ hǎo, đủ hai thanh 3", "nǐ háo", "nì hǎo"] },
@@ -191,14 +191,14 @@ window.STAGES.push({
       id: "s0-7", title: "Bảng âm tiết: ghép âm và đặt dấu", icon: "拼", min: 25,
       goals: ["Ghép phụ âm đầu + vần + thanh thành âm tiết", "Đặt dấu thanh đúng chỗ", "Tra và nghe bất kỳ âm tiết nào"],
       blocks: [
-        { t: "p", text: "Tiếng Trung chỉ có khoảng 400 âm tiết (chưa tính thanh). Bảng dưới đây xếp các âm tiết theo phụ âm đầu, mỗi âm tiết 4 thanh, ô nào có chữ HSK đọc đúng âm đó thì bấm để nghe. Ô trống là âm tiết có thật nhưng không chữ nào trong từ vựng HSK đọc như vậy." },
+        { t: "p", text: "Tiếng Trung chỉ có khoảng 400 âm tiết (chưa tính thanh). Bảng dưới đây xếp âm tiết theo phụ âm đầu, mỗi âm tiết 4 thanh. Bấm vào ô có chữ Hán để nghe. Ô trống nghĩa là không có chữ nào trong từ vựng HSK đọc đúng âm và thanh đó." },
         { t: "rule", title: "Dấu thanh đặt ở đâu?", text: "Có a hoặc e thì đặt trên a/e (hǎo, xiè). Có ou thì đặt trên o (dōu). Còn lại đặt trên nguyên âm cuối (guó, liù, guì)." },
         { t: "syllables" },
       ],
       words: ["吗", "呢", "吧", "的", "了"],
       sentences: ["吗", "呢", "的"],
       practice: [
-        { href: "#/pinyin/table", label: "Pinyin Lab · Bảng âm tiết", desc: "Cùng bảng này, mở to hơn để tra." },
+        { href: "#/pinyin/table", label: "Pinyin · Bảng âm tiết", desc: "Bảng này ở trang riêng để tra nhanh." },
       ],
       quiz: [
         { t: "mcq", q: "guo + thanh 2 viết thế nào?", a: "guó", o: ["gúo", "gùo", "guò"] },
@@ -253,15 +253,15 @@ window.STAGES.push({
       id: "s0-9", title: "Bộ thủ thường gặp", icon: "部", min: 20,
       goals: ["Nhận ra 12 bộ thủ hay gặp nhất ở HSK 1–2", "Đoán nghĩa chữ nhờ bộ thủ"],
       blocks: [
-        { t: "p", text: "Phần lớn chữ Hán gồm một **bộ thủ** gợi nghĩa và một phần gợi âm. Ví dụ 妈 (mẹ) = 女 (nữ, phụ nữ) + 马 (mǎ, gợi âm «ma»). Biết bộ thủ giúp đoán nghĩa và nhớ chữ lâu hơn nhiều." },
+        { t: "p", text: "Phần lớn chữ Hán gồm một **bộ thủ** gợi nghĩa và một phần gợi âm. Ví dụ 妈 (mẹ) = 女 (nữ, phụ nữ) + 马 (mǎ, gợi âm «ma»). Biết bộ thủ thì dễ đoán nghĩa và nhớ chữ hơn." },
         { t: "radicals", n: 12 },
         { t: "tip", text: "Nhiều bộ có dạng rút gọn khi đứng bên trái: 人 → 亻, 水 → 氵, 心 → 忄, 手 → 扌." },
         // Tóm tắt video TikTok trong tệp zip «Làm sao nhớ mặt chữ mà không phụ thuộc pinyin» (chép lời bằng Whisper, 20/11/2026)
-        { t: "p", text: "**Nhớ mặt chữ, không phụ thuộc pinyin.** Nhiều người đọc chữ nhớ chữ quên vì học sai thứ tự: pinyin → nghĩa → rồi mới cố nhớ mặt chữ. Hãy đổi thành **chữ → âm → nghĩa**, theo 4 bước:" },
-        { t: "rule", title: "Bước 1 · Nhìn chữ trước, đừng nhìn pinyin", text: "Đọc một đoạn ngắn với pinyin đang ẩn. Từ nào chưa biết thì đánh dấu, tra từ điển hoặc bật pinyin để xem, rồi đọc to khoảng 5 lần: hai lần đầu nhìn dấu thanh, các lần sau che đi và tự nhớ thanh điệu." },
+        { t: "p", text: "**Nhớ mặt chữ, không phụ thuộc pinyin.** Học theo thứ tự pinyin → nghĩa → mặt chữ thì dễ quen nhìn pinyin mà không nhớ chữ. Nên đổi thành **chữ → âm → nghĩa**, theo 4 bước:" },
+        { t: "rule", title: "Bước 1 · Nhìn chữ trước, ẩn pinyin", text: "Đọc một đoạn ngắn với pinyin đang ẩn. Từ nào chưa biết thì đánh dấu, tra từ điển hoặc bật pinyin để xem, rồi đọc to khoảng 5 lần: hai lần đầu nhìn dấu thanh, các lần sau che đi và tự nhớ thanh điệu." },
         { t: "rule", title: "Bước 2 · Tách chữ thành các phần", text: "Chữ chưa nhớ thì tách ra bộ thủ và phần quen thuộc. Ví dụ 明 (sáng, trong 明天) = 日 (mặt trời) + 月 (mặt trăng), cả hai đều phát sáng. 休 (trong 休息, nghỉ ngơi) = 亻 (người) + 木 (cây): người tựa gốc cây nghỉ. Không phải chữ nào cũng giải thích được bằng hình, nhưng nhận ra phần quen thuộc giúp nhớ nhanh hơn." },
-        { t: "rule", title: "Bước 3 · Học chữ trong từ", text: "Đừng học một chữ đứng riêng. Gom 3–4 từ cùng chứa chữ đó, đúng trình độ đang học, và gặp chúng trong nhiều câu khác nhau. Gặp nhiều lần trong các từ khác nhau, mắt sẽ nhận ra chữ rất nhanh." },
-        { t: "rule", title: "Bước 4 · Ôn giãn cách, đừng nhồi một lần", text: "Bài đọc hôm nay thì ngày mai đọc lại, không bật pinyin; quên chỗ nào quay lại bước 1. Mỗi ngày một bài, cuối tuần đọc lại các bài trong tuần. Đọc to thay vì lặp chữ 20 lần cho có. Thẻ Ôn tập và Đọc hiểu (pinyin ẩn sẵn) của web làm đúng việc này." },
+        { t: "rule", title: "Bước 3 · Học chữ trong từ", text: "Không học chữ đứng riêng. Gom 3–4 từ cùng chứa chữ đó, đúng trình độ đang học, rồi đọc chúng trong nhiều câu khác nhau để quen mặt chữ." },
+        { t: "rule", title: "Bước 4 · Ôn ngắt quãng, không học dồn", text: "Bài đọc hôm nay thì ngày mai đọc lại, không bật pinyin; quên chỗ nào quay lại bước 1. Mỗi ngày một bài, cuối tuần đọc lại các bài trong tuần. Đọc to cả câu thay vì chép một chữ 20 lần. Dùng mục Ôn tập và Đọc hiểu (pinyin ẩn sẵn) để ôn theo cách này." },
       ],
       words: ["你", "吃", "好", "字", "明天", "水"],
       sentences: ["字", "明天", "水"],

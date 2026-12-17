@@ -70,7 +70,7 @@
 {"hz":"关上","vi":"đóng lại; tắt (đèn, máy)","hv":"quan thượng","pos_vi":"động từ","ex":["请关上门。","Qǐng guānshàng mén.","Làm ơn đóng cửa lại."]}
 {"hz":"玩儿","vi":"chơi, đi chơi, vui chơi","hv":"ngoạn nhi","pos_vi":"động từ","ex":["周末来我家玩儿吧！","Zhōumò lái wǒ jiā wánr ba!","Cuối tuần đến nhà tôi chơi nhé!"]}
 {"hz":"半天","vi":"nửa ngày; mãi, lâu lắm","hv":"bán thiên","pos_vi":"danh từ","ex":["我等了你半天了。","Wǒ děng le nǐ bàntiān le.","Tôi đợi bạn mãi rồi đấy."]}
-{"hz":"星期天","vi":"chủ nhật","hv":"tinh kì thiên","pos_vi":"danh từ","ex":["星期天我不上班。","Xīngqītiān wǒ bú shàngbān.","Chủ nhật tôi không đi làm."]}
+{"hz":"星期天","vi":"chủ nhật","hv":"tinh kỳ thiên","pos_vi":"danh từ","ex":["星期天我不上班。","Xīngqītiān wǒ bú shàngbān.","Chủ nhật tôi không đi làm."]}
 {"hz":"车票","vi":"vé xe, vé tàu","hv":"xa phiếu","pos_vi":"danh từ","ex":["你的车票呢？","Nǐ de chēpiào ne?","Vé xe của bạn đâu?"]}
 {"hz":"看病","vi":"đi khám bệnh; khám bệnh (bác sĩ)","hv":"khán bệnh","pos_vi":"động từ","ex":["我下午去医院看病。","Wǒ xiàwǔ qù yīyuàn kànbìng.","Chiều nay tôi đi bệnh viện khám bệnh."]}
 {"hz":"电影院","vi":"rạp chiếu phim","hv":"điện ảnh viện","pos_vi":"danh từ","ex":["电影院里人很多。","Diànyǐngyuàn lǐ rén hěn duō.","Trong rạp chiếu phim rất đông người."]}
@@ -86,7 +86,7 @@
 {"hz":"外边","vi":"bên ngoài, phía ngoài","hv":"ngoại biên","pos_vi":"phương vị từ","ex":["外边很冷。","Wàibian hěn lěng.","Bên ngoài rất lạnh."]}
 {"hz":"中学生","vi":"học sinh trung học","hv":"trung học sinh","pos_vi":"danh từ","ex":["我妹妹是中学生。","Wǒ mèimei shì zhōngxuéshēng.","Em gái tôi là học sinh trung học."]}
 {"hz":"本子","vi":"vở, sổ","hv":"bản tử","pos_vi":"danh từ","ex":["请把本子给我。","Qǐng bǎ běnzi gěi wǒ.","Đưa quyển vở cho tôi nhé."]}
-{"hz":"星期日","vi":"chủ nhật","hv":"tinh kì nhật","pos_vi":"danh từ","ex":["星期日你有空吗？","Xīngqīrì nǐ yǒu kòng ma?","Chủ nhật bạn có rảnh không?"]}
+{"hz":"星期日","vi":"chủ nhật","hv":"tinh kỳ nhật","pos_vi":"danh từ","ex":["星期日你有空吗？","Xīngqīrì nǐ yǒu kòng ma?","Chủ nhật bạn có rảnh không?"]}
 {"hz":"课本","vi":"sách giáo khoa, sách học","hv":"khóa bản","pos_vi":"danh từ","ex":["请打开课本。","Qǐng dǎkāi kèběn.","Mời mở sách giáo khoa."]}
 {"hz":"后边","vi":"phía sau, đằng sau","hv":"hậu biên","pos_vi":"phương vị từ","ex":["他坐在我后边。","Tā zuò zài wǒ hòubian.","Cậu ấy ngồi sau tôi."]}
 {"hz":"西边","vi":"phía tây, bên tây","hv":"tây biên","pos_vi":"phương vị từ","ex":["太阳从西边下山。","Tàiyáng cóng xībiān xià shān.","Mặt trời lặn ở phía tây."]}

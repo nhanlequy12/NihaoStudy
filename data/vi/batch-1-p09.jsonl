@@ -13,7 +13,7 @@
 {"hz":"搬家","vi":"chuyển nhà, dọn nhà","hv":"ban gia","pos_vi":"động từ","ex":["我们下个月搬家。","Wǒmen xià ge yuè bānjiā.","Tháng sau chúng tôi chuyển nhà."]}
 {"hz":"开业","vi":"khai trương, bắt đầu kinh doanh","hv":"khai nghiệp","pos_vi":"động từ","ex":["这家店昨天开业了。","Zhè jiā diàn zuótiān kāiyè le.","Cửa hàng này khai trương hôm qua."]}
 {"hz":"就业","vi":"có việc làm, tìm được việc; việc làm","hv":"tựu nghiệp","pos_vi":"động từ, danh từ","ex":["今年就业不太容易。","Jīnnián jiùyè bú tài róngyì.","Năm nay tìm việc không dễ lắm."]}
-{"hz":"彩色","vi":"màu, nhiều màu sắc","hv":"thải sắc","pos_vi":"tính từ","ex":["我想打印彩色的。","Wǒ xiǎng dǎyìn cǎisè de.","Tôi muốn in màu."]}
+{"hz":"彩色","vi":"màu, nhiều màu sắc","hv":"thái sắc","pos_vi":"tính từ","ex":["我想打印彩色的。","Wǒ xiǎng dǎyìn cǎisè de.","Tôi muốn in màu."]}
 {"hz":"收看","vi":"xem (truyền hình)","hv":"thu khán","pos_vi":"động từ","ex":["欢迎收看今天的节目。","Huānyíng shōukàn jīntiān de jiémù.","Chào mừng quý vị theo dõi chương trình hôm nay."]}
 {"hz":"公务员","vi":"công chức, viên chức nhà nước","hv":"công vụ viên","pos_vi":"danh từ","ex":["他想考公务员。","Tā xiǎng kǎo gōngwùyuán.","Anh ấy muốn thi công chức."]}
 {"hz":"世界杯","vi":"Cúp thế giới, World Cup","hv":"thế giới bôi","pos_vi":"danh từ riêng","ex":["你看世界杯了吗？","Nǐ kàn Shìjièbēi le ma?","Bạn có xem World Cup không?"]}
@@ -87,4 +87,4 @@
 {"hz":"之间","vi":"giữa, trong khoảng","hv":"chi gian","pos_vi":"phương vị từ","ex":["朋友之间应该互相信任。","Péngyou zhījiān yīnggāi hùxiāng xìnrèn.","Giữa bạn bè nên tin tưởng lẫn nhau."]}
 {"hz":"之前","vi":"trước, trước khi; trước đây","hv":"chi tiền","pos_vi":"phương vị từ","ex":["睡觉之前别喝咖啡。","Shuìjiào zhīqián bié hē kāfēi.","Trước khi ngủ đừng uống cà phê."]}
 {"hz":"无法","vi":"không có cách nào, không thể","hv":"vô pháp","pos_vi":"động từ","ex":["我无法相信这是真的。","Wǒ wúfǎ xiāngxìn zhè shì zhēn de.","Tôi không thể tin đây là sự thật."]}
-{"hz":"处","vi":"ở, sống chung, cư xử; xử lý, xử phạt; (đọc chù: nơi, chỗ; phòng, ban)","hv":"xứ","pos_vi":"động từ, danh từ","ex":["我跟同事处得很好。","Wǒ gēn tóngshì chǔ de hěn hǎo.","Tôi với đồng nghiệp hòa hợp rất tốt."]}
+{"hz":"处","vi":"ở, sống chung, cư xử; xử lý, xử phạt; (đọc chù: nơi, chỗ; phòng, ban)","hv":"xử","pos_vi":"động từ, danh từ","ex":["我跟同事处得很好。","Wǒ gēn tóngshì chǔ de hěn hǎo.","Tôi với đồng nghiệp hòa hợp rất tốt."]}

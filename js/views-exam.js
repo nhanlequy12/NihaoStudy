@@ -21,15 +21,15 @@
   // ---------- Chọn cấp ----------
   function chooser() {
     const hist = (Store.state.exams || []).slice().reverse().slice(0, 12);
-    const html = `<h1>Thi thử HSK</h1>${window.H3V ? H3V.examCards() + `<h2>Đề sinh ngẫu nhiên · HSK 2.0 (bộ cũ)</h2>` : ""}
-      <p class="subtitle">Đề được sinh ngẫu nhiên từ kho từ, câu mẫu, hội thoại và bài đọc của web theo đúng cấu trúc, số câu, thời gian và thang điểm của đề thi chính thức (bộ cũ, 2010–nay). Mỗi lần thi là một đề mới. Vì web không có tranh, các phần "nhìn tranh" được thay bằng nghĩa tiếng Việt; phần nghe dùng giọng đọc của trình duyệt.</p>
+    const html = `<h1>Thi thử HSK</h1>${window.H3V ? H3V.examCards() + `<h2>Đề HSK 2.0 (bản cũ)</h2>` : ""}
+      <p class="subtitle">Đề ghép ngẫu nhiên theo cấu trúc, số câu, thời gian và thang điểm của đề chính thức (bản cũ, từ 2010), không phải đề thật. Câu hỏi lấy từ các bài học và bài đọc có sẵn, mỗi lần thi là một đề khác. Câu nhìn tranh được thay bằng nghĩa tiếng Việt, phần nghe dùng giọng đọc của trình duyệt, bài viết chỉ được kiểm tra sơ bộ.</p>
       <div class="grid grid-2">${Object.values(EXAM_SPEC).map((sp, k) => `
-        <div class="card"><div class="row between"><h3 style="margin:0">${esc(sp.name)}</h3><span class="pill ${["blue", "gold", "green", "red", "purple", "teal"][k]}">${sp.questions} câu · ${sp.minutes} phút</span></div>
+        <div class="card"><div class="row between"><h3 style="margin:0">${esc(sp.name)}</h3><span class="pill">${sp.questions} câu · ${sp.minutes} phút</span></div>
           <ul class="small muted" style="margin:8px 0 10px;padding-left:18px">${sp.sections.map((s) => `<li><b>${esc(s.name)}</b> ${esc(s.vi)} · ${s.parts.reduce((a, p) => a + p.n, 0)} câu · ${s.minutes} phút</li>`).join("")}</ul>
-          <div class="row between"><span class="small muted">Tổng ${sp.total} điểm · đậu từ ${sp.pass}</span><a class="btn btn-primary" href="#/exam/${k + 1}">${current && current.level === k + 1 && !current.finished ? "Tiếp tục bài đang làm" : "Vào thi"}</a></div></div>`).join("")}</div>
+          <div class="row between"><span class="small muted">Tổng ${sp.total} điểm · đậu từ ${sp.pass}</span><a class="btn" href="#/exam/${k + 1}">${current && current.level === k + 1 && !current.finished ? "Tiếp tục bài đang làm" : "Vào thi"}</a></div></div>`).join("")}</div>
       <div class="grid grid-2 mt">
-        <div class="card"><h3 style="margin-top:0">Lịch sử thi</h3>${hist.length ? `<table class="vocab-table"><thead><tr><th>Ngày</th><th>Cấp</th><th>Nghe</th><th>Đọc</th><th>Viết</th><th>Tổng</th><th></th></tr></thead><tbody>${hist.map((h) => `<tr><td>${esc(h.date)}</td><td>HSK ${h.level}</td>${["listening", "reading", "writing"].map((k) => { const s = h.sections.find((x) => x.key === k); return `<td>${s ? s.score : "–"}</td>`; }).join("")}<td><b>${h.total}</b>/${h.max}</td><td>${h.pass ? `<span class="pill green">Đậu</span>` : `<span class="pill">Chưa đậu</span>`}</td></tr>`).join("")}</tbody></table>` : `<p class="small muted">Chưa có lần thi nào. Nên thi thử sau khi học xong một cấp để biết mình còn yếu phần nào.</p>`}</div>
-        <div class="card"><h3 style="margin-top:0">Đề thật để luyện thêm</h3><p class="small muted">Đề thi HSK là tài liệu có bản quyền nên web không sao chép; hãy luyện trực tiếp ở các nguồn sau:</p>
+        <div class="card"><h3 style="margin-top:0">Lịch sử thi</h3>${hist.length ? `<div class="table-wrap"><table class="plain-table exam-hist"><thead><tr><th>Ngày</th><th>Cấp</th><th class="part">Nghe</th><th class="part">Đọc</th><th class="part">Viết</th><th>Tổng</th><th><span class="sr-only">Kết quả</span></th></tr></thead><tbody>${hist.map((h) => `<tr><td>${esc(h.date)}</td><td>HSK ${h.level}</td>${["listening", "reading", "writing"].map((k) => { const s = h.sections.find((x) => x.key === k); return `<td class="part">${s ? s.score : "–"}</td>`; }).join("")}<td><b>${h.total}</b>/${h.max}</td><td>${h.pass ? `<span class="pill green">Đậu</span>` : `<span class="pill">Chưa đậu</span>`}</td></tr>`).join("")}</tbody></table></div>` : `<p class="small muted">Chưa có lần thi nào. Nên thi thử sau khi học xong một cấp để biết phần nào còn yếu.</p>`}</div>
+        <div class="card"><h3 style="margin-top:0">Đề mẫu để luyện thêm</h3><p class="small muted">Đề thi HSK có bản quyền nên không đăng lại ở đây. Luyện thêm trên các trang sau:</p>
           <ul class="small" style="padding-left:18px">${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a> – ${esc(s.vi)}</li>`).join("")}</ul></div>
       </div>`;
     return { html };
@@ -37,7 +37,7 @@
 
   // ---------- Bài thi ----------
   function runner(level) {
-    const html = `<a href="#/exam" class="small">← Chọn cấp khác</a><div id="ex" class="mt"></div>`;
+    const html = `<a href="#/exam" class="backlink">${ic("back")} Chọn cấp khác</a><div id="ex" class="mt"></div>`;
     return {
       html,
       after(el) {
@@ -53,18 +53,18 @@
     const sp = EXAM_SPEC[level];
     const hasVoice = TTS.voices.length > 0;
     box.innerHTML = `<div class="eyebrow">Thi thử</div><h1>${esc(sp.name)} · ${sp.questions} câu · ${sp.minutes} phút</h1>
-      <div class="card"><h3 style="margin-top:0">Cấu trúc đề</h3>
-        <table class="vocab-table"><thead><tr><th>Phần</th><th>Nội dung</th><th>Số câu</th><th>Thời gian</th></tr></thead><tbody>
-        ${sp.sections.flatMap((s) => s.parts.map((p, i) => `<tr>${i === 0 ? `<td rowspan="${s.parts.length}"><b>${esc(s.name)}</b><br><span class="small muted">${esc(s.vi)}</span></td>` : ""}<td><b>${esc(p.name)}</b> <span class="small muted">${esc(p.vi)}</span></td><td>${p.n}</td>${i === 0 ? `<td rowspan="${s.parts.length}">${s.minutes} phút</td>` : ""}</tr>`)).join("")}
-        </tbody></table></div>
-      <div class="card mt"><h3 style="margin-top:0">Quy định như thi thật</h3><ul class="small" style="padding-left:18px;margin:0">
-        <li>Mỗi câu nghe được phát <b>${sp.plays} lần</b>${sp.plays === 1 ? " (HSK 4–5 chỉ phát một lần)" : ""}; bấm ▶ để phát, hết lượt thì không nghe lại được.</li>
-        <li>Mỗi phần có đồng hồ riêng; hết giờ máy tự nộp phần đó. Nộp phần rồi thì không quay lại được.</li>
-        <li>Trong lúc làm có thể chuyển qua lại giữa các câu trong cùng một phần.</li>
-        <li>Mỗi phần tính thang 100 điểm theo tỉ lệ câu đúng (đề thật quy đổi gần tương tự). Tổng ${sp.total}, đậu từ ${sp.pass} điểm.</li>
-        <li>Không có pinyin, không có bản dịch trong lúc thi, giống đề thật.</li></ul>
-        ${hasVoice ? "" : `<div class="warn mt"><b>Chưa tìm thấy giọng tiếng Trung</b> trong trình duyệt, phần nghe sẽ không có tiếng. Xem mục Cài đặt để thêm giọng (hoặc mở bằng Microsoft Edge).</div>`}</div>
-      <div class="row mt" style="justify-content:center"><button class="btn btn-primary btn-lg" id="start">Bắt đầu thi ${esc(sp.name)}</button></div>`;
+      <div class="card"><h3 style="margin-top:0">Quy định làm bài</h3><ul class="small" style="padding-left:18px;margin:0">
+        <li>Mỗi câu nghe được phát <b>${sp.plays} lần</b>${sp.plays === 1 ? " (HSK 4–6 chỉ phát một lần)" : ""}, hết lượt thì không nghe lại được.</li>
+        <li>Mỗi phần có đồng hồ riêng, hết giờ tự nộp phần đó. Nộp rồi thì không quay lại được.</li>
+        <li>Chuyển qua lại được giữa các câu trong cùng một phần.</li>
+        <li>Mỗi phần tính thang 100 điểm theo tỉ lệ câu đúng (đề thật có cách quy đổi riêng). Tổng ${sp.total}, đậu từ ${sp.pass} điểm.</li>
+        <li>Phần nghe và đọc không kèm pinyin${level <= 2 ? " (đề HSK 1–2 thật có in pinyin)" : ""}. Câu điền từ có kèm nghĩa tiếng Việt, đề thật không có.</li></ul>
+        ${hasVoice ? "" : `<div class="warn mt"><b>Trình duyệt chưa có giọng tiếng Trung</b>, phần nghe có thể không có tiếng hoặc đọc sai. Thêm giọng theo hướng dẫn ở Cài đặt hoặc mở bằng Microsoft Edge.</div>`}</div>
+      <div class="row mt" style="justify-content:center"><button class="btn btn-primary btn-lg" id="start">Bắt đầu thi ${esc(sp.name)}</button></div>
+      <div class="card mt"><h3 style="margin-top:0">Cấu trúc đề</h3>
+        <div class="table-wrap"><table class="plain-table exam-plan"><thead><tr><th>Phần</th><th>Nội dung</th><th>Số câu</th><th>Thời gian</th></tr></thead><tbody>
+        ${sp.sections.flatMap((s) => s.parts.map((p, i) => `<tr>${i === 0 ? `<td rowspan="${s.parts.length}"><b>${esc(s.name)}</b><br><span class="small muted">${esc(s.vi)}</span></td>` : ""}<td><b>${esc(p.name)}</b> <span class="small muted">${esc(p.vi)}</span></td><td>${p.n}<span class="unit"> câu</span></td>${i === 0 ? `<td rowspan="${s.parts.length}">${s.minutes} phút</td>` : ""}</tr>`)).join("")}
+        </tbody></table></div></div>`;
     box.querySelector("#start").onclick = () => {
       current = { level, exam: Exam.generate(level), si: 0, qi: 0, finished: false, startedAt: Date.now(), timerId: null, deadline: 0, seq: 0 };
       current.deadline = Date.now() + current.exam.sections[0].minutes * 60000;
@@ -80,7 +80,7 @@
       const left = current.deadline - Date.now();
       t.textContent = mmss(left);
       t.classList.toggle("danger", left < 60000);
-      if (left <= 0) { toast("Hết giờ phần này, máy tự nộp."); submitSection(box, true); }
+      if (left <= 0) { toast("Hết giờ, đã tự nộp phần này."); submitSection(box, true); }
     }, 1000);
   }
 
@@ -98,7 +98,7 @@
   function updatePlayBtn(box, it) {
     const b = box.querySelector("#play"); if (!b) return;
     b.disabled = it.playsLeft <= 0;
-    b.textContent = it.playsLeft > 0 ? `▶ Nghe (còn ${it.playsLeft} lần)` : "Đã hết lượt nghe";
+    b.innerHTML = it.playsLeft > 0 ? `${ic("volume")} Nghe (còn ${it.playsLeft} lần)` : "Đã hết lượt nghe";
   }
 
   function render(box) {
@@ -116,8 +116,8 @@
       if (!it.hidden && Date.now() - it.shownAt >= 10 * 60000) it.hidden = true;
     }
     if (grp && grp.passage && !(it.summary && it.hidden)) body += `<div class="passage zh-serif"><div class="small muted" style="font-family:var(--font)">${it.summary ? `Đọc kỹ trong 10 phút, không ghi chép. Bài sẽ tự ẩn sau ${Math.max(0, Math.ceil((it.shownAt + 10 * 60000 - Date.now()) / 60000))} phút nữa.` : `Đọc đoạn văn rồi trả lời câu ${grp.items[0].no}–${grp.items[grp.items.length - 1].no}`}</div>${grp.title && it.summary ? `<div style="font-weight:700;text-align:center">${esc(grp.title)}</div>` : ""}${esc(grp.passage)}</div>`;
-    if (grp && grp.pool) body += `<div class="pool-box"><div class="small muted">Chọn một đáp án cho mỗi câu ${grp.items[0].no}–${grp.items[grp.items.length - 1].no} (có một đáp án thừa):</div>${grp.pool.map((p, k) => `<div class="${grp.poolZh ? "zh" : ""}"><b>${LET[k]}.</b> ${esc(p)}</div>`).join("")}</div>`;
-    if (it.listening) body += `<div class="center mb"><button class="btn btn-primary btn-lg" id="play">▶ Nghe</button><div class="small muted mt">Nội dung phát: ${it.audio.length} câu</div></div>`;
+    if (grp && grp.pool) body += `<div class="pool-box"><div class="small muted">Chọn một đáp án cho mỗi câu ${grp.items[0].no}–${grp.items[grp.items.length - 1].no}${grp.pool.length > grp.items.length ? " (có một đáp án thừa)" : ""}:</div>${grp.pool.map((p, k) => `<div class="${grp.poolZh ? "zh" : ""}"><b>${LET[k]}.</b> ${esc(p)}</div>`).join("")}</div>`;
+    if (it.listening) body += `<div class="center mb"><button class="btn btn-lg" id="play">${ic("volume")} Nghe</button><div class="small muted mt">Đoạn nghe có ${it.audio.length} câu</div></div>`;
     if (it.stem) body += `<div class="exam-stem ${it.kind === "choice" && it.type.startsWith("l_") ? "" : "zh"}">${esc(it.stem)}</div>`;
     if (it.sub) body += `<div class="center muted" style="margin:-4px 0 12px">${esc(it.sub)}</div>`;
 
@@ -137,17 +137,17 @@
         <div class="tiles" id="bank">${left.map((t) => `<button class="tile ${isR ? "" : "zh"}" data-t="${esc(label(t))}" data-from="bank">${esc(t)}</button>`).join("")}</div>`;
     } else if (it.kind === "text" && it.summary) {
       body += !it.hidden
-        ? `<div class="center"><button class="btn btn-primary" id="hidePassage">Đã đọc xong: ẩn bài và bắt đầu viết</button><p class="small muted mt">Ẩn rồi sẽ không xem lại được bài, giống đề thật.</p></div>`
+        ? `<div class="center"><button class="btn" id="hidePassage">Ẩn bài đọc và bắt đầu viết</button><p class="small muted mt">Ẩn rồi thì không xem lại được bài đọc, giống đề thật.</p></div>`
         : `<textarea class="search zh" id="txt" rows="12" style="width:100%;line-height:1.8" placeholder="Dòng đầu là tiêu đề, sau đó là bài tóm tắt…">${esc(it.user || "")}</textarea>
-          <div class="row between small muted mt"><span id="hanCount"></span><span>Máy chỉ kiểm tra độ dài (${it.minLen}–${it.maxLen} chữ) và ý chính; đề thật do giám khảo chấm.</span></div>`;
+          <div class="row between small muted mt"><span id="hanCount"></span><span>Máy chỉ kiểm tra độ dài (${it.minLen}–${it.maxLen} chữ) và ý chính, không tính bài chép liền từ 20 chữ của bài gốc, không chấm ngữ pháp. Đề thật do giám khảo chấm.</span></div>`;
     } else if (it.kind === "text" && it.para) {
       const u = String(it.user || "");
       body += `<div class="tiles" style="justify-content:center">${it.words.map((w) => `<span class="tile zh ${u.includes(w.hz) ? "used" : ""}" data-w="${esc(w.hz)}">${esc(w.hz)}</span>`).join("")}</div>
         <textarea class="search zh" id="txt" rows="6" style="width:100%;line-height:1.8" placeholder="Viết đoạn văn khoảng 80 chữ…">${esc(u)}</textarea>
-        <div class="row between small muted mt"><span id="hanCount"></span><span>Cần ${it.minLen}–${it.maxLen} chữ Hán và ${it.need === it.words.length ? "đủ các" : `ít nhất ${it.need}`} từ trên (từ đã dùng được đánh dấu). Máy chỉ kiểm tra sơ bộ.</span></div>`;
+        <div class="row between small muted mt"><span id="hanCount"></span><span>Cần ${it.minLen}–${it.maxLen} chữ Hán và ${it.need === it.words.length ? "đủ các" : `ít nhất ${it.need}`} từ trên (từ đã dùng được đánh dấu). Máy chỉ kiểm tra độ dài và từ bắt buộc, không chấm ngữ pháp.</span></div>`;
     } else if (it.kind === "text") {
       body += `<div class="center"><input class="search zh" id="txt" style="max-width:420px;text-align:center" placeholder="${it.free ? "Viết một câu có từ này" : "Gõ chữ Hán"}" value="${esc(it.user || "")}" autocomplete="off"></div>
-        ${it.candidates ? `<p class="small muted center" style="margin:8px 0 4px">Không có bàn phím tiếng Trung? Bấm chữ:</p><div class="tiles" style="justify-content:center">${it.candidates.map((c) => `<button class="tile zh" data-c="${esc(c)}">${esc(c)}</button>`).join("")}</div>` : `<p class="small muted center mt">Máy chỉ kiểm tra câu có chứa từ cho sẵn và đủ dài; đề thật do giám khảo chấm.</p>`}`;
+        ${it.candidates ? `<p class="small muted center" style="margin:8px 0 4px">Không có bàn phím tiếng Trung thì bấm chọn chữ:</p><div class="tiles" style="justify-content:center">${it.candidates.map((c) => `<button class="tile zh" data-c="${esc(c)}">${esc(c)}</button>`).join("")}</div>` : `<p class="small muted center mt">Máy chỉ kiểm tra câu có từ cho sẵn và đủ dài, không chấm ngữ pháp. Đề thật do giám khảo chấm.</p>`}`;
     }
 
     box.innerHTML = `<div class="exam-top card">
@@ -156,10 +156,10 @@
         <div class="qnav">${sec.items.map((x, k) => `<button class="${k === qi ? "cur" : ""} ${answered(x) ? "done" : ""}" data-q="${k}">${x.no}</button>`).join("")}</div>
       </div>
       <div class="card mt exam-body">${body}</div>
-      <div class="row between mt exam-nav"><button class="btn" id="prev" ${qi === 0 ? "disabled" : ""}>← Câu trước</button>
+      <div class="row between mt exam-nav"><button class="btn" id="prev" ${qi === 0 ? "disabled" : ""}>${ic("back")} Câu trước</button>
         <span class="small muted">${sec.items.filter(answered).length}/${sec.items.length} câu đã trả lời</span>
-        ${qi + 1 < sec.items.length ? `<button class="btn btn-primary" id="next">Câu tiếp →</button>` : `<button class="btn btn-gold" id="submit">${si + 1 < exam.sections.length ? `Nộp phần ${esc(sec.vi)} →` : "Nộp bài"}</button>`}</div>
-      <div class="center mt"><button class="btn btn-sm btn-ghost" id="submit2">Nộp phần này ngay</button></div>`;
+        ${qi + 1 < sec.items.length ? `<button class="btn btn-primary" id="next">Câu tiếp ${ic("next")}</button>` : `<button class="btn btn-primary" id="submit">${si + 1 < exam.sections.length ? `Nộp phần ${esc(sec.vi)}` : "Nộp bài"}</button>`}</div>
+      ${qi + 1 < sec.items.length ? `<div class="center mt"><button class="btn btn-sm btn-ghost" id="submit2">Nộp phần này ngay</button></div>` : ""}`;
 
     // Sự kiện
     box.querySelectorAll("[data-q]").forEach((b) => b.onclick = () => { current.qi = +b.dataset.q; render(box); });
@@ -198,7 +198,7 @@
     const { exam, si } = current;
     const sec = exam.sections[si];
     const left = sec.items.filter((x) => x.user == null || x.user === "").length;
-    if (!force && left && !(await uiConfirm(`Còn <b>${left} câu</b> chưa trả lời. Nộp rồi sẽ không quay lại phần này được.`, { title: `Nộp phần ${sec.vi}?`, okText: "Nộp phần này", cancelText: "Làm tiếp" }))) return;
+    if (!force && left && !(await uiConfirm(`Còn <b>${left} câu</b> chưa trả lời. Nộp rồi thì không quay lại phần này được.`, { title: `Nộp phần ${sec.vi}?`, okText: "Nộp phần này", cancelText: "Làm tiếp" }))) return;
     speechSynthesis && speechSynthesis.cancel(); current.seq++;
     sec.usedMs = Math.min(sec.minutes * 60000, sec.minutes * 60000 - (current.deadline - Date.now()));
     if (si + 1 < exam.sections.length) {
@@ -232,7 +232,7 @@
     const minutes = Math.round((Date.now() - current.startedAt) / 60000);
     box.innerHTML = `<div class="card center"><div class="result-ic ${r.pass ? "ok" : ""}">${ic(r.pass ? "trophy" : "repeat")}</div>
         <div class="eyebrow">${esc(sp.name)} · thi thử</div><h1 style="margin:4px 0">${r.total} <span class="muted" style="font-size:1.2rem">/ ${r.max}</span></h1>
-        <p>${r.pass ? `<span class="pill green">ĐẬU</span> Vượt mốc ${r.passMark} điểm.` : `<span class="pill">CHƯA ĐẬU</span> Cần ${r.passMark} điểm, còn thiếu ${r.passMark - r.total}.`} <span class="muted small">· ${r.answered}/${r.questions} câu đã trả lời · ${minutes} phút</span></p>
+        <p>${r.pass ? `<span class="pill green">Đậu</span> Vượt mốc ${r.passMark} điểm.` : `<span class="pill">Chưa đậu</span> Cần ${r.passMark} điểm, còn thiếu ${r.passMark - r.total}.`} <span class="muted small">· ${r.answered}/${r.questions} câu đã trả lời · ${minutes} phút</span></p>
         <div class="grid grid-3 mt">${r.sections.map((sec) => `<div class="card stat"><div class="stat-value">${sec.score}</div><div class="stat-label">${esc(sec.name)} ${esc(sec.vi)} · ${sec.correct}/${sec.total} câu</div>
           <div class="small" style="text-align:left;margin-top:8px">${sec.parts.map((p) => `<div class="row between"><span>${esc(p.name)}</span><span class="${p.correct / p.total >= 0.7 ? "" : "muted"}">${p.correct}/${p.total}</span></div>`).join("")}</div></div>`).join("")}</div>
         ${window.Path && Path.examNote ? Path.examNote(exam.level, r) : ""}
@@ -246,7 +246,7 @@
         const fmt = (v) => v == null || v === "" ? "<i>bỏ trống</i>" : it.kind === "tf" ? (v ? "✓" : "✗") : it.kind === "choice" ? `${LET[v]}. ${esc(it.options[v])}` : it.kind === "pool" ? `${LET[v]}. ${esc(it.group.pool[v])}` : esc(v);
         return `<div class="sentence ${ok ? "" : "wrong"}"><span class="who">${it.no}</span><div class="body">
           ${it.listening ? `<div class="zh">${ic("volume")} ${esc(it.audio.join(" "))}</div>` : ""}${it.stem ? `<div class="${it.listening ? "" : "zh"}">${esc(it.stem)}</div>` : ""}${it.sub ? `<div class="small muted">${esc(it.sub)}</div>` : ""}
-          <div class="small">Bạn: ${fmt(it.user)} ${ok ? `<span class="pill green">đúng</span>` : `<span class="pill red">sai</span> · Đáp án: <b>${fmt(it.answer)}</b>`}</div>
+          <div class="small">Trả lời: ${fmt(it.user)} ${ok ? `<span class="pill green">đúng</span>` : `<span class="pill red">sai</span> · Đáp án: <b>${fmt(it.answer)}</b>`}</div>
           <div class="small muted">${esc(it.explain)}</div></div>${it.listening ? `<button class="btn btn-icon btn-sm" data-say="${esc(it.audio.join("。"))}" aria-label="Nghe">${ic("volume")}</button>` : ""}</div>`; }).join("")}`).join("");
       rv.querySelectorAll("[data-say]").forEach((b) => b.onclick = () => TTS.speak(b.dataset.say));
       box.querySelector("#review").disabled = true;

@@ -6,9 +6,9 @@
 {"hz":"乡镇","vi":"thị trấn, xã (đơn vị hành chính cấp cơ sở)","hv":"hương trấn","pos_vi":"danh từ","ex":["他在一个小乡镇长大。","Tā zài yí ge xiǎo xiāngzhèn zhǎngdà.","Anh ấy lớn lên ở một thị trấn nhỏ."]}
 {"hz":"有条不紊","vi":"ngăn nắp, có trật tự, đâu ra đấy","hv":"hữu điều bất vặn","pos_vi":"thành ngữ","ex":["她把工作安排得有条不紊。","Tā bǎ gōngzuò ānpái de yǒutiáobùwěn.","Cô ấy sắp xếp công việc đâu ra đấy."]}
 {"hz":"岔","vi":"ngã rẽ, nhánh rẽ; rẽ sang, lảng sang (chuyện khác); sai sót","hv":"xá","pos_vi":"danh từ, động từ","ex":["前面有个岔路口。","Qiánmiàn yǒu gè chàlùkǒu.","Phía trước có một ngã rẽ."]}
-{"hz":"装卸","vi":"bốc dỡ (hàng); lắp ráp và tháo dỡ","hv":"trang tá","pos_vi":"động từ","ex":["工人们正在装卸货物。","Gōngrénmen zhèngzài zhuāngxiè huòwù.","Công nhân đang bốc dỡ hàng hoá."]}
+{"hz":"装卸","vi":"bốc dỡ (hàng); lắp ráp và tháo dỡ","hv":"trang tá","pos_vi":"động từ","ex":["工人们正在装卸货物。","Gōngrénmen zhèngzài zhuāngxiè huòwù.","Công nhân đang bốc dỡ hàng hóa."]}
 {"hz":"生锈","vi":"gỉ, bị gỉ sét","hv":"sinh tú","pos_vi":"động từ","ex":["这把刀生锈了。","Zhè bǎ dāo shēngxiù le.","Con dao này bị gỉ rồi."]}
-{"hz":"扩充","vi":"mở rộng, tăng thêm, bổ sung","hv":"khoách sung","pos_vi":"động từ","ex":["学校扩充了图书馆的藏书。","Xuéxiào kuòchōng le túshūguǎn de cángshū.","Nhà trường bổ sung thêm sách cho thư viện."]}
+{"hz":"扩充","vi":"mở rộng, tăng thêm, bổ sung","hv":"khuếch sung","pos_vi":"động từ","ex":["学校扩充了图书馆的藏书。","Xuéxiào kuòchōng le túshūguǎn de cángshū.","Nhà trường bổ sung thêm sách cho thư viện."]}
 {"hz":"一丝不苟","vi":"tỉ mỉ, cẩn thận từng li từng tí","hv":"nhất ti bất cẩu","pos_vi":"thành ngữ","ex":["他工作一丝不苟。","Tā gōngzuò yìsībùgǒu.","Anh ấy làm việc cẩn thận từng li từng tí."]}
 {"hz":"严寒","vi":"giá rét, rét buốt","hv":"nghiêm hàn","pos_vi":"tính từ, danh từ","ex":["北方的冬天十分严寒。","Běifāng de dōngtiān shífēn yánhán.","Mùa đông phương Bắc vô cùng giá rét."]}
 {"hz":"崇敬","vi":"sùng kính, kính trọng","hv":"sùng kính","pos_vi":"động từ","ex":["我们非常崇敬这位老科学家。","Wǒmen fēicháng chóngjìng zhè wèi lǎo kēxuéjiā.","Chúng tôi rất kính trọng nhà khoa học lão thành này."]}
@@ -17,8 +17,8 @@
 {"hz":"闲话","vi":"chuyện phiếm; lời ra tiếng vào, lời đàm tiếu","hv":"nhàn thoại","pos_vi":"danh từ, động từ","ex":["别在背后说别人的闲话。","Bié zài bèihòu shuō biérén de xiánhuà.","Đừng nói chuyện người khác sau lưng."]}
 {"hz":"盖章","vi":"đóng dấu","hv":"cái chương","pos_vi":"động từ","ex":["这份文件需要盖章。","Zhè fèn wénjiàn xūyào gàizhāng.","Văn bản này cần đóng dấu."]}
 {"hz":"恭敬","vi":"cung kính, kính cẩn","hv":"cung kính","pos_vi":"tính từ","ex":["他恭敬地向老师鞠了一躬。","Tā gōngjìng de xiàng lǎoshī jū le yì gōng.","Cậu ấy kính cẩn cúi chào thầy."]}
-{"hz":"托运","vi":"ký gửi (hành lý, hàng hoá) để vận chuyển","hv":"thác vận","pos_vi":"động từ","ex":["这个箱子要托运。","Zhège xiāngzi yào tuōyùn.","Chiếc vali này cần ký gửi."]}
-{"hz":"唾沫","vi":"nước bọt","hv":"thoá mạt","pos_vi":"danh từ","ex":["不要随地吐唾沫。","Búyào suídì tǔ tuòmo.","Đừng khạc nhổ bừa bãi."]}
+{"hz":"托运","vi":"ký gửi (hành lý, hàng hóa) để vận chuyển","hv":"thác vận","pos_vi":"động từ","ex":["这个箱子要托运。","Zhège xiāngzi yào tuōyùn.","Chiếc vali này cần ký gửi."]}
+{"hz":"唾沫","vi":"nước bọt","hv":"thóa mạt","pos_vi":"danh từ","ex":["不要随地吐唾沫。","Búyào suídì tǔ tuòmo.","Đừng khạc nhổ bừa bãi."]}
 {"hz":"调剂","vi":"điều chỉnh, điều tiết; bốc thuốc (theo đơn)","hv":"điều tễ","pos_vi":"động từ","ex":["周末去爬山，调剂一下生活。","Zhōumò qù páshān, tiáojì yíxià shēnghuó.","Cuối tuần đi leo núi cho cuộc sống bớt đơn điệu."]}
 {"hz":"开明","vi":"cởi mở, tiến bộ, thoáng","hv":"khai minh","pos_vi":"tính từ","ex":["我的父母很开明。","Wǒ de fùmǔ hěn kāimíng.","Bố mẹ tôi rất cởi mở."]}
 {"hz":"零星","vi":"lẻ tẻ, rải rác, vụn vặt","hv":"linh tinh","pos_vi":"tính từ","ex":["今天有零星小雨。","Jīntiān yǒu língxīng xiǎoyǔ.","Hôm nay có mưa nhỏ rải rác."]}
@@ -29,7 +29,7 @@
 {"hz":"稿件","vi":"bản thảo, bài gửi đăng","hv":"cảo kiện","pos_vi":"danh từ","ex":["编辑正在看稿件。","Biānjí zhèngzài kàn gǎojiàn.","Biên tập viên đang đọc bản thảo."]}
 {"hz":"寒暄","vi":"hàn huyên, chào hỏi xã giao","hv":"hàn huyên","pos_vi":"động từ","ex":["两人寒暄了几句就开始谈工作。","Liǎng rén hánxuān le jǐ jù jiù kāishǐ tán gōngzuò.","Hai người chào hỏi vài câu rồi bắt đầu bàn công việc."]}
 {"hz":"威望","vi":"uy tín, uy danh","hv":"uy vọng","pos_vi":"danh từ","ex":["他在村里很有威望。","Tā zài cūn lǐ hěn yǒu wēiwàng.","Ông ấy rất có uy tín trong làng."]}
-{"hz":"抹杀","vi":"xoá bỏ, phủ nhận sạch trơn","hv":"mạt sát","pos_vi":"động từ","ex":["不能抹杀他的功劳。","Bù néng mǒshā tā de gōngláo.","Không thể phủ nhận công lao của anh ấy."]}
+{"hz":"抹杀","vi":"xóa bỏ, phủ nhận sạch trơn","hv":"mạt sát","pos_vi":"động từ","ex":["不能抹杀他的功劳。","Bù néng mǒshā tā de gōngláo.","Không thể phủ nhận công lao của anh ấy."]}
 {"hz":"盆地","vi":"lòng chảo, bồn địa","hv":"bồn địa","pos_vi":"danh từ","ex":["四川盆地人口很多。","Sìchuān Péndì rénkǒu hěn duō.","Bồn địa Tứ Xuyên dân cư rất đông."]}
 {"hz":"再接再厉","vi":"tiếp tục cố gắng, không ngừng nỗ lực","hv":"tái tiếp tái lệ","pos_vi":"thành ngữ","ex":["希望你再接再厉，取得更好的成绩。","Xīwàng nǐ zàijiēzàilì, qǔdé gèng hǎo de chéngjì.","Mong em tiếp tục cố gắng để đạt kết quả tốt hơn."]}
 {"hz":"遮挡","vi":"che chắn, chắn","hv":"già đáng","pos_vi":"động từ","ex":["大树遮挡了阳光。","Dà shù zhēdǎng le yángguāng.","Cây lớn che mất ánh nắng."]}
@@ -54,15 +54,15 @@
 {"hz":"热泪盈眶","vi":"rưng rưng nước mắt (vì xúc động)","hv":"nhiệt lệ doanh khuông","pos_vi":"thành ngữ","ex":["听到这个好消息，她热泪盈眶。","Tīngdào zhège hǎo xiāoxi, tā rèlèiyíngkuàng.","Nghe tin vui này, cô ấy rưng rưng nước mắt."]}
 {"hz":"闭塞","vi":"tắc nghẽn; hẻo lánh, cách trở; (thông tin) bế tắc, kém hiểu biết","hv":"bế tắc","pos_vi":"tính từ, động từ","ex":["那个山村交通很闭塞。","Nàge shāncūn jiāotōng hěn bìsè.","Bản làng vùng núi đó giao thông rất cách trở."]}
 {"hz":"刹那","vi":"khoảnh khắc, chốc lát (sát-na)","hv":"sát na","pos_vi":"danh từ (thời gian)","ex":["那一刹那，我明白了一切。","Nà yí chànà, wǒ míngbai le yíqiè.","Trong khoảnh khắc ấy, tôi đã hiểu tất cả."]}
-{"hz":"污蔑","vi":"bôi nhọ, vu khống","hv":"ô miệt","pos_vi":"động từ","ex":["你不能随便污蔑别人。","Nǐ bù néng suíbiàn wūmiè biérén.","Anh không được tuỳ tiện bôi nhọ người khác."]}
+{"hz":"污蔑","vi":"bôi nhọ, vu khống","hv":"ô miệt","pos_vi":"động từ","ex":["你不能随便污蔑别人。","Nǐ bù néng suíbiàn wūmiè biérén.","Anh không được tùy tiện bôi nhọ người khác."]}
 {"hz":"合算","vi":"đáng tiền, có lợi, hời; tính toán","hv":"hợp toán","pos_vi":"tính từ, động từ","ex":["这个价钱买很合算。","Zhège jiàqian mǎi hěn hésuàn.","Mua với giá này rất hời."]}
 {"hz":"耐用","vi":"bền, dùng lâu được","hv":"nại dụng","pos_vi":"tính từ","ex":["这双鞋又便宜又耐用。","Zhè shuāng xié yòu piányi yòu nàiyòng.","Đôi giày này vừa rẻ vừa bền."]}
 {"hz":"兴致勃勃","vi":"hào hứng, hứng khởi","hv":"hứng trí bột bột","pos_vi":"thành ngữ","ex":["孩子们兴致勃勃地去动物园。","Háizimen xìngzhìbóbó de qù dòngwùyuán.","Bọn trẻ hào hứng đi sở thú."]}
 {"hz":"兴隆","vi":"thịnh vượng, phát đạt","hv":"hưng long","pos_vi":"tính từ","ex":["祝你生意兴隆！","Zhù nǐ shēngyi xīnglóng!","Chúc bạn buôn bán phát đạt!"]}
-{"hz":"查获","vi":"truy bắt, thu giữ (tội phạm, hàng cấm)","hv":"tra hoạch","pos_vi":"động từ","ex":["警方查获了一批毒品。","Jǐngfāng cháhuò le yì pī dúpǐn.","Cảnh sát đã thu giữ một lô ma tuý."]}
+{"hz":"查获","vi":"truy bắt, thu giữ (tội phạm, hàng cấm)","hv":"tra hoạch","pos_vi":"động từ","ex":["警方查获了一批毒品。","Jǐngfāng cháhuò le yì pī dúpǐn.","Cảnh sát đã thu giữ một lô ma túy."]}
 {"hz":"壮烈","vi":"oanh liệt, anh dũng","hv":"tráng liệt","pos_vi":"tính từ","ex":["他在战斗中壮烈牺牲。","Tā zài zhàndòu zhōng zhuàngliè xīshēng.","Anh ấy đã hy sinh anh dũng trong chiến đấu."]}
 {"hz":"无穷无尽","vi":"vô cùng vô tận, bất tận","hv":"vô cùng vô tận","pos_vi":"thành ngữ","ex":["知识是无穷无尽的。","Zhīshi shì wúqióngwújìn de.","Tri thức là vô cùng vô tận."]}
-{"hz":"椭圆","vi":"hình bầu dục, hình elip","hv":"thoả viên","pos_vi":"danh từ","ex":["这张桌子是椭圆的。","Zhè zhāng zhuōzi shì tuǒyuán de.","Cái bàn này hình bầu dục."]}
+{"hz":"椭圆","vi":"hình bầu dục, hình elip","hv":"thỏa viên","pos_vi":"danh từ","ex":["这张桌子是椭圆的。","Zhè zhāng zhuōzi shì tuǒyuán de.","Cái bàn này hình bầu dục."]}
 {"hz":"斟酌","vi":"cân nhắc, đắn đo","hv":"châm chước","pos_vi":"động từ","ex":["这件事我要再斟酌一下。","Zhè jiàn shì wǒ yào zài zhēnzhuó yíxià.","Việc này tôi phải cân nhắc thêm."]}
 {"hz":"盛产","vi":"sản xuất nhiều, nổi tiếng về (sản vật)","hv":"thịnh sản","pos_vi":"động từ","ex":["这里盛产水果。","Zhèlǐ shèngchǎn shuǐguǒ.","Vùng này có rất nhiều hoa quả."]}
 {"hz":"急功近利","vi":"nóng vội chạy theo lợi ích trước mắt","hv":"cấp công cận lợi","pos_vi":"thành ngữ","ex":["做事不能急功近利。","Zuòshì bù néng jígōngjìnlì.","Làm việc không được nóng vội chạy theo lợi ích trước mắt."]}
@@ -93,8 +93,8 @@
 {"hz":"贫乏","vi":"nghèo nàn, thiếu thốn","hv":"bần phạp","pos_vi":"tính từ","ex":["他的词汇量很贫乏。","Tā de cíhuìliàng hěn pínfá.","Vốn từ của cậu ấy rất nghèo nàn."]}
 {"hz":"安居乐业","vi":"an cư lạc nghiệp","hv":"an cư lạc nghiệp","pos_vi":"thành ngữ","ex":["人们在这里安居乐业。","Rénmen zài zhèlǐ ānjūlèyè.","Người dân ở đây an cư lạc nghiệp."]}
 {"hz":"刻不容缓","vi":"cấp bách, không thể chậm trễ","hv":"khắc bất dung hoãn","pos_vi":"thành ngữ","ex":["保护环境已经刻不容缓。","Bǎohù huánjìng yǐjīng kèbùrónghuǎn.","Bảo vệ môi trường đã là việc cấp bách."]}
-{"hz":"惹祸","vi":"gây hoạ, chuốc hoạ, gây chuyện","hv":"nhạ hoạ","pos_vi":"động từ","ex":["这孩子又惹祸了。","Zhè háizi yòu rěhuò le.","Đứa bé này lại gây chuyện rồi."]}
+{"hz":"惹祸","vi":"gây họa, chuốc họa, gây chuyện","hv":"nhạ họa","pos_vi":"động từ","ex":["这孩子又惹祸了。","Zhè háizi yòu rěhuò le.","Đứa bé này lại gây chuyện rồi."]}
 {"hz":"物美价廉","vi":"hàng tốt giá rẻ","hv":"vật mỹ giá liêm","pos_vi":"thành ngữ","ex":["这家店的东西物美价廉。","Zhè jiā diàn de dōngxi wùměijiàlián.","Đồ ở cửa hàng này vừa tốt vừa rẻ."]}
 {"hz":"优胜劣汰","vi":"mạnh được yếu thua, kẻ mạnh tồn tại kẻ yếu bị đào thải","hv":"ưu thắng liệt thải","pos_vi":"thành ngữ","ex":["市场竞争就是优胜劣汰。","Shìchǎng jìngzhēng jiùshì yōushèngliètài.","Cạnh tranh thị trường là mạnh thì thắng, yếu thì bị loại."]}
-{"hz":"一举两得","vi":"một công đôi việc, nhất cử lưỡng tiện","hv":"nhất cử lưỡng đắc","pos_vi":"thành ngữ","ex":["骑车上班既锻炼身体又省钱，一举两得。","Qí chē shàngbān jì duànliàn shēntǐ yòu shěng qián, yìjǔliǎngdé.","Đạp xe đi làm vừa rèn luyện sức khoẻ vừa tiết kiệm, một công đôi việc."]}
+{"hz":"一举两得","vi":"một công đôi việc, nhất cử lưỡng tiện","hv":"nhất cử lưỡng đắc","pos_vi":"thành ngữ","ex":["骑车上班既锻炼身体又省钱，一举两得。","Qí chē shàngbān jì duànliàn shēntǐ yòu shěng qián, yìjǔliǎngdé.","Đạp xe đi làm vừa rèn luyện sức khỏe vừa tiết kiệm, một công đôi việc."]}
 {"hz":"压岁钱","vi":"tiền mừng tuổi, tiền lì xì","hv":"áp tuế tiền","pos_vi":"danh từ","ex":["过年时孩子们都能拿到压岁钱。","Guònián shí háizimen dōu néng ná dào yāsuìqián.","Tết đến bọn trẻ đều được nhận tiền mừng tuổi."]}

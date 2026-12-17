@@ -5,7 +5,7 @@
 // Quy ước: phương án ghi THANH GỐC (như từ điển). Riêng 3 + 3 khi nói thành 2 + 3 nên phương án có ghi chú «đọc như 2 + 3»
 // và hai cặp 3 + 3 / 2 + 3 không bao giờ cùng xuất hiện trong một câu (nghe không phân biệt được).
 // Lọc từ để máy đọc không sai (xem docs/kiem-tra-luyen-tap-9-cap-thanh.md):
-//   – đúng 2 chữ Hán, pinyin tách được đúng 2 âm tiết; bỏ từ có 一 / 不 (biến điệu) và 儿 (nhi hoá);
+//   – đúng 2 chữ Hán, pinyin tách được đúng 2 âm tiết; bỏ từ có 一 / 不 (biến điệu) và 儿 (nhi hóa);
 //   – bỏ từ có chữ đa âm (POLY: chữ có hơn một cách đọc khác âm hoặc khác thanh trong từ vựng HSK / CC-CEDICT);
 //   – bỏ từ mà các nguồn ghi thanh khác nhau (SKIP_D, thường là thanh nhẹ có/không), từ có âm tiết đầu thanh nhẹ,
 //     và 3 + nhẹ khi chữ sau vốn thanh 3 (SKIP_B3: 小姐 có người đọc xiáojie).
@@ -43,7 +43,7 @@
       for (let L = Math.min(6, letters.length - i); L >= 1; L--) {
         let s = letters.slice(i, i + L), r = false;
         if (!V.has(s)) {
-          // âm cuối có -r (nhi hoá): nǎr, yìdiǎnr
+          // âm cuối có -r (nhi hóa): nǎr, yìdiǎnr
           if (i + L === letters.length && L > 1 && s.endsWith("r") && V.has(s.slice(0, -1))) { s = s.slice(0, -1); r = true; }
           else continue;
         }
@@ -171,10 +171,10 @@
     };
     const weak = PAIRS.filter((k) => s[k] && s[k][1] >= 3).sort((x, y) => accOf(s[x]) - accOf(s[y])).slice(0, 3).filter((k) => s[k][0] / s[k][1] < 0.85);
     return `<div class="card mt tp-matrix-card"><h3 style="margin-top:0">${ic("target")} Ma trận 20 cặp thanh</h3>
-      <p class="muted small" style="margin-top:0">Tỉ lệ đúng của từng cặp qua mọi lần luyện (hàng: thanh của âm tiết đầu, cột: âm tiết sau). Ô đỏ là cặp bạn hay nghe nhầm.</p>
-      <div class="tp-scroll"><table class="tp-matrix"><thead><tr><th></th>${[1, 2, 3, 4, 5].map((b) => `<th><span class="t${b}">${MA[b - 1]}</span><br>${tName(b)}</th>`).join("")}</tr></thead>
+      <p class="muted small" style="margin-top:0">Tỉ lệ đúng của từng cặp qua mọi lần luyện. Hàng là thanh của âm tiết đầu, cột là thanh của âm tiết sau. Ô đỏ là cặp đúng dưới 60%.</p>
+      <div class="tp-scroll" tabindex="0" role="group" aria-label="Ma trận cặp thanh"><table class="tp-matrix"><thead><tr><th><span class="sr-only">Âm tiết đầu</span></th>${[1, 2, 3, 4, 5].map((b) => `<th><span class="t${b}">${MA[b - 1]}</span><br>${tName(b)}</th>`).join("")}</tr></thead>
       <tbody>${[1, 2, 3, 4].map((a) => `<tr><th><span class="t${a}">${MA[a - 1]}</span> ${a}</th>${[1, 2, 3, 4, 5].map((b) => cell(a, b)).join("")}</tr>`).join("")}</tbody></table></div>
-      ${weak.length ? `<p class="small" style="margin-bottom:0">Cặp yếu nhất: ${weak.map((k) => `<b>${pairText(+k[0], +k[2])}</b> (${Math.round((s[k][0] / s[k][1]) * 100)}%)`).join(", ")}. Chọn «Luyện cặp yếu» để ưu tiên các cặp này.</p>` : `<p class="small muted" style="margin-bottom:0">Luyện mỗi cặp vài lần để ma trận chỉ ra cặp yếu.</p>`}
+      ${weak.length ? `<p class="small" style="margin-bottom:0">Cặp yếu nhất: ${weak.map((k) => `<b>${pairText(+k[0], +k[2])}</b> (${Math.round((s[k][0] / s[k][1]) * 100)}%)`).join(", ")}. Chọn «Luyện cặp yếu» để ưu tiên các cặp này.</p>` : `<p class="small muted" style="margin-bottom:0">Cặp đã luyện từ 3 lần mà đúng dưới 85% sẽ hiện ở đây.</p>`}
     </div>`;
   }
 
@@ -226,11 +226,11 @@
       std,
       levels,
       counts: [10, 20, 30],
-      intro: "Nghe máy đọc một từ hai âm tiết rồi chọn cặp thanh của nó. Người Việt hay nhầm thanh 2 với 3 và thanh 1 với 4, nhất là khi hai thanh đi liền nhau.",
+      intro: "Người Việt hay nhầm thanh 2 với 3 và thanh 1 với 4, nhất là khi hai thanh đi liền nhau. Mỗi câu đúng được 10 điểm.",
       extra: `<div class="setup-row"><div class="setup-label">Chế độ</div><div class="chips" data-name="mode">${[["mix", "Trộn đều các cặp"], ["weak", "Luyện cặp yếu"]].map(([v, t]) => `<button type="button" data-v="${v}" class="${v === savedMode ? "on" : ""}">${t}</button>`).join("")}</div></div>
         <details class="hint" style="margin:4px 0 0"><summary>${ic("info")}Độ khó và quy ước</summary><b>Dễ:</b> có chữ Hán, nghĩa và pinyin không dấu. <b>Vừa:</b> có chữ Hán và nghĩa. <b>Khó:</b> chỉ nghe, chữ hiện sau khi trả lời.<br>
         Phương án ghi thanh gốc như trong từ điển. Hai thanh 3 đi liền nhau thì thanh đầu đọc thành thanh 2, nên «3 + 3» luôn kèm ghi chú «đọc như 2 + 3». «Nhẹ» là thanh nhẹ (không dấu).<br>
-        Chỉ dùng từ máy đọc chắc chắn đúng: bỏ từ có chữ nhiều âm đọc, từ có 一 / 不 (đổi thanh theo chữ sau) và từ có 儿.<br>
+        Để máy đọc không sai, bài này bỏ từ có chữ nhiều âm đọc, từ có 一 / 不 (đổi thanh theo chữ sau) và từ có 儿.<br>
         Phím: <span class="kbd">1</span>–<span class="kbd">4</span> chọn · <span class="kbd">Space</span> nghe lại · <span class="kbd">Enter</span> câu tiếp.</details>`,
       bestKeyOf: (v) => `${KEY}:${std}:${v.level}:${v.diff}`,
       onStart: (v) => {
@@ -262,9 +262,9 @@
       const opts = optionsOf(it);
       box.innerHTML = `<div class="tr-progress"><div class="row between small muted"><span>Câu ${i + 1}/${items.length}</span><span>${score} điểm</span></div><div class="progress"><span style="width:${(i / items.length) * 100}%"></span></div></div>
         <div class="card">
-          <div class="tp-word" id="tp-word">${hard ? `<span class="tp-hidden">Chữ sẽ hiện ra sau khi bạn trả lời.</span>`
+          <div class="tp-word" id="tp-word">${hard ? `<span class="tp-hidden">Chữ hiện sau khi trả lời.</span>`
             : `<div><div class="zh tp-hz">${esc(w.hz)}</div>${easy ? `<div class="tp-sub muted">${esc(bare(w.py))}</div>` : ""}<div class="tp-sub">${esc(gloss(w))}</div></div>`}</div>
-          <div class="qa-listen" style="justify-content:center;margin-top:12px"><button class="btn btn-primary" id="tp-play">${ic("headphones")} Nghe lại</button><button class="btn" id="tp-slow">${ic("clock")} Nghe chậm</button></div>
+          <div class="qa-listen" style="justify-content:center;margin-top:12px"><button class="btn" id="tp-play">${ic("headphones")} Nghe lại</button><button class="btn" id="tp-slow">${ic("clock")} Nghe chậm</button></div>
           <div class="small muted center" style="margin-top:12px">Từ này có cặp thanh nào?</div>
           <div class="options tp-opts" id="opts">${opts.map((o, k) => `<button class="option tp-opt" data-k="${k}"><span class="opt-key">${k + 1}</span>${pairHtml(o.a, o.b)}</button>`).join("")}</div>
           <div class="small muted kbd-hint" style="margin-top:10px"><span class="kbd">1</span>–<span class="kbd">4</span> chọn · <span class="kbd">Space</span> nghe lại · <span class="kbd">Enter</span> câu tiếp</div>
@@ -298,18 +298,18 @@
       bump(it.key, ok);
       Store.save();
       if (ok) { score += 10; right++; }
-      else wrong.push({ hz: w.hz, py: w.py, vi: w.vi, id: w.id || null, note: `Cặp thanh ${pairText(it.a, it.b)} · bạn chọn ${pairText(pickd.a, pickd.b)}` });
+      else wrong.push({ hz: w.hz, py: w.py, vi: w.vi, id: w.id || null, note: `Cặp thanh ${pairText(it.a, it.b)} · đã chọn ${pairText(pickd.a, pickd.b)}` });
       box.querySelector("#tp-word").innerHTML = `<div><div class="zh tp-hz">${esc(w.hz)}</div><div class="tp-sub" style="font-size:1.25rem;font-weight:600">${pyHtml(w.py)}</div><div class="tp-sub">${esc(gloss(w))}</div></div>`;
       // từ đối chiếu: một từ cùng cấp có đúng cặp bạn vừa chọn, để nghe hai cặp cạnh nhau
       const other = ok ? null : shuffle(pool.filter((x) => x.key === pickd.key && x.w.hz !== w.hz))[0];
       const notes = [];
-      if (isSandhi(it.a, it.b)) notes.push(`Viết ${pairText(3, 3)}, nhưng khi nói thanh 3 đứng trước thanh 3 đổi thành thanh 2, nên bạn nghe thấy 2 + 3.`);
-      if (it.b === 5) notes.push("Âm tiết sau đọc nhẹ, ngắn, không có dấu thanh; độ cao của nó phụ thuộc thanh đứng trước.");
-      if (!ok && ((it.a === 2 && pickd.a === 3) || (it.a === 3 && pickd.a === 2) || (it.b === 2 && pickd.b === 3) || (it.b === 3 && pickd.b === 2))) notes.push("Thanh 2 đi lên liền một mạch; thanh 3 (khi không đứng cuối) chỉ xuống thấp rồi dừng, không lên lại.");
-      if (!ok && ((it.a === 1 && pickd.a === 4) || (it.a === 4 && pickd.a === 1) || (it.b === 1 && pickd.b === 4) || (it.b === 4 && pickd.b === 1))) notes.push("Thanh 1 giữ cao và phẳng; thanh 4 bắt đầu cao rồi rơi mạnh xuống.");
+      if (isSandhi(it.a, it.b)) notes.push(`Viết ${pairText(3, 3)}, nhưng thanh 3 đứng trước thanh 3 đọc thành thanh 2, nên nghe như 2 + 3.`);
+      if (it.b === 5) notes.push("Âm tiết sau đọc nhẹ, ngắn, không có dấu thanh, độ cao tùy theo thanh đứng trước.");
+      if (!ok && ((it.a === 2 && pickd.a === 3) || (it.a === 3 && pickd.a === 2) || (it.b === 2 && pickd.b === 3) || (it.b === 3 && pickd.b === 2))) notes.push("Thanh 2 đi lên liền một mạch. Thanh 3 khi không đứng cuối chỉ xuống thấp rồi dừng, không lên lại.");
+      if (!ok && ((it.a === 1 && pickd.a === 4) || (it.a === 4 && pickd.a === 1) || (it.b === 1 && pickd.b === 4) || (it.b === 4 && pickd.b === 1))) notes.push("Thanh 1 giữ cao và bằng. Thanh 4 bắt đầu cao rồi rơi nhanh xuống thấp.");
       const fb = box.querySelector("#fb");
       fb.innerHTML = `<div class="feedback tr-fb ${ok ? "good" : "bad"}">
-          <div class="tr-verdict"><span class="pill ${ok ? "green" : "red"}">${ok ? "Đúng rồi" : "Chưa đúng"}</span><span class="small muted">+${ok ? 10 : 0} điểm</span></div>
+          <div class="tr-verdict"><span class="pill ${ok ? "green" : "red"}">${ok ? "Đúng" : "Chưa đúng"}</span><span class="small muted">+${ok ? 10 : 0} điểm</span></div>
           <div class="tp-contrast"><span class="zh">${esc(w.hz)}</span> ${pyHtml(w.py)} · <b>${pairText(it.a, it.b)}</b>${speakBtn(w.hz)}</div>
           ${other ? `<div class="tp-contrast"><span class="small muted">Cặp ${pairText(pickd.a, pickd.b)} nghe như:</span><span class="zh">${esc(other.w.hz)}</span> ${pyHtml(other.w.py)}${speakBtn(other.w.hz)}</div>` : ""}
           ${notes.length ? `<ul class="small tr-why">${notes.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}

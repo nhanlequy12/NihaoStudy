@@ -1,7 +1,7 @@
 {"hz":"美妙","vi":"tuyệt vời, tươi đẹp, du dương","hv":"mỹ diệu","pos_vi":"tính từ","ex":["这是一段美妙的音乐。","Zhè shì yí duàn měimiào de yīnyuè.","Đây là một đoạn nhạc tuyệt vời."]}
 {"hz":"作风","vi":"tác phong, lề lối làm việc","hv":"tác phong","pos_vi":"danh từ","ex":["他的工作作风很踏实。","Tā de gōngzuò zuòfēng hěn tāshi.","Tác phong làm việc của anh ấy rất chắc chắn, chịu khó."]}
-{"hz":"纯粹","vi":"thuần tuý, nguyên chất; hoàn toàn","hv":"thuần tuý","pos_vi":"tính từ, phó từ","ex":["这纯粹是浪费时间。","Zhè chúncuì shì làngfèi shíjiān.","Đây hoàn toàn là lãng phí thời gian."]}
-{"hz":"幢","vi":"(đọc zhuàng) toà, ngôi (lượng từ cho nhà); (đọc chuáng) cờ phướn, tràng phan","hv":"tràng","pos_vi":"lượng từ, danh từ","ex":["这里新建了几幢大楼。","Zhèlǐ xīn jiàn le jǐ zhuàng dàlóu.","Ở đây mới xây mấy toà nhà lớn."]}
+{"hz":"纯粹","vi":"thuần túy, nguyên chất; hoàn toàn","hv":"thuần túy","pos_vi":"tính từ, phó từ","ex":["这纯粹是浪费时间。","Zhè chúncuì shì làngfèi shíjiān.","Đây hoàn toàn là lãng phí thời gian."]}
+{"hz":"幢","vi":"(đọc zhuàng) tòa, ngôi (lượng từ cho nhà); (đọc chuáng) cờ phướn, tràng phan","hv":"tràng","pos_vi":"lượng từ, danh từ","ex":["这里新建了几幢大楼。","Zhèlǐ xīn jiàn le jǐ zhuàng dàlóu.","Ở đây mới xây mấy tòa nhà lớn."]}
 {"hz":"保姆","vi":"người giúp việc, bảo mẫu","hv":"bảo mẫu","pos_vi":"danh từ","ex":["他们请了一个保姆照顾孩子。","Tāmen qǐng le yí ge bǎomǔ zhàogù háizi.","Họ thuê một người giúp việc trông con."]}
 {"hz":"翘","vi":"vểnh lên, chổng lên, cong lên; (qiáo) ngẩng (đầu); cong vênh","hv":"kiều","pos_vi":"động từ","ex":["小狗翘着尾巴跑了过来。","Xiǎo gǒu qiàozhe wěiba pǎole guòlai.","Chú chó con vểnh đuôi chạy lại."]}
 {"hz":"演绎","vi":"thể hiện, trình diễn (vai diễn, bài hát); diễn dịch, suy diễn","hv":"diễn dịch","pos_vi":"động từ","ex":["她完美地演绎了这首歌。","Tā wánměi de yǎnyì le zhè shǒu gē.","Cô ấy đã thể hiện bài hát này một cách hoàn hảo."]}
@@ -23,10 +23,10 @@
 {"hz":"扩散","vi":"lan rộng, khuếch tán","hv":"khuếch tán","pos_vi":"động từ","ex":["病毒正在迅速扩散。","Bìngdú zhèngzài xùnsù kuòsàn.","Vi-rút đang lan rộng nhanh chóng."]}
 {"hz":"条款","vi":"điều khoản","hv":"điều khoản","pos_vi":"danh từ","ex":["签合同前要看清每一个条款。","Qiān hétong qián yào kàn qīng měi yí ge tiáokuǎn.","Trước khi ký hợp đồng phải đọc kỹ từng điều khoản."]}
 {"hz":"贿赂","vi":"hối lộ; của hối lộ","hv":"hối lộ","pos_vi":"động từ, danh từ","ex":["他因为贿赂官员被抓了。","Tā yīnwèi huìlù guānyuán bèi zhuā le.","Hắn bị bắt vì hối lộ quan chức."]}
-{"hz":"封锁","vi":"phong toả, bao vây","hv":"phong toả","pos_vi":"động từ","ex":["警察封锁了现场。","Jǐngchá fēngsuǒ le xiànchǎng.","Cảnh sát đã phong toả hiện trường."]}
+{"hz":"封锁","vi":"phong tỏa, bao vây","hv":"phong tỏa","pos_vi":"động từ","ex":["警察封锁了现场。","Jǐngchá fēngsuǒ le xiànchǎng.","Cảnh sát đã phong tỏa hiện trường."]}
 {"hz":"命名","vi":"đặt tên","hv":"mệnh danh","pos_vi":"động từ","ex":["这颗星以他的名字命名。","Zhè kē xīng yǐ tā de míngzi mìngmíng.","Ngôi sao này được đặt theo tên ông ấy."]}
 {"hz":"部署","vi":"bố trí, triển khai, sắp đặt","hv":"bộ thự","pos_vi":"động từ, danh từ","ex":["公司部署了明年的工作。","Gōngsī bùshǔ le míngnián de gōngzuò.","Công ty đã triển khai kế hoạch công việc năm tới."]}
-{"hz":"赋予","vi":"giao cho, trao cho, ban cho","hv":"phú dư","pos_vi":"động từ","ex":["法律赋予公民这项权利。","Fǎlǜ fùyǔ gōngmín zhè xiàng quánlì.","Pháp luật trao cho công dân quyền này."]}
+{"hz":"赋予","vi":"giao cho, trao cho, ban cho","hv":"phú dữ","pos_vi":"động từ","ex":["法律赋予公民这项权利。","Fǎlǜ fùyǔ gōngmín zhè xiàng quánlì.","Pháp luật trao cho công dân quyền này."]}
 {"hz":"血压","vi":"huyết áp","hv":"huyết áp","pos_vi":"danh từ","ex":["爷爷的血压有点儿高。","Yéye de xuèyā yǒudiǎnr gāo.","Huyết áp của ông hơi cao."]}
 {"hz":"识别","vi":"nhận biết, phân biệt, nhận dạng","hv":"thức biệt","pos_vi":"động từ","ex":["手机可以识别人脸。","Shǒujī kěyǐ shíbié rénliǎn.","Điện thoại có thể nhận diện khuôn mặt."]}
 {"hz":"颇","vi":"khá, rất (văn viết); họ Pha","hv":"phả","pos_vi":"phó từ","ex":["他的话颇有道理。","Tā de huà pō yǒu dàolǐ.","Lời anh ấy nói khá có lý."]}
@@ -37,7 +37,7 @@
 {"hz":"幸好","vi":"may mà, may thay","hv":"hạnh hảo","pos_vi":"phó từ","ex":["幸好你提醒我，不然我就忘了。","Xìnghǎo nǐ tíxǐng wǒ, bùrán wǒ jiù wàng le.","May mà bạn nhắc, không thì tôi quên mất rồi."]}
 {"hz":"走廊","vi":"hành lang","hv":"tẩu lang","pos_vi":"danh từ","ex":["请不要在走廊里跑。","Qǐng búyào zài zǒuláng lǐ pǎo.","Xin đừng chạy ngoài hành lang."]}
 {"hz":"人质","vi":"con tin","hv":"nhân chất","pos_vi":"danh từ","ex":["警察救出了所有人质。","Jǐngchá jiù chū le suǒyǒu rénzhì.","Cảnh sát đã giải cứu tất cả con tin."]}
-{"hz":"嘴唇","vi":"môi","hv":"chuỷ thần","pos_vi":"danh từ","ex":["天太干，我的嘴唇裂了。","Tiān tài gān, wǒ de zuǐchún liè le.","Trời hanh quá, môi tôi nứt nẻ rồi."]}
+{"hz":"嘴唇","vi":"môi","hv":"chủy thần","pos_vi":"danh từ","ex":["天太干，我的嘴唇裂了。","Tiān tài gān, wǒ de zuǐchún liè le.","Trời hanh quá, môi tôi nứt nẻ rồi."]}
 {"hz":"强制","vi":"cưỡng chế, bắt buộc","hv":"cưỡng chế","pos_vi":"động từ","ex":["公司不能强制员工加班。","Gōngsī bù néng qiángzhì yuángōng jiābān.","Công ty không được bắt buộc nhân viên làm thêm giờ."]}
 {"hz":"愚蠢","vi":"ngu xuẩn, ngu ngốc","hv":"ngu xuẩn","pos_vi":"tính từ","ex":["这是一个愚蠢的决定。","Zhè shì yí ge yúchǔn de juédìng.","Đây là một quyết định ngu ngốc."]}
 {"hz":"盗窃","vi":"trộm cắp","hv":"đạo thiết","pos_vi":"động từ","ex":["他因盗窃被判刑。","Tā yīn dàoqiè bèi pànxíng.","Hắn bị kết án vì tội trộm cắp."]}
@@ -61,25 +61,25 @@
 {"hz":"发誓","vi":"thề, thề thốt","hv":"phát thệ","pos_vi":"động từ","ex":["我发誓再也不喝酒了。","Wǒ fāshì zài yě bù hē jiǔ le.","Tôi thề sẽ không bao giờ uống rượu nữa."]}
 {"hz":"空白","vi":"chỗ trống, khoảng trắng; khoảng trống (chưa ai làm)","hv":"không bạch","pos_vi":"danh từ","ex":["请在空白处写上名字。","Qǐng zài kòngbái chù xiě shang míngzi.","Hãy viết tên vào chỗ trống."]}
 {"hz":"地步","vi":"mức, nông nỗi, tình trạng","hv":"địa bộ","pos_vi":"danh từ","ex":["事情怎么会发展到这个地步？","Shìqing zěnme huì fāzhǎn dào zhège dìbù?","Sao sự việc lại đến nông nỗi này?"]}
-{"hz":"伴随","vi":"đi kèm, đi theo, đồng hành","hv":"bạn tuỳ","pos_vi":"động từ","ex":["这首歌伴随我度过了大学时光。","Zhè shǒu gē bànsuí wǒ dùguò le dàxué shíguāng.","Bài hát này đã đồng hành cùng tôi suốt thời đại học."]}
+{"hz":"伴随","vi":"đi kèm, đi theo, đồng hành","hv":"bạn tùy","pos_vi":"động từ","ex":["这首歌伴随我度过了大学时光。","Zhè shǒu gē bànsuí wǒ dùguò le dàxué shíguāng.","Bài hát này đã đồng hành cùng tôi suốt thời đại học."]}
 {"hz":"悲哀","vi":"đau buồn, bi ai; đáng buồn","hv":"bi ai","pos_vi":"tính từ","ex":["这真是一件悲哀的事。","Zhè zhēn shì yí jiàn bēi'āi de shì.","Đây thật là một chuyện đáng buồn."]}
 {"hz":"嘲笑","vi":"chế giễu, chê cười","hv":"trào tiếu","pos_vi":"động từ","ex":["不要嘲笑别人的缺点。","Búyào cháoxiào biérén de quēdiǎn.","Đừng chế giễu khuyết điểm của người khác."]}
 {"hz":"遥远","vi":"xa xôi","hv":"dao viễn","pos_vi":"tính từ","ex":["他来自一个遥远的国家。","Tā láizì yí ge yáoyuǎn de guójiā.","Anh ấy đến từ một đất nước xa xôi."]}
 {"hz":"神圣","vi":"thiêng liêng, thần thánh","hv":"thần thánh","pos_vi":"tính từ","ex":["保卫祖国是神圣的职责。","Bǎowèi zǔguó shì shénshèng de zhízé.","Bảo vệ Tổ quốc là nghĩa vụ thiêng liêng."]}
-{"hz":"恶化","vi":"xấu đi, trở nên tồi tệ","hv":"ác hoá","pos_vi":"động từ","ex":["他的病情突然恶化了。","Tā de bìngqíng tūrán èhuà le.","Bệnh tình của ông ấy đột nhiên chuyển biến xấu."]}
+{"hz":"恶化","vi":"xấu đi, trở nên tồi tệ","hv":"ác hóa","pos_vi":"động từ","ex":["他的病情突然恶化了。","Tā de bìngqíng tūrán èhuà le.","Bệnh tình của ông ấy đột nhiên chuyển biến xấu."]}
 {"hz":"口气","vi":"giọng điệu, khẩu khí; hơi thở (từ miệng)","hv":"khẩu khí","pos_vi":"danh từ","ex":["你说话的口气太硬了。","Nǐ shuōhuà de kǒuqì tài yìng le.","Giọng điệu của bạn cứng quá."]}
 {"hz":"捧","vi":"bưng, nâng (bằng hai tay); tâng bốc; vốc (lượng từ)","hv":"phủng","pos_vi":"động từ, lượng từ","ex":["她双手捧着一束花。","Tā shuāngshǒu pěngzhe yí shù huā.","Cô ấy hai tay nâng một bó hoa."]}
 {"hz":"指令","vi":"mệnh lệnh, chỉ thị; lệnh (máy tính)","hv":"chỉ lệnh","pos_vi":"danh từ, động từ","ex":["士兵们在等待上级的指令。","Shìbīngmen zài děngdài shàngjí de zhǐlìng.","Binh lính đang chờ mệnh lệnh của cấp trên."]}
 {"hz":"贵族","vi":"quý tộc","hv":"quý tộc","pos_vi":"danh từ","ex":["他出生在一个贵族家庭。","Tā chūshēng zài yí ge guìzú jiātíng.","Ông ấy sinh ra trong một gia đình quý tộc."]}
 {"hz":"制服","vi":"đồng phục; chế ngự, khuất phục","hv":"chế phục","pos_vi":"danh từ, động từ","ex":["学生们都穿着制服。","Xuéshengmen dōu chuānzhe zhìfú.","Học sinh đều mặc đồng phục."]}
 {"hz":"勉强","vi":"miễn cưỡng, gượng; ép buộc; tạm được, vừa đủ","hv":"miễn cưỡng","pos_vi":"tính từ, động từ","ex":["他勉强笑了笑。","Tā miǎnqiǎng xiào le xiào.","Anh ấy cười gượng."]}
-{"hz":"毁灭","vi":"huỷ diệt, tiêu diệt","hv":"huỷ diệt","pos_vi":"động từ","ex":["战争毁灭了这座古城。","Zhànzhēng huǐmiè le zhè zuò gǔchéng.","Chiến tranh đã huỷ diệt toà cổ thành này."]}
+{"hz":"毁灭","vi":"hủy diệt, tiêu diệt","hv":"hủy diệt","pos_vi":"động từ","ex":["战争毁灭了这座古城。","Zhànzhēng huǐmiè le zhè zuò gǔchéng.","Chiến tranh đã hủy diệt tòa cổ thành này."]}
 {"hz":"乐意","vi":"vui lòng, sẵn lòng; hài lòng","hv":"lạc ý","pos_vi":"động từ","ex":["我很乐意帮助你。","Wǒ hěn lèyì bāngzhù nǐ.","Tôi rất sẵn lòng giúp bạn."]}
 {"hz":"掩饰","vi":"che đậy, giấu giếm","hv":"yểm sức","pos_vi":"động từ","ex":["她努力掩饰内心的紧张。","Tā nǔlì yǎnshì nèixīn de jǐnzhāng.","Cô ấy cố che giấu sự căng thẳng trong lòng."]}
 {"hz":"掩盖","vi":"che giấu, che đậy; che phủ","hv":"yểm cái","pos_vi":"động từ","ex":["谎言掩盖不了事实。","Huǎngyán yǎngài bu liǎo shìshí.","Lời nói dối không che giấu được sự thật."]}
 {"hz":"演习","vi":"diễn tập","hv":"diễn tập","pos_vi":"động từ, danh từ","ex":["学校举行了消防演习。","Xuéxiào jǔxíng le xiāofáng yǎnxí.","Trường đã tổ chức diễn tập phòng cháy chữa cháy."]}
 {"hz":"制止","vi":"ngăn chặn, ngăn cản","hv":"chế chỉ","pos_vi":"động từ","ex":["他及时制止了这场打架。","Tā jíshí zhìzhǐ le zhè chǎng dǎjià.","Anh ấy kịp thời ngăn chặn vụ đánh nhau."]}
-{"hz":"货币","vi":"tiền tệ","hv":"hoá tệ","pos_vi":"danh từ","ex":["人民币是中国的货币。","Rénmínbì shì Zhōngguó de huòbì.","Nhân dân tệ là tiền tệ của Trung Quốc."]}
+{"hz":"货币","vi":"tiền tệ","hv":"hóa tệ","pos_vi":"danh từ","ex":["人民币是中国的货币。","Rénmínbì shì Zhōngguó de huòbì.","Nhân dân tệ là tiền tệ của Trung Quốc."]}
 {"hz":"华丽","vi":"lộng lẫy, hoa lệ","hv":"hoa lệ","pos_vi":"tính từ","ex":["她穿着一件华丽的礼服。","Tā chuānzhe yí jiàn huálì de lǐfú.","Cô ấy mặc một bộ lễ phục lộng lẫy."]}
 {"hz":"激发","vi":"khơi dậy, kích thích, khích lệ","hv":"kích phát","pos_vi":"động từ","ex":["老师善于激发学生的兴趣。","Lǎoshī shànyú jīfā xuésheng de xìngqù.","Thầy giáo giỏi khơi dậy hứng thú của học sinh."]}
 {"hz":"准则","vi":"chuẩn mực, nguyên tắc","hv":"chuẩn tắc","pos_vi":"danh từ","ex":["诚实是做人的基本准则。","Chéngshí shì zuòrén de jīběn zhǔnzé.","Trung thực là chuẩn mực cơ bản để làm người."]}
@@ -91,9 +91,9 @@
 {"hz":"揍","vi":"đánh, đấm, nện (khẩu ngữ)","hv":"tấu","pos_vi":"động từ","ex":["小心你爸揍你！","Xiǎoxīn nǐ bà zòu nǐ!","Coi chừng bố đánh cho đấy!"]}
 {"hz":"性命","vi":"tính mạng, mạng sống","hv":"tính mệnh","pos_vi":"danh từ","ex":["医生救了他的性命。","Yīshēng jiù le tā de xìngmìng.","Bác sĩ đã cứu mạng anh ấy."]}
 {"hz":"预料","vi":"dự liệu, đoán trước; điều dự đoán","hv":"dự liệu","pos_vi":"động từ, danh từ","ex":["结果和我预料的一样。","Jiéguǒ hé wǒ yùliào de yíyàng.","Kết quả đúng như tôi dự đoán."]}
-{"hz":"麻醉","vi":"gây mê, gây tê; làm tê liệt (tinh thần)","hv":"ma tuý","pos_vi":"động từ, danh từ","ex":["手术前医生给他打了麻醉。","Shǒushù qián yīshēng gěi tā dǎ le mázuì.","Trước khi phẫu thuật bác sĩ đã gây mê cho anh ấy."]}
+{"hz":"麻醉","vi":"gây mê, gây tê; làm tê liệt (tinh thần)","hv":"ma túy","pos_vi":"động từ, danh từ","ex":["手术前医生给他打了麻醉。","Shǒushù qián yīshēng gěi tā dǎ le mázuì.","Trước khi phẫu thuật bác sĩ đã gây mê cho anh ấy."]}
 {"hz":"首要","vi":"hàng đầu, quan trọng nhất","hv":"thủ yếu","pos_vi":"tính từ","ex":["安全是我们的首要任务。","Ānquán shì wǒmen de shǒuyào rènwu.","An toàn là nhiệm vụ hàng đầu của chúng ta."]}
-{"hz":"任意","vi":"tuỳ ý, tuỳ tiện; bất kỳ","hv":"nhậm ý","pos_vi":"phó từ, tính từ","ex":["你可以任意选择一本书。","Nǐ kěyǐ rènyì xuǎnzé yì běn shū.","Bạn có thể tuỳ ý chọn một cuốn sách."]}
+{"hz":"任意","vi":"tùy ý, tùy tiện; bất kỳ","hv":"nhậm ý","pos_vi":"phó từ, tính từ","ex":["你可以任意选择一本书。","Nǐ kěyǐ rènyì xuǎnzé yì běn shū.","Bạn có thể tùy ý chọn một cuốn sách."]}
 {"hz":"开除","vi":"đuổi, khai trừ, sa thải","hv":"khai trừ","pos_vi":"động từ","ex":["他因为经常迟到被开除了。","Tā yīnwèi jīngcháng chídào bèi kāichú le.","Anh ta bị đuổi việc vì thường xuyên đi muộn."]}
 {"hz":"拽","vi":"kéo, lôi; (zhuāi) ném, quăng; (zhuǎi, khẩu ngữ) vênh váo","hv":"duệ","pos_vi":"động từ","ex":["他拽着我的手不放。","Tā zhuàizhe wǒ de shǒu bú fàng.","Anh ấy kéo chặt tay tôi không buông."]}
 {"hz":"忙碌","vi":"bận rộn, tất bật","hv":"mang lục","pos_vi":"tính từ, động từ","ex":["她每天都很忙碌。","Tā měi tiān dōu hěn mánglù.","Ngày nào cô ấy cũng bận rộn."]}

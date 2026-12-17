@@ -8,7 +8,7 @@
 
 Chạy sau build_dataset.py:  python3 data/scripts/export_web.py
 """
-import glob, json, os
+import glob, json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 J = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
@@ -16,6 +16,7 @@ HEAD = "// Tệp sinh tự động bởi data/scripts/export_web.py – đừng 
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows mặc định cp1252, in tiếng Việt là lỗi
     words = json.load(open(os.path.join(ROOT, "data", "hsk", "all-words.json"), encoding="utf-8"))
     rows = []
     for w in words:

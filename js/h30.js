@@ -69,7 +69,7 @@
           });
           resolve(w79);
         };
-        s.onerror = () => { p79 = null; reject(new Error("Không tải được dữ liệu cấp 7–9")); };
+        s.onerror = () => { p79 = null; reject(new Error("Không tải được danh sách cấp 7–9. Kiểm tra kết nối mạng rồi mở lại trang.")); };
         document.head.appendChild(s);
       });
     }

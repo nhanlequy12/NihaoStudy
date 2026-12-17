@@ -27,20 +27,20 @@
     u.pitch = 1;
     if (opts.onend) u.onend = opts.onend;
     speechSynthesis.speak(u);
-    if (!v && !speak.warned) { speak.warned = true; toast("Chưa thấy giọng tiếng Trung, đang dùng giọng mặc định. Xem Cài đặt để biết cách thêm."); }
+    if (!v && !speak.warned) { speak.warned = true; toast("Chưa có giọng tiếng Trung. Vào Cài đặt để thêm.", { type: "info" }); }
   }
 
   // Nhận dạng giọng nói (Chrome / Edge)
   function recognize(onResult, onError) {
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-    if (!SR) { onError && onError("Trình duyệt không hỗ trợ nhận dạng giọng nói. Hãy dùng Chrome hoặc Edge."); return null; }
+    if (!SR) { onError && onError("Trình duyệt không hỗ trợ nhận dạng giọng nói. Dùng Edge hoặc Chrome để luyện nói."); return null; }
     const r = new SR();
     r.lang = "zh-CN"; r.interimResults = false; r.maxAlternatives = 3;
     r.onresult = (e) => {
       const alts = Array.from(e.results[0]).map((a) => a.transcript);
       onResult(alts);
     };
-    r.onerror = (e) => onError && onError(e.error === "not-allowed" ? "Bạn cần cho phép dùng micro." : "Lỗi nhận dạng: " + e.error);
+    r.onerror = (e) => onError && onError(e.error === "not-allowed" ? "Chưa có quyền dùng micro. Cho phép micro trong trình duyệt rồi thử lại." : "Lỗi nhận dạng: " + e.error);
     r.start();
     return r;
   }
