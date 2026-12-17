@@ -5,65 +5,18 @@
   const { esc, pyHtml, speakBtn, bindSpeak, shuffle } = Views.util;
   const P = () => window.Practice;
   const L4 = "ABCD";
-  const PER_LEVEL = 160;
 
   // Không dùng làm từ cần đặt: trợ từ, từ dễ đứng nhiều chỗ
   const SKIP = new Set("了 的 地 得 着 过 吗 呢 吧 啊 呀 嘛 么 们 一 和 也许 或许 大概 当然 其实 突然 终于 原来 本来 总之 另外 而且 并且 首先 其次 最后 然后 后来 结果 其中 尤其".split(" "));
   const MODAL = new Set("能 会 可以 要 想 应该 应当 必须 愿意 敢 肯 能够 需要 得".split(" "));
   // Bổ ngữ một chữ: 想到, 看完… thì 想/看 không phải động từ năng nguyện
   const RESULT = new Set("到 完 好 见 懂 起 出 开 住 着 走 过 成 掉".split(" "));
-  // Ngoài từ trọng tâm của câu, lấy thêm các hư từ thông dụng này (nghĩa và từ loại ổn định)
-  const COMMON = new Set("都 也 很 就 才 再 又 不 已经 正在 一起 一定 太 最 更 比较 非常 特别 常常 经常 马上 刚 刚才 先 别 被 从 比 离 往 向 个 件 条 位 双 杯 瓶 碗 辆 本 节 块 次 能 会 可以 应该 必须 愿意 但是 可是 所以 因为 虽然 如果".split(" "));
   // Câu hỏi đã rà soát: mã câu → [từ cần đặt, vị trí đáp án 0–3, (giải thích riêng)]. Chỉ những câu này được dùng (js/data/position-ok.js)
   const OK = () => window.POSITION_OK || {};
   const VERBAL_MW = new Set("次 趟 遍 回 下 番".split(" "));
   const CAT = { "phó từ": "adv", "giới từ": "prep", "liên từ": "conj", "lượng từ": "mw" };
   const POST_PREP = new Set("在 到 给 向 往 自 于".split(" "));
   const NUMDEM = /^([一二两三四五六七八九十百千万几半每这那哪某上下前后整第]|[0-9]+)/;
-  // Câu đã rà soát (16/11/2026) thấy có hơn một chỗ đặt được hoặc thông tin từ chưa chắc → không dùng
-  const BAD = new Set([
-    "今天真倒霉，手机丢了。",
-    "今天网络不太好，视频很卡。",
-    "他今天晚上要加班。",
-    "他吃完饭便出去了。",
-    "他太懒了，什么都不做。",
-    "他始终相信自己能成功。",
-    "他急忙穿上衣服出门了。",
-    "他病了，因此没来。",
-    "他经常幻想自己住在北京。",
-    "他起床后先去洗漱。",
-    "你可以在网上查询考试成绩。",
-    "你可以在网上购买火车票。",
-    "做饺子要先准备面粉。",
-    "坐飞机前要先过安检。",
-    "外国游客购物可以申请退税。",
-    "大夫说我要休息。",
-    "学校规定不能抽烟。",
-    "小偷被警察当场抓住了。",
-    "我不笨，只是学得慢。",
-    "我们另找时间再谈吧。",
-    "我几乎每天都上网。",
-    "我想和你单独谈谈。",
-    "我曾在北京住过两年。",
-    "我的自行车坏了，要拿去修理。",
-    "我的银行账户里没钱了。",
-    "我等了你整整一天。",
-    "明天下雨的话，我不去。",
-    "有些人不喜欢吃肉。",
-    "每个人都应该交税。",
-    "每个地方的风俗都不一样。",
-    "每天早晚都要刷牙。",
-    "每天至少学一个小时。",
-    "消防车很快就赶到了现场。",
-    "秋天，公园里落叶遍地。",
-    "这个地区夏天常常水资源短缺。",
-    "这个消息让人难以相信。",
-    "这个软件可以实时查看路况。",
-    "这是我特意为你做的菜。",
-    "这里的变化真大。",
-    "这里的风景的确很美丽。",
-  ]);
-
   // ---------- Sinh câu hỏi cố định theo câu ----------
   function hash(s) { let h = 2166136261; for (const c of s) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
   function rng(seed) { let a = seed; return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
@@ -80,37 +33,19 @@
     return parts.length === 1 ? CAT[parts[0]] : "gen";   // nhiều từ loại: không khẳng định từ loại khi giải thích
   }
 
-  // fixed = [hz, j]: dựng lại đúng câu hỏi đã rà soát; không có fixed: chế độ sinh (dùng khi rà soát)
-  function build(s, cnt, fixed) {
+  // fixed = [từ, vị trí đáp án, (giải thích riêng)]: dựng lại đúng câu hỏi đã rà soát
+  function build(s, fixed) {
     const toks = P().tokens(s.zh);
-    const ok = (k) => k >= 0 && s.zh.split(toks[k].t).length === 2;
-    if (fixed) {
-      const k = toks.findIndex((x) => x.t === fixed[0]);
-      const cat = ok(k) && catOf(toks[k], toks[k - 1], toks[k + 1]);
-      const it = cat ? tryTarget(s, toks, { k, cat }, cnt, fixed[1]) : null;
-      if (it && fixed[2] != null) it.ruleFix = fixed[2];   // giải thích riêng sau rà soát ("" = không nêu quy tắc)
-      return it;
-    }
-    const cands = [];
-    toks.forEach((x, k) => {
-      if (x.t !== s.word.hz && !COMMON.has(x.t)) return;
-      if (window.__posDeny && window.__posDeny.has(hash(s.zh).toString(36) + "|" + x.t)) return;   // chỉ dùng khi rà soát
-      const cat = ok(k) && catOf(x, toks[k - 1], toks[k + 1]);
-      if (cat) cands.push({ k, cat });
-    });
-    const r = rng(hash(s.zh));
-    const key = cands.filter((c) => toks[c.k].t === s.word.hz);
-    const LAST = (c) => (toks[c.k].t === "很" || toks[c.k].t === "个" ? 1 : 0);   // hai từ quá phổ biến: chọn sau cùng
-    for (const c of [...key, ...shuffleR(cands.filter((x) => !key.includes(x)), r).sort((a, b) => LAST(a) - LAST(b))]) {
-      const it = tryTarget(s, toks, c, cnt);
-      if (it) return it;
-    }
-    return null;
+    const k = toks.findIndex((x) => x.t === fixed[0]);
+    const cat = k >= 0 && s.zh.split(fixed[0]).length === 2 && catOf(toks[k], toks[k - 1], toks[k + 1]);
+    const it = cat ? tryTarget(s, toks, { k, cat }, fixed[1]) : null;
+    if (it && fixed[2] != null) it.ruleFix = fixed[2];   // giải thích riêng sau rà soát ("" = không nêu quy tắc)
+    return it;
   }
   // xáo theo hạt giống để câu hỏi của mỗi câu luôn giống nhau
   function shuffleR(a, r) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
-  function tryTarget(s, toks, c, cnt, fixedJ) {
+  function tryTarget(s, toks, c, j) {
     const target = toks[c.k];
     const r = rng(hash(s.zh + "|" + target.t));
     const rest = toks.filter((_, k) => k !== c.k);
@@ -127,14 +62,10 @@
       pool.push(b);
     }
     if (pool.length < 3) return null;
-    // chia đều đáp án A–D: chọn số phương án nhiễu nằm trước chỗ đúng
     const near = (arr) => shuffleR(arr, r).sort((x, y) => (Math.abs(x - correct) > 4) - (Math.abs(y - correct) > 4));
     const before = near(pool.filter((b) => b < correct)), after = near(pool.filter((b) => b > correct));
     const lo = Math.max(0, 3 - after.length), hi = Math.min(3, before.length);
-    // chọn vị trí đáp án đang ít nhất trong cấp này (cnt), hòa thì theo hạt giống
-    let j = -1;
-    if (fixedJ != null) { if (fixedJ < lo || fixedJ > hi) return null; j = fixedJ; }
-    else for (let x = lo; x <= hi; x++) if (j < 0 || cnt[x] < cnt[j] || (cnt[x] === cnt[j] && r() < 0.5)) j = x;
+    if (j < lo || j > hi) return null;
     const slots = [correct, ...before.slice(0, j), ...after.slice(0, 3 - j)].sort((a, b) => a - b);
     const strs = slots.map((b) => rest.slice(0, b).map((x) => x.t).join("") + target.t + rest.slice(b).map((x) => x.t).join(""));
     if (new Set(strs).size !== 4 || strs[slots.indexOf(correct)] !== s.zh) return null;
@@ -148,29 +79,11 @@
   }
 
   const memo = {};
-  function itemsOf(std, level, gen) {
-    const mk = std + level + (gen ? "g" : "");
+  function itemsOf(std, level) {
+    const mk = std + level;
     if (memo[mk]) return memo[mk];
-    if (!gen) {
-      const okm = OK(), out = [];
-      P().sentencesOf(std, level).forEach((s) => { const f = okm[hash(s.zh).toString(36)]; const it = f && !BAD.has(s.zh) && build(s, null, f); if (it) out.push(it); });
-      return (memo[mk] = out);
-    }
-    const bySent = new Map(), all = [];
-    P().sentencesOf(std, level).forEach((s) => { if (BAD.has(s.zh)) return; const it = build(s, [0, 0, 0, 0]); if (it) { all.push(it); bySent.set(it, s); } });
-    // ưu tiên câu hỏi về chính từ trọng tâm của câu (đúng cấp), sau đó mới tới hư từ thông dụng
-    all.sort((a, b) => (b.key - a.key) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
-    const per = {};   // mỗi từ tối đa 8 câu trong một cấp để bài đa dạng
-    const chosen = all.filter((it) => (per[it.hz] = (per[it.hz] || 0) + 1) <= 8);
-    // lượt 2: sinh lại các câu đã chọn, chia đều đáp án A–D; bỏ bớt câu chỉ có thể là A khi A đã quá nhiều
-    const cnt = [0, 0, 0, 0], out = [];
-    for (const it of chosen) {
-      if (out.length >= PER_LEVEL) break;
-      const x = build(bySent.get(it), cnt);
-      if (!x) continue;
-      if (x.answer === 0 && cnt[0] > 2 && cnt[0] > 1.25 * Math.min(cnt[1], cnt[2], cnt[3]) + 2) continue;
-      out.push(x); cnt[x.answer]++;
-    }
+    const okm = OK(), out = [];
+    P().sentencesOf(std, level).forEach((s) => { const f = okm[hash(s.zh).toString(36)], it = f && build(s, f); if (it) out.push(it); });
     return (memo[mk] = out);
   }
 
@@ -295,16 +208,5 @@
   }
 
   P().register("position", { run });
-  // Mọi ứng viên (câu, từ cần đặt) của một cấp – để rà soát tách từ bằng CC-CEDICT
-  function candidatesOf(std, level) {
-    const out = [];
-    P().sentencesOf(std, level).forEach((s) => {
-      const toks = P().tokens(s.zh);
-      toks.forEach((x, k) => {
-        if ((x.t === s.word.hz || COMMON.has(x.t)) && s.zh.split(x.t).length === 2 && catOf(x, toks[k - 1], toks[k + 1])) out.push({ id: hash(s.zh).toString(36), zh: s.zh, hz: x.t, key: x.t === s.word.hz });
-      });
-    });
-    return out;
-  }
-  window.PositionDrill = { itemsOf, build, explain, candidatesOf };   // dùng cho kiểm thử và rà soát
+  window.PositionDrill = { itemsOf, explain };   // dùng cho kiểm thử
 })();

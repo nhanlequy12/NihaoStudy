@@ -193,7 +193,6 @@
         </div>`;
       box.querySelectorAll(".hvq-opt").forEach((b) => b.onclick = () => choose(it, opts, +b.dataset.k));
       App.keyHandler = (e) => {
-        if (e.ctrlKey || e.metaKey || e.altKey) return;
         const t = e.target;
         if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA")) return;
         const k = e.key.toLowerCase();

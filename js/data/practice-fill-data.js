@@ -1,6 +1,6 @@
 // Dữ liệu cho Luyện tập: Điền từ.
 // Câu đã rà soát (16/11/2026): mã câu → [đáp án, nhiễu 1, nhiễu 2, nhiễu 3]. Chỉ những câu này được dùng.
-// Mã câu = h2/h3 (chuẩn HSK cũ / HSK 3.0) + băm câu ví dụ. Sinh bằng FillDrill.itemsOf(std, cấp, true | "loose"),
+// Mã câu = h2/h3 (chuẩn HSK cũ / HSK 3.0) + băm câu ví dụ. Sinh tự động (bộ sinh đã bỏ, xem lịch sử git ở commit 0618b3a),
 // rồi rà soát từng câu: nhiễu nào điền vào vẫn thành câu đúng thì đã thay hoặc bỏ câu. Muốn bỏ một câu: xóa dòng của nó.
 window.FILL_OK = {
   // HSK cũ – cấp 1 (51 câu)

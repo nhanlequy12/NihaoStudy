@@ -9,7 +9,7 @@
   const W = window;
   if (!W.LESSONS || !W.VOCAB) return;
   W.STAGES = W.STAGES || [];
-  const lvOf = (l) => l.level || (l.id <= 12 ? 1 : l.id <= 24 ? 2 : l.id <= 44 ? 3 : l.id <= 84 ? 4 : l.id <= 149 ? 5 : 6);
+  const lvOf = (l) => l.level || W.levelOfId(l.id);
   const isBS = (l) => typeof l.id === "number" && l.id > 300;
   const nameOf = (l) => (isBS(l) ? `Bổ sung 2012 · Bài ${l.id - 300}` : `Bài ${l.id}`);
   const nfc = (s) => String(s).normalize("NFC").toLowerCase();

@@ -19,7 +19,8 @@ def lv(s):
 
 
 def main(pdf, out):
-    text = subprocess.run(["pdftotext", "-raw", pdf, "-"], capture_output=True, text=True, check=True).stdout
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows mặc định cp1252, in tiếng Việt là lỗi
+    text = subprocess.run(["pdftotext", "-enc", "UTF-8", "-raw", pdf, "-"], capture_output=True, text=True, encoding="utf-8", check=True).stdout
     rows = {}
     for line in text.splitlines():
         m = ROW.match(line.strip())

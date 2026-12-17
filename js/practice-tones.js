@@ -22,9 +22,7 @@
   let VALID = null;
   const valid = () => VALID || (VALID = new Set(STD_SYL.concat((window.SYLLABLES || []).map((r) => r[0])).filter((s) => !/^(m|n|ng|hm|hng)$/.test(s))));
   const SOLO = new Set(["m", "n", "ng", "hm", "hng", "ê"]);
-  const MARK = {};
-  "āáǎà|ēéěè|īíǐì|ōóǒò|ūúǔù|ǖǘǚǜ".split("|").forEach((g, i) => [...g].forEach((c, t) => (MARK[c] = ["a", "e", "i", "o", "u", "ü"][i] + (t + 1))));
-  MARK["ń"] = "n2"; MARK["ň"] = "n3"; MARK["ǹ"] = "n4";
+  const { MARK } = Practice.pinyin;
 
   // Một cụm không dấu cách → mọi cách tách thành âm tiết hợp lệ (tối đa vài cách, để phát hiện mơ hồ)
   function chunkSegs(chunk) {
@@ -275,7 +273,6 @@
       box.querySelectorAll(".tp-opt").forEach((b) => b.onclick = () => choose(it, opts, +b.dataset.k));
       say(w.hz);
       App.keyHandler = (e) => {
-        if (e.ctrlKey || e.metaKey || e.altKey) return;
         const t = e.target;
         if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA")) return;
         const k = e.key.toLowerCase();

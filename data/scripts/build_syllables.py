@@ -12,7 +12,7 @@ Nguồn:
 Chạy:  python3 data/scripts/build_syllables.py
 Ra:    js/data/syllables.js (CC BY-SA 4.0 vì dựa trên CC-CEDICT)
 """
-import gzip, json, os, re, unicodedata
+import gzip, json, os, re, sys, unicodedata
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -95,6 +95,7 @@ def load_cedict():
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows mặc định cp1252, in tiếng Việt là lỗi
     readings, sylls = load_cedict()
     words = json.load(open(os.path.join(ROOT, "data", "hsk", "all-words.json"), encoding="utf-8"))
     # (âm, thanh) -> chữ -> từ HSK tốt nhất chứa chữ đó đọc âm này

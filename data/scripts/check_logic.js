@@ -1,4 +1,4 @@
-// Kiểm phần logic của app: ngày học, lịch ôn, hai tab, chấm bài. Không cần trình duyệt.
+// Kiểm phần logic của app: ngày học, lịch ôn, hai tab, nhập và gộp tiến độ, chấm bài, tìm kiếm. Không cần trình duyệt.
 // Chạy:  node data/scripts/check_logic.js
 process.env.TZ = "Asia/Ho_Chi_Minh"; // lỗi ngày chỉ lộ ở múi giờ khác UTC
 const fs = require("fs"), path = require("path"), vm = require("vm"), assert = require("assert");
@@ -64,6 +64,33 @@ ok("luyện dịch: chỉ bắt lỗi phủ định khi câu gốc có phủ đ�
   assert.notEqual(g("你好吗？", "Bạn có khỏe không?", "Bạn khỏe chứ?").verdict, "wrong");
   assert.equal(g("我不喝茶。", "Tôi không uống trà.", "Tôi uống trà").verdict, "wrong");
   assert.equal(g("我喝茶。", "Tôi uống trà.", "Tôi không uống trà").verdict, "wrong");
+});
+ok("tệp nhập: không chèn được HTML, số hỏng thành 0, thiếu practice vẫn mở được", () => {
+  Store.importJSON(JSON.stringify({ cards: {}, xp: "<img src=x onerror=alert(1)>", streak: { count: "<b>" }, practice: {}, exams: [null], notebook: [{ hz: "好", note: "<i>x</i>" }] }));
+  const s = Store.state;
+  assert.equal(s.xp, 0); assert.equal(s.streak.count, 0); assert.equal(s.exams.length, 0); assert.equal(s.practice.history.length, 0);
+  assert(!JSON.stringify(s).includes("<"));
+});
+ok("gộp hai máy: cặp thanh điệu giữ bên luyện nhiều hơn", () => {
+  Store.importJSON(JSON.stringify({ cards: {}, practice: { tonePairs: { "2-3": [1, 2], "1-1": [5, 6] } } }));
+  Store.mergeJSON(JSON.stringify({ cards: {}, practice: { tonePairs: { "2-3": [40, 50], "4-4": [1, 1] } } }));
+  assert.equal(JSON.stringify(Store.state.practice.tonePairs), '{"2-3":[40,50],"1-1":[5,6],"4-4":[1,1]}');
+});
+ok("tìm kiếm không dấu, gõ v thay ü", () => {
+  const { bare, pyQuery } = w.Views.util;
+  assert(bare("Điện thoại").includes("dien thoai"));
+  assert.equal(pyQuery("lvse"), pyQuery("lǜsè")); assert.equal(bare("vui"), "vui");
+});
+ok("pinyin: 嗯 và 熟 gõ được, thanh sai thì không khớp", () => {
+  const { target, matches } = w.Practice.pinyin, m = (t, word) => matches(t, target(word), "normal");
+  assert(m("ng4", { hz: "嗯", py: "ǹg" })); assert(m("shu2", { hz: "熟", py: "shú/shóu" }));
+  assert(m("nv3er2", { hz: "女儿", py: "nǚ'ér" })); assert(!m("nv4er2", { hz: "女儿", py: "nǚ'ér" }));
+});
+ok("bộ câu Điền từ và Chọn vị trí từ dựng lại đủ, đáp án hợp lệ", () => {
+  const bad = w.FillDrill.exportAll().flatMap((it) => w.FillDrill.check(it).map((e) => it.zh + ": " + e));
+  assert.equal(bad.length, 0, bad.slice(0, 3).join("; "));
+  const n = ["hsk2", "hsk3"].flatMap((std) => [1, 2, 3, 4, 5, 6].map((l) => [w.FillDrill.itemsOf(std, l).length, w.PositionDrill.itemsOf(std, l).length]));
+  assert(n.every(([f, p]) => f >= 4 && p >= 4), JSON.stringify(n));
 });
 console.log("Không có lỗi");
 process.exit(0);

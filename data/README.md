@@ -17,11 +17,9 @@ Ngoài ra có thêm từ loại và câu ví dụ.
 | `hsk3/hsk3-1.json` … `hsk3-6.json`, `hsk3-7-9.json` (+ `.csv`) | Từ mới của từng cấp HSK 3.0 theo đề cương 2025: 300 / 197 / 491 / 990 / 1.579 / 1.777 / 5.562 từ |
 | `hsk2/hsk2-1.json` … `hsk2-6.json` (+ `.csv`) | Từ mới của từng cấp HSK 2.0: 150 / 147 / 298 / 598 / 1.298 / 2.500 |
 | `all-words.json` / `.csv` | Toàn bộ 12.309 từ, đủ các cột cấp `hsk3`, `hsk2`, `hsk3_2021` |
-| **`thieu-nghia-viet.csv`** | Từ **chưa có nghĩa tiếng Việt** nào (22 từ), để bạn bổ sung |
-| **`can-bien-tap.csv`** | Từ chỉ có nghĩa máy dịch từ CVDICT, chưa biên tập và chưa có câu ví dụ (4.228 từ, phần lớn ở cấp 7–9) |
+| **`thieu-nghia-viet.csv`** | Từ **chưa có nghĩa tiếng Việt** nào (12 từ), để bạn bổ sung |
+| **`can-bien-tap.csv`** | Từ chỉ có nghĩa máy dịch từ CVDICT, chưa biên tập và chưa có câu ví dụ (4.202 từ, phần lớn ở cấp 7–9) |
 | `chars-unihan.json` | 3.132 chữ Hán: số nét, bộ thủ + số nét, âm Mandarin, âm đọc tiếng Việt, nghĩa tiếng Anh ngắn |
-| `chars-makemeahanzi.json` | Phân tách chữ, bộ, loại cấu tạo (hình thanh, hội ý…), gợi ý nguồn gốc (LGPL) |
-| `chars-strokes-makemeahanzi.json` | **Thứ tự nét** của 3.132 chữ: nét dạng SVG theo đúng thứ tự viết, kèm đường giữa nét (`medians`) cho biết hướng viết (Arphic Public License) |
 | `meta.json` | Phiên bản nguồn; số từ theo cấp, chia theo nguồn nghĩa tiếng Việt (Nǐ hǎo / CVDICT / thiếu) |
 
 Thêm `--with-2021` khi build để xuất thêm thư mục `hsk3-2021/` (chuẩn GF0025-2021).
@@ -67,8 +65,8 @@ Chữ nhiều âm (ví dụ 行 hành/hàng) có thể bị ghép sai, cần rà
 | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) (MDBG) | `en`, phồn thể và pinyin của từ ngoài danh sách mở | **CC BY-SA 4.0** | Ghi công; phát hành lại theo cùng giấy phép (xem bên dưới) |
 | [CVDICT](https://github.com/ph0ngp/CVDICT) (Phong Phan) | `vi_cvdict`, và `vi` khi Nǐ hǎo chưa biên soạn | **CC BY-SA 4.0** | Như trên. CVDICT dịch từ CC-CEDICT, phần lớn bằng mô hình ChatGPT-4o tinh chỉnh, có sửa tay một phần, nên cần biên tập lại |
 | [Unihan](https://www.unicode.org/charts/unihan.html) (Unicode 18.0) | số nét, bộ thủ, `chars-unihan.json` | [Unicode License v3](https://www.unicode.org/license.txt) | Giữ thông báo bản quyền Unicode |
-| [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) `dictionary.txt` | `chars-makemeahanzi.json`, bộ thủ | **LGPL-3.0+** | Để thành tệp riêng; bản sửa đổi phải giữ LGPL |
-| Make Me a Hanzi `graphics.txt` | `chars-strokes-makemeahanzi.json` (thứ tự nét) | **Arphic Public License** | Để thành tệp riêng, kèm văn bản giấy phép ở `data/licenses/ARPHIC-PUBLIC-LICENSE.txt` |
+| [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) `dictionary.txt` | bộ thủ của từ mà danh sách HSK mở không ghi | **LGPL-3.0+** | Kèm thông báo và văn bản giấy phép ở `data/licenses/` |
+| Make Me a Hanzi `graphics.txt` (qua hanzi-writer-data) | nét chữ tải khi luyện viết | **Arphic Public License** | Kèm văn bản giấy phép ở `data/licenses/ARPHIC-PUBLIC-LICENSE.txt` |
 | Nội dung Nǐ hǎo (nghĩa, Hán Việt, câu ví dụ, bài học, đề thi) | `vi` có `vi_src = nihao-*`, `hv`, `ex_*`; thư mục `data/vi/`, `data/exams/`, `data/lessons/` | Chủ dự án tự chọn | Gợi ý: CC BY 4.0 |
 
 ### Điều kiện "ghi công, chia sẻ tương tự" (CC BY-SA 4.0)
@@ -78,7 +76,7 @@ Chữ nhiều âm (ví dụ 行 hành/hàng) có thể bị ghép sai, cần rà
 - **Chia sẻ tương tự (SA):** tệp nào chứa dữ liệu lấy từ hai nguồn này (cột `en`, `vi_cvdict`, hoặc `vi` có `vi_src = cvdict`), kể cả khi đã sửa hay ghép chung với dữ liệu khác, thì khi phát hành lại cũng phải theo **CC BY-SA 4.0**.
 - Được dùng cho mục đích thương mại. Không được thêm điều khoản hạn chế người khác dùng lại.
 
-Hệ quả: các tệp trong `data/hsk/` (trừ `chars-*.json`) theo **CC BY-SA 4.0**. Trên web cũng vậy, tệp `js/data/h30-words-79.js` có nghĩa từ CVDICT nên theo CC BY-SA 4.0.
+Hệ quả: các tệp trong `data/hsk/` (trừ `chars-*.json`) theo **CC BY-SA 4.0**. Trên web cũng vậy, tệp `js/data/h30-words-79.js` có nghĩa từ CVDICT và `js/data/syllables.js` dựa trên CC-CEDICT nên theo CC BY-SA 4.0.
 
 Nếu muốn giữ phần tiếng Việt tự soạn theo giấy phép khác thì build lại bằng `--no-cedict`. Lệnh này bỏ cột `en`. Hiện tại nó **chưa** bỏ phần CVDICT; muốn bỏ thì phải lọc thêm các dòng có `vi_src = cvdict`.
 

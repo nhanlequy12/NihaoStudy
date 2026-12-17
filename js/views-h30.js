@@ -1,10 +1,9 @@
 // Các màn hình HSK 3.0 (đề cương 2025): bài học bổ sung, từ vựng theo cấp, đề luyện cố định có giải thích, nguồn dữ liệu.
 (function () {
-  const { esc, pyHtml, speakBtn, bindSpeak, sentenceHtml } = Views.util;
+  const { esc, pyHtml, speakBtn, bindSpeak, sentenceHtml, mmss, bare, pyQuery } = Views.util;
   const LET = "ABCDEFGHIJ";
   const CJK = /[㐀-鿿]/;
   const COLORS = ["blue", "gold", "green", "red", "purple", "blue"];
-  const mmss = (ms) => { const s = Math.max(0, Math.ceil(ms / 1000)); return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`; };
   const learnedIn = (list) => list.filter((w) => Store.state.cards[w.id]).length;
   const SKILL = {"chu-de-an-uong": "Chủ đề ăn uống", "chu-de-mau-sac": "Chủ đề màu sắc", "chu-de-quan-ao": "Chủ đề quần áo", "chu-de-thoi-tiet": "Chủ đề thời tiết", "doc-chi-tiet": "Đọc: chi tiết", "doc-dai-tu": "Đọc: đại từ", "doc-dien-tu": "Đọc: điền từ", "doc-doan-van": "Đọc: đoạn văn", "doc-hieu-cau": "Đọc: hiểu câu", "doc-hoi-dap": "Đọc: hỏi – đáp", "doc-lien-ket": "Đọc: liên kết đoạn", "doc-lien-ket-cau": "Đọc: liên kết câu", "doc-mach-van": "Đọc: mạch văn", "doc-ngu-canh": "Đọc: ngữ cảnh", "doc-ngu-phap": "Đọc: ngữ pháp", "doc-nguyen-nhan": "Đọc: nguyên nhân", "doc-quan-diem": "Đọc: quan điểm", "doc-so": "Đọc: con số", "doc-so-lieu": "Đọc: số liệu", "doc-suy-luan": "Đọc: suy luận", "doc-thoi-gian": "Đọc: thời gian", "doc-tu-vung": "Đọc: từ vựng", "doc-vi-tri": "Đọc: vị trí", "doc-y-chinh": "Đọc: ý chính", "nghe-chi-tiet": "Nghe: chi tiết", "nghe-dai-tu": "Nghe: đại từ", "nghe-dia-diem": "Nghe: địa điểm", "nghe-doan-van": "Nghe: đoạn văn", "nghe-hanh-dong": "Nghe: hành động", "nghe-hoi-thoai": "Nghe: hội thoại", "nghe-hoi-thoai-dai": "Nghe: hội thoại dài", "nghe-ngu-canh": "Nghe: ngữ cảnh", "nghe-nguyen-nhan": "Nghe: nguyên nhân", "nghe-noi-dung-chinh": "Nghe: nội dung chính", "nghe-phan-hoi": "Nghe: chọn câu đáp", "nghe-phu-dinh": "Nghe: phủ định", "nghe-quan-diem": "Nghe: quan điểm", "nghe-so": "Nghe: con số", "nghe-so-lieu": "Nghe: số liệu", "nghe-suy-luan": "Nghe: suy luận", "nghe-thai-do": "Nghe: thái độ", "nghe-thoi-gian": "Nghe: thời gian", "nghe-trinh-tu": "Nghe: trình tự", "nghe-tu-vung": "Nghe: từ vựng", "nghe-vi-tri": "Nghe: vị trí", "nghe-y-chinh": "Nghe: ý chính", "nghe-y-dinh": "Nghe: ý định", "ngu-phap-bie": "Ngữ pháp: 别", "ngu-phap-bo-ngu-ket-qua": "Ngữ pháp: bổ ngữ kết quả", "ngu-phap-bo-ngu-trang-thai": "Ngữ pháp: bổ ngữ trạng thái", "ngu-phap-cau-hoi-ma": "Ngữ pháp: câu hỏi 吗", "ngu-phap-dai-tu-nghi-van": "Ngữ pháp: đại từ nghi vấn", "ngu-phap-dong-tu-nang-nguyen": "Ngữ pháp: động từ năng nguyện", "ngu-phap-luong-tu": "Ngữ pháp: lượng từ", "ngu-phap-phu-dinh": "Ngữ pháp: phủ định", "ngu-phap-shi-de": "Ngữ pháp: 是…的", "ngu-phap-so-sanh-bi": "Ngữ pháp: so sánh 比", "ngu-phap-suiran-danshi": "Ngữ pháp: 虽然…但是", "ngu-phap-tai-le": "Ngữ pháp: 太…了", "ngu-phap-yi-ye-mei": "Ngữ pháp: 一…也没", "ngu-phap-yinwei": "Ngữ pháp: 因为", "ngu-phap-zhengzai": "Ngữ pháp: 正在", "viet-bo-thu": "Viết: bộ thủ", "viet-cau-tao-chu": "Viết: cấu tạo chữ", "viet-chu-han": "Viết: chữ Hán", "viet-dat-cau": "Viết: đặt câu", "viet-doan-van": "Viết: đoạn văn", "viet-ke-chuyen": "Viết: kể chuyện", "viet-nghi-luan": "Viết: nghị luận", "viet-ung-dung": "Viết: văn bản ứng dụng"};
   const skillName = (k) => SKILL[k] || k.replace(/-/g, " ");
@@ -45,7 +44,6 @@
     if (Store.state.settings.course !== (h2 ? "hsk2" : "hsk3")) { Store.state.settings.course = h2 ? "hsk2" : "hsk3"; Store.save(); }
     const base = h2 ? "#/words/hsk2/" : "#/words/";
     let all = level === 7 ? [] : byLv(level);
-    const strip = (x) => String(x || "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ü/g, "u").toLowerCase();
     const html = `<div class="row between page-head"><h1 style="margin:0">Từ vựng</h1>
         <div class="segmented" role="tablist" aria-label="Chuẩn HSK"><a role="tab" href="#/words/1" aria-selected="${!h2}" class="${h2 ? "" : "active"}">HSK 3.0</a><a role="tab" href="#/words/hsk2/1" aria-selected="${h2}" class="${h2 ? "active" : ""}">HSK 2.0</a></div></div>
       <p class="subtitle">${h2 ? "Từ vựng HSK 2.0 trong các bài học, xếp theo cấp của bài (danh sách 2010 và phần bổ sung 2012). Mỗi cấp chỉ gồm từ mới của cấp đó. Vài chục từ dạy sớm hơn cấp chính thức nên nằm ở cấp thấp hơn, kèm một số từ dạy thêm trong bài như 哪儿, 没有." : "Danh sách từ theo đề cương thi HSK 2025 (CLEC), dùng cho kỳ thi HSK 3.0 từ 13/12/2026. Mỗi cấp chỉ gồm từ mới của cấp đó. Nghĩa, âm Hán Việt và câu ví dụ do Nǐ hǎo biên soạn."}</p>
@@ -60,11 +58,11 @@
         const q = el.querySelector("#q"), f = el.querySelector("#f"), res = el.querySelector("#res");
         const lessonCell = (w) => w.l ? `<a class="pill" href="#/lesson/${w.l}">${w.l > 300 ? "Bổ sung 2012" : "Bài " + w.l}</a>` : w.h3l ? `<a class="pill blue" href="#/lesson/${w.h3l}">Bổ sung ${H3.findLesson(w.h3l).no}</a>` : "";
         function run() {
-          const t = strip(q.value.trim()), raw = q.value.trim();
+          const t = bare(q.value.trim()), py = pyQuery(t), raw = q.value.trim();
           let list = all;
           if (f.value === "new") list = list.filter((w) => !Store.state.cards[w.id]);
           if (f.value === "known") list = list.filter((w) => Store.state.cards[w.id]);
-          if (t) list = list.filter((w) => w.hz.includes(raw) || strip(w.py).replace(/[\s']/g, "").includes(t.replace(/\s/g, "")) || strip(w.hv).includes(t) || strip(w.vi).includes(t));
+          if (t) list = list.filter((w) => w.hz.includes(raw) || (py && pyQuery(w.py).includes(py)) || bare(w.hv).includes(t) || bare(w.vi).includes(t));
           const shown = list.slice(0, 200);
           res.innerHTML = `<p class="small muted">${list.length} từ${list.length > 200 ? " (hiện 200 đầu, gõ để lọc)" : ""}</p>
             <div class="table-wrap"><table class="vocab-table"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Hán Việt</th><th>Nghĩa</th><th>Ví dụ</th><th>Bài</th><th><span class="sr-only">Thao tác</span></th></tr></thead><tbody>${shown.map((w) => `<tr>
@@ -148,6 +146,9 @@
     cur.idx = cur.items.findIndex((x) => x.si === si);
     cur.secEnd = Date.now() + cur.exam.sections[si].minutes * 60000;
   }
+
+  // Bài đang làm chỉ nằm trong bộ nhớ: hỏi lại trước khi tải lại hoặc đóng trang
+  window.addEventListener("beforeunload", (e) => { if (cur && !cur.finished && cur.secEnd > Date.now()) { e.preventDefault(); e.returnValue = true; } });
 
   function tick(box) {
     clearInterval(tick.t);
@@ -299,12 +300,12 @@
   function about() {
     const rows = [
       ["Đề cương HSK 2025 《HSK考试大纲》 (CLEC / Chinese Testing International)", "Danh sách từ HSK 3.0 cấp 1–9, cấp, pinyin, từ loại", "Bản quyền của CLEC, không có giấy phép mở", "Chỉ trích dữ kiện (từ, cấp, pinyin, từ loại). Không đăng lại tệp PDF, không lấy phần mô tả hay đề mẫu.", "https://www.chinesetest.cn/"],
-      ["complete-hsk-vocabulary (Yanis Zafirópulos)", "Danh sách HSK 2.0 cấp 1–6, HSK 3.0 bản 2021, phồn thể, tần suất, bộ thủ", "MIT", "Giữ thông báo bản quyền và giấy phép MIT khi phân phối lại dữ liệu.", "https://github.com/drkameleon/complete-hsk-vocabulary"],
-      ["CC-CEDICT (MDBG)", "Nghĩa tiếng Anh, pinyin số, phồn thể (bộ dữ liệu tải về)", "CC BY-SA 4.0", "Ghi công CC-CEDICT; mọi tệp có nghĩa tiếng Anh phải phát hành lại theo CC BY-SA 4.0.", "https://www.mdbg.net/chinese/dictionary?page=cc-cedict"],
+      ["complete-hsk-vocabulary (Yanis Zafirópulos)", "Danh sách HSK 2.0 cấp 1–6, HSK 3.0 bản 2021, phồn thể, tần suất, bộ thủ", "MIT", "Giữ thông báo bản quyền và giấy phép MIT khi phân phối lại dữ liệu (data/licenses/).", "https://github.com/drkameleon/complete-hsk-vocabulary"],
+      ["CC-CEDICT (MDBG)", "Nghĩa tiếng Anh, pinyin số, phồn thể (bộ dữ liệu tải về); bảng âm tiết pinyin", "CC BY-SA 4.0", "Ghi công CC-CEDICT; tệp js/data/syllables.js và mọi tệp có nghĩa tiếng Anh phải phát hành lại theo CC BY-SA 4.0.", "https://www.mdbg.net/chinese/dictionary?page=cc-cedict"],
       ["CVDICT (Phong Phan)", "Nghĩa tiếng Việt cho từ chưa được Nǐ hǎo biên soạn (chủ yếu cấp 7–9), gắn nhãn CVDICT", "CC BY-SA 4.0", "Ghi công CVDICT; tệp chứa nghĩa CVDICT (js/data/h30-words-79.js và các tệp data/hsk/) phải theo CC BY-SA 4.0. CVDICT dịch máy từ CC-CEDICT, chưa kiểm tra hết.", "https://github.com/ph0ngp/CVDICT"],
-      ["Unihan (Unicode Consortium)", "Số nét, bộ thủ + số nét, âm đọc của chữ Hán", "Unicode License v3", "Giữ thông báo bản quyền Unicode khi phân phối lại.", "https://www.unicode.org/charts/unihan.html"],
-      ["Make Me a Hanzi – dictionary.txt (Shaunak Kishore)", "Phân tách chữ, bộ thủ, gợi ý nguồn gốc chữ", "LGPL-3.0 trở lên", "Để thành tệp riêng (data/hsk/chars-makemeahanzi.json); bản sửa đổi phải giữ LGPL.", "https://github.com/skishore/makemeahanzi"],
-      ["Make Me a Hanzi – graphics.txt / Hanzi Writer data", "Thứ tự nét, nét chữ dạng SVG (luyện viết)", "Arphic Public License", "Tệp riêng (data/hsk/chars-strokes-makemeahanzi.json) kèm văn bản giấy phép (data/licenses/).", "https://github.com/chanind/hanzi-writer-data"],
+      ["Unihan (Unicode Consortium)", "Số nét, bộ thủ + số nét, âm đọc của chữ Hán", "Unicode License v3", "Giữ thông báo bản quyền Unicode khi phân phối lại (data/licenses/).", "https://www.unicode.org/charts/unihan.html"],
+      ["Make Me a Hanzi – dictionary.txt (Shaunak Kishore)", "Bộ thủ của những từ mà danh sách HSK mở không ghi", "LGPL-3.0 trở lên", "Kèm thông báo và văn bản giấy phép (data/licenses/).", "https://github.com/skishore/makemeahanzi"],
+      ["Make Me a Hanzi – graphics.txt / Hanzi Writer data", "Thứ tự nét, nét chữ dạng SVG (luyện viết)", "Arphic Public License", "Tải từ nơi phát hành khi luyện viết; văn bản giấy phép ở data/licenses/.", "https://github.com/chanind/hanzi-writer-data"],
       ["Hanzi Writer (David Chanin)", "Thư viện hoạt hình và kiểm tra nét khi luyện viết", "MIT", "Tệp riêng (js/hanzi-writer.min.js) kèm văn bản giấy phép (data/licenses/).", "https://hanziwriter.org"],
     ];
     const html = `<h1>Nguồn dữ liệu và giấy phép</h1>
@@ -317,6 +318,7 @@
         <p class="small muted">Vì vậy nghĩa tiếng Anh (CC-CEDICT) và nghĩa CVDICT nằm trong các tệp được đánh dấu riêng; phần do Nǐ hǎo tự soạn có thể tách ra bằng lệnh <code>python3 data/scripts/build_dataset.py --no-cedict</code>. Văn bản giấy phép: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.vi" target="_blank" rel="noopener">CC BY-SA 4.0 (tiếng Việt)</a>.</p></div>
       <div class="card mt"><h3 style="margin-top:0">Dữ liệu đang dùng</h3>
         <ul class="small"><li><code>js/data/h30-words.js</code> (HSK 3.0 cấp 1–6): nghĩa, Hán Việt, câu ví dụ do Nǐ hǎo biên soạn; danh sách từ theo đề cương 2025.</li>
+        <li><code>js/data/syllables.js</code> (bảng âm tiết pinyin): dựa trên CC-CEDICT nên tệp này theo <b>CC BY-SA 4.0</b>.</li>
         <li><code>js/data/h30-words-79.js</code> (cấp 7–9): có nghĩa từ CVDICT nên tệp này theo <b>CC BY-SA 4.0</b>.</li>
         <li>Bộ dữ liệu đầy đủ (JSON/CSV theo cấp, danh sách từ thiếu nghĩa) và cách build lại nằm trong thư mục <code>data/</code> của mã nguồn, xem <code>data/README.md</code>.</li></ul>
         <p class="small muted">Ghi công: Dữ liệu từ vựng dựa trên complete-hsk-vocabulary (MIT), CC-CEDICT (CC BY-SA 4.0, MDBG), CVDICT (CC BY-SA 4.0, Phong Phan), Unihan (Unicode License), Make Me a Hanzi (LGPL / Arphic Public License) và Hanzi Writer (MIT). Danh sách từ HSK 3.0 theo đề cương thi HSK 2025 của CLEC.</p></div>`;

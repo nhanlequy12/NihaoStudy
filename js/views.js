@@ -1,6 +1,10 @@
 // Tất cả màn hình của Nǐ hǎo. Mỗi view trả về { html, after(el) }.
 (function () {
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const mmss = (ms) => { const s = Math.max(0, Math.ceil(ms / 1000)); return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`; };
+  // Tìm không phân biệt dấu: "dien thoai" ra "điện thoại"; gõ pinyin nhận cả v thay ü (nv, lvse)
+  const bare = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/đ/g, "d");
+  const pyQuery = (s) => bare(s).replace(/[\s'’]/g, "").replace(/([ln])v/g, "$1u");
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const sample = (arr, n, exclude) => shuffle(arr.filter((x) => x !== exclude)).slice(0, n);
   const SYL = /[bpmfdtnlgkhjqxzcsryw]?h?[aeiouüāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+(?:(?:ngr|nr|ng|n|r)(?![aeiouüāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]))?/gi; // n, g, r đứng trước nguyên âm là âm đầu của tiếng sau: niú|nǎi, kě|néng
@@ -22,7 +26,6 @@
 
   // Cấp độ HSK: suy ra từ trường level hoặc id bài
   const LEVELS = { 1: { name: "HSK 1", from: 1, to: 12, color: "blue" }, 2: { name: "HSK 2", from: 13, to: 24, color: "gold" }, 3: { name: "HSK 3", from: 25, to: 44, color: "green" }, 4: { name: "HSK 4", from: 45, to: 84, color: "red" }, 5: { name: "HSK 5", from: 85, to: 149, color: "purple" }, 6: { name: "HSK 6", from: 150, to: 270, color: "teal" } };
-  const levelOfId = (id) => (id <= 12 ? 1 : id <= 24 ? 2 : id <= 44 ? 3 : id <= 84 ? 4 : id <= 149 ? 5 : 6);
   const levelOfLesson = (l) => l.level || levelOfId(l.id);
   const levelOfWord = (w) => w.level || levelOfId(w.l);
   // Bài 301–309: từ có trong danh sách HSK 2.0 bản 2012 nhưng bài cũ (bản 2010) chưa dạy; xếp vào cuối cấp tương ứng
@@ -754,7 +757,6 @@
 
   // ---------- Từ điển ----------
   function dictionary() {
-    const strip = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ü/g, "u").toLowerCase();
     const ALL = window.H3 ? VOCAB.concat(H3.extraList()) : VOCAB;
     const h3opts = window.H3 ? [1, 2, 3, 4, 5, 6].map((n) => `<option value="h${n}">HSK 3.0 cấp ${n} (${H3.byLevel(n).length})</option>`).join("") : "";
     const html = `<h1>Từ điển</h1><p class="subtitle">Tra ${ALL.length} từ HSK 2.0 cấp 1–${maxLevel()} và HSK 3.0 cấp 1–6 bằng chữ Hán, pinyin (có hoặc không dấu), Hán Việt hoặc tiếng Việt.</p>
@@ -764,9 +766,9 @@
       after(el) {
         const q = el.querySelector("#q"), res = el.querySelector("#res"), lv = el.querySelector("#lv");
         function run() {
-          const t = strip(q.value.trim()), lvv = lv.value, L = +lvv;
+          const t = bare(q.value.trim()), py = pyQuery(t), lvv = lv.value, L = +lvv;
           let list = lvv[0] === "h" ? H3.byLevel(+lvv.slice(1)) : L ? VOCAB.filter((w) => levelOfWord(w) === L) : ALL;
-          if (t) list = list.filter((w) => w.hz.includes(q.value.trim()) || strip(w.py).replace(/[\s']/g, "").includes(t.replace(/[\s'’]/g, "")) || strip(w.hv).includes(t) || strip(w.vi).includes(t));
+          if (t) list = list.filter((w) => w.hz.includes(q.value.trim()) || (py && pyQuery(w.py).includes(py)) || bare(w.hv).includes(t) || bare(w.vi).includes(t));
           if (!list.length && t) {
             res.innerHTML = `<div class="card center empty"><div class="big-ic">${ic("search")}</div><h3 style="margin:4px 0 6px">Không tìm thấy “${esc(q.value.trim())}”</h3>
               <p class="muted small" style="max-width:46ch;margin:0 auto 14px">Thử gõ ngắn hơn (một ý của nghĩa), gõ pinyin không dấu như <b>nihao</b>, hoặc âm Hán Việt như <b>hảo</b>.${lvv !== "0" ? " Đang lọc theo một cấp, thử tìm ở mọi cấp." : ""}</p>
@@ -1006,5 +1008,5 @@
     };
   }
 
-  window.Views = { home, roadmap, pinyin, radicals, lessons, lesson, dialogues, review, write, speak, dictionary, settings, readList, reading, util: { esc, pyHtml, speakBtn, bindSpeak, sentenceHtml, shuffle } };
+  window.Views = { home, roadmap, pinyin, radicals, lessons, lesson, dialogues, review, write, speak, dictionary, settings, readList, reading, util: { esc, pyHtml, speakBtn, bindSpeak, sentenceHtml, shuffle, mmss, bare, pyQuery } };
 })();

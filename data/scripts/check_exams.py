@@ -27,9 +27,13 @@ def load_levels():
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows mặc định cp1252, in tiếng Việt là lỗi
     levels = load_levels()
     bad = 0
-    for f in sorted(glob.glob(os.path.join(ROOT, "data", "exams", "*.json"))):
+    files = sorted(glob.glob(os.path.join(ROOT, "data", "exams", "*.json")))
+    if not files:
+        sys.exit("Không có đề nào trong data/exams/")
+    for f in files:
         name = os.path.basename(f)
         try:
             e = json.load(open(f, encoding="utf-8"))

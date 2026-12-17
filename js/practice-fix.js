@@ -114,7 +114,6 @@
       const btns = [...box.querySelectorAll("[data-k]")];
       btns.forEach((b) => b.onclick = () => answer(it, +b.dataset.k, btns));
       App.keyHandler = (e) => {
-        if (e.ctrlKey || e.metaKey || e.altKey) return;
         const k = { a: 0, b: 1, c: 2, d: 3, 1: 0, 2: 1, 3: 2, 4: 3 }[e.key.toLowerCase()];
         if (k != null && btns[k] && !btns[k].disabled) { e.preventDefault(); btns[k].click(); }
         else if (e.key === "Enter") { const n = box.querySelector("#next"); if (n) { e.preventDefault(); n.click(); } }

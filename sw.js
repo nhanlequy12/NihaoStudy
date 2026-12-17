@@ -4,7 +4,7 @@
 // - Điều hướng (mở trang): trả index.html trong bộ nhớ đệm khi mất mạng.
 // - CDN (dữ liệu nét chữ, Google Fonts): lưu khi dùng, để chữ đã xem vẫn luyện viết được khi offline.
 // Đổi VERSION khi sửa chính tệp này (hoặc muốn ép tải lại toàn bộ); nội dung js/css tự cập nhật qua stale-while-revalidate.
-const VERSION = "v4";
+const VERSION = "v5";
 const SHELL = "nihao-shell-" + VERSION;
 const CDN = "nihao-cdn-v1"; // giữ qua các phiên bản: tệp CDN đều có số phiên bản cố định
 const KEEP = [SHELL, CDN];
@@ -46,7 +46,7 @@ self.addEventListener("install", (event) => {
   event.waitUntil((async () => {
     const shell = await caches.open(SHELL);
     const cdn = await caches.open(CDN);
-    const res = await fetch(INDEX, { cache: "reload" });
+    const res = await fetch(INDEX, { cache: "no-cache" });
     if (!res.ok) throw new Error("Không tải được index.html");
     const html = await res.clone().text();
     await shell.put(INDEX, res);
@@ -55,7 +55,7 @@ self.addEventListener("install", (event) => {
     const jobs = [...urls].map(async (url) => {
       const u = new URL(url);
       if (inScope(url)) {
-        const r = await fetch(url, { cache: "reload" });
+        const r = await fetch(url, { cache: "no-cache" });
         if (r.ok) await shell.put(url, r);
       } else if (isCdn(u) && !(await cdn.match(url))) {
         // <script>/<link> không có crossorigin -> tải kiểu no-cors cho khớp với cách trang yêu cầu

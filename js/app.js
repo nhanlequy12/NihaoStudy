@@ -45,7 +45,7 @@
       }
     } catch (err) {
       console.error(err);
-      r = { html: `<div class="card center empty"><h2>Trang gặp lỗi</h2><p class="muted">${String(err.message || err)}</p><a class="btn btn-primary" href="#/">Về trang chủ</a></div>` };
+      r = { html: `<div class="card center empty"><h2>Trang gặp lỗi</h2><p class="muted">${Views.util.esc(err.message || err)}</p><a class="btn btn-primary" href="#/">Về trang chủ</a></div>` };
     }
     // Dải mục "Học" trên điện thoại: Bài học · Từ vựng · Hội thoại · Đọc hiểu · Bộ thủ · Pinyin, một chạm là tới
     const learnKey = LEARN_OF[name] && !(name === "read" && parts[1]) ? LEARN_OF[name] : null;
@@ -151,7 +151,7 @@
   document.getElementById("sheet-backdrop").onclick = () => UI.closeSheet(true);
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && document.getElementById("sheet").classList.contains("open")) { UI.closeSheet(true); return; }
-    if (App.keyHandler) App.keyHandler(e);
+    if (App.keyHandler && !e.ctrlKey && !e.metaKey && !e.altKey) App.keyHandler(e); // Ctrl+C là chép, không phải chọn đáp án C
   });
   Practice.initMenu();
   window.addEventListener("hashchange", route);

@@ -21,14 +21,23 @@
     settings: { theme: "light", newPerDay: 10, voice: "", rate: 0.85 },
   });
 
+  const isObj = (x) => !!x && typeof x === "object" && !Array.isArray(x);
+  const num = (x) => typeof x === "number" && isFinite(x);
+  // Điền phần thiếu, kể cả trong từng nhóm (practice, path…), để trang nào cũng mở được
+  const fill = (p) => {
+    const out = defaults();
+    Object.keys(p).forEach((k) => { if (p[k] != null) out[k] = isObj(out[k]) ? Object.assign(out[k], p[k]) : p[k]; });
+    if (out.practice) out.practice = Object.assign({ history: [], best: {} }, out.practice);
+    return out;
+  };
+
   let state = load();
 
   function load() {
     try {
       const raw = localStorage.getItem(KEY);
       if (!raw) return defaults();
-      const parsed = JSON.parse(raw);
-      return Object.assign(defaults(), parsed, { settings: Object.assign(defaults().settings, parsed.settings || {}) });
+      return fill(JSON.parse(raw));
     } catch (e) { return defaults(); }
   }
   let warned = false;
@@ -73,19 +82,28 @@
   function exportJSON() { return JSON.stringify(state, null, 2); }
 
   // ---------- Kiểm tra dữ liệu nhập vào (tệp JSON hoặc mã đồng bộ) ----------
-  const isObj = (x) => !!x && typeof x === "object" && !Array.isArray(x);
-  const num = (x) => typeof x === "number" && isFinite(x);
+  // Tệp có thể do người khác gửi và nhiều giá trị được in thẳng ra trang: bỏ ký tự chèn được HTML
+  const plain = (x) => (typeof x === "string" ? x.replace(/[<>]/g, "").replace(/"/g, "”") : Array.isArray(x) ? x.map(plain)
+    : isObj(x) ? Object.fromEntries(Object.entries(x).map(([k, v]) => [plain(k), plain(v)])) : x);
   function parseState(text) {
     let p;
     try { p = typeof text === "string" ? JSON.parse(text) : text; } catch (e) { throw new Error("Tệp không hợp lệ"); }
     if (!isObj(p) || !isObj(p.cards)) throw new Error("Tệp không hợp lệ");
+    p = plain(p);
     const objs = ["writeCards", "readings", "log", "routine", "toneDrill", "path", "settings", "streak", "practice"], arrs = ["completedLessons", "exams", "exams3", "notebook"];
     if (objs.some((k) => p[k] != null && !isObj(p[k])) || arrs.some((k) => p[k] != null && !Array.isArray(p[k]))) throw new Error("Tệp không hợp lệ");
     // Thẻ hỏng (thiếu hạn ôn) thì bỏ, không làm hỏng cả bộ
     ["cards", "writeCards"].forEach((k) => { if (p[k]) Object.keys(p[k]).forEach((id) => { if (!isObj(p[k][id]) || !num(p[k][id].due)) delete p[k][id]; }); });
+    // Số bị hỏng thì tính là 0; mục hỏng trong danh sách thì bỏ
+    const zero = (o, ...ks) => { if (o) ks.forEach((k) => { if (o[k] != null && !num(o[k])) o[k] = 0; }); };
+    zero(p, "xp"); zero(p.streak, "count"); zero(p.toneDrill, "total", "correct");
+    ["exams", "exams3", "notebook"].forEach((k) => { if (p[k]) p[k] = p[k].filter(isObj); });
+    if (p.practice) {
+      p.practice.history = Array.isArray(p.practice.history) ? p.practice.history.filter(isObj) : [];
+      if (!isObj(p.practice.best)) p.practice.best = {};
+    }
     return p;
   }
-  const fill = (p) => Object.assign(defaults(), p, { settings: Object.assign(defaults().settings, p.settings || {}) });
 
   // Ghi đè toàn bộ (lựa chọn "Thay toàn bộ")
   function importJSON(text) {
@@ -150,6 +168,7 @@
         history: unionBy(xa.history, xb.history, sig).sort((x, y) => String(y.at || "").localeCompare(String(x.at || ""))).slice(0, 200),
         best: maxFields(xa.best, xb.best),
         last: Object.assign({}, xb.last, xa.last),
+        tonePairs: mergeMap(xa.tonePairs, xb.tonePairs, (x, y) => (y[1] > x[1] ? y : x)), // cặp thanh [đúng, tổng]: bên luyện nhiều hơn
       });
     }
     if (a.notebook || b.notebook) m.notebook = unionBy(a.notebook, b.notebook, noteKey).sort((x, y) => String(y.at || "").localeCompare(String(x.at || "")));

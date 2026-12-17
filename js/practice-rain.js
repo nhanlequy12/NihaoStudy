@@ -3,55 +3,7 @@
 (function () {
   const { esc, shuffle } = Views.util;
 
-  // ---------- Pinyin: so khớp chấp nhận "ni3" và "nǐ" ----------
-  const MARK = {};
-  "āáǎà|ēéěè|īíǐì|ōóǒò|ūúǔù|ǖǘǚǜ".split("|").forEach((g, i) => [...g].forEach((c, t) => (MARK[c] = ["a", "e", "i", "o", "u", "ü"][i] + (t + 1))));
-  function analyze(str) {
-    let s = String(str || "").normalize("NFC").toLowerCase().replace(/u:/g, "ü").replace(/v/g, "ü");
-    let letters = "";
-    const tone = {};
-    for (const c of s) {
-      if (MARK[c]) { letters += MARK[c][0]; tone[letters.length - 1] = +MARK[c][1]; }
-      else if (/[a-zü]/.test(c)) letters += c;
-      else if (/[0-5]/.test(c) && letters) tone[letters.length - 1] = +c === 0 ? 5 : +c;
-    }
-    return { letters, tone };
-  }
-  const SYL_RE = /[bpmfdtnlgkhjqxzcsryw]?h?[aeiouü]+(?:(?:ngr|nr|ng|n|r)(?![aeiouü]))?/g;   // gồm cả âm cuối 儿 hóa (diǎnr, wánr)
-  // Chuẩn bị đáp án cho một từ: chuỗi chữ cái + từng âm tiết (khoảng vị trí, thanh, chữ Hán tương ứng)
-  function target(w) {
-    // tách theo dấu cách / dấu nháy trong pinyin gốc (Xī'ān ≠ xiān), rồi tách âm tiết trong từng cụm
-    let letters = "", spans = [], tone = {};
-    String(w.py || "").split(/[\s'’\-]+/).filter(Boolean).forEach((chunk) => {
-      const a = analyze(chunk), off = letters.length;
-      Object.keys(a.tone).forEach((k) => (tone[+k + off] = a.tone[k]));
-      let m;
-      SYL_RE.lastIndex = 0;
-      while ((m = SYL_RE.exec(a.letters))) spans.push([off + m.index, off + m.index + m[0].length]);
-      letters += a.letters;
-    });
-    let chars = [...w.hz].filter((c) => /[\u3400-\u9fff]/.test(c));
-    if (chars.length !== spans.length) chars = chars.filter((c) => c !== "儿");
-    return { letters, syl: spans.map(([s, e], i) => ({ s, e, t: toneIn(tone, s, e) || 5, ch: chars.length === spans.length ? chars[i] : "" })) };
-  }
-  function toneIn(map, s, e) { for (let i = s; i < e; i++) if (map[i]) return map[i]; return null; }
-  const toneCount = (map, s, e) => { let n = 0; for (let i = s; i < e; i++) if (map[i]) n++; return n; };
-  // diff: easy = không cần thanh; normal = cần thanh, thanh nhẹ không bắt buộc; hard = đúng hết kể cả thanh nhẹ
-  function matches(input, tgt, diff) {
-    const a = analyze(input);
-    if (!a.letters || a.letters !== tgt.letters) return false;
-    if (diff === "easy") return true;
-    return tgt.syl.every((y) => {
-      if (toneCount(a.tone, y.s, y.e) > 1) return false;   // một âm tiết chỉ có một thanh (chặn "xi1an1" cho xiān)
-      const ti = toneIn(a.tone, y.s, y.e);
-      if (y.ch === "一" || y.ch === "不") {           // chấp nhận cả thanh gốc lẫn thanh biến điệu
-        if (y.t === 5) return ti == null || ti === 5 || (diff === "normal");
-        return ti != null && (y.ch === "一" ? [1, 2, 4] : [2, 4]).includes(ti);
-      }
-      if (y.t === 5) return diff === "normal" ? true : ti == null || ti === 5;
-      return ti === y.t;
-    });
-  }
+  const { analyze, target, matches } = Practice.pinyin;
 
   // ---------- Nghĩa hiển thị cho chế độ "Nghĩa Việt" ----------
   // lấy ý đầu; bỏ ngoặc có chữ Hán, cách đọc («đọc …»), chú thích «A: …» hoặc chính pinyin của từ, để không lộ đáp án
@@ -426,7 +378,7 @@
     if (input) {
       const tryPop = (final) => {
         const val = input.value.trim();
-        if (!val) return;
+        if (!val || S.paused || S.over) return;
         let hitWord = null;
         const hit = S.bubbles.slice().sort((a, b) => b.y - a.y).find((b) => { const m = b.tgts.find((x) => matches(val, x.t, cfg.diff)); if (m) hitWord = m.w; return !!m; });
         if (hit) { pop(hit, performance.now(), hitWord); input.value = ""; return; }
@@ -486,13 +438,13 @@
           charIdx++;
           if (charIdx < w.hz.length) { setTimeout(startChar, 250); return; }
           writer = null;
-          setTimeout(() => { if (S.bubbles.includes(me)) pop(me, performance.now()); }, 200);
+          setTimeout(() => { if (!S.over && S.bubbles.includes(me)) pop(me, performance.now()); }, 200);
         },
       });
     }
     if (isHz) {
       startChar();
-      box.querySelector("#skip").onclick = () => { if (hzTarget && S.bubbles.includes(hzTarget)) miss(hzTarget); };
+      box.querySelector("#skip").onclick = () => { if (!S.paused && hzTarget && S.bubbles.includes(hzTarget)) miss(hzTarget); };
       // khi chưa có bong bóng nào, chờ bong bóng đầu tiên rồi mới nhắm
       const watch = setInterval(() => { if (!box.isConnected || S.over) return clearInterval(watch); if (!hzTarget || !S.bubbles.includes(hzTarget)) nextTarget(); }, 300);
     }
@@ -501,6 +453,7 @@
     function setPause(p) {
       if (S.over || S.paused === p) return;
       S.paused = p;
+      const pad = box.querySelector("#pad"); if (pad) pad.inert = p; // tạm dừng thì không viết được
       if (p) { S.pauseStart = performance.now(); banner("TẠM DỪNG", true); }
       else { S.pausedFor += performance.now() - S.pauseStart; S.spawnAt += performance.now() - S.pauseStart; msg.classList.remove("show"); if (input) input.focus(); }
     }
@@ -539,6 +492,7 @@
       const modeName = isHz ? "chữ Hán" : isVi ? "nghĩa Việt" : "phiên âm";
       const isBest = Practice.record({ type: "rain", std, level: cfg.level, title: `Mưa từ vựng (${modeName}) · ${Practice.STD[std].name} cấp ${cfg.level}`, score: S.score, correct: S.popped, total, seconds, bestKey: `rain:${std}:${cfg.mode}:${cfg.level}` });
       setTimeout(() => {
+        if (!box.isConnected) return; // đã sang trang khác
         cleanup();
         App.setFocus(false);
         document.body.classList.remove("in-game");

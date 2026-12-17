@@ -28,10 +28,9 @@
   const nameIn = (f, std) => (std === "hsk3" ? `${f.name} HSK 3.0` : f.name);
 
   // ---------- Dữ liệu từ theo chuẩn và cấp ----------
-  const LEVEL_OF_LESSON = (l) => (l <= 12 ? 1 : l <= 24 ? 2 : l <= 44 ? 3 : l <= 84 ? 4 : l <= 149 ? 5 : 6);
   function wordsOf(std, level) {
     if (std === "hsk3") return H3.byLevel(level);
-    return VOCAB.filter((w) => (w.level || LEVEL_OF_LESSON(w.l)) === level);
+    return VOCAB.filter((w) => (w.level || levelOfId(w.l)) === level);
   }
 
   // Câu luyện: lấy câu ví dụ tự soạn của từng từ (mỗi câu chứa đúng từ đó), không trùng câu
@@ -80,6 +79,56 @@
   // ---------- Tiếng Việt: chuẩn hóa để so sánh ----------
   const viNorm = (s) => String(s || "").normalize("NFC").toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, " ").replace(/\s+/g, " ").trim();
   const viBare = (s) => viNorm(s).normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d");
+
+  // ---------- Pinyin: tách chữ cái, thanh, âm tiết; so khớp chấp nhận "ni3" và "nǐ" ----------
+  const MARK = { "ń": "n2", "ň": "n3", "ǹ": "n4" };
+  "āáǎà|ēéěè|īíǐì|ōóǒò|ūúǔù|ǖǘǚǜ".split("|").forEach((g, i) => [...g].forEach((c, t) => (MARK[c] = ["a", "e", "i", "o", "u", "ü"][i] + (t + 1))));
+  // một cụm → chữ cái + thanh theo vị trí; chữ số 1–5 là thanh của âm tiết đứng trước
+  function analyze(str) {
+    const s = String(str || "").normalize("NFC").toLowerCase().replace(/u:/g, "ü").replace(/v/g, "ü");
+    let letters = "";
+    const tone = {};
+    for (const c of s) {
+      if (MARK[c]) { letters += MARK[c][0]; tone[letters.length - 1] = +MARK[c][1]; }
+      else if (/[a-zü]/.test(c)) letters += c;
+      else if (/[0-5]/.test(c) && letters) tone[letters.length - 1] = +c === 0 ? 5 : +c;
+    }
+    return { letters, tone };
+  }
+  const SYL_RE = /[bpmfdtnlgkhjqxzcsryw]?h?[aeiouü]+(?:(?:ngr|nr|ng|n|r)(?![aeiouü]))?/g;   // gồm cả âm cuối 儿 hóa (diǎnr, wánr)
+  // vị trí [đầu, cuối) của từng âm tiết trong một cụm liền; 嗯 (ǹg, ń) không có nguyên âm
+  const spans = (letters) => (/^(ng?|m)$/.test(letters) ? [[0, letters.length]] : [...letters.matchAll(SYL_RE)].map((m) => [m.index, m.index + m[0].length]));
+  const toneIn = (map, s, e) => { for (let i = s; i < e; i++) if (map[i]) return map[i]; return null; };
+  const toneCount = (map, s, e) => { let n = 0; for (let i = s; i < e; i++) if (map[i]) n++; return n; };
+  // Đáp án của một từ: chuỗi chữ cái + từng âm tiết (khoảng vị trí, thanh, chữ Hán tương ứng)
+  function pyTarget(w) {
+    // tách theo dấu cách / dấu nháy trong pinyin gốc (Xī'ān ≠ xiān), rồi tách âm tiết trong từng cụm; "shú/shóu": lấy cách đọc đầu
+    let letters = "";
+    const list = [], tone = {};
+    String(w.py || "").split("/")[0].split(/[\s'’\-]+/).filter(Boolean).forEach((chunk) => {
+      const a = analyze(chunk), off = letters.length;
+      Object.keys(a.tone).forEach((k) => (tone[+k + off] = a.tone[k]));
+      spans(a.letters).forEach(([s, e]) => list.push([off + s, off + e]));
+      letters += a.letters;
+    });
+    let chars = [...w.hz].filter((c) => /[\u3400-\u9fff]/.test(c));
+    if (chars.length !== list.length) chars = chars.filter((c) => c !== "儿");
+    return { letters, syl: list.map(([s, e], i) => ({ s, e, t: toneIn(tone, s, e) || 5, ch: chars.length === list.length ? chars[i] : "" })) };
+  }
+  // diff: easy = không cần thanh; normal = cần thanh, thanh nhẹ không bắt buộc; hard = đúng hết kể cả thanh nhẹ
+  function pyMatches(input, tgt, diff) {
+    const a = analyze(input);
+    if (!a.letters || a.letters !== tgt.letters) return false;
+    if (diff === "easy") return true;
+    return tgt.syl.every((y) => {
+      if (toneCount(a.tone, y.s, y.e) > 1) return false;   // một âm tiết chỉ có một thanh (chặn "xi1an1" cho xiān)
+      const ti = toneIn(a.tone, y.s, y.e);
+      if (y.t === 5) return diff === "normal" || ti == null || ti === 5;
+      if (y.ch === "一") return [1, 2, 4].includes(ti);    // chấp nhận cả thanh gốc lẫn thanh biến điệu
+      if (y.ch === "不") return [2, 4].includes(ti);
+      return ti === y.t;
+    });
+  }
 
   // ---------- Lưu tiến độ, lịch sử, điểm cao, sổ tay ----------
   function pstate() {
@@ -275,5 +324,5 @@
     };
   }
 
-  window.Practice = { FEATURES, STD, register, ready, feature, nameIn, wordsOf, sentencesOf, glossary, tokens, lookup, viNorm, viBare, record, best, addToNotebook, setup, results, hub, view, notebook, initMenu, pstate };
+  window.Practice = { FEATURES, STD, register, ready, feature, nameIn, wordsOf, sentencesOf, glossary, tokens, lookup, viNorm, viBare, record, best, addToNotebook, pinyin: { MARK, analyze, spans, target: pyTarget, matches: pyMatches }, setup, results, hub, view, notebook, initMenu, pstate };
 })();

@@ -31,6 +31,7 @@ process.stdout.write(JSON.stringify({STAGES:W.STAGES,VOCAB:W.VOCAB.map(w=>({hz:w
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows mặc định cp1252, in tiếng Việt là lỗi
     data = json.loads(subprocess.run(["node", "-e", JS, ROOT], capture_output=True, text=True, encoding="utf-8", check=True).stdout)
     readings, sylls = load_cedict()
     vocab = {}

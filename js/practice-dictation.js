@@ -5,34 +5,18 @@
   const P = () => window.Practice;
 
   // ---------- Pinyin: phân tích, tách âm tiết ----------
-  const MARK = {};
-  "āáǎà|ēéěè|īíǐì|ōóǒò|ūúǔù|ǖǘǚǜ".split("|").forEach((g, i) => [...g].forEach((c, t) => (MARK[c] = ["a", "e", "i", "o", "u", "ü"][i] + (t + 1))));
-  const SYL_RE = /[bpmfdtnlgkhjqxzcsryw]?h?[aeiouü]+(?:(?:ngr|nr|ng|n|r)(?![aeiouü]))?/g;
-  // một cụm (không có dấu cách) → chữ cái + thanh theo vị trí; chữ số 1–5 là thanh của âm tiết đứng trước
-  function analyze(str) {
-    const s = String(str || "").normalize("NFC").toLowerCase().replace(/u:/g, "ü").replace(/v/g, "ü");
-    let letters = "";
-    const tone = {};
-    for (const c of s) {
-      if (MARK[c]) { letters += MARK[c][0]; tone[letters.length - 1] = +MARK[c][1]; }
-      else if (/[a-zü]/.test(c)) letters += c;
-      else if (/[0-5]/.test(c) && letters) tone[letters.length - 1] = +c === 0 ? 5 : +c;
-    }
-    return { letters, tone };
-  }
+  const { analyze, spans } = Practice.pinyin;
   // chuỗi pinyin → danh sách âm tiết {l: chữ cái, t: thanh (5 = nhẹ / không ghi)}
   function syllables(py, chunkSplit = /[\s'’\-，。！？、；：,.!?;:“”"（）()…—]+/) {
     const out = [];
     // chữ số kết thúc một âm tiết: "ni3hao3" → "ni3 hao3"
     String(py || "").replace(/([0-5])(?=[a-zA-Züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])/g, "$1 ").split(chunkSplit).filter(Boolean).forEach((chunk) => {
       const a = analyze(chunk);
-      let m;
-      SYL_RE.lastIndex = 0;
-      while ((m = SYL_RE.exec(a.letters))) {
+      spans(a.letters).forEach(([s, e]) => {
         let t = 5;
-        for (let k = m.index; k < m.index + m[0].length; k++) if (a.tone[k]) t = a.tone[k];
-        out.push({ l: m[0], t });
-      }
+        for (let k = s; k < e; k++) if (a.tone[k]) t = a.tone[k];
+        out.push({ l: a.letters.slice(s, e), t });
+      });
     });
     return out;
   }

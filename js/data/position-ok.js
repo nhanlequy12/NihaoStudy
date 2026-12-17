@@ -1,5 +1,5 @@
 // Câu hỏi Chọn vị trí từ đã rà soát (16/11/2026): mã câu → [từ cần đặt, vị trí đáp án 0–3, (giải thích riêng)].
-// Sinh bằng PositionDrill.itemsOf(std, cấp, true), lọc tách từ bằng CC-CEDICT, rồi rà soát từng câu; câu có hơn một chỗ đúng đã bị loại.
+// Sinh tự động (bộ sinh đã bỏ, xem lịch sử git ở commit 0618b3a), lọc tách từ bằng CC-CEDICT, rồi rà soát từng câu; câu có hơn một chỗ đúng đã bị loại.
 window.POSITION_OK = {
   "1bddgr2": ["大都", 1],
   "101bhol": ["能", 1],

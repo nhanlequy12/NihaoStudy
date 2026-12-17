@@ -389,33 +389,8 @@ def main():
     with open(os.path.join(OUT, "chars-unihan.json"), "w", encoding="utf-8") as f:
         f.write("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in crow) + "\n]\n")
 
-    # ---- chữ Hán: Make Me a Hanzi dictionary.txt (LGPL-3.0+), tệp riêng vì khác giấy phép ----
-    mrow = []
-    for c in sorted(chars):
-        m = mmah.get(c)
-        if m:
-            ety = m.get("etymology") or {}
-            mrow.append({"char": c, "decomposition": m.get("decomposition", ""), "radical": m.get("radical", ""),
-                         "etymology_type": ety.get("type", ""), "etymology_hint": ety.get("hint", ""),
-                         "phonetic": ety.get("phonetic", ""), "semantic": ety.get("semantic", "")})
-    with open(os.path.join(OUT, "chars-makemeahanzi.json"), "w", encoding="utf-8") as f:
-        f.write("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in mrow) + "\n]\n")
-
-    # ---- thứ tự nét: Make Me a Hanzi graphics.txt (Arphic Public License), tệp riêng ----
-    gpath = os.path.join(a.raw, "mmah_graphics.txt")
-    n_strokes = 0
-    if os.path.exists(gpath):
-        with open(gpath, encoding="utf-8") as fin, open(os.path.join(OUT, "chars-strokes-makemeahanzi.json"), "w", encoding="utf-8") as fout:
-            rows = []
-            for line in fin:
-                g = json.loads(line)
-                if g["character"] in chars:
-                    rows.append(json.dumps({"char": g["character"], "strokes": g["strokes"], "medians": g["medians"]}, ensure_ascii=False, separators=(",", ":")))
-            fout.write("[\n" + ",\n".join(rows) + "\n]\n")
-            n_strokes = len(rows)
-
     meta = {
-        "words": len(words), "chars": len(crow), "chars_mmah": len(mrow), "chars_strokes": n_strokes,
+        "words": len(words), "chars": len(crow),
         "unihan": unihan_ver, "cc_cedict_date": cedict_date, "cedict_included": not a.no_cedict,
         "cvdict": "CVDICT (ph0ngp/CVDICT, CC BY-SA 4.0)",
         "coverage": [{"set": s, "words": n, "vi_nihao": v, "vi_cvdict": c, "vi_missing": n - v - c} for s, n, v, c in stats],

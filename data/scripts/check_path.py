@@ -78,6 +78,7 @@ def load_readings(web_sylls):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows mặc định cp1252, in tiếng Việt là lỗi
     data = json.loads(subprocess.run(["node", "-e", JS, ROOT], capture_output=True, text=True, encoding="utf-8", check=True).stdout)
     readings, sylls, src = load_readings(data["SYLLS"])
     if len(sylls) < 380:

@@ -6,7 +6,6 @@
   const HAN = /[㐀-鿿豈-﫿]/;
   const MAXLEN = 6;
   const LEVEL_COLOR = { 1: "blue", 2: "gold", 3: "green", 4: "red", 5: "purple", 6: "teal" };
-  const levelOfId = (id) => (id <= 12 ? 1 : id <= 24 ? 2 : id <= 44 ? 3 : id <= 84 ? 4 : id <= 149 ? 5 : 6);
 
   // ---------- Chỉ mục chữ → từ (dựng một lần) ----------
   let INDEX = null;

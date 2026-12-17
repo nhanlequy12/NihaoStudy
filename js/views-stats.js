@@ -2,12 +2,11 @@
 // Biểu đồ vẽ tay bằng HTML/CSS và SVG nhỏ, màu lấy từ biến CSS nên tự đổi theo giao diện sáng/tối.
 (function () {
   const DAY = 86400000;
-  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const { esc } = Views.util;
   const fmt = (n) => Number(n || 0).toLocaleString("vi-VN");
   const dayKey = (back) => Store.today(new Date(Date.now() - back * DAY)); // cùng khóa với nhật ký Store.state.log
   const ddmm = (k) => `${+k.slice(8, 10)}/${+k.slice(5, 7)}`;
   // Cấp HSK 2.0 của một từ (giống views.js)
-  const levelOfId = (id) => (id <= 12 ? 1 : id <= 24 ? 2 : id <= 44 ? 3 : id <= 84 ? 4 : id <= 149 ? 5 : 6);
   const levelOfWord = (w) => w.level || levelOfId(w.l);
   const LV_COLOR = ["blue", "gold", "green", "red", "purple", "teal"];
   const MATURE = 21; // ngày: khoảng ôn ≥ 21 ngày coi là đã thuộc (như Anki và trang chủ)

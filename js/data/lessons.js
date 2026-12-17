@@ -757,3 +757,6 @@ window.RESOURCES = [
   { name: "Mandarin Bean – HSK test online", url: "https://mandarinbean.com/hsk-chinese-test-online/", vi: "Làm đề mẫu HSK 1–6 trực tuyến có audio, chấm ngay." },
   { name: "Anki", url: "https://apps.ankiweb.net", vi: "Flashcard SRS trên điện thoại và máy tính, tự tạo thẻ hoặc tải bộ thẻ có sẵn." },
 ];
+
+// Cấp HSK 2.0 của bài không ghi sẵn level (bài 1–149 và 150–270)
+window.levelOfId = (id) => (id <= 12 ? 1 : id <= 24 ? 2 : id <= 44 ? 3 : id <= 84 ? 4 : id <= 149 ? 5 : 6);

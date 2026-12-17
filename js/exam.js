@@ -3,7 +3,7 @@
 (function () {
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const pick = (arr, n, exclude) => shuffle(arr.filter((x) => !exclude || !exclude.includes(x))).slice(0, n);
-  const levelOfId = (id) => (id <= 12 ? 1 : id <= 24 ? 2 : id <= 44 ? 3 : id <= 84 ? 4 : id <= 149 ? 5 : 6);
+  const levelOfId = window.levelOfId;
   const levelOfWord = (w) => w.level || levelOfId(w.l);
   const levelOfLesson = (l) => l.level || levelOfId(l.id);
 

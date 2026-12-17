@@ -1,8 +1,7 @@
 // Màn hình thi thử HSK: chọn cấp → hướng dẫn → làm bài theo từng phần có đồng hồ → kết quả và xem lại.
 (function () {
-  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const LET = Exam.LETTERS;
-  const mmss = (ms) => { const s = Math.max(0, Math.ceil(ms / 1000)); return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`; };
+  const { esc, mmss } = Views.util;
   let current = null; // bài thi đang làm, giữ trong bộ nhớ để quay lại được
 
   // Nguồn đề mẫu thật (bản quyền của Hanban/CTI, không sao chép vào web)
@@ -71,6 +70,9 @@
       render(box); startTimer(box);
     };
   }
+
+  // Bài đang làm chỉ nằm trong bộ nhớ: hỏi lại trước khi tải lại hoặc đóng trang
+  window.addEventListener("beforeunload", (e) => { if (current && !current.finished && current.deadline > Date.now()) { e.preventDefault(); e.returnValue = true; } });
 
   function startTimer(box) {
     clearInterval(current.timerId);
