@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nǐ hǎo: Tự học tiếng Trung miễn phí, luyện thi HSK 1-6</title>
+  <meta name="description" content="Tự học tiếng Trung miễn phí theo lộ trình HSK 1-6 cho người Việt: phát âm, từ vựng kèm âm Hán Việt, ngữ pháp, đọc hiểu, luyện nói và đề thi thử. Không cần tài khoản.">
+  <meta name="theme-color" content="#f7f5f1">
+  <script>
+    (function (root) {
+      root.classList.add("js");
+      // landing.js tải được mà lỗi giữa chừng (chưa có lm): bỏ js để trang về bản không JS
+      addEventListener("load", () => root.classList.contains("lm") || root.classList.remove("js"));
+      try {
+        if (JSON.parse(localStorage.getItem("nihaostudy.v1")).settings.theme !== "dark") return;
+        root.dataset.theme = "dark";
+        document.querySelector("meta[name=theme-color]").content = "#141210";
+      } catch (e) { /* khách mới hoặc không đọc được localStorage: giữ giao diện sáng */ }
+    })(document.documentElement);
+  </script>
+  <link rel="canonical" href="https://nhanlequy12.github.io/NihaoStudy/gioi-thieu.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="Nǐ hǎo">
+  <meta property="og:title" content="Học tiếng Trung từ con số 0 đến HSK 6">
+  <meta property="og:description" content="279 bài học theo HSK 2.0, từ vựng kèm âm Hán Việt. Miễn phí, không cần tài khoản.">
+  <meta property="og:url" content="https://nhanlequy12.github.io/NihaoStudy/gioi-thieu.html">
+  <meta property="og:image" content="https://nhanlequy12.github.io/NihaoStudy/icons/icon-512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Biểu tượng Nǐ hǎo: chữ 你 trắng trên nền đỏ">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Phông con có ǎ ǐ ǒ ǔ ǚ phải đứng TRƯỚC tệp chính: bản chia nhỏ của Google thiếu các chữ này -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&text=a%C7%8Ei%C7%90o%C7%92u%C7%94%C3%BC%C7%9A%CC%8C&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+  <!-- Chỉ tải các chữ Hán có trên trang; thêm chữ mới thì thêm vào &text= -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@500&text=HSK%E3%80%82%E3%80%8A%E3%80%8B%E4%B8%AD%E4%BA%AC%E4%BA%BA%E4%BB%96%E4%BD%A0%E5%87%86%E5%8C%97%E5%8F%AB%E5%90%97%E5%9B%BD%E5%9C%A8%E5%A4%87%E5%A4%A7%E5%A5%BD%E5%A6%88%E5%AE%B6%E5%B8%88%E6%84%8F%E6%88%91%E6%97%B6%E6%98%8E%E6%98%AF%E6%9C%89%E6%B3%A8%E7%8E%8B%E7%BA%B2%E8%80%81%E8%80%83%E8%8C%B6%E8%AF%95%E9%97%B4%E9%A9%AC%E9%AA%82%E9%BA%BB%EF%BC%8C%EF%BC%9F&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/landing-motion.css">
+  <script src="js/landing.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h15M13 5.5l6.5 6.5-6.5 6.5"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.6L4 15.5M4 20v-4.5h4.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
+
+<a class="skip-link" href="#hero">Bỏ qua menu</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#hero"><span class="brand-logo zh" lang="zh-CN" aria-hidden="true">你</span>Nǐ hǎo</a>
+    <nav class="site-nav" aria-label="Menu chính">
+      <a href="#cach-hoc">Cách học</a>
+      <a href="#ke-hoach">Kế hoạch</a>
+      <a href="#tinh-nang">Tính năng</a>
+      <a href="#tai-lieu">Tài liệu</a>
+      <a href="#hoi-dap">Hỏi đáp</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary" data-after-hero href="index.html#/start">Bắt đầu học</a>
+      <a class="btn btn-quiet header-continue" href="index.html#/">Học tiếp</a>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Mở menu" aria-haspopup="dialog" aria-controls="menu"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<dialog id="menu" aria-label="Menu">
+  <div class="menu-head">Menu<button class="icon-btn" type="button" data-close aria-label="Đóng menu"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <ul class="menu-links">
+    <li><a href="#cach-hoc">Cách học</a></li>
+    <li><a href="#ke-hoach">Kế hoạch</a></li>
+    <li><a href="#tinh-nang">Tính năng</a></li>
+    <li><a href="#tai-lieu">Tài liệu</a></li>
+    <li><a href="#hoi-dap">Hỏi đáp</a></li>
+  </ul>
+  <div class="menu-cta">
+    <a class="btn btn-quiet" href="index.html#/">Học tiếp</a>
+    <a class="btn btn-primary" href="index.html#/start">Bắt đầu học ngay</a>
+  </div>
+</dialog>
+
+<main>
+  <section class="hero" id="hero" tabindex="-1">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1><span>Học tiếng Trung</span> <span>từ con số 0</span> <span>đến HSK 6</span></h1>
+        <p class="lead">Lộ trình tự học miễn phí cho người Việt theo chuẩn HSK (kỳ thi năng lực tiếng Trung): phát âm, từ vựng, ngữ pháp, hội thoại và luyện thi.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="index.html#/start">Bắt đầu học ngay</a>
+          <a class="link-arrow" href="index.html#/start/test">Kiểm tra trình độ đầu vào<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+
+      <figure class="hero-sheet">
+        <div class="sheet">
+          <div class="sheet-grid">
+            <div class="sheet-row" lang="zh-Latn"><div class="staff t3">nǐ</div><div class="staff t3">hǎo</div></div>
+            <div class="sheet-row" role="img" aria-label="Chữ 你好 được viết từng nét trong ô luyện chữ">
+              <div class="mizi"><svg class="hz-draw" viewBox="0 0 1024 1024" aria-hidden="true" data-total="2006"><defs><clipPath id="hz4f60-0"><path d="M 272 567 Q 306 613 342 669 Q 370 718 395 743 Q 405 753 400 769 Q 396 782 365 808 Q 337 827 316 828 Q 297 827 305 802 Q 318 769 306 741 Q 267 647 207 560 Q 150 476 72 385 Q 60 375 58 367 Q 54 355 70 358 Q 82 359 109 384 Q 155 421 213 493 Q 226 509 241 527 L 272 567 Z"/></clipPath><clipPath id="hz4f60-1"><path d="M 241 527 Q 262 506 258 375 Q 258 374 258 370 Q 254 253 221 135 Q 215 114 224 80 Q 236 44 248 32 Q 267 16 279 44 Q 294 86 294 134 Q 303 420 314 485 Q 321 515 295 543 Q 289 549 272 567 C 251 589 227 553 241 527 Z"/></clipPath><clipPath id="hz4f60-2"><path d="M 521 560 Q 561 621 602 708 Q 620 751 638 773 Q 645 786 639 799 Q 633 811 602 830 Q 572 846 554 843 Q 535 839 546 817 Q 561 795 552 757 Q 513 619 407 448 Q 398 436 397 430 Q 394 418 409 423 Q 439 432 503 532 L 521 560 Z"/></clipPath><clipPath id="hz4f60-3"><path d="M 503 532 Q 527 510 555 520 Q 795 608 782 549 Q 783 543 743 468 Q 736 458 741 453 Q 745 447 756 459 Q 852 532 894 549 Q 904 552 905 561 Q 906 574 876 592 Q 852 605 828 621 Q 800 637 783 630 Q 686 590 521 560 C 492 555 479 550 503 532 Z"/></clipPath><clipPath id="hz4f60-4"><path d="M 568 72 Q 531 81 494 91 Q 482 94 483 86 Q 484 79 494 71 Q 569 7 596 -33 Q 611 -49 626 -36 Q 659 -3 661 82 Q 655 149 655 345 Q 656 382 667 407 Q 676 426 659 439 Q 634 461 604 470 Q 585 477 577 469 Q 571 462 582 447 Q 619 384 603 127 Q 597 82 589 74 Q 582 67 568 72 Z"/></clipPath><clipPath id="hz4f60-5"><path d="M 444 320 Q 419 262 385 208 Q 364 180 381 144 Q 388 128 409 139 Q 460 181 468 264 Q 472 295 467 319 Q 463 328 456 328 Q 449 327 444 320 Z"/></clipPath><clipPath id="hz4f60-6"><path d="M 738 307 Q 789 249 847 168 Q 860 146 876 139 Q 885 138 893 146 Q 908 159 900 204 Q 891 264 743 338 Q 734 345 731 332 Q 728 319 738 307 Z"/></clipPath></defs><g transform="translate(0 900) scale(1 -1)"><g class="hz-ghost" id="mo-ni"><path d="M 272 567 Q 306 613 342 669 Q 370 718 395 743 Q 405 753 400 769 Q 396 782 365 808 Q 337 827 316 828 Q 297 827 305 802 Q 318 769 306 741 Q 267 647 207 560 Q 150 476 72 385 Q 60 375 58 367 Q 54 355 70 358 Q 82 359 109 384 Q 155 421 213 493 Q 226 509 241 527 L 272 567 Z"/><path d="M 241 527 Q 262 506 258 375 Q 258 374 258 370 Q 254 253 221 135 Q 215 114 224 80 Q 236 44 248 32 Q 267 16 279 44 Q 294 86 294 134 Q 303 420 314 485 Q 321 515 295 543 Q 289 549 272 567 C 251 589 227 553 241 527 Z"/><path d="M 521 560 Q 561 621 602 708 Q 620 751 638 773 Q 645 786 639 799 Q 633 811 602 830 Q 572 846 554 843 Q 535 839 546 817 Q 561 795 552 757 Q 513 619 407 448 Q 398 436 397 430 Q 394 418 409 423 Q 439 432 503 532 L 521 560 Z"/><path d="M 503 532 Q 527 510 555 520 Q 795 608 782 549 Q 783 543 743 468 Q 736 458 741 453 Q 745 447 756 459 Q 852 532 894 549 Q 904 552 905 561 Q 906 574 876 592 Q 852 605 828 621 Q 800 637 783 630 Q 686 590 521 560 C 492 555 479 550 503 532 Z"/><path d="M 568 72 Q 531 81 494 91 Q 482 94 483 86 Q 484 79 494 71 Q 569 7 596 -33 Q 611 -49 626 -36 Q 659 -3 661 82 Q 655 149 655 345 Q 656 382 667 407 Q 676 426 659 439 Q 634 461 604 470 Q 585 477 577 469 Q 571 462 582 447 Q 619 384 603 127 Q 597 82 589 74 Q 582 67 568 72 Z"/><path d="M 444 320 Q 419 262 385 208 Q 364 180 381 144 Q 388 128 409 139 Q 460 181 468 264 Q 472 295 467 319 Q 463 328 456 328 Q 449 327 444 320 Z"/><path d="M 738 307 Q 789 249 847 168 Q 860 146 876 139 Q 885 138 893 146 Q 908 159 900 204 Q 891 264 743 338 Q 734 345 731 332 Q 728 319 738 307 Z"/></g><g class="hz-ink"><g clip-path="url(#hz4f60-0)"><g transform="translate(317 812) rotate(-95.4)"><rect class="seg" x="-70" y="-115" width="290" height="230" style="--t:0ms;--d:79ms"/></g><g transform="translate(303 663) rotate(-128.4)"><rect class="seg" x="-70" y="-115" width="518" height="230" style="--t:79ms;--d:199ms"/></g></g><g clip-path="url(#hz4f60-1)"><g transform="translate(273 558) rotate(-91.4)"><rect class="seg" x="-70" y="-115" width="657" height="230" style="--t:348ms;--d:272ms"/></g></g><g clip-path="url(#hz4f60-2)"><g transform="translate(556 828) rotate(-71.1)"><rect class="seg" x="-70" y="-115" width="227" height="230" style="--t:690ms;--d:60ms"/></g><g transform="translate(584 746) rotate(-119.5)"><rect class="seg" x="-70" y="-115" width="502" height="230" style="--t:750ms;--d:190ms"/></g></g><g clip-path="url(#hz4f60-3)"><g transform="translate(513 532) rotate(12.9)"><rect class="seg" x="-70" y="-115" width="430" height="230" style="--t:1010ms;--d:153ms"/></g><g transform="translate(796 597) rotate(-110.1)"><rect class="seg" x="-70" y="-115" width="286" height="230" style="--t:1163ms;--d:77ms"/></g></g><g clip-path="url(#hz4f60-4)"><g transform="translate(586 463) rotate(-84.0)"><rect class="seg" x="-70" y="-115" width="532" height="230" style="--t:1310ms;--d:206ms"/></g><g transform="translate(627 73) rotate(175.0)"><rect class="seg" x="-70" y="-115" width="278" height="230" style="--t:1516ms;--d:72ms"/></g></g><g clip-path="url(#hz4f60-5)"><g transform="translate(455 316) rotate(-109.4)"><rect class="seg" x="-70" y="-115" width="315" height="230" style="--t:1659ms;--d:92ms"/></g></g><g clip-path="url(#hz4f60-6)"><g transform="translate(742 326) rotate(-51.7)"><rect class="seg" x="-70" y="-115" width="359" height="230" style="--t:1821ms;--d:115ms"/></g></g></g></g></svg></div>
+              <div class="mizi"><svg class="hz-draw hz-accent" viewBox="0 0 1024 1024" aria-hidden="true" data-total="2153"><defs><clipPath id="hz597d-0"><path d="M 330 202 Q 361 175 399 134 Q 415 119 424 118 Q 433 118 439 128 Q 446 138 442 170 Q 435 206 361 247 L 319 270 Q 292 286 258 304 Q 237 314 240 335 Q 261 393 281 453 L 293 492 Q 317 568 337 644 Q 347 690 366 715 Q 379 737 373 750 Q 360 769 313 797 Q 294 810 276 801 Q 263 794 273 778 Q 303 733 247 486 L 236 442 Q 218 373 195 336 Q 185 314 206 296 Q 254 268 294 233 L 330 202 Z"/></clipPath><clipPath id="hz597d-1"><path d="M 294 233 Q 287 226 281 217 Q 250 180 196 143 Q 183 134 165 124 Q 149 114 133 104 Q 120 95 131 92 Q 212 86 327 199 Q 328 200 330 202 L 361 247 Q 406 322 421 385 Q 449 488 463 510 Q 473 526 458 537 Q 416 576 387 569 Q 374 565 378 550 Q 387 531 387 507 L 385 481 Q 384 469 382 455 Q 375 376 319 270 L 294 233 Z"/></clipPath><clipPath id="hz597d-2"><path d="M 387 507 Q 341 501 293 492 L 247 486 Q 183 479 115 468 Q 94 465 61 471 Q 48 471 45 462 Q 41 450 49 441 Q 68 422 96 400 Q 106 396 118 402 Q 190 436 236 442 L 281 453 Q 320 463 362 474 Q 372 478 385 481 C 414 489 417 511 387 507 Z"/></clipPath><clipPath id="hz597d-3"><path d="M 671 521 Q 788 635 822 648 Q 843 655 835 672 Q 831 688 760 725 Q 739 735 716 725 Q 661 703 575 676 Q 553 669 498 669 Q 473 669 482 648 Q 491 635 511 623 Q 544 605 578 627 Q 597 636 691 676 Q 706 682 719 673 Q 732 664 726 649 Q 693 595 655 531 C 640 505 649 500 671 521 Z"/></clipPath><clipPath id="hz597d-4"><path d="M 717 430 Q 702 497 671 521 L 655 531 Q 648 535 640 538 Q 618 547 608 540 Q 595 533 608 519 Q 645 491 653 444 Q 656 434 659 421 L 668 384 Q 701 204 658 103 Q 643 76 607 83 Q 576 89 548 94 Q 536 97 542 85 Q 546 78 564 65 Q 604 31 618 5 Q 628 -14 645 -11 Q 660 -10 687 17 Q 775 107 726 391 L 717 430 Z"/></clipPath><clipPath id="hz597d-5"><path d="M 726 391 Q 783 397 947 397 Q 966 398 971 406 Q 977 416 960 430 Q 909 467 848 454 Q 793 445 717 430 L 659 421 Q 562 409 452 393 Q 431 392 447 375 Q 460 362 478 357 Q 497 351 514 356 Q 586 375 668 384 L 726 391 Z"/></clipPath></defs><g transform="translate(0 900) scale(1 -1)"><g class="hz-ghost" id="mo-hao"><path d="M 330 202 Q 361 175 399 134 Q 415 119 424 118 Q 433 118 439 128 Q 446 138 442 170 Q 435 206 361 247 L 319 270 Q 292 286 258 304 Q 237 314 240 335 Q 261 393 281 453 L 293 492 Q 317 568 337 644 Q 347 690 366 715 Q 379 737 373 750 Q 360 769 313 797 Q 294 810 276 801 Q 263 794 273 778 Q 303 733 247 486 L 236 442 Q 218 373 195 336 Q 185 314 206 296 Q 254 268 294 233 L 330 202 Z"/><path d="M 294 233 Q 287 226 281 217 Q 250 180 196 143 Q 183 134 165 124 Q 149 114 133 104 Q 120 95 131 92 Q 212 86 327 199 Q 328 200 330 202 L 361 247 Q 406 322 421 385 Q 449 488 463 510 Q 473 526 458 537 Q 416 576 387 569 Q 374 565 378 550 Q 387 531 387 507 L 385 481 Q 384 469 382 455 Q 375 376 319 270 L 294 233 Z"/><path d="M 387 507 Q 341 501 293 492 L 247 486 Q 183 479 115 468 Q 94 465 61 471 Q 48 471 45 462 Q 41 450 49 441 Q 68 422 96 400 Q 106 396 118 402 Q 190 436 236 442 L 281 453 Q 320 463 362 474 Q 372 478 385 481 C 414 489 417 511 387 507 Z"/><path d="M 671 521 Q 788 635 822 648 Q 843 655 835 672 Q 831 688 760 725 Q 739 735 716 725 Q 661 703 575 676 Q 553 669 498 669 Q 473 669 482 648 Q 491 635 511 623 Q 544 605 578 627 Q 597 636 691 676 Q 706 682 719 673 Q 732 664 726 649 Q 693 595 655 531 C 640 505 649 500 671 521 Z"/><path d="M 717 430 Q 702 497 671 521 L 655 531 Q 648 535 640 538 Q 618 547 608 540 Q 595 533 608 519 Q 645 491 653 444 Q 656 434 659 421 L 668 384 Q 701 204 658 103 Q 643 76 607 83 Q 576 89 548 94 Q 536 97 542 85 Q 546 78 564 65 Q 604 31 618 5 Q 628 -14 645 -11 Q 660 -10 687 17 Q 775 107 726 391 L 717 430 Z"/><path d="M 726 391 Q 783 397 947 397 Q 966 398 971 406 Q 977 416 960 430 Q 909 467 848 454 Q 793 445 717 430 L 659 421 Q 562 409 452 393 Q 431 392 447 375 Q 460 362 478 357 Q 497 351 514 356 Q 586 375 668 384 L 726 391 Z"/></g><g class="hz-ink"><g clip-path="url(#hz597d-0)"><g transform="translate(282 788) rotate(-50.7)"><rect class="seg" x="-70" y="-115" width="211" height="230" style="--t:0ms;--d:60ms"/></g><g transform="translate(327 733) rotate(-105.1)"><rect class="seg" x="-70" y="-115" width="567" height="230" style="--t:60ms;--d:225ms"/></g><g transform="translate(216 321) rotate(-42.1)"><rect class="seg" x="-70" y="-115" width="420" height="230" style="--t:285ms;--d:148ms"/></g></g><g clip-path="url(#hz597d-1)"><g transform="translate(390 556) rotate(-99.8)"><rect class="seg" x="-70" y="-115" width="445" height="230" style="--t:502ms;--d:161ms"/></g><g transform="translate(338 255) rotate(-141.8)"><rect class="seg" x="-70" y="-115" width="396" height="230" style="--t:663ms;--d:135ms"/></g></g><g clip-path="url(#hz597d-2)"><g transform="translate(59 457) rotate(7.8)"><rect class="seg" x="-70" y="-115" width="464" height="230" style="--t:867ms;--d:171ms"/></g></g><g clip-path="url(#hz597d-3)"><g transform="translate(493 656) rotate(9.1)"><rect class="seg" x="-70" y="-115" width="393" height="230" style="--t:1108ms;--d:133ms"/></g><g transform="translate(743 696) rotate(-116.6)"><rect class="seg" x="-70" y="-115" width="319" height="230" style="--t:1241ms;--d:94ms"/></g></g><g clip-path="url(#hz597d-4)"><g transform="translate(613 530) rotate(-52.9)"><rect class="seg" x="-70" y="-115" width="263" height="230" style="--t:1405ms;--d:65ms"/></g><g transform="translate(687 432) rotate(-85.3)"><rect class="seg" x="-70" y="-115" width="407" height="230" style="--t:1470ms;--d:140ms"/></g><g transform="translate(709 166) rotate(-116.0)"><rect class="seg" x="-70" y="-115" width="279" height="230" style="--t:1611ms;--d:73ms"/></g><g transform="translate(648 41) rotate(155.6)"><rect class="seg" x="-70" y="-115" width="247" height="230" style="--t:1684ms;--d:60ms"/></g></g><g clip-path="url(#hz597d-5)"><g transform="translate(449 384) rotate(3.1)"><rect class="seg" x="-70" y="-115" width="652" height="230" style="--t:1814ms;--d:269ms"/></g></g></g></g></svg></div>
+            </div>
+            <div class="sheet-row">
+              <p class="gloss"><span class="hv">nễ</span> <span>bạn, anh, chị</span></p>
+              <p class="gloss"><span class="hv">hảo</span> <span>tốt, khỏe, được</span></p>
+            </div>
+            <div class="sheet-row" aria-hidden="true">
+              <div class="trace"><div class="mizi"><svg viewBox="0 0 1024 1024"><use href="#mo-ni" transform="translate(0 900) scale(1 -1)"/></svg></div><div class="mizi"><svg viewBox="0 0 1024 1024"><use href="#mo-ni" transform="translate(0 900) scale(1 -1)"/></svg></div><div class="mizi"><svg viewBox="0 0 1024 1024"><use href="#mo-ni" transform="translate(0 900) scale(1 -1)"/></svg></div><div class="mizi"><svg viewBox="0 0 1024 1024"><use href="#mo-ni" transform="translate(0 900) scale(1 -1)"/></svg></div></div>
+              <div class="trace"><div class="mizi"><svg viewBox="0 0 1024 1024"><use href="#mo-hao" transform="translate(0 900) scale(1 -1)"/></svg></div><div class="mizi"><svg viewBox="0 0 1024 1024"><use href="#mo-hao" transform="translate(0 900) scale(1 -1)"/></svg></div><div class="mizi"><svg viewBox="0 0 1024 1024"><use href="#mo-hao" transform="translate(0 900) scale(1 -1)"/></svg></div><div class="mizi"><svg viewBox="0 0 1024 1024"><use href="#mo-hao" transform="translate(0 900) scale(1 -1)"/></svg></div></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="sheet-foot">
+          <p class="note"><span lang="zh-CN" class="zh">你好</span> nghĩa là <b>xin chào</b>. Dòng trên cùng là pinyin (phiên âm Latinh), HV là âm Hán Việt.</p>
+          <button class="btn btn-quiet" type="button" data-replay aria-label="Viết lại chữ 你好 từng nét"><svg class="ic" aria-hidden="true"><use href="#i-repeat"/></svg>Viết lại</button>
+        </figcaption>
+      </figure>
+
+      <ul class="hero-facts">
+        <li>Miễn phí, không cần đăng ký tài khoản</li>
+        <li>279 bài học từ HSK 1 đến HSK 6 (bản&nbsp;2.0)</li>
+        <li>Tự động lưu tiến độ học trên máy</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="van-de">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2>3 khó khăn khi mới học tiếng&nbsp;Trung</h2>
+        <p class="lead">Khắc phục bằng bảng pinyin, 40&nbsp;bộ thủ và lộ trình học xếp sẵn.</p>
+      </div>
+      <div>
+        <article class="snag">
+          <div class="exhibit" aria-hidden="true"><div class="staff" lang="zh-Latn">dà</div><div class="mizi"><svg class="brush" viewBox="0 0 1024 1024"><g transform="translate(0 900) scale(1 -1)"><path d="M 494 476 Q 542 485 795 501 Q 817 502 822 512 Q 826 525 808 540 Q 750 580 707 569 Q 631 550 500 522 L 436 509 Q 331 490 213 469 Q 189 465 208 447 Q 241 420 294 432 Q 357 453 431 465 L 494 476 Z"/><path d="M 487 437 Q 491 456 494 476 L 500 522 Q 510 711 528 763 Q 534 776 523 786 Q 501 805 459 822 Q 434 832 414 825 Q 390 816 410 796 Q 444 762 444 726 Q 445 602 436 509 L 431 465 Q 398 275 310 179 Q 303 173 297 166 Q 251 118 148 55 Q 133 48 130 43 Q 124 36 144 34 Q 195 34 300 104 Q 385 173 414 218 Q 444 266 480 396 L 487 437 Z"/><path d="M 480 396 Q 501 357 575 245 Q 657 124 718 56 Q 746 22 774 22 Q 856 28 928 32 Q 959 33 959 41 Q 960 50 927 66 Q 753 144 719 174 Q 614 267 500 419 Q 493 429 487 437 C 469 461 465 422 480 396 Z"/></g></svg></div></div>
+          <h3>Đọc pinyin theo kiểu tiếng Việt</h3>
+          <p class="snag-why"><span class="snag-tag">Vấn đề</span> Chữ <span class="zh" lang="zh-CN">大</span> (to, lớn) có pinyin là <span lang="zh-Latn">dà</span>, rất dễ đọc thành "dà" của tiếng Việt, sai cả phụ âm lẫn thanh điệu.</p>
+          <div class="snag-fix">
+            <p><span class="snag-tag">Cách giải quyết</span> Bảng pinyin đầy đủ 21 phụ âm đầu và 36 vần, bấm để nghe phát âm. Mỗi âm đều có ghi chú theo tiếng Việt, ví dụ d đọc như t.</p>
+            <a class="link-arrow" href="index.html#/pinyin">Mở bảng pinyin<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="snag">
+          <div class="exhibit" aria-hidden="true"><div class="mizi"><svg class="brush" viewBox="0 0 1024 1024"><g transform="translate(0 900) scale(1 -1)"><g><path d="M 330 202 Q 361 175 399 134 Q 415 119 424 118 Q 433 118 439 128 Q 446 138 442 170 Q 435 206 361 247 L 319 270 Q 292 286 258 304 Q 237 314 240 335 Q 261 393 281 453 L 293 492 Q 317 568 337 644 Q 347 690 366 715 Q 379 737 373 750 Q 360 769 313 797 Q 294 810 276 801 Q 263 794 273 778 Q 303 733 247 486 L 236 442 Q 218 373 195 336 Q 185 314 206 296 Q 254 268 294 233 L 330 202 Z"/><path d="M 294 233 Q 287 226 281 217 Q 250 180 196 143 Q 183 134 165 124 Q 149 114 133 104 Q 120 95 131 92 Q 212 86 327 199 Q 328 200 330 202 L 361 247 Q 406 322 421 385 Q 449 488 463 510 Q 473 526 458 537 Q 416 576 387 569 Q 374 565 378 550 Q 387 531 387 507 L 385 481 Q 384 469 382 455 Q 375 376 319 270 L 294 233 Z"/><path d="M 387 507 Q 341 501 293 492 L 247 486 Q 183 479 115 468 Q 94 465 61 471 Q 48 471 45 462 Q 41 450 49 441 Q 68 422 96 400 Q 106 396 118 402 Q 190 436 236 442 L 281 453 Q 320 463 362 474 Q 372 478 385 481 C 414 489 417 511 387 507 Z"/></g><g class="part-off"><path d="M 671 521 Q 788 635 822 648 Q 843 655 835 672 Q 831 688 760 725 Q 739 735 716 725 Q 661 703 575 676 Q 553 669 498 669 Q 473 669 482 648 Q 491 635 511 623 Q 544 605 578 627 Q 597 636 691 676 Q 706 682 719 673 Q 732 664 726 649 Q 693 595 655 531 C 640 505 649 500 671 521 Z"/><path d="M 717 430 Q 702 497 671 521 L 655 531 Q 648 535 640 538 Q 618 547 608 540 Q 595 533 608 519 Q 645 491 653 444 Q 656 434 659 421 L 668 384 Q 701 204 658 103 Q 643 76 607 83 Q 576 89 548 94 Q 536 97 542 85 Q 546 78 564 65 Q 604 31 618 5 Q 628 -14 645 -11 Q 660 -10 687 17 Q 775 107 726 391 L 717 430 Z"/><path d="M 726 391 Q 783 397 947 397 Q 966 398 971 406 Q 977 416 960 430 Q 909 467 848 454 Q 793 445 717 430 L 659 421 Q 562 409 452 393 Q 431 392 447 375 Q 460 362 478 357 Q 497 351 514 356 Q 586 375 668 384 L 726 391 Z"/></g></g></svg></div></div>
+          <h3>Học chữ Hán nhanh quên</h3>
+          <p class="snag-why"><span class="snag-tag">Vấn đề</span> Chữ nhiều nét, khó nhớ mặt chữ. Chép cả chục lần, hôm sau gặp lại vẫn không nhận ra.</p>
+          <div class="snag-fix">
+            <p><span class="snag-tag">Cách giải quyết</span> Học 40 bộ thủ thường gặp, tức các phần ghép nên chữ Hán, để nhận ra phần quen thuộc trong chữ mới và nhớ mặt chữ dễ hơn.</p>
+            <a class="link-arrow" href="index.html#/radicals">Xem 40 bộ thủ<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="snag">
+          <div class="exhibit exhibit-3" aria-hidden="true"><div class="mizi"><svg class="brush" viewBox="0 0 1024 1024"><g transform="translate(0 900) scale(1 -1)"><path d="M 518 382 Q 572 385 623 389 Q 758 399 900 383 Q 928 379 935 390 Q 944 405 930 419 Q 896 452 845 475 Q 829 482 798 473 Q 723 460 480 434 Q 180 409 137 408 Q 130 408 124 408 Q 108 408 106 395 Q 105 380 127 363 Q 146 348 183 334 Q 195 330 216 338 Q 232 344 306 354 Q 400 373 518 382 Z"/></g></svg></div><div class="mizi"><svg class="brush" viewBox="0 0 1024 1024"><g transform="translate(0 900) scale(1 -1)"><path d="M 308 603 Q 260 597 293 574 Q 339 544 436 558 Q 551 576 673 596 Q 731 608 741 615 Q 753 625 747 636 Q 738 652 702 663 Q 669 672 559 641 Q 424 610 308 603 Z"/><path d="M 517 212 Q 569 213 620 219 Q 756 229 896 214 Q 921 210 929 220 Q 938 235 924 248 Q 891 279 842 302 Q 826 309 797 301 Q 728 286 481 261 Q 172 236 155 234 Q 142 234 128 234 Q 113 234 111 221 Q 110 208 131 191 Q 150 176 185 163 Q 197 159 217 167 Q 233 173 306 183 Q 400 202 517 212 Z"/></g></svg></div><div class="mizi part-off"><svg class="brush" viewBox="0 0 1024 1024"><g transform="translate(0 900) scale(1 -1)"><path d="M 326 667 Q 283 663 312 640 Q 369 610 428 623 Q 543 641 665 661 Q 720 671 729 678 Q 739 688 735 698 Q 728 711 693 722 Q 660 731 561 701 Q 420 673 326 667 Z"/><path d="M 329 421 Q 304 417 332 392 Q 348 379 385 383 Q 557 405 685 416 Q 721 420 709 440 Q 694 462 657 472 Q 621 479 558 466 Q 435 441 329 421 Z"/><path d="M 130 165 Q 102 162 122 139 Q 140 120 163 113 Q 191 104 212 110 Q 515 179 929 157 Q 930 158 933 157 Q 960 156 967 167 Q 974 183 953 201 Q 884 255 835 246 Q 643 210 130 165 Z"/></g></svg></div></div>
+          <h3>Nhiều tài liệu nhưng không có lộ trình</h3>
+          <p class="snag-why"><span class="snag-tag">Vấn đề</span> Có đủ video, PDF, nhóm học nhưng không biết nên học gì trước, học gì sau.</p>
+          <div class="snag-fix">
+            <p><span class="snag-tag">Cách giải quyết</span> Lộ trình xếp sẵn từng bài, kèm bài kiểm tra cuối bài. Đúng từ 70% để mở bài tiếp theo.</p>
+            <a class="link-arrow" href="index.html#/roadmap">Xem lộ trình<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-flush" id="cach-hoc">
+    <div class="wrap">
+      <div class="section-head split">
+        <h2>Nắm vững 4&nbsp;thanh&nbsp;điệu ngay&nbsp;từ&nbsp;đầu</h2>
+        <div>
+          <p class="lead">Thanh điệu là độ lên xuống của giọng, tương tự dấu trong tiếng Việt. Đọc sai thanh là sai nghĩa: <span lang="zh-Latn">mā</span> là mẹ, <span lang="zh-Latn">mǎ</span> là ngựa, <span lang="zh-Latn">mà</span> là mắng. Bấm từng thanh để xem đường lên xuống của giọng.</p>
+          <a class="link-arrow" href="index.html#/pinyin">Nghe phát âm các thanh<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+
+      <figure data-demo="tone" data-reveal>
+        <div class="sheet">
+          <div class="sheet-grid">
+            <div class="tone-tabs" role="group" aria-label="Chọn thanh điệu">
+              <button type="button" data-tone="1" aria-pressed="true">Thanh 1 <span aria-hidden="true">·</span> <b lang="zh-Latn">ā</b></button>
+              <button type="button" data-tone="2" aria-pressed="false">Thanh 2 <span aria-hidden="true">·</span> <b lang="zh-Latn">á</b></button>
+              <button type="button" data-tone="3" aria-pressed="false">Thanh 3 <span aria-hidden="true">·</span> <b lang="zh-Latn">ǎ</b></button>
+              <button type="button" data-tone="4" aria-pressed="false">Thanh 4 <span aria-hidden="true">·</span> <b lang="zh-Latn">à</b></button>
+            </div>
+            <div class="tone-chart">
+              <span class="tone-axis" aria-hidden="true">Cao</span>
+              <!-- Khuông 5 bậc của Triệu Nguyên Nhậm: bậc 5 ở y=0, bậc 1 ở y=200; mỗi thanh một ô nhịp rộng 200 -->
+              <svg viewBox="0 0 800 200" preserveAspectRatio="none" role="img" aria-label="Thanh 1: đường ngang ở trên cao">
+                <path class="rule" d="M0 0H800M0 50H800M0 100H800M0 150H800M0 200H800"/>
+                <path class="on" data-path="1" data-dur="800" data-label="Thanh 1: đường ngang ở trên cao" d="M30 0H170"/>
+                <path data-path="2" data-dur="800" data-label="Thanh 2: đường đi từ giữa lên cao" d="M230 100C295 100 330 45 370 0"/>
+                <path data-path="3" data-dur="1000" data-label="Thanh 3: đường võng xuống thấp rồi lên nhẹ" d="M420 150C445 190 465 200 495 200C530 200 555 120 580 50"/>
+                <path data-path="4" data-dur="600" data-label="Thanh 4: đường rơi từ cao xuống thấp" d="M640 0C690 20 730 120 760 200"/>
+                <path class="dot" data-dot d="M0 0h.01"/>
+              </svg>
+              <span class="tone-axis" aria-hidden="true">Thấp</span>
+            </div>
+            <div class="tone-panels">
+              <div class="tone-panel" data-panel="1"><p class="tone-eg"><span class="zh" lang="zh-CN">妈</span><b class="t1" lang="zh-Latn">mā</b><span>(mẹ)</span></p><p class="tone-how">Cao và bằng, giữ đều từ đầu đến cuối.</p><p class="tone-vs">Giống thanh ngang tiếng Việt nhưng cao hơn và kéo dài (như hát nốt cao).</p></div>
+              <div class="tone-panel" data-panel="2"><p class="tone-eg"><span class="zh" lang="zh-CN">麻</span><b class="t2" lang="zh-Latn">má</b><span>(tê)</span></p><p class="tone-how">Đi từ mức vừa lên cao, như khi hỏi "Hả?"</p><p class="tone-vs">Giống dấu sắc tiếng Việt.</p></div>
+              <div class="tone-panel" data-panel="3"><p class="tone-eg"><span class="zh" lang="zh-CN">马</span><b class="t3" lang="zh-Latn">mǎ</b><span>(ngựa)</span></p><p class="tone-how">Xuống thấp rồi lên nhẹ.</p><p class="tone-vs">Gần giống dấu hỏi nhưng đừng kéo dài. Khi nói cả câu, thanh này thường chỉ xuống thấp.</p></div>
+              <div class="tone-panel" data-panel="4"><p class="tone-eg"><span class="zh" lang="zh-CN">骂</span><b class="t4" lang="zh-Latn">mà</b><span>(mắng)</span></p><p class="tone-how">Rơi nhanh từ cao xuống thấp, dứt khoát như ra lệnh.</p><p class="tone-vs">Tiếng Việt không có dấu nào giống hẳn. Đừng đọc nghẹn lại như dấu nặng.</p></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="note tone-note">Ngoài ra còn có thanh nhẹ: không có dấu, đọc ngắn và nhẹ, học ngay trong bài đầu tiên.</figcaption>
+      </figure>
+
+      <div class="quiz" data-demo="quiz" data-answer="2">
+        <div class="quiz-ask">
+          <h3>Thử nhận biết thanh&nbsp;điệu</h3>
+          <p>Từ <span class="zh" lang="zh-CN">茶</span> (trà) có pinyin là <b data-reveal-tone="2" lang="zh-Latn">chá</b>. Đây là thanh mấy?</p>
+        </div>
+        <div class="quiz-do">
+          <div class="options" role="group" aria-label="Chọn thanh của chá">
+            <button class="option" type="button" data-opt="1" data-msg="Chưa đúng. Thanh 1 có dấu gạch ngang như mā, còn dấu của chá thì hướng lên.">Thanh 1 · ā</button>
+            <button class="option" type="button" data-opt="2">Thanh 2 · á</button>
+            <button class="option" type="button" data-opt="3" data-msg="Chưa đúng. Thanh 3 có dấu võng xuống như mǎ, còn dấu của chá thì hướng lên.">Thanh 3 · ǎ</button>
+            <button class="option" type="button" data-opt="4" data-msg="Chưa đúng. Thanh 4 có dấu đi xuống như mà, còn dấu của chá thì hướng lên.">Thanh 4 · à</button>
+          </div>
+          <div class="quiz-foot">
+            <p class="feedback" data-fb role="status" aria-live="polite" data-right="Đúng rồi. Dấu hướng lên là thanh 2, khi đọc giọng cũng đi lên.">Gợi ý: nhìn dấu trên chữ a.</p>
+            <button class="btn btn-quiet" type="button" data-again hidden>Làm lại</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint" id="ke-hoach">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Kế hoạch học 30&nbsp;phút mỗi&nbsp;ngày</h2>
+        <p class="lead">4 hoạt động xếp sẵn cho mỗi ngày: ôn tập, học bài mới, luyện viết và luyện nói. Ngày bận rộn chỉ cần ôn thẻ 8&nbsp;phút.</p>
+      </div>
+      <figure>
+        <div class="mock day" role="group" aria-label="Ví dụ trang chủ của một người đã học sáu ngày">
+          <div class="mock-head"><span>Trang chủ</span><span class="meta">Ví dụ minh họa</span></div>
+          <div class="day-top">
+            <p class="day-now">Thói quen hôm nay: 2/4 hoạt động</p>
+            <span class="pill">6 ngày liên tiếp</span>
+          </div>
+          <div class="day-track" aria-hidden="true">
+            <div><i data-bar style="--v:1;--i:0"></i></div><div><i data-bar style="--v:1;--i:2"></i></div><div></div><div></div>
+          </div>
+          <ol class="day-list">
+            <li class="done"><span class="day-min">Phút 0 đến 8</span><b>Ôn thẻ đến hạn</b><span class="day-state">Đã xong</span></li>
+            <li class="done"><span class="day-min">Phút 8 đến 20</span><b>Học phần bài học mới (từ vựng + ngữ pháp)</b><span class="day-state">Đã xong</span></li>
+            <li><span class="day-min">Phút 20 đến 25</span><b>Luyện viết 3 chữ Hán</b><span class="day-state">Chưa làm</span></li>
+            <li><span class="day-min">Phút 25 đến 30</span><b>Nói theo 5 câu mẫu</b><span class="day-state">Chưa làm</span></li>
+          </ol>
+        </div>
+        <figcaption class="under">
+          <p class="note">Thẻ (flashcard) là từ vựng đã học, tự động xuất hiện lại khi đến hạn ôn.</p>
+          <a class="link-arrow" href="index.html#/roadmap">Xem lộ trình từng giai đoạn<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="tinh-nang">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Ôn từ vựng, đọc hiểu, luyện nói và thi&nbsp;thử</h2>
+        <p class="lead">Mô phỏng theo màn hình học thật, số liệu minh họa. Bấm thử thẻ ôn tập, bài đọc và micro.</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-text">
+          <h3>Ôn từ vựng bằng flashcard&nbsp;SRS</h3>
+          <p>Ôn tập ngắt quãng (SRS): chọn 1 trong 4 mức nhớ (Quên, Khó, Tốt, Dễ) để tự động xếp lịch ôn. Từ đã quên ôn lại sau 10 phút, từ nhớ càng chắc thì lịch ôn càng thưa.</p>
+          <a class="link-arrow" href="index.html#/review">Vào ôn tập<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="feature-demo deck" data-demo="card">
+          <div class="deck-stack" data-reveal>
+            <div class="mock flash" data-card tabindex="0" role="group" aria-label="Thẻ ôn tập mẫu, từ 时间">
+              <span class="flash-tag">Ví dụ</span>
+              <p class="zh flash-zh" lang="zh-CN">时间</p>
+              <div class="flash-back" data-back>
+                <p class="zh flash-word" lang="zh-CN">时间</p>
+                <p class="flash-py" lang="zh-Latn"><span class="t2">shí</span><span class="t1">jiān</span></p>
+                <p><span class="hv">thời gian</span></p>
+                <p class="flash-vi">thời gian</p>
+                <div class="flash-ex"><p class="zh" lang="zh-CN">你有时间吗？</p><p lang="zh-Latn">Nǐ yǒu shíjiān ma?</p><p>Bạn có thời gian không?</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="deck-act">
+            <button class="btn btn-quiet" type="button" data-flip data-label-again="Xem lại thẻ">Lật thẻ</button>
+            <div class="grades" data-grades role="group" aria-label="Chấm mức nhớ">
+              <button class="btn btn-quiet" type="button" data-grade="1" data-msg="Đã xếp lịch ôn lại sau 10 phút.">Quên<small>10 phút</small></button>
+              <button class="btn btn-quiet" type="button" data-grade="2" data-msg="Đã xếp lịch ôn lại sau 6 ngày.">Khó<small>6 ngày</small></button>
+              <button class="btn btn-quiet" type="button" data-grade="3" data-msg="Đã xếp lịch ôn lại sau 8 ngày.">Tốt<small>8 ngày</small></button>
+              <button class="btn btn-quiet" type="button" data-grade="4" data-msg="Đã xếp lịch ôn lại sau 10 ngày.">Dễ<small>10 ngày</small></button>
+            </div>
+          </div>
+          <p class="deck-status" data-status role="status" aria-live="polite"></p>
+          <p class="note deck-hint">Chạm vào thẻ để lật</p>
+          <p class="note deck-hint deck-swipe">Vuốt phải nếu nhớ (Tốt), vuốt trái nếu quên (Quên)</p>
+        </div>
+      </div>
+
+      <div class="feature feature-read">
+        <div class="feature-text">
+          <h3>Đọc hiểu, chạm để tra&nbsp;từ</h3>
+          <p>37 bài đọc ngắn, chạm vào từ bất kỳ để xem pinyin và nghĩa, đa số kèm âm Hán Việt. Âm Hán Việt giúp đoán nghĩa nhanh: <span class="zh" lang="zh-CN">准备</span> (chuẩn bị), <span class="zh" lang="zh-CN">注意</span> (chú ý).</p>
+          <a class="link-arrow" href="index.html#/read">Xem các bài đọc<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="feature-demo mock" data-demo="lookup" data-reveal>
+          <div class="mock-head"><span>Tôi là Vương Minh</span><span class="meta js-only">Chạm vào một từ để tra</span></div>
+          <div class="read">
+            <p class="read-zh zh" lang="zh-CN"><span class="clause"><button class="lk-w" type="button" aria-label="Tra từ 我" aria-expanded="false" data-hz="我" data-py="wǒ" data-tone="3" data-hv="ngã" data-vi="tôi, mình">我</button><button class="lk-w" type="button" aria-label="Tra từ 叫" aria-expanded="false" data-hz="叫" data-py="jiào" data-tone="4" data-hv="khiếu" data-vi="gọi, tên là">叫</button><span class="lk-end"><button class="lk-w" type="button" aria-label="Tra từ 王明" aria-expanded="false" data-hz="王明" data-py="Wáng |Míng" data-tone="2|2" data-hv="" data-vi="Vương Minh (tên người)">王明</button>，</span></span><span class="clause"><button class="lk-w" type="button" aria-label="Tra từ 我" aria-expanded="false" data-hz="我" data-py="wǒ" data-tone="3" data-hv="ngã" data-vi="tôi, mình">我</button><button class="lk-w" type="button" aria-label="Tra từ 是" aria-expanded="false" data-hz="是" data-py="shì" data-tone="4" data-hv="thị" data-vi="là">是</button><button class="lk-w" type="button" aria-label="Tra từ 中国" aria-expanded="false" data-hz="中国" data-py="Zhōng|guó" data-tone="1|2" data-hv="Trung Quốc" data-vi="Trung Quốc">中国</button><span class="lk-end"><button class="lk-w" type="button" aria-label="Tra từ 人" aria-expanded="false" data-hz="人" data-py="rén" data-tone="2" data-hv="nhân" data-vi="người">人</button>，</span></span><span class="clause"><button class="lk-w" type="button" aria-label="Tra từ 我" aria-expanded="false" data-hz="我" data-py="wǒ" data-tone="3" data-hv="ngã" data-vi="tôi, mình">我</button><button class="lk-w" type="button" aria-label="Tra từ 家" aria-expanded="true" data-hz="家" data-py="jiā" data-tone="1" data-hv="gia" data-vi="nhà, gia đình">家</button><button class="lk-w" type="button" aria-label="Tra từ 在" aria-expanded="false" data-hz="在" data-py="zài" data-tone="4" data-hv="tại" data-vi="ở, tại; đang">在</button><span class="lk-end"><button class="lk-w" type="button" aria-label="Tra từ 北京" aria-expanded="false" data-hz="北京" data-py="Běi|jīng" data-tone="3|1" data-hv="Bắc Kinh" data-vi="Bắc Kinh">北京</button>。</span></span></p>
+            <div class="read-side">
+            <p lang="zh-Latn">Wǒ jiào Wáng Míng, wǒ shì Zhōngguó rén, wǒ jiā zài Běijīng.</p>
+            <p>Tôi tên là Vương Minh, tôi là người Trung Quốc, nhà tôi ở Bắc Kinh.</p>
+            </div>
+          </div>
+          <div class="lk-pop word" role="status" aria-label="Nghĩa của từ đang chọn">
+            <span class="zh" data-f="hz" lang="zh-CN">家</span>
+            <span class="word-read"><span class="py" data-f="py" lang="zh-Latn"><span class="t1">jiā</span></span><span class="hv" data-f="hv">gia</span></span>
+            <span class="vi" data-f="vi">nhà, gia đình</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-text">
+          <h3>Luyện nói theo câu&nbsp;mẫu</h3>
+          <p>Nghe câu mẫu, đọc theo và nhận kết quả ngay: câu máy nghe được, kèm phần trăm khớp với câu mẫu. Hỗ trợ trên Edge và Chrome.</p>
+          <a class="link-arrow" href="index.html#/speak">Vào luyện nói<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="feature-demo mock say" data-demo="mic" data-reveal>
+          <p class="say-note">Minh họa, không sử dụng micro thật</p>
+          <div class="say-line">
+            <p class="zh" lang="zh-CN">他是老师</p>
+            <p lang="zh-Latn">Tā shì lǎoshī.</p>
+            <p>Anh ấy là giáo viên.</p>
+          </div>
+          <div class="say-mic js-only">
+            <button class="mic" type="button" data-mic aria-label="Xem ví dụ luyện nói" data-label-again="Thử lại"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg></button>
+            <span class="say-again" data-mic-label aria-hidden="true"></span>
+          </div>
+          <div class="say-out" role="status">
+            <p class="say-cue js-only" data-status data-rec="Ví dụ: máy đang nghe…">Bấm micro để xem ví dụ</p>
+            <div data-result hidden><p>Máy nghe được: <span class="zh" lang="zh-CN">他是老<mark>是</mark></span></p><p class="say-pct">Khớp 75%</p><p>Khá, thử lại chú ý thanh điệu</p></div>
+            <div data-result><p>Máy nghe được: <span class="zh" lang="zh-CN">他是老师</span></p><p class="say-pct">Khớp 100%</p><p class="say-good">Rất tốt!</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature feature-exam">
+        <div class="feature-text">
+          <h3>Luyện thi HSK với đề thi&nbsp;thử</h3>
+          <p>Đề thi thử HSK 2.0 từ cấp 1 đến cấp 6 theo cấu trúc đề chính thức, bấm giờ từng phần, chấm điểm ngay khi nộp bài. Thêm 6 đề HSK 3.0 kèm giải thích bằng tiếng Việt.</p>
+          <a class="link-arrow" href="index.html#/exam">Chọn đề thi thử<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="feature-demo mock">
+          <div class="mock-head"><span>HSK 1 · thi thử</span><span class="meta">Điểm ví dụ</span></div>
+          <div class="exam-stage">
+            <p class="exam-rule">40 câu · 40 phút · đậu từ 120/200 điểm</p>
+            <div class="score" role="group" aria-label="Bảng điểm ví dụ, đề HSK 1, 160 trên 200 điểm, đậu">
+              <div class="score-sum"><p class="score-big">160 <small>/ 200</small></p><p><span class="pill pill-ok">ĐẬU</span> Vượt mốc 120 điểm.</p></div>
+              <dl class="score-parts">
+                <div><dt>Nghe hiểu: 85 điểm</dt><dd>17/20 câu</dd><dd class="progress" aria-hidden="true"><i data-bar style="--v:.85"></i></dd></div>
+                <div><dt>Đọc hiểu: 75 điểm</dt><dd>15/20 câu</dd><dd class="progress" aria-hidden="true"><i data-bar style="--v:.75;--i:1"></i></dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-rule" id="tai-lieu">
+    <div class="wrap">
+      <div class="section-head split" data-reveal>
+        <h2>Tài liệu học tiếng&nbsp;Trung miễn&nbsp;phí</h2>
+        <p class="lead">Chọn phần cần học và mở ngay, không cần đăng ký. Người mới nên bắt đầu từ nhóm Phát âm và chữ viết.</p>
+      </div>
+      <div class="toc">
+        <div><h3>Phát âm và chữ viết</h3><ul><li><a href="index.html#/pinyin">Bảng pinyin có âm đọc</a></li><li><a href="index.html#/radicals">40 bộ thủ thường gặp</a></li><li><a href="index.html#/write">Luyện viết từng nét</a></li></ul></div>
+        <div><h3>Bài học theo HSK 2.0</h3><ul><li><a href="index.html#/lessons/1">Bài học HSK 1</a></li><li><a href="index.html#/lessons/2">Bài học HSK 2</a></li><li><a href="index.html#/lessons/3">Bài học HSK 3</a></li></ul></div>
+        <div><h3>Từ vựng và bài đọc</h3><ul><li><a href="index.html#/words/1">Từ vựng HSK&nbsp;3.0 cấp&nbsp;1</a></li><li><a href="index.html#/dictionary">Từ điển tra bằng tiếng Việt</a></li><li><a href="index.html#/read">37 bài đọc ngắn</a></li><li><a href="index.html#/dialogues">Hội thoại trong bài học</a></li></ul></div>
+        <div><h3>Luyện và thi</h3><ul><li><a href="index.html#/practice">Các dạng bài luyện tập</a></li><li><a href="index.html#/speak">Luyện nói theo câu mẫu</a></li><li><a href="index.html#/exam">Đề thi thử HSK</a></li><li><a href="index.html#/start/test">Kiểm tra đầu vào</a></li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint" id="so-lieu">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Từ vựng HSK&nbsp;3.0 theo&nbsp;từng&nbsp;cấp</h2>
+        <p class="lead">HSK 3.0 là phiên bản mới của kỳ thi, theo đề cương 2025. Biểu đồ cho biết số từ mới của riêng từng cấp, tổng cộng 5.334 từ, đều có trong danh sách từ vựng.</p>
+      </div>
+      <ol class="bars" aria-label="Số từ mới của HSK 3.0 từ cấp 1 đến cấp 6">
+        <li><a href="index.html#/words/1"><span class="bars-lv">Cấp 1</span> <span class="bars-track"><i data-bar style="--v:0.169;--i:0"></i></span> <span class="bars-n">300 <small>từ</small></span></a></li>
+        <li><a href="index.html#/words/2"><span class="bars-lv">Cấp 2</span> <span class="bars-track"><i data-bar style="--v:0.111;--i:1"></i></span> <span class="bars-n">197 <small>từ</small></span></a></li>
+        <li><a href="index.html#/words/3"><span class="bars-lv">Cấp 3</span> <span class="bars-track"><i data-bar style="--v:0.276;--i:2"></i></span> <span class="bars-n">491 <small>từ</small></span></a></li>
+        <li><a href="index.html#/words/4"><span class="bars-lv">Cấp 4</span> <span class="bars-track"><i data-bar style="--v:0.557;--i:3"></i></span> <span class="bars-n">990 <small>từ</small></span></a></li>
+        <li><a href="index.html#/words/5"><span class="bars-lv">Cấp 5</span> <span class="bars-track"><i data-bar style="--v:0.889;--i:4"></i></span> <span class="bars-n">1.579 <small>từ</small></span></a></li>
+        <li><a href="index.html#/words/6"><span class="bars-lv">Cấp 6</span> <span class="bars-track"><i data-bar style="--v:1.000;--i:4"></i></span> <span class="bars-n">1.777 <small>từ</small></span></a></li>
+      </ol>
+      <div class="bars-foot">
+        <p>Bài học chính theo HSK 2.0, kèm 26 bài bổ sung từ vựng HSK 3.0 cho cấp 1&nbsp;đến&nbsp;4. Cấp 5&nbsp;và&nbsp;6 chưa có bài bổ sung, học thêm qua danh sách từ vựng.</p>
+        <div><p class="note">Nguồn: đề cương thi HSK 2025 (<span class="zh" lang="zh-CN">《HSK考试大纲》</span>) do CLEC, đơn vị tổ chức thi HSK, phát hành.</p>
+        <a class="link-arrow" href="index.html#/about">Xem nguồn dữ liệu và giấy phép<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="hoi-dap">
+    <div class="wrap ask">
+      <h2>Câu hỏi thường gặp</h2>
+      <div class="faq">
+        <details open><summary>Học có mất phí không?<svg class="ic chev" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="answer"><p>Không. Miễn phí toàn bộ nội dung, không cần đăng ký tài khoản hay nhập email.</p></div></details>
+        <details><summary>Tiến độ lưu ở đâu? Đổi máy thì sao?<svg class="ic chev" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="answer"><p>Tiến độ được lưu ngay trong trình duyệt đang dùng. Xóa dữ liệu trình duyệt sẽ mất tiến độ, vì vậy nên xuất tệp sao lưu thường xuyên. Khi đổi máy, vào Cài đặt để lấy mã đồng bộ hoặc tệp sao lưu rồi nhập vào máy mới.</p><a class="link-arrow" href="index.html#/settings">Mở Cài đặt<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></details>
+        <details><summary>Nên học HSK 2.0 hay HSK 3.0?<svg class="ic chev" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="answer"><p>Chưa có kế hoạch thi thì học theo lộ trình có sẵn. Nếu chuẩn bị thi, nên hỏi trước điểm thi đang dùng bản nào, vì HSK 3.0 đã được áp dụng. Bài học chính theo bản 2.0. Cấp 1 đến 4 có thêm bài bổ sung cho bản 3.0, cấp 5 và 6 chưa có.</p></div></details>
+        <details><summary>Đề thi thử có phải đề thật không?<svg class="ic chev" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="answer"><p>Không. Đề HSK 2.0 được ghép câu hỏi ngẫu nhiên theo cấu trúc đề chính thức, đề HSK 3.0 là đề tự biên soạn. Câu hỏi nhìn tranh được thay bằng chữ tiếng Việt, bài viết đoạn văn chỉ được máy kiểm tra sơ bộ. Trước ngày thi nên luyện thêm đề mẫu chính thức.</p></div></details>
+        <details><summary>Chưa biết gì có học được không?<svg class="ic chev" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="answer"><p>Được. Phần Nhập môn dạy từ con số 0: thanh điệu, pinyin, nét chữ và cách gõ tiếng Trung, sau đó mới vào từ vựng HSK 1. Giải thích hoàn toàn bằng tiếng Việt.</p></div></details>
+        <details><summary>Học trên thiết bị và trình duyệt nào?<svg class="ic chev" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="answer"><p>Học được trên cả điện thoại và máy tính. Nên dùng Edge hoặc Chrome để có giọng đọc và luyện nói. Sau khi vào học lần đầu, vẫn học được khi mất mạng, trừ luyện nói, một số giọng đọc và nét của những chữ chưa xem.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" id="bat-dau">
+    <div class="wrap">
+      <div class="final-text">
+        <h2>Học bài đầu tiên trong&nbsp;20&nbsp;phút</h2>
+        <p>Học 4 thanh điệu và cách đếm từ 1&nbsp;đến&nbsp;10. Tự động lưu tiến độ để hôm sau học tiếp.</p>
+        <a class="btn btn-light" href="index.html#/start">Bắt đầu học ngay</a>
+        <p class="final-small">Miễn phí, không cần tài khoản.</p>
+      </div>
+      <div class="final-zh" aria-hidden="true"><svg class="brush" viewBox="0 0 1024 1024"><g transform="translate(0 900) scale(1 -1)"><path d="M 311 681 Q 332 656 354 626 Q 364 611 380 610 Q 390 609 397 621 Q 404 634 399 664 Q 395 694 313 727 Q 298 733 292 731 Q 288 728 287 715 Q 288 705 311 681 Z"/><path d="M 456 744 Q 475 717 495 685 Q 504 672 517 669 Q 526 668 533 677 Q 540 689 539 715 Q 536 745 462 785 Q 450 792 444 791 Q 440 788 438 777 Q 439 767 456 744 Z"/><path d="M 669 770 Q 642 724 586 650 Q 580 643 587 635 Q 594 634 603 639 Q 700 721 749 752 Q 768 759 763 770 Q 756 786 734 806 Q 712 824 688 825 Q 672 824 674 802 Q 678 787 669 770 Z"/><path d="M 241 550 Q 231 569 222 576 Q 203 589 201 564 Q 207 527 148 466 Q 129 445 155 387 Q 170 360 190 388 Q 217 454 246 522 C 251 533 251 533 241 550 Z"/><path d="M 246 522 Q 276 504 310 515 Q 472 560 708 577 Q 745 580 761 577 Q 776 570 775 563 Q 775 562 727 483 Q 720 470 725 464 Q 732 460 750 470 Q 813 507 862 516 Q 904 526 903 536 Q 902 546 832 605 Q 808 626 745 613 Q 598 600 365 564 Q 307 555 248 551 Q 244 551 241 550 C 211 547 218 534 246 522 Z"/><path d="M 516 320 Q 519 321 599 382 Q 636 410 663 419 Q 682 425 676 441 Q 673 457 610 492 Q 592 502 570 494 Q 510 472 420 447 Q 396 440 339 442 Q 317 443 324 423 Q 331 411 350 400 Q 378 384 411 402 Q 433 411 546 449 Q 559 455 570 448 Q 582 441 576 427 Q 546 382 508 326 C 493 304 493 304 516 320 Z"/><path d="M 538 295 Q 529 310 516 320 L 508 326 Q 502 330 498 332 Q 488 339 483 331 Q 479 327 486 314 Q 490 304 495 290 L 506 247 Q 518 163 508 105 Q 502 68 492 60 Q 489 57 408 73 Q 398 76 392 72 Q 388 71 402 59 Q 454 11 482 -28 Q 498 -46 516 -37 Q 538 -25 555 27 Q 579 117 557 250 L 538 295 Z"/><path d="M 557 250 Q 701 269 878 253 Q 902 250 908 259 Q 915 272 903 284 Q 875 312 831 332 Q 816 338 790 330 Q 742 321 538 295 L 495 290 Q 384 281 328 274 Q 264 264 170 264 Q 157 264 155 253 Q 154 240 173 226 Q 189 213 220 201 Q 232 197 249 205 Q 265 211 332 221 Q 408 239 506 247 L 557 250 Z"/></g></svg></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-about"><b>Nǐ hǎo</b>Tự học tiếng Trung và luyện thi HSK miễn phí cho người Việt.</p>
+      <nav class="foot-nav" aria-label="Liên kết cuối trang">
+        <div><h2>Học</h2><ul><li><a href="index.html#/start">Bắt đầu học</a></li><li><a href="index.html#/lessons/1">Bài học</a></li><li><a href="index.html#/roadmap">Lộ trình</a></li><li><a href="index.html#/dictionary">Từ điển</a></li></ul></div>
+        <div><h2>Luyện</h2><ul><li><a href="index.html#/review">Ôn tập</a></li><li><a href="index.html#/write">Luyện viết</a></li><li><a href="index.html#/speak">Luyện nói</a></li><li><a href="index.html#/exam">Thi thử</a></li></ul></div>
+        <div><h2>Thông tin</h2><ul><li><a href="index.html#/about">Nguồn dữ liệu và giấy phép</a></li><li><a href="index.html#/settings">Cài đặt và sao lưu</a></li><li><a href="https://github.com/nhanlequy12/NihaoStudy" rel="noopener">Mã nguồn trên GitHub<span class="sr-only"> (mở trang ngoài)</span></a></li><li><a href="https://github.com/nhanlequy12/NihaoStudy/issues" rel="noopener">Báo lỗi, góp ý<span class="sr-only"> (mở trang ngoài)</span></a></li></ul></div>
+      </nav>
+    </div>
+    <p class="foot-legal">© 2026 <span lang="zh-Latn">Nǐ hǎo</span><br>Nǐ hǎo là dự án tự học, không thuộc đơn vị tổ chức thi HSK. Dữ liệu nét chữ từ Hanzi Writer.</p>
+  </div>
+</footer>
+</body>
+</html>

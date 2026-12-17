@@ -1,0 +1,128 @@
+/* =========================================================
+   Nǐ hǎo – design tokens (nguồn duy nhất, dùng chung cho app và trang giới thiệu)
+   Nạp TRƯỚC mọi tệp css khác. Giải thích và cách dùng: DESIGN.md.
+   ========================================================= */
+:root {
+  --teal: #0e7490;
+  --bg: #f7f5f1;
+  --surface: #ffffff;
+  --surface-2: #f1ede6;
+  --surface-3: #e9e3d9;
+  --text: #1c1917;
+  --text-2: #3d3732;
+  --muted: #645c54;
+  --border: #e5ded3;
+  --border-strong: #cfc5b7;
+  --border-input: #8c8174;   /* viền ô nhập: đạt 3:1 trên nền */
+  --primary: #c2372b;       /* nền nút chính */
+  --on-primary: #ffffff;    /* chữ trên nền --primary, cả hai giao diện */
+  --primary-dark: #a12d23;
+  --primary-text: #b3302a;   /* chữ/ liên kết màu nhấn, đạt ≥ 4.5:1 trên nền */
+  --primary-soft: #fbeae6;
+  --danger: #b42318;
+  --danger-soft: #fdecea;
+  --gold: #d4a017;
+  --gold-soft: #fbf2d5;
+  --gold-text: #7d5f07;
+  --green: #1f7a4d;
+  --green-soft: #e2f3e9;
+  --blue: #2563a6;
+  --blue-soft: #e7eff9;
+  --tone1: #2563a6;
+  --tone2: #1f7a4d;
+  --tone3: #8b3fae;
+  --tone4: #c2372b;
+  --tone5: #5f6a70;          /* thanh nhẹ: xám đậm để không nhạt như chữ phụ */
+  /* Bo góc: 3 mức. sm = nút, ô nhập, ô nhỏ · md = thẻ · lg = khối lớn, bảng trượt, hộp thoại */
+  --radius-2xs: 4px; --radius-xs: 8px;   /* chỉ cho chi tiết nhỏ hơn nút: nhãn HV, logo, viền focus */
+  --radius-sm: 12px;
+  --radius: 16px;
+  --radius-lg: 22px;
+  /* Khoảng cách: thang 4px */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px;
+  /* Khối giới thiệu trang chủ */
+  --hero-from: #b8352a; --hero-to: #7b2119; --hero-ink: #ffffff; --hero-sub: rgba(255, 255, 255, 0.88);
+  --shadow-sm: 0 1px 2px rgba(40, 25, 10, 0.05);
+  --shadow: 0 1px 2px rgba(40, 25, 10, 0.04), 0 4px 16px rgba(40, 25, 10, 0.05);
+  --shadow-lg: 0 2px 6px rgba(40, 25, 10, 0.06), 0 16px 40px rgba(40, 25, 10, 0.12);
+  --font: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-zh: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-zh-serif: "KaiTi", "STKaiti", "Kaiti SC", "Noto Sans SC", serif;
+  --zh-scale: 1;
+  --sidebar-w: 248px;
+  --topbar-h: 56px;
+  --tabbar-h: 64px;
+  /* Chuyển động: ease-out mạnh cho phản hồi, đường cong drawer kiểu iOS cho bảng trượt */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease: var(--ease-out);
+  --dur-press: 120ms;
+  --dur-fast: 160ms;
+  --dur-base: 220ms;
+}
+:root[data-theme="dark"] {
+  --teal: #3cc0d6;
+  --bg: #141210;
+  --surface: #1d1a17;
+  --surface-2: #27231f;
+  --surface-3: #312c27;
+  --text: #f3eee8;
+  --text-2: #ddd5cb;
+  --muted: #b0a69b;
+  --border: #36302a;
+  --border-strong: #4a4239;
+  --border-input: #7d7265;
+  --primary: #c63f32;
+  --primary-dark: #a8342a;
+  --primary-text: #ff8b7a;
+  --primary-soft: #3a1f1a;
+  --danger: #ff8b7a;
+  --danger-soft: #3a1f1a;
+  --gold: #e3b43a;
+  --gold-soft: #3a3016;
+  --gold-text: #f0c75a;
+  --green: #5cc28f;
+  --green-soft: #18301f;
+  --blue: #7aa9e0;
+  --blue-soft: #1b2939;
+  --tone1: #7aa9e0;
+  --tone2: #5cc28f;
+  --tone3: #c58ee0;
+  --tone4: #ff8b7a;
+  --tone5: #b4bec3;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 16px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 2px 6px rgba(0, 0, 0, 0.35), 0 16px 40px rgba(0, 0, 0, 0.5);
+  --hero-from: #4a1d18; --hero-to: #2a1310; --hero-ink: #fbe9e4; --hero-sub: #e3c4bc;
+}
+:root[data-zh="large"] { --zh-scale: 1.2; }
+:root[data-zh="xlarge"] { --zh-scale: 1.4; }
+
+/* ---- Token riêng của trang giới thiệu (gioi-thieu.html) ----
+   Màu: một màu chính (--primary, đỏ son) + một màu nhấn (--green, "đúng / đã xong") + thang xám ấm.
+   --tone1…5 là màu dữ liệu: chỉ dùng cho thanh điệu, không dùng để trang trí. */
+:root {
+  /* Chữ: 7 cỡ, gốc 16px */
+  --fs-xs: 0.875rem;                          /* 14 · nhãn trong mockup, chân trang */
+  --fs-sm: 1rem;                              /* 16 · chữ phụ, nút */
+  --fs-md: 1.125rem;                          /* 18 · đoạn văn */
+  --fs-lg: clamp(1.25rem, 1.2rem + 0.3vw, 1.375rem);  /* 20–22 · tiêu đề nhỏ, câu hỏi */
+  --fs-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);      /* 24–32 · tiêu đề khối tính năng */
+  --fs-2xl: clamp(1.875rem, 1.3rem + 2.4vw, 3rem);   /* 30–48 · tiêu đề phần (h2) */
+  --fs-3xl: clamp(2.375rem, 1.4rem + 4vw, 4.25rem);  /* 38–68 · tiêu đề hero (h1) */
+  --lh-tight: 1.2;  --lh-snug: 1.3; --lh-body: 1.6;
+
+  /* Khoảng cách lớn, nối tiếp --space-1…7 */
+  --space-8: 64px; --space-9: 96px;
+  --section-y: clamp(64px, 9vw, 128px);
+  --wrap: 1200px;
+  --gutter: clamp(16px, 4vw, 40px);
+
+  /* Chuyển động: nối tiếp --dur-press / --dur-fast / --dur-base */
+  --dur-slow: 400ms;      /* hiện ra khi cuộn tới */
+  --stagger: 60ms;        /* trễ giữa các phần tử anh em, tối đa 5 bước */
+  --reveal-y: 16px;       /* quãng trượt khi hiện ra */
+  --lift: -2px;           /* nhấc lên khi trỏ */
+  --press: 0.97;          /* co lại khi nhấn */
+}

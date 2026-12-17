@@ -1,0 +1,258 @@
+/* Trang giới thiệu (gioi-thieu.html). Kiểu chuyển động: css/landing-motion.css.
+
+   header             nhận "scrolled" khi đã cuộn, "past-hero" khi #hero và #bat-dau đều ngoài màn hình (lúc đó [data-after-hero] mới hiện)
+   dialog#menu        mở bằng #menu-btn, đóng bằng [data-close], liên kết, màn che hoặc Esc
+   data-reveal        hiện khi cuộn tới
+   i[data-bar]        chạy ngang từ 0 tới --v, --i để so le; khung cha giữ bo góc và overflow
+                      Mỗi lúc chỉ một thứ tự chạy, thứ đến sau hiện luôn. Thanh nằm trong khung data-reveal thì chạy cùng khung đó
+   svg.hz-draw        viết nối nhau, [data-replay] viết lại
+
+   data-demo:
+   tone     button[data-tone] chọn path[data-path] (data-dur, data-label) và [data-panel]; [data-dot] chạy theo đường
+   quiz     data-answer · button[data-opt] (sai thì data-msg) · [data-fb][data-right] · [data-again] · [data-reveal-tone] chỉ tô màu khi đúng
+   card     [data-card] có [data-back] · [data-flip] (data-label-again) và [data-grades] thay nhau · [data-grade][data-msg] · [data-status]
+            vuốt: phải Tốt, trái Quên. Phím: Space lật, 1–4 chấm, ← →
+   lookup   button.lk-w[data-hz|py|hv|vi|tone] đổ vào [data-f] trong .lk-pop; nhiều âm tiết: data-py="Zhōng|guó" data-tone="1|2"
+   mic      [data-mic] (data-label-again) · [data-mic-label] · [data-status][data-rec] · lần bấm thứ n hiện [data-result] thứ n, dừng ở cái cuối */
+(() => {
+  const root = document.documentElement;
+  const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  const EASE_OUT = getComputedStyle(root).getPropertyValue("--ease-out").trim() || "ease-out";
+  const MIC_MS = 2000, FLY_MS = 200, BACK_MS = 220, SWIPE_PART = 0.35, SWIPE_V = 0.5, HZ_PAUSE = 160, HZ_FADE_MS = 220, REVEAL_MS = 400;
+  const replay = (el, cls) => { el.classList.remove(cls); void el.getBoundingClientRect(); el.classList.add(cls); };
+
+  // ---------- Hiện khi cuộn ----------
+  // Lề trên rất lớn: phần tử nằm phía trên màn hình (mở bằng #neo, khôi phục vị trí cuộn) cũng tính là đã tới
+  const onScreen = (el) => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; };
+  const now = () => performance.now();
+  // Chống tranh chú ý: mỗi lúc chỉ một chuyển động tự chạy. who = chủ của chuyển động, các thanh cùng khối chung một chủ
+  let auto = { who: null, until: 0 };
+  const left = () => (auto.who && onScreen(auto.who) ? Math.max(0, auto.until - now()) : 0);
+  const claim = (el, who, ms) => {
+    // chữ sắp viết luôn được ưu tiên: trình duyệt không hứa thứ tự gọi giữa các IntersectionObserver
+    if (!onScreen(el) || (!hz[0].classList.contains("play") && onScreen(hz[0])) || (who !== auto.who && left())) return false;
+    auto = { who, until: now() + ms };
+    return true;
+  };
+  const once = (els, threshold, fn) => {
+    const io = new IntersectionObserver((list) => list.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); fn(e.target); } }), { rootMargin: "100000px 0px 0px 0px", threshold });
+    els.forEach((el) => io.observe(el));
+  };
+
+  // ---------- Chữ viết từng nét ----------
+  const hz = $$(".hz-draw");
+  const write = (wait = 0) => {
+    hz.forEach((s) => { s.classList.remove("play"); s.style.setProperty("--hz-delay", `${wait}ms`); wait += +s.dataset.total + HZ_PAUSE; });
+    void root.offsetWidth;
+    hz.forEach((s) => s.classList.add("play"));
+    auto = { who: hz[0], until: now() + (calm.matches ? HZ_FADE_MS : wait) };
+  };
+  once([hz[0]], 0.4, () => write(left()));
+  $("[data-replay]").addEventListener("click", () => write());
+
+  // Hết lượt thì hiện luôn, không chạy
+  once($$("[data-reveal]"), 0.15, (el) => {
+    el.classList.toggle("still", !claim(el, el, REVEAL_MS));
+    el.classList.add("in");
+  });
+  once($$("[data-bar]").map((b) => b.parentElement), 0.15, (track) => {
+    const still = !claim(track, track.closest("[data-reveal], section"), REVEAL_MS);
+    track.classList.toggle("still", still);
+    track.classList.add("in");
+  });
+
+  root.classList.add("lm");   // từ đây các phần ẩn chắc chắn được hiện, tắt chốt an toàn trong css
+
+  // ---------- Đầu trang ----------
+  const header = $("header");
+  if (header) {
+    const mark = document.createElement("div");
+    mark.style.cssText = "position:absolute;top:0;left:0;width:1px;height:8px;pointer-events:none";
+    document.body.prepend(mark);
+    new IntersectionObserver(([e]) => header.classList.toggle("scrolled", !e.isIntersecting)).observe(mark);
+    // Nút đỏ trên header chỉ hiện khi không có nút đỏ nào khác trên màn hình (hero và CTA cuối trang)
+    const onScreen = new Map(), swap = $$(".header-cta a", header);
+    const io = new IntersectionObserver((list) => {
+      list.forEach((e) => onScreen.set(e.target, e.isIntersecting));
+      const had = document.activeElement;
+      const past = header.classList.toggle("past-hero", ![...onScreen.values()].some(Boolean));
+      // nút đang giữ focus vừa bị ẩn (hoặc đang mờ dần đi): chuyển focus sang nút thay chỗ nó
+      const gone = had.hasAttribute("data-after-hero") ? !past : getComputedStyle(had).visibility === "hidden";
+      if (swap.includes(had) && gone) swap.find((a) => a !== had).focus({ preventScroll: true });
+    }, { rootMargin: `-${header.offsetHeight}px 0px 0px 0px` });
+    $$("#hero, #bat-dau").forEach((el) => io.observe(el));
+  }
+
+  // ---------- Menu điện thoại ----------
+  // showModal lo sẵn: giữ focus, phần sau bất hoạt, Esc, trả focus về nút
+  const menu = $("#menu"), menuBtn = $("#menu-btn");
+  menuBtn.addEventListener("click", () => menu.showModal());
+  menu.addEventListener("click", (e) => {
+    const outside = e.target === menu && e.clientY < menu.getBoundingClientRect().top;   // bảng dán đáy, rộng hết màn hình
+    if (outside || e.target.closest("a, [data-close]")) menu.close();
+  });
+  addEventListener("resize", () => { if (menu.open && !menuBtn.offsetParent) menu.close(); });
+
+  // ---------- Mockup ----------
+  // Bật tắt bằng visibility (.is-off) để khung khỏi nhảy
+  const demos = {
+    tone(el) {
+      const dot = $("[data-dot]", el), btns = $$("[data-tone]", el);
+      const pick = (n, run) => {
+        btns.forEach((b) => b.setAttribute("aria-pressed", b.dataset.tone === n));
+        $$("[data-path]", el).forEach((p) => p.classList.toggle("on", p.dataset.path === n));
+        $$("[data-panel]", el).forEach((p) => { p.hidden = p.dataset.panel !== n; });
+        const path = $(`[data-path="${n}"]`, el), len = path.getTotalLength(), STEPS = 24;
+        path.ownerSVGElement.setAttribute("aria-label", path.dataset.label);
+        const pts = Array.from({ length: STEPS + 1 }, (_, i) => path.getPointAtLength((len * i) / STEPS));
+        const x0 = pts[0].x, w = pts[STEPS].x - x0;
+        dot.getAnimations().forEach((a) => a.cancel());
+        dot.style.transform = `translate(${pts[STEPS].x}px, ${pts[STEPS].y}px)`;
+        if (!run) return;
+        if (calm.matches) return void dot.animate({ opacity: [0, 1] }, 160);
+        // trục ngang là thời gian: mốc của mỗi khung hình theo x, nên chấm đi đúng nhịp đọc
+        dot.animate(pts.map((p) => ({ transform: `translate(${p.x}px, ${p.y}px)`, offset: (p.x - x0) / w })), +path.dataset.dur);
+      };
+      btns.forEach((b) => b.addEventListener("click", () => pick(b.dataset.tone, true)));
+      pick("1");
+    },
+
+    quiz(el) {
+      const opts = $$("[data-opt]", el), fb = $("[data-fb]", el), again = $("[data-again]", el), tone = $("[data-reveal-tone]", el);
+      const ask = fb.textContent;
+      let done = false;
+      // đúng: khoá đáp án, tô màu thanh, hiện «Làm lại»; làm lại thì ngược lại
+      const setDone = (on) => {
+        done = on;
+        opts.forEach((o) => { o.classList.remove("correct", "wrong"); o.setAttribute("aria-disabled", on); });
+        tone.classList.toggle(`t${tone.dataset.revealTone}`, on);
+        again.classList.toggle("is-off", !on);
+      };
+      again.hidden = false;
+      setDone(false);
+      again.addEventListener("click", () => {
+        opts[0].focus({ preventScroll: true });
+        setDone(false);
+        fb.textContent = ask; fb.classList.remove("ok", "bad");
+      });
+      opts.forEach((b) => b.addEventListener("click", () => {
+        if (done) return;
+        const ok = b.dataset.opt === el.dataset.answer;
+        setDone(ok);
+        replay(b, ok ? "correct" : "wrong");
+        fb.textContent = ok ? fb.dataset.right : b.dataset.msg;
+        fb.classList.toggle("ok", ok); fb.classList.toggle("bad", !ok);
+        replay(fb, "fb-in");
+      }));
+    },
+
+    card(el) {
+      const card = $("[data-card]", el), flipBtn = $("[data-flip]", el), grades = $("[data-grades]", el), status = $("[data-status]", el);
+      const hint = document.createElement("div");
+      hint.setAttribute("aria-hidden", "true");
+      let busy = false, g = null;
+      const flipped = () => card.classList.contains("flipped");
+      const turn = (on) => {
+        // nút vừa bấm sắp ẩn: đưa focus về thẻ để phím tắt còn dùng được
+        if (el.contains(document.activeElement)) card.focus({ preventScroll: true });
+        card.classList.toggle("flipped", on); flipBtn.classList.toggle("is-off", on); grades.classList.toggle("is-off", !on);
+      };
+      const flip = () => { if (!busy && !flipped()) { turn(true); status.textContent = ""; } };
+      const grade = async (n, dir = 0) => {
+        if (busy || !flipped()) return;
+        busy = true;
+        const out = dir && !calm.matches ? { opacity: 0, transform: `translateX(${dir * (card.offsetWidth + 80)}px) rotate(${dir * 12}deg)` } : { opacity: 0 };
+        const a = card.animate(out, { duration: dir ? FLY_MS : 120, easing: EASE_OUT, fill: "forwards" });
+        await a.finished;
+        turn(false); card.style.transform = ""; hint.remove(); a.cancel();
+        status.textContent = $(`[data-grade="${n}"]`, el).dataset.msg;
+        flipBtn.textContent = flipBtn.dataset.labelAgain;
+        card.animate(calm.matches ? { opacity: [0, 1] } : { opacity: [0, 1], transform: ["translateY(8px) scale(0.98)", "none"] }, { duration: BACK_MS, easing: EASE_OUT });
+        busy = false;
+      };
+      turn(false);
+      flipBtn.addEventListener("click", flip);
+      card.addEventListener("click", flip);
+      $$("[data-grade]", el).forEach((b) => b.addEventListener("click", () => grade(+b.dataset.grade)));
+      el.addEventListener("keydown", (e) => {
+        if (e.ctrlKey || e.metaKey || e.altKey) return;
+        if ((e.key === " " || e.key === "Enter") && e.target === card) { e.preventDefault(); flip(); }
+        else if (/^[1-4]$/.test(e.key)) grade(+e.key);
+        else if (flipped() && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); const r = e.key === "ArrowRight"; grade(r ? 3 : 1, r ? 1 : -1); }
+      });
+
+      // Vuốt thẻ đã lật (như màn Ôn tập của app): phải = Tốt, trái = Quên
+      card.addEventListener("pointerdown", (e) => {
+        if (g || busy || !flipped() || e.button > 0) return;
+        // bắt lại khi thẻ đang bật về: đi tiếp từ chỗ nó đang đứng
+        g = { id: e.pointerId, x: e.clientX, y: e.clientY, from: new DOMMatrix(getComputedStyle(card).transform).m41, dx: 0, v: 0, lx: e.clientX, lt: e.timeStamp, on: false };
+      });
+      card.addEventListener("pointermove", (e) => {
+        if (!g || e.pointerId !== g.id) return;
+        const mx = e.clientX - g.x, my = e.clientY - g.y;
+        if (!g.on) {
+          if (Math.abs(my) > 10 && Math.abs(my) > Math.abs(mx)) { g = null; return; }   // đang cuộn dọc
+          if (Math.abs(mx) < 8) return;
+          g.on = true; card.setPointerCapture(g.id); card.getAnimations().forEach((a) => a.cancel()); card.append(hint);
+        }
+        g.v = (e.clientX - g.lx) / Math.max(1, e.timeStamp - g.lt); g.lx = e.clientX; g.lt = e.timeStamp;
+        g.dx = g.from + mx;
+        card.style.transform = `translateX(${g.dx}px) rotate(${g.dx / 24}deg)`;
+        hint.className = `swipe-hint ${g.dx > 0 ? "good" : "bad"}`;
+        hint.textContent = g.dx > 0 ? "Tốt" : "Quên";
+        hint.style.opacity = Math.min(1, Math.abs(g.dx) / (card.offsetWidth * SWIPE_PART));
+      });
+      const end = (e) => {
+        if (!g || e.pointerId !== g.id) return;
+        const s = g; g = null;
+        if (!s.on) return;
+        const dir = Math.sign(s.dx), held = e.timeStamp - s.lt > 80;   // dừng tay rồi mới thả thì không tính là vuốt nhanh
+        const ok = Math.abs(s.dx) > card.offsetWidth * SWIPE_PART || (!held && Math.abs(s.v) > SWIPE_V && Math.sign(s.v) === dir);
+        if (ok && e.type === "pointerup") return grade(dir > 0 ? 3 : 1, dir);
+        const at = card.style.transform;
+        card.style.transform = ""; hint.remove();
+        if (!calm.matches) card.animate({ transform: [at, "none"] }, { duration: BACK_MS, easing: EASE_OUT });
+      };
+      card.addEventListener("pointerup", end);
+      card.addEventListener("pointercancel", end);
+    },
+
+    lookup(el) {
+      const words = $$(".lk-w", el), pop = $(".lk-pop", el);
+      words.forEach((w) => w.addEventListener("click", () => {
+        if (w.getAttribute("aria-expanded") === "true") return;
+        words.forEach((x) => x.setAttribute("aria-expanded", x === w));
+        $$("[data-f]", pop).forEach((f) => { f.textContent = w.dataset[f.dataset.f]; f.hidden = !f.textContent; });
+        const tones = w.dataset.tone.split("|");
+        $("[data-f=py]", pop).replaceChildren(...w.dataset.py.split("|").map((t, i) => { const x = document.createElement("span"); x.className = `t${tones[i]}`; x.textContent = t; return x; }));
+        replay(pop, "swap");
+      }));
+    },
+
+    mic(el) {
+      const btn = $("[data-mic]", el), outs = $$("[data-result]", el), status = $("[data-status]", el), label = $("[data-mic-label]", el);
+      let timer = 0, turn = 0;
+      const hide = () => outs.forEach((o) => o.classList.add("is-off"));
+      const stop = () => {
+        clearTimeout(timer); timer = 0;
+        btn.classList.remove("rec");
+        const out = outs[Math.min(turn++, outs.length - 1)];
+        outs.forEach((o) => { o.hidden = o !== out; });
+        out.classList.remove("is-off"); replay(out, "result-in");
+        label.textContent = btn.dataset.labelAgain; btn.setAttribute("aria-label", btn.dataset.labelAgain);
+        status.textContent = "";
+      };
+      hide();
+      btn.addEventListener("click", () => {
+        if (timer) return stop();
+        hide();
+        btn.classList.add("rec");
+        status.textContent = status.dataset.rec;
+        timer = setTimeout(stop, MIC_MS);
+      });
+    },
+  };
+  // một mockup thiếu markup thì chỉ mockup đó đứng yên
+  Object.entries(demos).forEach(([name, run]) => { try { run($(`[data-demo="${name}"]`)); } catch (e) { console.error(name, e); } });
+})();

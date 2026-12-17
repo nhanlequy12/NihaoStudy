@@ -67,8 +67,11 @@ Nguyên tắc rút ra từ research:
 ## Cấu trúc
 
 ```
-index.html          giao diện khung
-css/style.css       giao diện (hỗ trợ dark mode, mobile)
+index.html          app học (giao diện khung)
+gioi-thieu.html     trang giới thiệu, khách mới thấy đầu tiên (docs/trang-gioi-thieu.md)
+css/tokens.css      design token dùng chung: màu, chữ, khoảng cách, chuyển động
+css/style.css       giao diện app (hỗ trợ dark mode, mobile)
+css/landing*.css    giao diện và chuyển động trang giới thiệu
 js/data/pinyin.js   thanh mẫu, vận mẫu, thanh điệu, bài luyện
 js/data/radicals.js 40 bộ thủ
 js/data/vocab.js    300 từ HSK 1–2 (biên soạn tiếng Việt + Hán Việt)

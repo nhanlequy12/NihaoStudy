@@ -1,0 +1,116 @@
+/* =========================================================
+   Chuyển động của trang giới thiệu. Bố cục và màu: landing.css. Markup: đầu tệp js/landing.js.
+   Chỉ chạy transform/opacity; màu đổi 160ms như app.
+   Trạng thái ẩn luôn nằm trong @media screen + html.js: in trang hay không có JS thì mọi thứ hiện đủ.
+   ========================================================= */
+:root { --lm-y: var(--reveal-y); --lm-scale: 0.97; --lm-step: 40ms; }
+
+@keyframes lm-rise { from { opacity: 0; transform: translateY(var(--lm-y)); } }
+@keyframes lm-pop { from { opacity: 0; transform: scale(var(--lm-scale)); } }
+@keyframes lm-fade { from { opacity: 0; } }
+@keyframes lm-shake { 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
+@keyframes lm-ring { from { transform: scale(1); opacity: 0.6; } to { transform: scale(1.45); opacity: 0; } }
+@keyframes lm-pulse { 50% { opacity: 1; } }
+@keyframes lm-seg { from { transform: scaleX(0); } }
+@keyframes lm-show { to { opacity: 1; visibility: visible; transform: none; } }
+
+/* ---------- Hiện khi cuộn ---------- */
+@media screen {
+  html.js [data-reveal]:not(.in) { opacity: 0; }
+  html.js .hz-draw:not(.play) .seg { transform: scaleX(0); }
+  html.js :not(.in) > [data-bar] { transform: scaleX(0); }
+  html.js header:not(.past-hero) [data-after-hero] { opacity: 0; visibility: hidden; }
+  .is-off { visibility: hidden; }
+  /* js/landing.js tải quá chậm hoặc hỏng giữa chừng (chưa có html.lm): sau 3 giây tự hiện hết */
+  html.js:not(.lm) :is([data-reveal], .hz-draw .seg, [data-after-hero]) { animation: lm-show 1ms 3s forwards; }
+  html.js:not(.lm) [data-bar] { animation: lm-bar 1ms 3s forwards; }
+}
+@keyframes lm-bar { to { transform: scaleX(var(--v)); } }
+[data-reveal].in:not(.still) { animation: lm-rise var(--dur-slow) var(--ease-out) backwards; }
+
+/* Thanh tiến độ / biểu đồ ngang: --v từ 0 tới 1 */
+[data-bar] { transform: scaleX(var(--v)); transform-origin: 0 50%; transition: transform var(--dur-slow) var(--ease-out) calc(var(--i, 0) * var(--stagger)); }
+.still > [data-bar] { transition: none; }
+
+/* ---------- Chữ viết từng nét ---------- */
+.hz-draw .seg { transform-box: fill-box; transform-origin: 0 50%; }
+/* linear: các đoạn của một nét nối nhau, tốc độ phải đều mới liền tay bút */
+.hz-draw.play .seg { animation: lm-seg var(--d) linear calc(var(--t) + var(--hz-delay, 0ms)) backwards; }
+
+/* ---------- Nút, liên kết ---------- */
+.btn, .option, .mic, .lk-w, .icon-btn, .tone-tabs button {
+  transition: transform var(--dur-press) var(--ease-out), background-color var(--dur-fast), border-color var(--dur-fast), color var(--dur-fast);
+}
+.link-arrow svg { transition: transform var(--dur-fast) var(--ease-out); }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { transform: translateY(var(--lift)); }
+  .link-arrow:hover svg { transform: translateX(3px); }
+}
+.btn:active, .mic:active, .icon-btn:active { transform: scale(var(--press)); }
+.option:active:not([aria-disabled="true"]) { transform: scale(0.98); }
+
+header { transition: background-color var(--dur-fast), border-color var(--dur-fast); }
+header [data-after-hero] {
+  transition: opacity var(--dur-base) var(--ease-out), visibility 0s var(--dur-base), transform var(--dur-press) var(--ease-out), background-color var(--dur-fast);
+}
+header.past-hero [data-after-hero] { transition-delay: 0s; }
+
+/* ---------- Hỏi đáp ---------- */
+summary .chev { transition: transform var(--dur-base) var(--ease-out); }
+details[open] > summary .chev { transform: rotate(180deg); }
+details[open] > :not(summary) { animation: lm-fade var(--dur-base) var(--ease-out); }
+
+/* ---------- Menu điện thoại: dialog trượt từ dưới lên ---------- */
+html:has(#menu[open]) { overflow: hidden; }
+#menu { opacity: 1; transform: translateY(100%); overscroll-behavior: contain; transition: transform 320ms var(--ease-drawer), opacity 320ms var(--ease-drawer), display 320ms allow-discrete, overlay 320ms allow-discrete; }
+#menu::backdrop { opacity: 0; transition: opacity 320ms var(--ease-drawer), display 320ms allow-discrete, overlay 320ms allow-discrete; }
+#menu[open] { transform: none; transition-duration: 400ms; }
+#menu[open]::backdrop { opacity: 1; transition-duration: 400ms; }
+@starting-style {
+  #menu[open] { transform: translateY(100%); }
+  #menu[open]::backdrop { opacity: 0; }
+}
+
+/* ---------- Mockup ---------- */
+[data-demo="tone"] [data-path] { transition: opacity var(--dur-fast); }
+
+.option.wrong { animation: lm-shake 180ms var(--ease-out); }
+[data-reveal-tone] { transition: color var(--dur-fast); }
+.fb-in { animation: lm-fade 120ms var(--ease-out); }
+
+[data-card] { touch-action: pan-y; -webkit-user-select: none; user-select: none; }
+@media screen { html.js [data-card]:not(.flipped) [data-back] { visibility: hidden; } }
+[data-card].flipped [data-back] > * { --lm-y: 4px; animation: lm-rise var(--dur-fast) var(--ease-out) calc(var(--n, 0) * var(--lm-step)) backwards; }
+[data-back] > :nth-child(2) { --n: 1; }
+[data-back] > :nth-child(3) { --n: 2; }
+[data-back] > :nth-child(n + 4) { --n: 3; }
+.swipe-hint { opacity: 0; pointer-events: none; }
+
+/* khung đứng yên, chỉ nội dung đổi */
+.lk-pop.swap > * { --lm-y: 4px; animation: lm-rise var(--dur-fast) var(--ease-out); }
+
+.mic::after { opacity: 0; pointer-events: none; }
+.mic.rec::after { animation: lm-ring 1s var(--ease-out) 2 both; }
+.result-in { animation: lm-pop 280ms var(--ease-out); }
+
+/* =========================================================
+   Giảm chuyển động: bỏ dịch chuyển/co giãn, giữ đổi màu và mờ dần (đặt cuối tệp)
+   ========================================================= */
+@media (prefers-reduced-motion: reduce) {
+  :root { --lm-y: 0px; --lm-scale: 1; --lift: 0px; --press: 1; --stagger: 0ms; --lm-step: 0ms; }
+  html.js .hz-draw .seg { transform: none !important; animation: none !important; }
+  .hz-draw.play .hz-ink { animation: lm-fade var(--dur-base); }
+  html.js [data-bar] { transform: scaleX(var(--v)) !important; transition: none; animation: none !important; }
+  [data-card].flipped [data-back] > *, .lk-pop.swap > * { --lm-y: 0px; }
+  .option:active:not([aria-disabled="true"]) { transform: none; }
+  .option.wrong { animation: none; }
+  .link-arrow:hover svg { transform: none; }
+  summary .chev { transition: none; }
+  .mic.rec::after { animation: lm-pulse 1s 2; }
+  #menu, #menu[open] { transform: none; }
+  #menu { opacity: 0; }
+  #menu[open] { opacity: 1; }
+  @starting-style { #menu[open] { transform: none; opacity: 0; } }
+}
+
+@media print { *, ::before, ::after { transition: none !important; animation: none !important; } }

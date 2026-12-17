@@ -2,7 +2,7 @@
 
 Web tự học tiếng Trung cho người Việt. Đây là giao diện để **làm việc** (học, ôn, luyện mỗi ngày), nên ưu tiên dễ đọc, nhất quán, phản hồi nhanh; cá tính nằm ở chi tiết nhỏ, không ở hiệu ứng.
 
-Mọi giá trị dưới đây là biến CSS trong `css/style.css` (`:root` và `:root[data-theme="dark"]`). Khi thêm thành phần mới, dùng biến, không gõ số cứng.
+Mọi giá trị dưới đây là biến CSS trong `css/tokens.css` (`:root` và `:root[data-theme="dark"]`), dùng chung cho app và trang giới thiệu ([docs/trang-gioi-thieu.md](docs/trang-gioi-thieu.md)). Khi thêm thành phần mới, dùng biến, không gõ số cứng.
 
 ## Màu
 

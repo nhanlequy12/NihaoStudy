@@ -3,6 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <script>
+    // Khách mới (chưa có tiến độ, không phải app đã cài, không mở thẳng một trang con) xem trang giới thiệu trước
+    try { if (!location.hash && !localStorage.getItem("nihaostudy.v1") && !navigator.standalone && !matchMedia("(display-mode: standalone)").matches) location.replace("gioi-thieu.html"); } catch (e) { /* không đọc được localStorage thì vào thẳng app */ }
+  </script>
   <title>Nǐ hǎo – Học tiếng Trung từ số 0</title>
   <meta name="description" content="Web tự học tiếng Trung cho người Việt từ con số 0: Pinyin, thanh điệu, bộ thủ, 5.000 từ HSK 2.0 cấp 1–6 (danh sách chính thức 2012) trong 279 bài học, 5.334 từ HSK 3.0 (đề cương 2025) cấp 1–6, ôn tập ngắt quãng, luyện viết, luyện nói, thi thử HSK 2.0 và đề luyện HSK 3.0 có giải thích.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,6 +21,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/practice-dictation.css">
   <link rel="stylesheet" href="css/practice-order.css">
@@ -49,7 +54,7 @@
     <div class="main-col">
       <main id="view" class="view" tabindex="-1"></main>
       <footer class="footer">
-        <span>Nǐ hǎo · HSK 2.0 cấp 1–6 và HSK 3.0 (đề cương 2025) · Nét chữ bởi <a href="https://hanziwriter.org" target="_blank" rel="noopener">Hanzi Writer</a> · <a href="#/about">Nguồn dữ liệu và giấy phép</a></span>
+        <span>Nǐ hǎo · HSK 2.0 cấp 1–6 và HSK 3.0 (đề cương 2025) · Nét chữ bởi <a href="https://hanziwriter.org" target="_blank" rel="noopener">Hanzi Writer</a> · <a href="#/about">Nguồn dữ liệu và giấy phép</a> · <a href="gioi-thieu.html">Giới thiệu</a></span>
       </footer>
     </div>
     <nav class="tabbar" aria-label="Điều hướng nhanh"><a href="#/" data-tab="home" class="tab-link"><span class="tab-ic"><svg class="ic" aria-hidden="true"><use href="#i-home"></use></svg></span><span>Trang chủ</span></a><a href="#/lessons" data-tab="learn" class="tab-link"><span class="tab-ic"><svg class="ic" aria-hidden="true"><use href="#i-book"></use></svg></span><span>Học</span></a><a href="#/review" data-tab="review" class="tab-link"><span class="tab-ic"><svg class="ic" aria-hidden="true"><use href="#i-repeat"></use></svg> <span class="badge dot" data-due>0</span></span><span>Ôn tập</span></a><a href="#/practice" data-tab="practice" class="tab-link"><span class="tab-ic"><svg class="ic" aria-hidden="true"><use href="#i-target"></use></svg></span><span>Luyện tập</span></a><button type="button" class="tab-link" data-tab="more" id="more-btn" aria-haspopup="dialog"><span class="tab-ic"><svg class="ic" aria-hidden="true"><use href="#i-more"></use></svg></span><span>Thêm</span></button></nav>
