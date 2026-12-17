@@ -15,7 +15,7 @@
     App.keyHandler = null;
     setFocus(false);
     UI.closeSheet();
-    if (window.speechSynthesis) speechSynthesis.cancel();
+    TTS.stop();
     let r;
     try {
       switch (name) {

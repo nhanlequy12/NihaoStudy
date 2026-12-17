@@ -258,9 +258,11 @@
       after(el) {
         bindSpeak(el);
         el.querySelectorAll("[data-del]").forEach((b) => b.onclick = () => {
-          const i = +b.dataset.del, item = nb[i];
-          nb.splice(i, 1); Store.save(); App.route();
-          toast("Đã xóa khỏi sổ tay", { undo: () => { nb.splice(i, 0, item); Store.save(); App.route(); } });
+          // lấy sổ tay mới nhất: tab khác có thể vừa thay đổi
+          const item = nb[+b.dataset.del], key = Store.noteKey(item), list = Store.state.notebook, i = list.findIndex((x) => Store.noteKey(x) === key);
+          if (i >= 0) list.splice(i, 1);
+          Store.save(); App.route();
+          toast("Đã xóa khỏi sổ tay", { undo: () => { Store.state.notebook.splice(Math.max(0, i), 0, item); Store.save(); App.route(); } });
         });
         const s = el.querySelector("#nb-srs");
         if (s) s.onclick = () => {

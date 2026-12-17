@@ -80,7 +80,8 @@
   // ---------- Chấm ----------
   function gradeHanzi(item, answer) {
     const T = hanOnly(item.zh), U = hanOnly(answer);
-    const pairs = lcs(T, U, (a, b) => a === b);
+    const ta = (c) => ("她它".includes(c) ? "他" : c); // nghe giống hệt nhau, không phân biệt được
+    const pairs = lcs(T, U, (a, b) => ta(a) === ta(b));
     const tOk = new Set(pairs.map((p) => p[0])), uOk = new Set(pairs.map((p) => p[1]));
     const acc = T.length ? pairs.length / Math.max(T.length, U.length) : 0;
     return { acc, right: pairs.length === T.length && U.length === T.length, mode: "hanzi",

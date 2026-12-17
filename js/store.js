@@ -1,7 +1,9 @@
 // Lưu tiến độ học vào localStorage
 (function () {
   const KEY = "nihaostudy.v1";
-  const today = () => new Date().toISOString().slice(0, 10);
+  // Ngày theo giờ máy (không phải UTC: trước 7 giờ sáng ở Việt Nam, UTC vẫn là hôm trước)
+  const today = (d = new Date()) => new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  const yesterday = () => { const y = new Date(); y.setDate(y.getDate() - 1); return today(y); };
 
   const defaults = () => ({
     createdAt: today(),
@@ -29,7 +31,17 @@
       return Object.assign(defaults(), parsed, { settings: Object.assign(defaults().settings, parsed.settings || {}) });
     } catch (e) { return defaults(); }
   }
-  function save() { state.updatedAt = Date.now(); localStorage.setItem(KEY, JSON.stringify(state)); }
+  let warned = false;
+  function save() {
+    state.updatedAt = Date.now();
+    try { localStorage.setItem(KEY, JSON.stringify(state)); warned = false; }
+    catch (e) { // bị chặn hoặc hết chỗ: vẫn học tiếp được, nhưng phải báo
+      if (!warned && window.toast) toast("Trình duyệt không lưu được tiến độ. Xuất tệp ở Cài đặt để khỏi mất.", { type: "error" });
+      warned = true;
+    }
+  }
+  // Tab khác vừa lưu: nạp lại, nếu không lần lưu sau của tab này sẽ ghi đè tiến độ mới bằng bản cũ
+  window.addEventListener("storage", (e) => { if (e.key === KEY || e.key === null) { state = load(); if (window.App) App.updateBadge(); } });
 
   function logToday(field, n = 1) {
     const d = today();
@@ -43,17 +55,12 @@
   function touchStreak() {
     const d = today();
     if (state.streak.last === d) return;
-    const y = new Date(); y.setDate(y.getDate() - 1);
-    const yest = y.toISOString().slice(0, 10);
-    state.streak.count = state.streak.last === yest ? state.streak.count + 1 : 1;
+    state.streak.count = state.streak.last === yesterday() ? state.streak.count + 1 : 1;
     state.streak.last = d;
     save();
   }
   function streakAlive() {
-    const d = today();
-    const y = new Date(); y.setDate(y.getDate() - 1);
-    const yest = y.toISOString().slice(0, 10);
-    return state.streak.last === d || state.streak.last === yest ? state.streak.count : 0;
+    return state.streak.last === today() || state.streak.last === yesterday() ? state.streak.count : 0;
   }
 
   function markRoutine(key) {

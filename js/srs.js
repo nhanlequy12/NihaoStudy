@@ -23,11 +23,16 @@
       return added;
     }
 
+    // Ôn thêm khi thẻ chưa đến hạn: nhớ được thì giữ lịch cũ, không thì vài lượt trong một ngày đã thành "đã thuộc"
+    const early = (c, grade) => grade > 1 && c.interval > 0 && c.due > now();
+
     // grade: 1 = Quên, 2 = Khó, 3 = Tốt, 4 = Dễ
     function review(id, grade) {
       const c = card(id);
       const q = { 1: 1, 2: 3, 3: 4, 4: 5 }[grade];
-      if (q < 3) {
+      const keep = early(c, grade);
+      if (keep) { /* giữ nguyên lịch */ }
+      else if (q < 3) {
         c.reps = 0; c.interval = 0; c.lapses++;
         c.due = now() + 10 * 60000; // học lại sau 10 phút
       } else {
@@ -37,7 +42,7 @@
         c.reps++;
         c.due = now() + c.interval * DAY;
       }
-      c.ef = Math.max(1.3, c.ef + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02)));
+      if (!keep) c.ef = Math.max(1.3, c.ef + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02)));
       c.last = now();
       Store.logToday(logField, 1);
       Store.logToday(logField + (q >= 3 ? "Ok" : "Bad"), 1); // đúng (Khó/Tốt/Dễ) hay quên, cho tỉ lệ nhớ ở trang Thống kê
@@ -76,6 +81,7 @@
     function preview(id, grade) {
       const c = deck()[id] || { ef: 2.5, interval: 0, reps: 0 };
       if (grade === 1) return "10 phút";
+      if (early(c, grade)) return "giữ lịch";
       let iv;
       if (c.reps === 0) iv = 1;
       else if (c.reps === 1) iv = grade === 4 ? 4 : 3;

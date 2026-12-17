@@ -62,7 +62,7 @@
 
     // heatmap 8 tuần
     const days = [];
-    for (let i = 55; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); const k = d.toISOString().slice(0, 10); const v = s.log[k]; const n = v ? (v.reviews || 0) + (v.newWords || 0) * 2 + (v.lessons || 0) * 10 : 0; days.push(`<span class="${n === 0 ? "" : n < 10 ? "l1" : n < 30 ? "l2" : "l3"}" title="${k}: ${n} điểm hoạt động"></span>`); }
+    for (let i = 55; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); const k = Store.today(d); const v = s.log[k]; const n = v ? (v.reviews || 0) + (v.newWords || 0) * 2 + (v.lessons || 0) * 10 : 0; days.push(`<span class="${n === 0 ? "" : n < 10 ? "l1" : n < 30 ? "l2" : "l3"}" title="${k}: ${n} điểm hoạt động"></span>`); }
 
     // Một việc chính cho hôm nay: ôn thẻ đến hạn trước, rồi học bài mới (bài tiếp theo của lộ trình nếu chưa xong Nhập môn)
     // người đã học bài HSK từ trước (chưa đụng tới lộ trình mới) vẫn giữ nút học tiếp như cũ
@@ -222,8 +222,8 @@
 
   function toneDrill(box) {
     let cur, streak = 0;
-    const st = Store.state.toneDrill;
     function next() {
+      const st = Store.state.toneDrill;
       const set = PINYIN.drill[Math.floor(Math.random() * PINYIN.drill.length)];
       const idx = Math.floor(Math.random() * 4);
       cur = { set, idx, answer: set[idx] };
@@ -235,7 +235,7 @@
       TTS.speak(cur.answer, { rate: 0.7 });
       box.querySelectorAll(".option").forEach((o) => o.onclick = () => {
         const i = +o.dataset.i; const ok = i === cur.idx;
-        st.total++; if (ok) { st.correct++; streak++; Store.addXp(1); } else streak = 0;
+        const st = Store.state.toneDrill; st.total++; if (ok) { st.correct++; streak++; Store.addXp(1); } else streak = 0;
         Store.save();
         box.querySelectorAll(".option").forEach((x) => { x.disabled = true; if (+x.dataset.i === cur.idx) x.classList.add("correct"); });
         if (!ok) o.classList.add("wrong");
@@ -309,9 +309,9 @@
         el.querySelectorAll("[data-tab]").forEach((b) => b.onclick = () => (location.hash = `#/lesson/${L.id}/${b.dataset.tab}`));
         bindSpeak(el);
         const pa = el.querySelector("#play-all");
-        if (pa) pa.onclick = () => { let i = 0; const go = () => { if (i < words.length) TTS.speak(words[i++].hz, { onend: () => setTimeout(go, 400) }); }; go(); };
+        if (pa) pa.onclick = () => TTS.speakAll(words.map((w) => w.hz), 400);
         const pd = el.querySelector("#play-dialog");
-        if (pd) pd.onclick = () => { let i = 0; const go = () => { if (i < L.dialogue.length) TTS.speak(L.dialogue[i++][1], { onend: () => setTimeout(go, 500) }); }; go(); };
+        if (pd) pd.onclick = () => TTS.speakAll(L.dialogue.map((d) => d[1]), 500);
         const tv = el.querySelector("#toggle-vi");
         if (tv) tv.onclick = () => el.querySelectorAll("#dialog .vi, #dialog .py").forEach((x) => x.classList.toggle("hidden"));
         if (tab === "quiz") quiz(el.querySelector("#quiz"), L, words);
@@ -326,9 +326,11 @@
     words.forEach((w) => {
       const type = ["meaning", "reverse", "listen"][Math.floor(Math.random() * 3)];
       const pool = sample(vocabByLesson(L.id).length >= 4 ? vocabByLesson(L.id) : all, 3, w);
-      // bảo đảm distractor không trùng nghĩa/chữ
-      const ds = pool.filter((d) => d.hz !== w.hz && d.vi !== w.vi);
-      while (ds.length < 3) { const d = sample(all, 1, w)[0]; if (!ds.includes(d) && d.hz !== w.hz) ds.push(d); }
+      // đáp án nhiễu không trùng chữ, nghĩa; câu nghe thì không đồng âm (他 / 她)
+      const snd = (d) => d.py.normalize("NFC").toLowerCase().replace(/[\s'’]/g, "");
+      const ok = (d) => d.hz !== w.hz && d.vi !== w.vi && (type !== "listen" || snd(d) !== snd(w));
+      const ds = pool.filter(ok);
+      while (ds.length < 3) { const d = sample(all, 1, w)[0]; if (!ds.includes(d) && ok(d)) ds.push(d); }
       qs.push({ type, w, opts: shuffle([w, ...ds]) });
     });
     shuffle(L.sentences).slice(0, 4).forEach((s) => qs.push({ type: "order", s }));
@@ -402,7 +404,7 @@
   }
 
   // ---------- Ôn tập SRS ----------
-  const stripTone = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ü/g, "u").replace(/[\s'’\-\d]/g, "").toLowerCase();
+  const stripTone = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/v/gi, "u").replace(/[\s'’\-\d]/g, "").toLowerCase(); // ü đã thành u; bàn phím gõ ü bằng v (nver = nǚ'ér)
   const sylsOf = (py) => py.match(SYL) || [py];
   const TONE_MARKS = ["ā", "á", "ǎ", "à", "a"];
 
@@ -839,8 +841,8 @@
       html,
       after(el) {
         bindSpeak(el);
-        el.querySelector("#voice").onchange = (e) => { s.voice = e.target.value; Store.save(); };
-        el.querySelector("#rate").onchange = (e) => { s.rate = +e.target.value; Store.save(); };
+        el.querySelector("#voice").onchange = (e) => { Store.state.settings.voice = e.target.value; Store.save(); };
+        el.querySelector("#rate").onchange = (e) => { Store.state.settings.rate = +e.target.value; Store.save(); };
         el.querySelector("#light").onclick = () => App.setTheme("light");
         el.querySelector("#dark").onclick = () => App.setTheme("dark");
         el.querySelectorAll("[data-zh]").forEach((b) => b.onclick = () => { App.setZh(b.dataset.zh); el.querySelectorAll("[data-zh]").forEach((x) => (x.classList.toggle("btn-primary", x === b), x.setAttribute("aria-pressed", x === b))); });
@@ -901,14 +903,16 @@
         tog(el.querySelector("#t-py"), "no-py", "Hiện pinyin", "Ẩn pinyin");
         tog(el.querySelector("#t-vi"), "no-vi", "Hiện bản dịch", "Ẩn bản dịch");
         // chỉ dựng nội dung khi mở, trang ~120 đoạn vẫn nhẹ
+        let speaking = null; // đoạn đang đọc; gập lại thì dừng
         dl.querySelectorAll("details").forEach((d) => d.addEventListener("toggle", () => {
           const body = d.querySelector(".dlg-body");
+          if (!d.open && speaking === d) { speaking = null; TTS.stop(); }
           if (!d.open || body.childElementCount) return;
           const L = list[+d.dataset.i];
           body.innerHTML = L.dialogue.map((x) => sentenceHtml(x[1], x[2], x[3], x[0])).join("") +
             `<div class="row dlg-actions"><button class="btn btn-sm" data-play>${ic("play")} Nghe cả đoạn</button><a class="btn btn-sm" href="#/lesson/${L.id}/dialogue">Mở bài học ${ic("next")}</a></div>`;
           bindSpeak(body);
-          body.querySelector("[data-play]").onclick = () => { let i = 0; const go = () => { if (i < L.dialogue.length && d.open) TTS.speak(L.dialogue[i++][1], { onend: () => setTimeout(go, 500) }); }; go(); };
+          body.querySelector("[data-play]").onclick = () => { speaking = d; TTS.speakAll(L.dialogue.map((x) => x[1]), 500); };
         }));
         const first = dl.querySelector("details"); if (first) first.open = true;
       },

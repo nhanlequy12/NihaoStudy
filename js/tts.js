@@ -16,7 +16,19 @@
     return voices.find((v) => /Xiaoxiao|Yunxi|Xiaoyi/i.test(v.name)) || voices.find((v) => /Google/i.test(v.name)) || voices.find((v) => /zh-CN/i.test(v.lang)) || voices[0] || null;
   }
 
-  function speak(text, opts = {}) {
+  // Mỗi lần phát mới hoặc dừng đều đổi lượt, để chuỗi đang đọc dở biết mà ngừng (kể cả lúc đang nghỉ giữa hai câu)
+  let turn = 0;
+  function stop() { turn++; if (window.speechSynthesis) speechSynthesis.cancel(); }
+  function speak(text, opts) { turn++; say(text, opts); }
+  // Đọc lần lượt nhiều câu, nghỉ gap ms giữa hai câu
+  function speakAll(texts, gap) {
+    const me = ++turn;
+    let i = 0;
+    const next = () => { if (me === turn && i < texts.length) say(texts[i++], { onend: () => setTimeout(next, gap) }); };
+    next();
+  }
+
+  function say(text, opts = {}) {
     if (!window.speechSynthesis) { toast("Trình duyệt không hỗ trợ phát âm"); return; }
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
@@ -45,5 +57,5 @@
     return r;
   }
 
-  window.TTS = { speak, recognize, get voices() { return voices; }, pickVoice };
+  window.TTS = { speak, speakAll, stop, recognize, get voices() { return voices; }, pickVoice };
 })();

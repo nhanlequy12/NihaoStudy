@@ -161,7 +161,7 @@
   }
 
   function nextSection(box) {
-    if (window.speechSynthesis) speechSynthesis.cancel();
+    TTS.stop();
     if (cur.si + 1 < cur.exam.sections.length) { beginSection(cur.si + 1); render(box); }
     else { cur.finished = true; cur.endedAt = Date.now(); clearInterval(tick.t); save(); results(box); }
   }
@@ -174,10 +174,7 @@
     const used = cur.plays[x.gkey] || 0;
     if (used >= max) return;
     cur.plays[x.gkey] = used + 1;
-    const lines = x.g.audio.map((l) => l[1]);
-    let i = 0;
-    const go = () => { if (i < lines.length) TTS.speak(lines[i++], { onend: () => setTimeout(go, 450) }); };
-    go();
+    TTS.speakAll(x.g.audio.map((l) => l[1]), 450);
     if (btn) { btn.innerHTML = `${ic("volume")} Nghe (còn ${max - cur.plays[x.gkey]} lần)`; btn.disabled = cur.plays[x.gkey] >= max; }
   }
 
@@ -210,7 +207,7 @@
       <div class="row between mt"><button class="btn" id="prev" ${posInSec <= 0 ? "disabled" : ""}>${ic("back")} Câu trước</button>
         ${posInSec < inSec.length - 1 ? `<button class="btn btn-primary" id="next">Câu tiếp ${ic("next")}</button>` : `<button class="btn btn-primary" id="submit">${cur.si + 1 < E.sections.length ? "Nộp phần này" : "Nộp bài"}</button>`}</div>
       <div class="qnav">${inSec.map((y) => `<button class="${answered(y) ? "done" : ""} ${y === x ? "cur" : ""}" data-no="${y.it.no}">${y.it.no}</button>`).join("")}</div></div>`;
-    const go = (i) => { cur.idx = i; render(box); };
+    const go = (i) => { if (cur.items[i].gkey !== x.gkey) TTS.stop(); cur.idx = i; render(box); }; // các câu cùng nhóm dùng chung đoạn nghe
     box.querySelector("#py").onchange = (e) => { cur.showPy = e.target.checked; render(box); };
     const pb = box.querySelector("#play"); if (pb) pb.onclick = () => playGroup(x, pb);
     box.querySelectorAll(".option[data-k]").forEach((b) => b.onclick = () => { cur.answers[it.no] = +b.dataset.k; render(box); });
@@ -220,8 +217,9 @@
     const nx = box.querySelector("#next"); if (nx) nx.onclick = () => go(cur.items.indexOf(inSec[posInSec + 1]));
     const sb = box.querySelector("#submit");
     if (sb) sb.onclick = async () => {
-      const left = inSec.filter((y) => !answered(y)).length;
+      const si = cur.si, left = inSec.filter((y) => !answered(y)).length;
       if (left && !(await uiConfirm(`Còn <b>${left} câu</b> chưa làm trong phần này. Nộp rồi thì không quay lại được.`, { title: "Nộp phần này?", okText: "Nộp", cancelText: "Làm tiếp" }))) return;
+      if (cur.si !== si || cur.finished) return; // hết giờ trong lúc hộp hỏi đang mở: phần này đã tự nộp
       nextSection(box);
     };
     box.querySelectorAll("[data-no]").forEach((b) => b.onclick = () => go(cur.items.findIndex((y) => y.it.no === +b.dataset.no)));
@@ -307,7 +305,7 @@
       ["Unihan (Unicode Consortium)", "Số nét, bộ thủ + số nét, âm đọc của chữ Hán", "Unicode License v3", "Giữ thông báo bản quyền Unicode khi phân phối lại.", "https://www.unicode.org/charts/unihan.html"],
       ["Make Me a Hanzi – dictionary.txt (Shaunak Kishore)", "Phân tách chữ, bộ thủ, gợi ý nguồn gốc chữ", "LGPL-3.0 trở lên", "Để thành tệp riêng (data/hsk/chars-makemeahanzi.json); bản sửa đổi phải giữ LGPL.", "https://github.com/skishore/makemeahanzi"],
       ["Make Me a Hanzi – graphics.txt / Hanzi Writer data", "Thứ tự nét, nét chữ dạng SVG (luyện viết)", "Arphic Public License", "Tệp riêng (data/hsk/chars-strokes-makemeahanzi.json) kèm văn bản giấy phép (data/licenses/).", "https://github.com/chanind/hanzi-writer-data"],
-      ["Hanzi Writer (David Chanin)", "Thư viện hoạt hình và kiểm tra nét khi luyện viết", "MIT", "Tải từ CDN, giữ nguyên thông báo bản quyền.", "https://hanziwriter.org"],
+      ["Hanzi Writer (David Chanin)", "Thư viện hoạt hình và kiểm tra nét khi luyện viết", "MIT", "Tệp riêng (js/hanzi-writer.min.js) kèm văn bản giấy phép (data/licenses/).", "https://hanziwriter.org"],
     ];
     const html = `<h1>Nguồn dữ liệu và giấy phép</h1>
       <p class="subtitle">Nǐ hǎo dùng các bộ dữ liệu mở dưới đây, tải trực tiếp từ nơi phát hành (không thu thập từ website khác). Nghĩa tiếng Việt có nhãn Nǐ hǎo, âm Hán Việt, câu ví dụ, ${LESSONS.length} bài học HSK 2.0, ${H3.lessons.length} bài bổ sung HSK 3.0, bài đọc và các đề luyện do Nǐ hǎo tự biên soạn. Đề luyện chỉ theo cấu trúc đề chính thức, không sao chép câu hỏi của bất kỳ đề hay website nào.</p>

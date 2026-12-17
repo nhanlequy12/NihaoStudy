@@ -66,7 +66,7 @@
         ${sp.sections.flatMap((s) => s.parts.map((p, i) => `<tr>${i === 0 ? `<td rowspan="${s.parts.length}"><b>${esc(s.name)}</b><br><span class="small muted">${esc(s.vi)}</span></td>` : ""}<td><b>${esc(p.name)}</b> <span class="small muted">${esc(p.vi)}</span></td><td>${p.n}<span class="unit"> câu</span></td>${i === 0 ? `<td rowspan="${s.parts.length}">${s.minutes} phút</td>` : ""}</tr>`)).join("")}
         </tbody></table></div></div>`;
     box.querySelector("#start").onclick = () => {
-      current = { level, exam: Exam.generate(level), si: 0, qi: 0, finished: false, startedAt: Date.now(), timerId: null, deadline: 0, seq: 0 };
+      current = { level, exam: Exam.generate(level), si: 0, qi: 0, finished: false, startedAt: Date.now(), timerId: null, deadline: 0 };
       current.deadline = Date.now() + current.exam.sections[0].minutes * 60000;
       render(box); startTimer(box);
     };
@@ -76,7 +76,7 @@
     clearInterval(current.timerId);
     current.timerId = setInterval(() => {
       const t = box.querySelector("#timer");
-      if (!t) { clearInterval(current.timerId); return; }
+      if (!t || !box.isConnected) { clearInterval(current.timerId); return; } // đã rời trang: quay lại mới tính giờ và nộp tiếp
       const left = current.deadline - Date.now();
       t.textContent = mmss(left);
       t.classList.toggle("danger", left < 60000);
@@ -84,17 +84,6 @@
     }, 1000);
   }
 
-  // Phát chuỗi câu nghe, cách nhau 600 ms
-  function playSeq(texts, it, box) {
-    const seq = ++current.seq;
-    speechSynthesis && speechSynthesis.cancel();
-    let i = 0;
-    const go = () => {
-      if (seq !== current.seq || i >= texts.length) { if (seq === current.seq) updatePlayBtn(box, it); return; }
-      TTS.speak(texts[i++], { onend: () => setTimeout(go, 600) });
-    };
-    go();
-  }
   function updatePlayBtn(box, it) {
     const b = box.querySelector("#play"); if (!b) return;
     b.disabled = it.playsLeft <= 0;
@@ -162,9 +151,10 @@
       ${qi + 1 < sec.items.length ? `<div class="center mt"><button class="btn btn-sm btn-ghost" id="submit2">Nộp phần này ngay</button></div>` : ""}`;
 
     // Sự kiện
-    box.querySelectorAll("[data-q]").forEach((b) => b.onclick = () => { current.qi = +b.dataset.q; render(box); });
-    const prev = box.querySelector("#prev"); if (prev) prev.onclick = () => { current.qi--; render(box); };
-    const next = box.querySelector("#next"); if (next) next.onclick = () => { current.qi++; render(box); };
+    const go = (k) => { if (k !== qi) TTS.stop(); current.qi = k; render(box); };
+    box.querySelectorAll("[data-q]").forEach((b) => b.onclick = () => go(+b.dataset.q));
+    const prev = box.querySelector("#prev"); if (prev) prev.onclick = () => go(qi - 1);
+    const next = box.querySelector("#next"); if (next) next.onclick = () => go(qi + 1);
     box.querySelectorAll("#submit, #submit2").forEach((b) => b.onclick = () => submitSection(box));
     box.querySelectorAll("[data-tf]").forEach((b) => b.onclick = () => { it.user = b.dataset.tf === "1"; render(box); });
     box.querySelectorAll(".options [data-k]").forEach((b) => b.onclick = () => { it.user = +b.dataset.k; render(box); });
@@ -187,11 +177,11 @@
     if (it.listening) {
       if (it.playsLeft == null) it.playsLeft = sp.plays;
       const play = box.querySelector("#play");
-      const doPlay = () => { if (it.playsLeft <= 0) return; it.playsLeft--; updatePlayBtn(box, it); playSeq(it.audio, it, box); };
+      const doPlay = () => { if (it.playsLeft <= 0) return; it.playsLeft--; updatePlayBtn(box, it); TTS.speakAll(it.audio, 600); };
       play.onclick = doPlay;
       updatePlayBtn(box, it);
       if (!it.autoPlayed) { it.autoPlayed = true; doPlay(); }
-    } else { speechSynthesis && speechSynthesis.cancel(); current.seq++; }
+    }
   }
 
   async function submitSection(box, force) {
@@ -199,7 +189,8 @@
     const sec = exam.sections[si];
     const left = sec.items.filter((x) => x.user == null || x.user === "").length;
     if (!force && left && !(await uiConfirm(`Còn <b>${left} câu</b> chưa trả lời. Nộp rồi thì không quay lại phần này được.`, { title: `Nộp phần ${sec.vi}?`, okText: "Nộp phần này", cancelText: "Làm tiếp" }))) return;
-    speechSynthesis && speechSynthesis.cancel(); current.seq++;
+    if (current.exam !== exam || current.si !== si || current.finished) return; // hết giờ trong lúc hộp hỏi đang mở: phần này đã tự nộp
+    TTS.stop();
     sec.usedMs = Math.min(sec.minutes * 60000, sec.minutes * 60000 - (current.deadline - Date.now()));
     if (si + 1 < exam.sections.length) {
       current.si++; current.qi = 0;

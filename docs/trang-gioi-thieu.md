@@ -33,7 +33,7 @@ Khi đổi chữ Hán hoặc thêm chữ mới, thêm chữ đó vào tham số 
 
 | Cũ (app) | Ở đâu | Mới (trang giới thiệu) |
 |---|---|---|
-| Hoạt hình thứ tự nét (Hanzi Writer, tải CDN) | Luyện viết | Hero: 你好 tự viết từng nét, SVG nhúng sẵn, chỉ dùng `transform`, có nút viết lại |
+| Hoạt hình thứ tự nét (Hanzi Writer) | Luyện viết | Hero: 你好 tự viết từng nét, SVG nhúng sẵn, chỉ dùng `transform`, có nút viết lại |
 | Thẻ chữ lật, `reveal` 160ms | Ôn tập | Khối Ôn tập: lật thẻ, mặt sau hiện so le |
 | Vuốt thẻ trái/phải, bật về | Ôn tập | Khối Ôn tập: vuốt được bằng tay và chuột, có nút thay thế |
 | `shake` ±3px 180ms, `fb-in` 120ms | Câu trả lời sai, phản hồi | Câu đố thanh điệu |

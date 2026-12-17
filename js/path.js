@@ -634,9 +634,9 @@
         el.querySelectorAll("[data-tab]").forEach((b) => (b.onclick = () => (location.hash = `#/step/${x.id}/${b.dataset.tab}`)));
         bindSpeak(el);
         const pa = el.querySelector("#play-all");
-        if (pa) pa.onclick = () => { let k = 0; const go = () => { if (k < words.length) TTS.speak(words[k++].hz, { onend: () => setTimeout(go, 400) }); }; go(); };
+        if (pa) pa.onclick = () => TTS.speakAll(words.map((w) => w.hz), 400);
         const pd = el.querySelector("#play-dialog");
-        if (pd) pd.onclick = () => { let k = 0; const go = () => { if (k < L.dialogue.length) TTS.speak(L.dialogue[k++][1], { onend: () => setTimeout(go, 500) }); }; go(); };
+        if (pd) pd.onclick = () => TTS.speakAll(L.dialogue.map((d) => d[1]), 500);
         const tv = el.querySelector("#toggle-vi");
         if (tv) tv.onclick = () => el.querySelectorAll("#dialog .vi, #dialog .py").forEach((y) => y.classList.toggle("hidden"));
         // công cụ luyện tập: chọn sẵn cấp HSK của giai đoạn (giữ các lựa chọn khác của lần trước)

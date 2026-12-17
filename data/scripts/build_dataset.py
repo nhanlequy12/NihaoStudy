@@ -62,10 +62,10 @@ def load_authored_vi():
             try:
                 w = json.loads(line)
             except json.JSONDecodeError as e:
-                print(f"  ! bỏ qua {os.path.basename(f)}:{n}: {e}", file=sys.stderr)
-                continue
-            if w.get("hz") and w.get("vi"):
-                res.setdefault(w["hz"], dict(w, _file=os.path.basename(f)))
+                sys.exit(f"Dừng: {os.path.basename(f)}:{n} không phải JSON hợp lệ: {e}")
+            if not (w.get("hz") and w.get("vi")):
+                sys.exit(f"Dừng: {os.path.basename(f)}:{n} thiếu hz hoặc vi")
+            res.setdefault(w["hz"], dict(w, _file=os.path.basename(f)))
     return res
 
 
@@ -75,7 +75,7 @@ def load_unihan(raw):
     for f in ("Unihan_IRGSources.txt", "Unihan_RadicalStrokeCounts.txt", "Unihan_Readings.txt", "Unihan_DictionaryLikeData.txt"):
         p = os.path.join(raw, "unihan", f)
         if not os.path.exists(p):
-            continue
+            sys.exit(f"Dừng: thiếu {p}, chạy data/scripts/fetch_sources.sh")
         for line in open(p, encoding="utf-8"):
             if line.startswith("#") or not line.strip():
                 continue
@@ -155,8 +155,7 @@ def load_syllabus(raw):
     """Đề cương HSK 2025 (do extract_syllabus_2025.py tạo). Gộp các nghĩa (本1, 本2…) về một từ, lấy cấp thấp nhất."""
     p = os.path.join(raw, "hsk-syllabus-2025.json")
     if not os.path.exists(p):
-        print("  ! chưa có hsk-syllabus-2025.json: chạy extract_syllabus_2025.py", file=sys.stderr)
-        return {}
+        sys.exit(f"Dừng: thiếu {p} (không có thì mất hết từ HSK 3.0), chạy extract_syllabus_2025.py")
     res = {}
     for r in json.load(open(p, encoding="utf-8")):
         cur = res.get(r["hz"])
@@ -175,8 +174,7 @@ def load_cedict(raw, name="cedict.txt.gz", key="en"):
     rx = re.compile(r"^(\S+) (\S+) \[([^\]]+)\] /(.+)/$")
     path = os.path.join(raw, name)
     if not os.path.exists(path):
-        print(f"  ! thiếu {name}", file=sys.stderr)
-        return res
+        sys.exit(f"Dừng: thiếu {path}, chạy data/scripts/fetch_sources.sh")
     opener = gzip.open if name.endswith(".gz") else open
     with opener(path, "rt", encoding="utf-8") as f:
         for line in f:
@@ -224,6 +222,7 @@ OLD_TONE = dict(zip("oà oá oả oã oạ oè oé oẻ oẽ oẹ uỳ uý uỷ 
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")  # Windows mặc định cp1252, in tiếng Việt là lỗi
+    sys.stderr.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("--raw", default=os.path.join(ROOT, "data", "raw"))
     ap.add_argument("--no-cedict", action="store_true", help="không đưa nghĩa tiếng Anh CC-CEDICT vào đầu ra")

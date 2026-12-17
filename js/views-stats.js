@@ -4,8 +4,7 @@
   const DAY = 86400000;
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmt = (n) => Number(n || 0).toLocaleString("vi-VN");
-  // Khóa ngày giống Store.today() (ISO, theo UTC) để khớp với nhật ký Store.state.log
-  const dayKey = (back) => new Date(Date.now() - back * DAY).toISOString().slice(0, 10);
+  const dayKey = (back) => Store.today(new Date(Date.now() - back * DAY)); // cùng khóa với nhật ký Store.state.log
   const ddmm = (k) => `${+k.slice(8, 10)}/${+k.slice(5, 7)}`;
   // Cấp HSK 2.0 của một từ (giống views.js)
   const levelOfId = (id) => (id <= 12 ? 1 : id <= 24 ? 2 : id <= 44 ? 3 : id <= 84 ? 4 : id <= 149 ? 5 : 6);

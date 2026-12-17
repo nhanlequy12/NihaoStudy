@@ -21,6 +21,8 @@
     return c.length >= 2 ? c : [...new Set(all.filter((x) => !STOP.has(x)))];
   };
   const negOf = (s) => NEG.test(s.replace(NEG_FALSE, " "));
+  // Câu gốc có từ phủ định không (bỏ 特别, 不过, 差不多… không mang ý phủ định)
+  const zhNeg = (zh) => /[不没别无未禁]/.test(zh.replace(/[特区级分性告个差识类派]别|别[人的墅]|不[过但仅管论]|无论|差不多/g, ""));
 
   function glossesOf(w) {
     return String(w.vi || "").split(/[,;，；]/).map((g) => g.replace(/\(.*?\)/g, " ").replace(/…|\.\.\./g, " ").trim()).filter((g) => g.length > 0);
@@ -37,11 +39,12 @@
     const negM = negOf(model), negA = negOf(ans);
     let verdict, why = [];
     if (!ans) { verdict = "wrong"; why.push("Chưa nhập bản dịch."); }
-    else if (negM !== negA) { verdict = "wrong"; why.push(negM ? "Câu gốc có ý phủ định (不 / 没 / 别…) nhưng bản dịch chưa có." : "Bản dịch có ý phủ định mà câu gốc không có."); }
+    else if (negM !== negA && zhNeg(item.zh) === negM) { // bản mẫu không theo sát câu gốc (不错 → "ngon", 吗 → "…không?") thì không xét
+      verdict = "wrong"; why.push(negM ? "Câu gốc có ý phủ định (不 / 没 / 别…) nhưng bản dịch chưa có." : "Bản dịch có ý phủ định mà câu gốc không có."); }
     else if (M.length <= 2 ? recall === 1 : recall >= 0.75 || (recall >= 0.6 && keyOk)) verdict = "right";
     else if (recall >= 0.35 || keyOk) verdict = "close";
     else verdict = "wrong";
-    if (verdict !== "right" && ans && negM === negA) {
+    if (verdict !== "right" && ans && !why.length) {
       if (!keyOk) why.push(`Chưa thấy nghĩa của từ trọng tâm ${item.word.hz} (${item.word.vi}).`);
       why.push(`Khớp ${hit.length}/${M.length} ý trong bản dịch mẫu.`);
     }

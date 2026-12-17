@@ -231,7 +231,7 @@
       };
       box.querySelector("#check").onclick = check;
       App.keyHandler = (e) => {
-        if (e.key === "Enter") { const n = box.querySelector("#next"); n ? n.click() : check(); return; }
+        if (e.key === "Enter") { e.preventDefault(); const n = box.querySelector("#next"); n ? n.click() : check(); return; }
         if (done) return;
         if (e.key === "Backspace") { e.preventDefault(); if (answer.length) move(answer[answer.length - 1], false); return; }
         if (/^[1-9]$/.test(e.key)) { const inBank = it.order.filter((k) => !answer.includes(k)); const k = inBank[+e.key - 1]; if (k != null) move(k, true); }

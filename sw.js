@@ -2,7 +2,7 @@
 // - Lúc cài: đọc index.html, lấy mọi <script src> và <link href> rồi lưu sẵn (không cần danh sách tay).
 // - Tệp cùng nguồn: lấy từ bộ nhớ đệm trước, đồng thời tải bản mới ở nền (stale-while-revalidate).
 // - Điều hướng (mở trang): trả index.html trong bộ nhớ đệm khi mất mạng.
-// - CDN (Hanzi Writer, dữ liệu nét chữ, Google Fonts): lưu khi dùng, để chữ đã xem vẫn luyện viết được khi offline.
+// - CDN (dữ liệu nét chữ, Google Fonts): lưu khi dùng, để chữ đã xem vẫn luyện viết được khi offline.
 // Đổi VERSION khi sửa chính tệp này (hoặc muốn ép tải lại toàn bộ); nội dung js/css tự cập nhật qua stale-while-revalidate.
 const VERSION = "v4";
 const SHELL = "nihao-shell-" + VERSION;
