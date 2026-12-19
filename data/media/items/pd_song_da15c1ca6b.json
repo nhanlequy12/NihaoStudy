@@ -1,0 +1,1031 @@
+{
+  "schema_version": "1.1",
+  "content_id": "pd_song_da15c1ca6b",
+  "title": "静夜思 (Tĩnh Dạ Tứ · Thơ Lý Bạch phổ nhạc)",
+  "content_type": "song",
+  "topic": "Thơ & Dân ca",
+  "artist": "Lý Bạch (Đường triều · Public Domain)",
+  "status": "published",
+  "source": {
+    "source_type": "official_embed",
+    "source_name": "YouTube · 漫合天颐Animation (Lời: Public Domain)",
+    "author": "Lý Bạch (Đường triều · Public Domain)",
+    "license": "YouTube Official IFrame Embed · Lời bài hát/thơ thuộc Public Domain",
+    "source_url": "https://www.youtube.com/watch?v=FcGW_6t59CY",
+    "permission_proof": "",
+    "embed_platform": "youtube",
+    "embed_id": "FcGW_6t59CY",
+    "thumbnail_url": "https://i.ytimg.com/vi/FcGW_6t59CY/hqdefault.jpg"
+  },
+  "media_url": "",
+  "media_filename": "",
+  "duration": 31.0,
+  "asr_engine": "public_domain_lyrics",
+  "translation_engine": "nihao-authored",
+  "subtitle_mode": "full",
+  "created_at": "2026-12-18T06:51:09+00:00",
+  "updated_at": "2026-12-18T07:29:59+00:00",
+  "stats": {
+    "total_words": 10,
+    "total_segments": 4,
+    "low_confidence_words": 0,
+    "low_confidence_segments": 0,
+    "pinyin_engine": "pypinyin+g2pW",
+    "hsk_estimate": {
+      "estimated_level": 6,
+      "coverage": 0.3,
+      "distribution": {
+        "5": 2,
+        "7": 1
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start": 5.0,
+      "end": 11.0,
+      "zh": "床前明月光，",
+      "pinyin": "chuáng qián míng yuè guāng",
+      "pinyin_base": "chuáng qián míng yuè guāng",
+      "vi": "Trước giường ánh trăng sáng,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "words": [
+        {
+          "index": 0,
+          "hanzi": "床前",
+          "pinyin": "chuáng qián",
+          "pinyin_base": "chuáng qián",
+          "chars": [
+            {
+              "char": "床",
+              "pinyin": "chuáng",
+              "pinyin_base": "chuáng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "前",
+              "pinyin": "qián",
+              "pinyin_base": "qián",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 5.0,
+          "end": 7.0,
+          "segment_id": 0,
+          "sentence_zh": "床前明月光，",
+          "sentence_vi": "Trước giường ánh trăng sáng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "sàng tiền",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 1,
+          "hanzi": "明月光",
+          "pinyin": "míng yuè guāng",
+          "pinyin_base": "míng yuè guāng",
+          "chars": [
+            {
+              "char": "明",
+              "pinyin": "míng",
+              "pinyin_base": "míng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "月",
+              "pinyin": "yuè",
+              "pinyin_base": "yuè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "光",
+              "pinyin": "guāng",
+              "pinyin_base": "guāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 7.0,
+          "end": 10.0,
+          "segment_id": 0,
+          "sentence_zh": "床前明月光，",
+          "sentence_vi": "Trước giường ánh trăng sáng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "minh nguyệt quang",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 2,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 10.0,
+          "end": 11.0,
+          "segment_id": 0,
+          "sentence_zh": "床前明月光，",
+          "sentence_vi": "Trước giường ánh trăng sáng,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 11.5,
+      "end": 17.5,
+      "zh": "疑是地上霜。",
+      "pinyin": "yí shì dì shàng shuāng",
+      "pinyin_base": "yí shì dì shàng shuāng",
+      "vi": "Ngỡ là sương phủ mặt đất.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "words": [
+        {
+          "index": 3,
+          "hanzi": "疑是",
+          "pinyin": "yí shì",
+          "pinyin_base": "yí shì",
+          "chars": [
+            {
+              "char": "疑",
+              "pinyin": "yí",
+              "pinyin_base": "yí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "是",
+              "pinyin": "shì",
+              "pinyin_base": "shì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 11.5,
+          "end": 13.5,
+          "segment_id": 1,
+          "sentence_zh": "疑是地上霜。",
+          "sentence_vi": "Ngỡ là sương phủ mặt đất.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nghi thị",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 4,
+          "hanzi": "地上",
+          "pinyin": "dì shàng",
+          "pinyin_base": "dì shàng",
+          "chars": [
+            {
+              "char": "地",
+              "pinyin": "dì",
+              "pinyin_base": "dì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 13.5,
+          "end": 15.5,
+          "segment_id": 1,
+          "sentence_zh": "疑是地上霜。",
+          "sentence_vi": "Ngỡ là sương phủ mặt đất.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "địa thượng",
+          "meaning_vi": "trên mặt đất, dưới đất, trên sàn",
+          "meaning_en": "on the ground; on the floor",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 5,
+          "hanzi": "霜",
+          "pinyin": "shuāng",
+          "pinyin_base": "shuāng",
+          "chars": [
+            {
+              "char": "霜",
+              "pinyin": "shuāng",
+              "pinyin_base": "shuāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 15.5,
+          "end": 16.5,
+          "segment_id": 1,
+          "sentence_zh": "疑是地上霜。",
+          "sentence_vi": "Ngỡ là sương phủ mặt đất.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "sương",
+          "meaning_vi": "sương giá; bột trắng hoặc kem phủ trên bề mặt; lớp phủ kem; kem (dưỡng da)",
+          "meaning_en": "frost; white powder or cream spread over a surface; frosting; (skin) cream",
+          "hsk_level": 7,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 6,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 16.5,
+          "end": 17.5,
+          "segment_id": 1,
+          "sentence_zh": "疑是地上霜。",
+          "sentence_vi": "Ngỡ là sương phủ mặt đất.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 18.0,
+      "end": 24.0,
+      "zh": "举头望明月，",
+      "pinyin": "jǔ tóu wàng míng yuè",
+      "pinyin_base": "jǔ tóu wàng míng yuè",
+      "vi": "Ngẩng đầu ngắm vầng trăng sáng,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "words": [
+        {
+          "index": 7,
+          "hanzi": "举头",
+          "pinyin": "jǔ tóu",
+          "pinyin_base": "jǔ tóu",
+          "chars": [
+            {
+              "char": "举",
+              "pinyin": "jǔ",
+              "pinyin_base": "jǔ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "头",
+              "pinyin": "tóu",
+              "pinyin_base": "tóu",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 18.0,
+          "end": 20.0,
+          "segment_id": 2,
+          "sentence_zh": "举头望明月，",
+          "sentence_vi": "Ngẩng đầu ngắm vầng trăng sáng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "cử đầu",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 8,
+          "hanzi": "望明月",
+          "pinyin": "wàng míng yuè",
+          "pinyin_base": "wàng míng yuè",
+          "chars": [
+            {
+              "char": "望",
+              "pinyin": "wàng",
+              "pinyin_base": "wàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "明",
+              "pinyin": "míng",
+              "pinyin_base": "míng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "月",
+              "pinyin": "yuè",
+              "pinyin_base": "yuè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 20.0,
+          "end": 23.0,
+          "segment_id": 2,
+          "sentence_zh": "举头望明月，",
+          "sentence_vi": "Ngẩng đầu ngắm vầng trăng sáng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "vọng minh nguyệt",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 9,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 23.0,
+          "end": 24.0,
+          "segment_id": 2,
+          "sentence_zh": "举头望明月，",
+          "sentence_vi": "Ngẩng đầu ngắm vầng trăng sáng,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 24.5,
+      "end": 31.0,
+      "zh": "低头思故乡。",
+      "pinyin": "dī tóu sī gù xiāng",
+      "pinyin_base": "dī tóu sī gù xiāng",
+      "vi": "Cúi đầu nhớ cố hương.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "words": [
+        {
+          "index": 10,
+          "hanzi": "低头",
+          "pinyin": "dī tóu",
+          "pinyin_base": "dī tóu",
+          "chars": [
+            {
+              "char": "低",
+              "pinyin": "dī",
+              "pinyin_base": "dī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "头",
+              "pinyin": "tóu",
+              "pinyin_base": "tóu",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 24.5,
+          "end": 26.667,
+          "segment_id": 3,
+          "sentence_zh": "低头思故乡。",
+          "sentence_vi": "Cúi đầu nhớ cố hương.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đê đầu",
+          "meaning_vi": "cúi đầu; chịu khuất phục",
+          "meaning_en": "to bow the head; to yield; to give in",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 11,
+          "hanzi": "思",
+          "pinyin": "sī",
+          "pinyin_base": "sī",
+          "chars": [
+            {
+              "char": "思",
+              "pinyin": "sī",
+              "pinyin_base": "sī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 26.667,
+          "end": 27.75,
+          "segment_id": 3,
+          "sentence_zh": "低头思故乡。",
+          "sentence_vi": "Cúi đầu nhớ cố hương.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tư",
+          "meaning_vi": "suy nghĩ; xem xét",
+          "meaning_en": "to think; to consider",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 12,
+          "hanzi": "故乡",
+          "pinyin": "gù xiāng",
+          "pinyin_base": "gù xiāng",
+          "chars": [
+            {
+              "char": "故",
+              "pinyin": "gù",
+              "pinyin_base": "gù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "乡",
+              "pinyin": "xiāng",
+              "pinyin_base": "xiāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 27.75,
+          "end": 29.917,
+          "segment_id": 3,
+          "sentence_zh": "低头思故乡。",
+          "sentence_vi": "Cúi đầu nhớ cố hương.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "cố hương",
+          "meaning_vi": "quê hương, cố hương",
+          "meaning_en": "home; homeland; native place; CL:個|个[ge4]",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 13,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 29.917,
+          "end": 31.0,
+          "segment_id": 3,
+          "sentence_zh": "低头思故乡。",
+          "sentence_vi": "Cúi đầu nhớ cố hương.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "hanzi": "床前",
+      "pinyin": "chuáng qián",
+      "pinyin_base": "chuáng qián",
+      "chars": [
+        {
+          "char": "床",
+          "pinyin": "chuáng",
+          "pinyin_base": "chuáng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "前",
+          "pinyin": "qián",
+          "pinyin_base": "qián",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 5.0,
+      "end": 7.0,
+      "segment_id": 0,
+      "sentence_zh": "床前明月光，",
+      "sentence_vi": "Trước giường ánh trăng sáng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "sàng tiền",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 1,
+      "hanzi": "明月光",
+      "pinyin": "míng yuè guāng",
+      "pinyin_base": "míng yuè guāng",
+      "chars": [
+        {
+          "char": "明",
+          "pinyin": "míng",
+          "pinyin_base": "míng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "月",
+          "pinyin": "yuè",
+          "pinyin_base": "yuè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "光",
+          "pinyin": "guāng",
+          "pinyin_base": "guāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 7.0,
+      "end": 10.0,
+      "segment_id": 0,
+      "sentence_zh": "床前明月光，",
+      "sentence_vi": "Trước giường ánh trăng sáng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "minh nguyệt quang",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 2,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 10.0,
+      "end": 11.0,
+      "segment_id": 0,
+      "sentence_zh": "床前明月光，",
+      "sentence_vi": "Trước giường ánh trăng sáng,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 3,
+      "hanzi": "疑是",
+      "pinyin": "yí shì",
+      "pinyin_base": "yí shì",
+      "chars": [
+        {
+          "char": "疑",
+          "pinyin": "yí",
+          "pinyin_base": "yí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "是",
+          "pinyin": "shì",
+          "pinyin_base": "shì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 11.5,
+      "end": 13.5,
+      "segment_id": 1,
+      "sentence_zh": "疑是地上霜。",
+      "sentence_vi": "Ngỡ là sương phủ mặt đất.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nghi thị",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 4,
+      "hanzi": "地上",
+      "pinyin": "dì shàng",
+      "pinyin_base": "dì shàng",
+      "chars": [
+        {
+          "char": "地",
+          "pinyin": "dì",
+          "pinyin_base": "dì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 13.5,
+      "end": 15.5,
+      "segment_id": 1,
+      "sentence_zh": "疑是地上霜。",
+      "sentence_vi": "Ngỡ là sương phủ mặt đất.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "địa thượng",
+      "meaning_vi": "trên mặt đất, dưới đất, trên sàn",
+      "meaning_en": "on the ground; on the floor",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 5,
+      "hanzi": "霜",
+      "pinyin": "shuāng",
+      "pinyin_base": "shuāng",
+      "chars": [
+        {
+          "char": "霜",
+          "pinyin": "shuāng",
+          "pinyin_base": "shuāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 15.5,
+      "end": 16.5,
+      "segment_id": 1,
+      "sentence_zh": "疑是地上霜。",
+      "sentence_vi": "Ngỡ là sương phủ mặt đất.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "sương",
+      "meaning_vi": "sương giá; bột trắng hoặc kem phủ trên bề mặt; lớp phủ kem; kem (dưỡng da)",
+      "meaning_en": "frost; white powder or cream spread over a surface; frosting; (skin) cream",
+      "hsk_level": 7,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 6,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 16.5,
+      "end": 17.5,
+      "segment_id": 1,
+      "sentence_zh": "疑是地上霜。",
+      "sentence_vi": "Ngỡ là sương phủ mặt đất.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 7,
+      "hanzi": "举头",
+      "pinyin": "jǔ tóu",
+      "pinyin_base": "jǔ tóu",
+      "chars": [
+        {
+          "char": "举",
+          "pinyin": "jǔ",
+          "pinyin_base": "jǔ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "头",
+          "pinyin": "tóu",
+          "pinyin_base": "tóu",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 18.0,
+      "end": 20.0,
+      "segment_id": 2,
+      "sentence_zh": "举头望明月，",
+      "sentence_vi": "Ngẩng đầu ngắm vầng trăng sáng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "cử đầu",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 8,
+      "hanzi": "望明月",
+      "pinyin": "wàng míng yuè",
+      "pinyin_base": "wàng míng yuè",
+      "chars": [
+        {
+          "char": "望",
+          "pinyin": "wàng",
+          "pinyin_base": "wàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "明",
+          "pinyin": "míng",
+          "pinyin_base": "míng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "月",
+          "pinyin": "yuè",
+          "pinyin_base": "yuè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 20.0,
+      "end": 23.0,
+      "segment_id": 2,
+      "sentence_zh": "举头望明月，",
+      "sentence_vi": "Ngẩng đầu ngắm vầng trăng sáng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "vọng minh nguyệt",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 9,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 23.0,
+      "end": 24.0,
+      "segment_id": 2,
+      "sentence_zh": "举头望明月，",
+      "sentence_vi": "Ngẩng đầu ngắm vầng trăng sáng,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 10,
+      "hanzi": "低头",
+      "pinyin": "dī tóu",
+      "pinyin_base": "dī tóu",
+      "chars": [
+        {
+          "char": "低",
+          "pinyin": "dī",
+          "pinyin_base": "dī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "头",
+          "pinyin": "tóu",
+          "pinyin_base": "tóu",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 24.5,
+      "end": 26.667,
+      "segment_id": 3,
+      "sentence_zh": "低头思故乡。",
+      "sentence_vi": "Cúi đầu nhớ cố hương.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đê đầu",
+      "meaning_vi": "cúi đầu; chịu khuất phục",
+      "meaning_en": "to bow the head; to yield; to give in",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 11,
+      "hanzi": "思",
+      "pinyin": "sī",
+      "pinyin_base": "sī",
+      "chars": [
+        {
+          "char": "思",
+          "pinyin": "sī",
+          "pinyin_base": "sī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 26.667,
+      "end": 27.75,
+      "segment_id": 3,
+      "sentence_zh": "低头思故乡。",
+      "sentence_vi": "Cúi đầu nhớ cố hương.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tư",
+      "meaning_vi": "suy nghĩ; xem xét",
+      "meaning_en": "to think; to consider",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 12,
+      "hanzi": "故乡",
+      "pinyin": "gù xiāng",
+      "pinyin_base": "gù xiāng",
+      "chars": [
+        {
+          "char": "故",
+          "pinyin": "gù",
+          "pinyin_base": "gù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "乡",
+          "pinyin": "xiāng",
+          "pinyin_base": "xiāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 27.75,
+      "end": 29.917,
+      "segment_id": 3,
+      "sentence_zh": "低头思故乡。",
+      "sentence_vi": "Cúi đầu nhớ cố hương.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "cố hương",
+      "meaning_vi": "quê hương, cố hương",
+      "meaning_en": "home; homeland; native place; CL:個|个[ge4]",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 13,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 29.917,
+      "end": 31.0,
+      "segment_id": 3,
+      "sentence_zh": "低头思故乡。",
+      "sentence_vi": "Cúi đầu nhớ cố hương.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    }
+  ]
+}

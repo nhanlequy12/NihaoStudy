@@ -1,0 +1,1562 @@
+{
+  "schema_version": "1.2",
+  "content_id": "meme_polyphone_04",
+  "title": "Meme chữ đa âm: 行 và 长 (多音字梗图)",
+  "content_type": "meme",
+  "topic": "Meme · Chữ đa âm",
+  "artist": "Nǐ hǎo",
+  "status": "published",
+  "source": {
+    "source_type": "self_created",
+    "source_name": "Nǐ hǎo Studio — Meme học chữ đa âm tự thiết kế",
+    "author": "Nǐ hǎo",
+    "license": "Tự sáng tác (chủ sở hữu toàn quyền)",
+    "source_url": "",
+    "permission_proof": "",
+    "embed_platform": null,
+    "embed_id": "",
+    "thumbnail_url": "data/media/assets/meme_polyphone_04.png",
+    "public_thumbnail_url": "data/media/assets/meme_polyphone_04.png"
+  },
+  "media_url": "data/media/assets/meme_polyphone_04.png",
+  "public_media_url": "data/media/assets/meme_polyphone_04.png",
+  "media_filename": "media.png",
+  "image_width": 900,
+  "image_height": 940,
+  "duration": 0.0,
+  "asr_engine": "PaddleOCR-PP-OCRv6 (Apache-2.0)",
+  "translation_engine": "Helsinki-NLP/opus-mt-zh-vi (Apache-2.0)",
+  "subtitle_mode": "full",
+  "created_at": "2026-12-18T08:56:49+00:00",
+  "updated_at": "2026-12-18T08:58:09+00:00",
+  "stats": {
+    "total_words": 19,
+    "total_segments": 3,
+    "low_confidence_words": 0,
+    "low_confidence_segments": 0,
+    "pinyin_engine": "pypinyin+g2pW",
+    "ocr_engine": "PaddleOCR-PP-OCRv6 (Apache-2.0)",
+    "hsk_estimate": {
+      "estimated_level": 3,
+      "coverage": 0.895,
+      "distribution": {
+        "1": 11,
+        "2": 1,
+        "3": 3,
+        "4": 2
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "银行很行，我却不行",
+      "pinyin": "yín háng hěn xíng wǒ què bù xíng",
+      "pinyin_base": "yín háng hěn háng wǒ què bù xíng",
+      "vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2222,
+        "y": 0.0979,
+        "w": 0.5556,
+        "h": 0.0702,
+        "polygon": [
+          [
+            0.2222,
+            0.0979
+          ],
+          [
+            0.7778,
+            0.0979
+          ],
+          [
+            0.7778,
+            0.1681
+          ],
+          [
+            0.2222,
+            0.1681
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 0,
+          "hanzi": "银行",
+          "pinyin": "yín háng",
+          "pinyin_base": "yín háng",
+          "chars": [
+            {
+              "char": "银",
+              "pinyin": "yín",
+              "pinyin_base": "yín",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "行",
+              "pinyin": "háng",
+              "pinyin_base": "háng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "银行很行，我却不行",
+          "sentence_vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ngân hàng",
+          "meaning_vi": "ngân hàng",
+          "meaning_en": "bank; CL:家[jia1],個|个[ge4]",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 1,
+          "hanzi": "很行",
+          "pinyin": "hěn xíng",
+          "pinyin_base": "hěn háng",
+          "chars": [
+            {
+              "char": "很",
+              "pinyin": "hěn",
+              "pinyin_base": "hěn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "行",
+              "pinyin": "xíng",
+              "pinyin_base": "háng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "银行很行，我却不行",
+          "sentence_vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ngận hành",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 2,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "银行很行，我却不行",
+          "sentence_vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 3,
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "chars": [
+            {
+              "char": "我",
+              "pinyin": "wǒ",
+              "pinyin_base": "wǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "银行很行，我却不行",
+          "sentence_vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ngã",
+          "meaning_vi": "tôi, mình",
+          "meaning_en": "I; me; my",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 4,
+          "hanzi": "却",
+          "pinyin": "què",
+          "pinyin_base": "què",
+          "chars": [
+            {
+              "char": "却",
+              "pinyin": "què",
+              "pinyin_base": "què",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "银行很行，我却不行",
+          "sentence_vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "khước",
+          "meaning_vi": "lại, nhưng lại (đứng sau chủ ngữ)",
+          "meaning_en": "old variant of 卻|却[que4]",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 5,
+          "hanzi": "不行",
+          "pinyin": "bù xíng",
+          "pinyin_base": "bù xíng",
+          "chars": [
+            {
+              "char": "不",
+              "pinyin": "bù",
+              "pinyin_base": "bù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "行",
+              "pinyin": "xíng",
+              "pinyin_base": "xíng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "银行很行，我却不行",
+          "sentence_vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "bất hành",
+          "meaning_vi": "không được, không ổn; kém, không giỏi; (khẩu ngữ) quá, lắm",
+          "meaning_en": "won't do; be out of the question; be no good; not work; not be capable",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "我长大了，头发也长了",
+      "pinyin": "wó zhǎng dà le tóu fa yě cháng le",
+      "pinyin_base": "wǒ zhǎng dà le tóu fā yě cháng le",
+      "vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2156,
+        "y": 0.6819,
+        "w": 0.5644,
+        "h": 0.0638,
+        "polygon": [
+          [
+            0.2156,
+            0.6819
+          ],
+          [
+            0.78,
+            0.6819
+          ],
+          [
+            0.78,
+            0.7457
+          ],
+          [
+            0.2156,
+            0.7457
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 6,
+          "hanzi": "我",
+          "pinyin": "wó",
+          "pinyin_base": "wǒ",
+          "chars": [
+            {
+              "char": "我",
+              "pinyin": "wó",
+              "pinyin_base": "wǒ",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "我长大了，头发也长了",
+          "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ngã",
+          "meaning_vi": "tôi, mình",
+          "meaning_en": "I; me; my",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 7,
+          "hanzi": "长大",
+          "pinyin": "zhǎng dà",
+          "pinyin_base": "zhǎng dà",
+          "chars": [
+            {
+              "char": "长",
+              "pinyin": "zhǎng",
+              "pinyin_base": "zhǎng",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "大",
+              "pinyin": "dà",
+              "pinyin_base": "dà",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "我长大了，头发也长了",
+          "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "trưởng đại",
+          "meaning_vi": "lớn lên, trưởng thành",
+          "meaning_en": "to grow up",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 8,
+          "hanzi": "了",
+          "pinyin": "le",
+          "pinyin_base": "le",
+          "chars": [
+            {
+              "char": "了",
+              "pinyin": "le",
+              "pinyin_base": "le",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "我长大了，头发也长了",
+          "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "liễu",
+          "meaning_vi": "rồi (trợ từ hoàn thành / thay đổi)",
+          "meaning_en": "(completed action marker); (modal particle indicating change of state, situation now); (modal particle intensifying preceding clause)",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 9,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "我长大了，头发也长了",
+          "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 10,
+          "hanzi": "头发",
+          "pinyin": "tóu fa",
+          "pinyin_base": "tóu fā",
+          "chars": [
+            {
+              "char": "头",
+              "pinyin": "tóu",
+              "pinyin_base": "tóu",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "发",
+              "pinyin": "fa",
+              "pinyin_base": "fā",
+              "tone": 5,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "我长大了，头发也长了",
+          "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đầu phát",
+          "meaning_vi": "tóc",
+          "meaning_en": "hair (on the head)",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 11,
+          "hanzi": "也",
+          "pinyin": "yě",
+          "pinyin_base": "yě",
+          "chars": [
+            {
+              "char": "也",
+              "pinyin": "yě",
+              "pinyin_base": "yě",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "我长大了，头发也长了",
+          "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "dã",
+          "meaning_vi": "cũng",
+          "meaning_en": "also; too; as well; (not ...) either; (used after a verbal or nominal expression X to indicate that X is an extreme or unexpected case) even (X); (literary) particle having functions similar to 啊[a5]",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 12,
+          "hanzi": "长",
+          "pinyin": "cháng",
+          "pinyin_base": "cháng",
+          "chars": [
+            {
+              "char": "长",
+              "pinyin": "cháng",
+              "pinyin_base": "cháng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "我长大了，头发也长了",
+          "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "trường",
+          "meaning_vi": "dài",
+          "meaning_en": "long; (bound form) length; (bound form) strong point; forte; (bound form) to be good at; (literary) surplus; spare (Taiwan pr. [zhang4])",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 13,
+          "hanzi": "了",
+          "pinyin": "le",
+          "pinyin_base": "le",
+          "chars": [
+            {
+              "char": "了",
+              "pinyin": "le",
+              "pinyin_base": "le",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "我长大了，头发也长了",
+          "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "liễu",
+          "meaning_vi": "rồi (trợ từ hoàn thành / thay đổi)",
+          "meaning_en": "(completed action marker); (modal particle indicating change of state, situation now); (modal particle intensifying preceding clause)",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "学中文的我：到底怎么读",
+      "pinyin": "xué zhōng wén de wǒ dào dí zěn me dú",
+      "pinyin_base": "xué zhōng wén de wǒ dào dǐ zěn me dú",
+      "vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2011,
+        "y": 0.8649,
+        "w": 0.5978,
+        "h": 0.0606,
+        "polygon": [
+          [
+            0.2011,
+            0.8649
+          ],
+          [
+            0.7989,
+            0.8649
+          ],
+          [
+            0.7989,
+            0.9255
+          ],
+          [
+            0.2011,
+            0.9255
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 14,
+          "hanzi": "学",
+          "pinyin": "xué",
+          "pinyin_base": "xué",
+          "chars": [
+            {
+              "char": "学",
+              "pinyin": "xué",
+              "pinyin_base": "xué",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "学中文的我：到底怎么读",
+          "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "học",
+          "meaning_vi": "học; bắt chước",
+          "meaning_en": "to learn; to study; to imitate; science; -ology",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 15,
+          "hanzi": "中文",
+          "pinyin": "zhōng wén",
+          "pinyin_base": "zhōng wén",
+          "chars": [
+            {
+              "char": "中",
+              "pinyin": "zhōng",
+              "pinyin_base": "zhōng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "文",
+              "pinyin": "wén",
+              "pinyin_base": "wén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "学中文的我：到底怎么读",
+          "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "trung văn",
+          "meaning_vi": "tiếng Trung",
+          "meaning_en": "Chinese language",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 16,
+          "hanzi": "的",
+          "pinyin": "de",
+          "pinyin_base": "de",
+          "chars": [
+            {
+              "char": "的",
+              "pinyin": "de",
+              "pinyin_base": "de",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "学中文的我：到底怎么读",
+          "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đích",
+          "meaning_vi": "của (trợ từ sở hữu)",
+          "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 17,
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "chars": [
+            {
+              "char": "我",
+              "pinyin": "wǒ",
+              "pinyin_base": "wǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "学中文的我：到底怎么读",
+          "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ngã",
+          "meaning_vi": "tôi, mình",
+          "meaning_en": "I; me; my",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 18,
+          "hanzi": "：",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "学中文的我：到底怎么读",
+          "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 19,
+          "hanzi": "到底",
+          "pinyin": "dào dí",
+          "pinyin_base": "dào dǐ",
+          "chars": [
+            {
+              "char": "到",
+              "pinyin": "dào",
+              "pinyin_base": "dào",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "底",
+              "pinyin": "dí",
+              "pinyin_base": "dǐ",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "学中文的我：到底怎么读",
+          "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đáo để",
+          "meaning_vi": "rốt cuộc (trong câu hỏi)",
+          "meaning_en": "finally; in the end; when all is said and done; after all; to the end; to the last",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 20,
+          "hanzi": "怎么",
+          "pinyin": "zěn me",
+          "pinyin_base": "zěn me",
+          "chars": [
+            {
+              "char": "怎",
+              "pinyin": "zěn",
+              "pinyin_base": "zěn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "么",
+              "pinyin": "me",
+              "pinyin_base": "me",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "学中文的我：到底怎么读",
+          "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "chẩm ma",
+          "meaning_vi": "thế nào, làm sao",
+          "meaning_en": "how?; what?; why?",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 21,
+          "hanzi": "读",
+          "pinyin": "dú",
+          "pinyin_base": "dú",
+          "chars": [
+            {
+              "char": "读",
+              "pinyin": "dú",
+              "pinyin_base": "dú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "学中文的我：到底怎么读",
+          "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "độc",
+          "meaning_vi": "đọc",
+          "meaning_en": "comma; phrase marked by pause",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "hanzi": "银行",
+      "pinyin": "yín háng",
+      "pinyin_base": "yín háng",
+      "chars": [
+        {
+          "char": "银",
+          "pinyin": "yín",
+          "pinyin_base": "yín",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "行",
+          "pinyin": "háng",
+          "pinyin_base": "háng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "银行很行，我却不行",
+      "sentence_vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ngân hàng",
+      "meaning_vi": "ngân hàng",
+      "meaning_en": "bank; CL:家[jia1],個|个[ge4]",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 1,
+      "hanzi": "很行",
+      "pinyin": "hěn háng",
+      "pinyin_base": "hěn háng",
+      "chars": [
+        {
+          "char": "很",
+          "pinyin": "hěn",
+          "pinyin_base": "hěn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "行",
+          "pinyin": "háng",
+          "pinyin_base": "háng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "银行很行，我却不行",
+      "sentence_vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ngận hành",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 2,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "银行很行，我却不行",
+      "sentence_vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 3,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pinyin_base": "wǒ",
+      "chars": [
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "银行很行，我却不行",
+      "sentence_vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ngã",
+      "meaning_vi": "tôi, mình",
+      "meaning_en": "I; me; my",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 4,
+      "hanzi": "却",
+      "pinyin": "què",
+      "pinyin_base": "què",
+      "chars": [
+        {
+          "char": "却",
+          "pinyin": "què",
+          "pinyin_base": "què",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "银行很行，我却不行",
+      "sentence_vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "khước",
+      "meaning_vi": "lại, nhưng lại (đứng sau chủ ngữ)",
+      "meaning_en": "old variant of 卻|却[que4]",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 5,
+      "hanzi": "不行",
+      "pinyin": "bù xíng",
+      "pinyin_base": "bù xíng",
+      "chars": [
+        {
+          "char": "不",
+          "pinyin": "bù",
+          "pinyin_base": "bù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "行",
+          "pinyin": "xíng",
+          "pinyin_base": "xíng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "银行很行，我却不行",
+      "sentence_vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "bất hành",
+      "meaning_vi": "không được, không ổn; kém, không giỏi; (khẩu ngữ) quá, lắm",
+      "meaning_en": "won't do; be out of the question; be no good; not work; not be capable",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 6,
+      "hanzi": "我",
+      "pinyin": "wó",
+      "pinyin_base": "wǒ",
+      "chars": [
+        {
+          "char": "我",
+          "pinyin": "wó",
+          "pinyin_base": "wǒ",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "我长大了，头发也长了",
+      "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ngã",
+      "meaning_vi": "tôi, mình",
+      "meaning_en": "I; me; my",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 7,
+      "hanzi": "长大",
+      "pinyin": "zhǎng dà",
+      "pinyin_base": "zhǎng dà",
+      "chars": [
+        {
+          "char": "长",
+          "pinyin": "zhǎng",
+          "pinyin_base": "zhǎng",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "大",
+          "pinyin": "dà",
+          "pinyin_base": "dà",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "我长大了，头发也长了",
+      "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "trưởng đại",
+      "meaning_vi": "lớn lên, trưởng thành",
+      "meaning_en": "to grow up",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 8,
+      "hanzi": "了",
+      "pinyin": "le",
+      "pinyin_base": "le",
+      "chars": [
+        {
+          "char": "了",
+          "pinyin": "le",
+          "pinyin_base": "le",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "我长大了，头发也长了",
+      "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "liễu",
+      "meaning_vi": "rồi (trợ từ hoàn thành / thay đổi)",
+      "meaning_en": "(completed action marker); (modal particle indicating change of state, situation now); (modal particle intensifying preceding clause)",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 9,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "我长大了，头发也长了",
+      "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 10,
+      "hanzi": "头发",
+      "pinyin": "tóu fā",
+      "pinyin_base": "tóu fā",
+      "chars": [
+        {
+          "char": "头",
+          "pinyin": "tóu",
+          "pinyin_base": "tóu",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "发",
+          "pinyin": "fā",
+          "pinyin_base": "fā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "我长大了，头发也长了",
+      "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đầu phát",
+      "meaning_vi": "tóc",
+      "meaning_en": "hair (on the head)",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 11,
+      "hanzi": "也",
+      "pinyin": "yě",
+      "pinyin_base": "yě",
+      "chars": [
+        {
+          "char": "也",
+          "pinyin": "yě",
+          "pinyin_base": "yě",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "我长大了，头发也长了",
+      "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "dã",
+      "meaning_vi": "cũng",
+      "meaning_en": "also; too; as well; (not ...) either; (used after a verbal or nominal expression X to indicate that X is an extreme or unexpected case) even (X); (literary) particle having functions similar to 啊[a5]",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 12,
+      "hanzi": "长",
+      "pinyin": "cháng",
+      "pinyin_base": "cháng",
+      "chars": [
+        {
+          "char": "长",
+          "pinyin": "cháng",
+          "pinyin_base": "cháng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "我长大了，头发也长了",
+      "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "trường",
+      "meaning_vi": "dài",
+      "meaning_en": "long; (bound form) length; (bound form) strong point; forte; (bound form) to be good at; (literary) surplus; spare (Taiwan pr. [zhang4])",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 13,
+      "hanzi": "了",
+      "pinyin": "le",
+      "pinyin_base": "le",
+      "chars": [
+        {
+          "char": "了",
+          "pinyin": "le",
+          "pinyin_base": "le",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "我长大了，头发也长了",
+      "sentence_vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "liễu",
+      "meaning_vi": "rồi (trợ từ hoàn thành / thay đổi)",
+      "meaning_en": "(completed action marker); (modal particle indicating change of state, situation now); (modal particle intensifying preceding clause)",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 14,
+      "hanzi": "学",
+      "pinyin": "xué",
+      "pinyin_base": "xué",
+      "chars": [
+        {
+          "char": "学",
+          "pinyin": "xué",
+          "pinyin_base": "xué",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "学中文的我：到底怎么读",
+      "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "học",
+      "meaning_vi": "học; bắt chước",
+      "meaning_en": "to learn; to study; to imitate; science; -ology",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 15,
+      "hanzi": "中文",
+      "pinyin": "zhōng wén",
+      "pinyin_base": "zhōng wén",
+      "chars": [
+        {
+          "char": "中",
+          "pinyin": "zhōng",
+          "pinyin_base": "zhōng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "文",
+          "pinyin": "wén",
+          "pinyin_base": "wén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "学中文的我：到底怎么读",
+      "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "trung văn",
+      "meaning_vi": "tiếng Trung",
+      "meaning_en": "Chinese language",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 16,
+      "hanzi": "的",
+      "pinyin": "de",
+      "pinyin_base": "de",
+      "chars": [
+        {
+          "char": "的",
+          "pinyin": "de",
+          "pinyin_base": "de",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "学中文的我：到底怎么读",
+      "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đích",
+      "meaning_vi": "của (trợ từ sở hữu)",
+      "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 17,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pinyin_base": "wǒ",
+      "chars": [
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "学中文的我：到底怎么读",
+      "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ngã",
+      "meaning_vi": "tôi, mình",
+      "meaning_en": "I; me; my",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 18,
+      "hanzi": "：",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "学中文的我：到底怎么读",
+      "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 19,
+      "hanzi": "到底",
+      "pinyin": "dào dí",
+      "pinyin_base": "dào dǐ",
+      "chars": [
+        {
+          "char": "到",
+          "pinyin": "dào",
+          "pinyin_base": "dào",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "底",
+          "pinyin": "dí",
+          "pinyin_base": "dǐ",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "学中文的我：到底怎么读",
+      "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đáo để",
+      "meaning_vi": "rốt cuộc (trong câu hỏi)",
+      "meaning_en": "finally; in the end; when all is said and done; after all; to the end; to the last",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 20,
+      "hanzi": "怎么",
+      "pinyin": "zěn me",
+      "pinyin_base": "zěn me",
+      "chars": [
+        {
+          "char": "怎",
+          "pinyin": "zěn",
+          "pinyin_base": "zěn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "么",
+          "pinyin": "me",
+          "pinyin_base": "me",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "学中文的我：到底怎么读",
+      "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "chẩm ma",
+      "meaning_vi": "thế nào, làm sao",
+      "meaning_en": "how?; what?; why?",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 21,
+      "hanzi": "读",
+      "pinyin": "dú",
+      "pinyin_base": "dú",
+      "chars": [
+        {
+          "char": "读",
+          "pinyin": "dú",
+          "pinyin_base": "dú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "学中文的我：到底怎么读",
+      "sentence_vi": "Tôi lúc học tiếng Trung: rốt cuộc đọc sao đây?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "độc",
+      "meaning_vi": "đọc",
+      "meaning_en": "comma; phrase marked by pause",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    }
+  ]
+}

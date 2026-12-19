@@ -45,16 +45,8 @@
     return out;
   }
 
-  // Tách câu thành các từ có trong từ điển của web (khớp dài nhất) để làm phần "từ trong câu"
-  let dict = null;
-  function lookup(hz) {
-    if (!dict) {
-      dict = new Map();
-      VOCAB.forEach((w) => { if (!dict.has(w.hz)) dict.set(w.hz, w); });
-      (window.H3 ? H3.words : []).forEach((w) => { if (!dict.has(w.hz)) dict.set(w.hz, w); });
-    }
-    return dict.get(hz) || null;
-  }
+  // Dùng chung chỉ mục từ điển của Lookup để không dựng thêm bản sao trong bộ nhớ
+  const lookup = (hz) => (window.Lookup ? Lookup.index().get(hz) || null : null);
   const PUNCT = /^[\s，。！？、；：“”‘’（）《》…—,.!?;:"'()·]+$/;
   // Tách câu thành dãy token theo thứ tự: {t, w} (w = từ trong từ điển, null nếu không có; chữ lạ liền nhau gộp thành 1 token)
   function tokens(zh) {

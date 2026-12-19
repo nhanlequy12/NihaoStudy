@@ -1,0 +1,1749 @@
+{
+  "schema_version": "1.2",
+  "content_id": "meme_hsk_review_06",
+  "title": "Meme trước ngày thi HSK (考前复习)",
+  "content_type": "meme",
+  "topic": "Meme · Ôn thi HSK",
+  "artist": "Nǐ hǎo",
+  "status": "published",
+  "source": {
+    "source_type": "self_created",
+    "source_name": "Nǐ hǎo Studio — Meme ôn thi HSK tự thiết kế",
+    "author": "Nǐ hǎo",
+    "license": "Tự sáng tác (chủ sở hữu toàn quyền)",
+    "source_url": "",
+    "permission_proof": "",
+    "embed_platform": null,
+    "embed_id": "",
+    "thumbnail_url": "data/media/assets/meme_hsk_review_06.png",
+    "public_thumbnail_url": "data/media/assets/meme_hsk_review_06.png"
+  },
+  "media_url": "data/media/assets/meme_hsk_review_06.png",
+  "public_media_url": "data/media/assets/meme_hsk_review_06.png",
+  "media_filename": "media.png",
+  "image_width": 900,
+  "image_height": 940,
+  "duration": 0.0,
+  "asr_engine": "PaddleOCR-PP-OCRv6 (Apache-2.0)",
+  "translation_engine": "Helsinki-NLP/opus-mt-zh-vi (Apache-2.0)",
+  "subtitle_mode": "full",
+  "created_at": "2026-12-18T08:57:52+00:00",
+  "updated_at": "2026-12-18T08:57:52+00:00",
+  "stats": {
+    "total_words": 21,
+    "total_segments": 4,
+    "low_confidence_words": 0,
+    "low_confidence_segments": 0,
+    "pinyin_engine": "pypinyin+g2pW",
+    "ocr_engine": "PaddleOCR-PP-OCRv6 (Apache-2.0)",
+    "hsk_estimate": {
+      "estimated_level": 3,
+      "coverage": 0.952,
+      "distribution": {
+        "1": 11,
+        "2": 3,
+        "3": 3,
+        "4": 2,
+        "5": 1
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "明天就要考汉语考试",
+      "pinyin": "míng tiān jiù yào kǎo hàn yú kǎo shì",
+      "pinyin_base": "míng tiān jiù yào kǎo hàn yǔ kǎo shì",
+      "vi": "Ngày mai đã phải thi tiếng Trung rồi",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2344,
+        "y": 0.0926,
+        "w": 0.5312,
+        "h": 0.0648,
+        "polygon": [
+          [
+            0.2344,
+            0.0926
+          ],
+          [
+            0.7656,
+            0.0926
+          ],
+          [
+            0.7656,
+            0.1574
+          ],
+          [
+            0.2344,
+            0.1574
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 0,
+          "hanzi": "明天",
+          "pinyin": "míng tiān",
+          "pinyin_base": "míng tiān",
+          "chars": [
+            {
+              "char": "明",
+              "pinyin": "míng",
+              "pinyin_base": "míng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "天",
+              "pinyin": "tiān",
+              "pinyin_base": "tiān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "明天就要考汉语考试",
+          "sentence_vi": "Ngày mai đã phải thi tiếng Trung rồi",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "minh thiên",
+          "meaning_vi": "ngày mai",
+          "meaning_en": "tomorrow",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 1,
+          "hanzi": "就要",
+          "pinyin": "jiù yào",
+          "pinyin_base": "jiù yào",
+          "chars": [
+            {
+              "char": "就",
+              "pinyin": "jiù",
+              "pinyin_base": "jiù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "要",
+              "pinyin": "yào",
+              "pinyin_base": "yào",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "明天就要考汉语考试",
+          "sentence_vi": "Ngày mai đã phải thi tiếng Trung rồi",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tựu yếu",
+          "meaning_vi": "sắp, sắp sửa (thường đi với 了)",
+          "meaning_en": "will; shall; to be going to",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 2,
+          "hanzi": "考",
+          "pinyin": "kǎo",
+          "pinyin_base": "kǎo",
+          "chars": [
+            {
+              "char": "考",
+              "pinyin": "kǎo",
+              "pinyin_base": "kǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "明天就要考汉语考试",
+          "sentence_vi": "Ngày mai đã phải thi tiếng Trung rồi",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "khảo",
+          "meaning_vi": "thi, kiểm tra",
+          "meaning_en": "to beat; to hit; variant of 考[kao3]; to inspect; to test; to take an exam",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 3,
+          "hanzi": "汉语",
+          "pinyin": "hàn yú",
+          "pinyin_base": "hàn yǔ",
+          "chars": [
+            {
+              "char": "汉",
+              "pinyin": "hàn",
+              "pinyin_base": "hàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "语",
+              "pinyin": "yú",
+              "pinyin_base": "yǔ",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "明天就要考汉语考试",
+          "sentence_vi": "Ngày mai đã phải thi tiếng Trung rồi",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "Hán ngữ",
+          "meaning_vi": "tiếng Trung",
+          "meaning_en": "Chinese language",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 4,
+          "hanzi": "考试",
+          "pinyin": "kǎo shì",
+          "pinyin_base": "kǎo shì",
+          "chars": [
+            {
+              "char": "考",
+              "pinyin": "kǎo",
+              "pinyin_base": "kǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "试",
+              "pinyin": "shì",
+              "pinyin_base": "shì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "明天就要考汉语考试",
+          "sentence_vi": "Ngày mai đã phải thi tiếng Trung rồi",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "khảo thí",
+          "meaning_vi": "thi, kỳ thi",
+          "meaning_en": "to take an exam; exam; CL:次[ci4]",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "今天晚上才开始复习",
+      "pinyin": "jīn tiān wǎn shàng cái kāi shǐ fù xí",
+      "pinyin_base": "jīn tiān wǎn shàng cái kāi shǐ fù xí",
+      "vi": "Tối hôm nay mới bắt đầu ôn bài",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2433,
+        "y": 0.2681,
+        "w": 0.5111,
+        "h": 0.0659,
+        "polygon": [
+          [
+            0.2433,
+            0.2681
+          ],
+          [
+            0.7544,
+            0.2681
+          ],
+          [
+            0.7544,
+            0.334
+          ],
+          [
+            0.2433,
+            0.334
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 5,
+          "hanzi": "今天",
+          "pinyin": "jīn tiān",
+          "pinyin_base": "jīn tiān",
+          "chars": [
+            {
+              "char": "今",
+              "pinyin": "jīn",
+              "pinyin_base": "jīn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "天",
+              "pinyin": "tiān",
+              "pinyin_base": "tiān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "今天晚上才开始复习",
+          "sentence_vi": "Tối hôm nay mới bắt đầu ôn bài",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "kim thiên",
+          "meaning_vi": "hôm nay",
+          "meaning_en": "today; the present time; now",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 6,
+          "hanzi": "晚上",
+          "pinyin": "wǎn shàng",
+          "pinyin_base": "wǎn shàng",
+          "chars": [
+            {
+              "char": "晚",
+              "pinyin": "wǎn",
+              "pinyin_base": "wǎn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "今天晚上才开始复习",
+          "sentence_vi": "Tối hôm nay mới bắt đầu ôn bài",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "vãn thượng",
+          "meaning_vi": "buổi tối",
+          "meaning_en": "evening; night; CL:個|个[ge4]; in the evening",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 7,
+          "hanzi": "才",
+          "pinyin": "cái",
+          "pinyin_base": "cái",
+          "chars": [
+            {
+              "char": "才",
+              "pinyin": "cái",
+              "pinyin_base": "cái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "今天晚上才开始复习",
+          "sentence_vi": "Tối hôm nay mới bắt đầu ôn bài",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tài",
+          "meaning_vi": "mới (muộn, ít); tài năng",
+          "meaning_en": "ability; talent; sb of a certain type; a capable individual; then and only then; just now; (before an expression of quantity) only; (emphatic, esp. in contrast or correction) really; actually",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 8,
+          "hanzi": "开始",
+          "pinyin": "kāi shǐ",
+          "pinyin_base": "kāi shǐ",
+          "chars": [
+            {
+              "char": "开",
+              "pinyin": "kāi",
+              "pinyin_base": "kāi",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "始",
+              "pinyin": "shǐ",
+              "pinyin_base": "shǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "今天晚上才开始复习",
+          "sentence_vi": "Tối hôm nay mới bắt đầu ôn bài",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "khai thủy",
+          "meaning_vi": "bắt đầu",
+          "meaning_en": "to begin; to start; beginning; start",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 9,
+          "hanzi": "复习",
+          "pinyin": "fù xí",
+          "pinyin_base": "fù xí",
+          "chars": [
+            {
+              "char": "复",
+              "pinyin": "fù",
+              "pinyin_base": "fù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "习",
+              "pinyin": "xí",
+              "pinyin_base": "xí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "今天晚上才开始复习",
+          "sentence_vi": "Tối hôm nay mới bắt đầu ôn bài",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "phục tập",
+          "meaning_vi": "ôn tập",
+          "meaning_en": "to review; revision; CL:次[ci4]",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "我觉得我还可以抢救一下",
+      "pinyin": "wǒ jué de wǒ hái ké yí qiǎng jiù yí xià",
+      "pinyin_base": "wǒ jué de wǒ hái kě yǐ qiǎng jiù yī xià",
+      "vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2122,
+        "y": 0.7319,
+        "w": 0.5734,
+        "h": 0.0607,
+        "polygon": [
+          [
+            0.2122,
+            0.7319
+          ],
+          [
+            0.7856,
+            0.7319
+          ],
+          [
+            0.7856,
+            0.7926
+          ],
+          [
+            0.2122,
+            0.7926
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 10,
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "chars": [
+            {
+              "char": "我",
+              "pinyin": "wǒ",
+              "pinyin_base": "wǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "我觉得我还可以抢救一下",
+          "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ngã",
+          "meaning_vi": "tôi, mình",
+          "meaning_en": "I; me; my",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 11,
+          "hanzi": "觉得",
+          "pinyin": "jué de",
+          "pinyin_base": "jué de",
+          "chars": [
+            {
+              "char": "觉",
+              "pinyin": "jué",
+              "pinyin_base": "jué",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "得",
+              "pinyin": "de",
+              "pinyin_base": "de",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "我觉得我还可以抢救一下",
+          "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "giác đắc",
+          "meaning_vi": "cảm thấy, thấy rằng",
+          "meaning_en": "to think that ...; to feel that ...; to feel (uncomfortable etc)",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 12,
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "chars": [
+            {
+              "char": "我",
+              "pinyin": "wǒ",
+              "pinyin_base": "wǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "我觉得我还可以抢救一下",
+          "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ngã",
+          "meaning_vi": "tôi, mình",
+          "meaning_en": "I; me; my",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 13,
+          "hanzi": "还",
+          "pinyin": "hái",
+          "pinyin_base": "hái",
+          "chars": [
+            {
+              "char": "还",
+              "pinyin": "hái",
+              "pinyin_base": "hái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "我觉得我还可以抢救一下",
+          "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hoàn",
+          "meaning_vi": "còn, vẫn, thêm nữa",
+          "meaning_en": "still; still in progress; still more; yet; even more; in addition; fairly; passably (good); as early as; even; also; else",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 14,
+          "hanzi": "可以",
+          "pinyin": "ké yí",
+          "pinyin_base": "kě yǐ",
+          "chars": [
+            {
+              "char": "可",
+              "pinyin": "ké",
+              "pinyin_base": "kě",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_triple_2_1"
+            },
+            {
+              "char": "以",
+              "pinyin": "yí",
+              "pinyin_base": "yǐ",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_triple_2_1"
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "我觉得我还可以抢救一下",
+          "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "khả dĩ",
+          "meaning_vi": "có thể, được phép",
+          "meaning_en": "can; may; to be able to; possible; permissible; not bad; pretty good",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 15,
+          "hanzi": "抢救",
+          "pinyin": "qiǎng jiù",
+          "pinyin_base": "qiǎng jiù",
+          "chars": [
+            {
+              "char": "抢",
+              "pinyin": "qiǎng",
+              "pinyin_base": "qiǎng",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "救",
+              "pinyin": "jiù",
+              "pinyin_base": "jiù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "我觉得我还可以抢救一下",
+          "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thưởng cứu",
+          "meaning_vi": "cấp cứu, cứu chữa khẩn cấp",
+          "meaning_en": "to rescue",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 16,
+          "hanzi": "一下",
+          "pinyin": "yí xià",
+          "pinyin_base": "yī xià",
+          "chars": [
+            {
+              "char": "一",
+              "pinyin": "yí",
+              "pinyin_base": "yī",
+              "tone": 2,
+              "tone_base": 1,
+              "sandhi_rule": "yi_before_tone4"
+            },
+            {
+              "char": "下",
+              "pinyin": "xià",
+              "pinyin_base": "xià",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "我觉得我还可以抢救一下",
+          "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhất hạ",
+          "meaning_vi": "một chút, một lát (đặt sau động từ, làm nhẹ giọng); bỗng chốc",
+          "meaning_en": "(after a verb) a bit; a little (indicating brief duration, or softening the tone, or suggesting giving sth a try); all at once; suddenly",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "加油，一定能通过",
+      "pinyin": "jiā yóu yí dìng néng tōng guò",
+      "pinyin_base": "jiā yóu yī dìng néng tōng guò",
+      "vi": "Cố lên, nhất định sẽ thi đậu!",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2756,
+        "y": 0.8851,
+        "w": 0.4444,
+        "h": 0.0681,
+        "polygon": [
+          [
+            0.2756,
+            0.8851
+          ],
+          [
+            0.72,
+            0.8851
+          ],
+          [
+            0.72,
+            0.9532
+          ],
+          [
+            0.2756,
+            0.9532
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 17,
+          "hanzi": "加油",
+          "pinyin": "jiā yóu",
+          "pinyin_base": "jiā yóu",
+          "chars": [
+            {
+              "char": "加",
+              "pinyin": "jiā",
+              "pinyin_base": "jiā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "油",
+              "pinyin": "yóu",
+              "pinyin_base": "yóu",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "加油，一定能通过",
+          "sentence_vi": "Cố lên, nhất định sẽ thi đậu!",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "gia du",
+          "meaning_vi": "cố lên; đổ xăng, tiếp nhiên liệu",
+          "meaning_en": "to add oil; to top up with gas; to refuel; to accelerate; to step on the gas; (fig.) to make an extra effort; to cheer sb on",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 18,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "加油，一定能通过",
+          "sentence_vi": "Cố lên, nhất định sẽ thi đậu!",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 19,
+          "hanzi": "一定",
+          "pinyin": "yí dìng",
+          "pinyin_base": "yī dìng",
+          "chars": [
+            {
+              "char": "一",
+              "pinyin": "yí",
+              "pinyin_base": "yī",
+              "tone": 2,
+              "tone_base": 1,
+              "sandhi_rule": "yi_before_tone4"
+            },
+            {
+              "char": "定",
+              "pinyin": "dìng",
+              "pinyin_base": "dìng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "加油，一定能通过",
+          "sentence_vi": "Cố lên, nhất định sẽ thi đậu!",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhất định",
+          "meaning_vi": "nhất định, chắc chắn",
+          "meaning_en": "surely; certainly; definitely; fixed; settled; a certain ...; a given ...",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 20,
+          "hanzi": "能",
+          "pinyin": "néng",
+          "pinyin_base": "néng",
+          "chars": [
+            {
+              "char": "能",
+              "pinyin": "néng",
+              "pinyin_base": "néng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "加油，一定能通过",
+          "sentence_vi": "Cố lên, nhất định sẽ thi đậu!",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "năng",
+          "meaning_vi": "có thể",
+          "meaning_en": "can; to be able to; might possibly; ability; (physics) energy",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 21,
+          "hanzi": "通过",
+          "pinyin": "tōng guò",
+          "pinyin_base": "tōng guò",
+          "chars": [
+            {
+              "char": "通",
+              "pinyin": "tōng",
+              "pinyin_base": "tōng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "过",
+              "pinyin": "guò",
+              "pinyin_base": "guò",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "加油，一定能通过",
+          "sentence_vi": "Cố lên, nhất định sẽ thi đậu!",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thông quá",
+          "meaning_vi": "vượt qua, thông qua",
+          "meaning_en": "to pass through; to get through; to adopt (a resolution); to pass (legislation); to pass (a test); by means of; through; via",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "hanzi": "明天",
+      "pinyin": "míng tiān",
+      "pinyin_base": "míng tiān",
+      "chars": [
+        {
+          "char": "明",
+          "pinyin": "míng",
+          "pinyin_base": "míng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān",
+          "pinyin_base": "tiān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "明天就要考汉语考试",
+      "sentence_vi": "Ngày mai đã phải thi tiếng Trung rồi",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "minh thiên",
+      "meaning_vi": "ngày mai",
+      "meaning_en": "tomorrow",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 1,
+      "hanzi": "就要",
+      "pinyin": "jiù yào",
+      "pinyin_base": "jiù yào",
+      "chars": [
+        {
+          "char": "就",
+          "pinyin": "jiù",
+          "pinyin_base": "jiù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "要",
+          "pinyin": "yào",
+          "pinyin_base": "yào",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "明天就要考汉语考试",
+      "sentence_vi": "Ngày mai đã phải thi tiếng Trung rồi",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tựu yếu",
+      "meaning_vi": "sắp, sắp sửa (thường đi với 了)",
+      "meaning_en": "will; shall; to be going to",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 2,
+      "hanzi": "考",
+      "pinyin": "kǎo",
+      "pinyin_base": "kǎo",
+      "chars": [
+        {
+          "char": "考",
+          "pinyin": "kǎo",
+          "pinyin_base": "kǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "明天就要考汉语考试",
+      "sentence_vi": "Ngày mai đã phải thi tiếng Trung rồi",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "khảo",
+      "meaning_vi": "thi, kiểm tra",
+      "meaning_en": "to beat; to hit; variant of 考[kao3]; to inspect; to test; to take an exam",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 3,
+      "hanzi": "汉语",
+      "pinyin": "hàn yú",
+      "pinyin_base": "hàn yǔ",
+      "chars": [
+        {
+          "char": "汉",
+          "pinyin": "hàn",
+          "pinyin_base": "hàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "语",
+          "pinyin": "yú",
+          "pinyin_base": "yǔ",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "明天就要考汉语考试",
+      "sentence_vi": "Ngày mai đã phải thi tiếng Trung rồi",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "Hán ngữ",
+      "meaning_vi": "tiếng Trung",
+      "meaning_en": "Chinese language",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 4,
+      "hanzi": "考试",
+      "pinyin": "kǎo shì",
+      "pinyin_base": "kǎo shì",
+      "chars": [
+        {
+          "char": "考",
+          "pinyin": "kǎo",
+          "pinyin_base": "kǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "试",
+          "pinyin": "shì",
+          "pinyin_base": "shì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "明天就要考汉语考试",
+      "sentence_vi": "Ngày mai đã phải thi tiếng Trung rồi",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "khảo thí",
+      "meaning_vi": "thi, kỳ thi",
+      "meaning_en": "to take an exam; exam; CL:次[ci4]",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 5,
+      "hanzi": "今天",
+      "pinyin": "jīn tiān",
+      "pinyin_base": "jīn tiān",
+      "chars": [
+        {
+          "char": "今",
+          "pinyin": "jīn",
+          "pinyin_base": "jīn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān",
+          "pinyin_base": "tiān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "今天晚上才开始复习",
+      "sentence_vi": "Tối hôm nay mới bắt đầu ôn bài",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "kim thiên",
+      "meaning_vi": "hôm nay",
+      "meaning_en": "today; the present time; now",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 6,
+      "hanzi": "晚上",
+      "pinyin": "wǎn shàng",
+      "pinyin_base": "wǎn shàng",
+      "chars": [
+        {
+          "char": "晚",
+          "pinyin": "wǎn",
+          "pinyin_base": "wǎn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "今天晚上才开始复习",
+      "sentence_vi": "Tối hôm nay mới bắt đầu ôn bài",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "vãn thượng",
+      "meaning_vi": "buổi tối",
+      "meaning_en": "evening; night; CL:個|个[ge4]; in the evening",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 7,
+      "hanzi": "才",
+      "pinyin": "cái",
+      "pinyin_base": "cái",
+      "chars": [
+        {
+          "char": "才",
+          "pinyin": "cái",
+          "pinyin_base": "cái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "今天晚上才开始复习",
+      "sentence_vi": "Tối hôm nay mới bắt đầu ôn bài",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tài",
+      "meaning_vi": "mới (muộn, ít); tài năng",
+      "meaning_en": "ability; talent; sb of a certain type; a capable individual; then and only then; just now; (before an expression of quantity) only; (emphatic, esp. in contrast or correction) really; actually",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 8,
+      "hanzi": "开始",
+      "pinyin": "kāi shǐ",
+      "pinyin_base": "kāi shǐ",
+      "chars": [
+        {
+          "char": "开",
+          "pinyin": "kāi",
+          "pinyin_base": "kāi",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "始",
+          "pinyin": "shǐ",
+          "pinyin_base": "shǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "今天晚上才开始复习",
+      "sentence_vi": "Tối hôm nay mới bắt đầu ôn bài",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "khai thủy",
+      "meaning_vi": "bắt đầu",
+      "meaning_en": "to begin; to start; beginning; start",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 9,
+      "hanzi": "复习",
+      "pinyin": "fù xí",
+      "pinyin_base": "fù xí",
+      "chars": [
+        {
+          "char": "复",
+          "pinyin": "fù",
+          "pinyin_base": "fù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "习",
+          "pinyin": "xí",
+          "pinyin_base": "xí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "今天晚上才开始复习",
+      "sentence_vi": "Tối hôm nay mới bắt đầu ôn bài",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "phục tập",
+      "meaning_vi": "ôn tập",
+      "meaning_en": "to review; revision; CL:次[ci4]",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 10,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pinyin_base": "wǒ",
+      "chars": [
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "我觉得我还可以抢救一下",
+      "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ngã",
+      "meaning_vi": "tôi, mình",
+      "meaning_en": "I; me; my",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 11,
+      "hanzi": "觉得",
+      "pinyin": "jué de",
+      "pinyin_base": "jué de",
+      "chars": [
+        {
+          "char": "觉",
+          "pinyin": "jué",
+          "pinyin_base": "jué",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "得",
+          "pinyin": "de",
+          "pinyin_base": "de",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "我觉得我还可以抢救一下",
+      "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "giác đắc",
+      "meaning_vi": "cảm thấy, thấy rằng",
+      "meaning_en": "to think that ...; to feel that ...; to feel (uncomfortable etc)",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 12,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pinyin_base": "wǒ",
+      "chars": [
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "我觉得我还可以抢救一下",
+      "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ngã",
+      "meaning_vi": "tôi, mình",
+      "meaning_en": "I; me; my",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 13,
+      "hanzi": "还",
+      "pinyin": "hái",
+      "pinyin_base": "hái",
+      "chars": [
+        {
+          "char": "还",
+          "pinyin": "hái",
+          "pinyin_base": "hái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "我觉得我还可以抢救一下",
+      "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hoàn",
+      "meaning_vi": "còn, vẫn, thêm nữa",
+      "meaning_en": "still; still in progress; still more; yet; even more; in addition; fairly; passably (good); as early as; even; also; else",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 14,
+      "hanzi": "可以",
+      "pinyin": "ké yí",
+      "pinyin_base": "kě yǐ",
+      "chars": [
+        {
+          "char": "可",
+          "pinyin": "ké",
+          "pinyin_base": "kě",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_triple_2_1"
+        },
+        {
+          "char": "以",
+          "pinyin": "yí",
+          "pinyin_base": "yǐ",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_triple_2_1"
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "我觉得我还可以抢救一下",
+      "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "khả dĩ",
+      "meaning_vi": "có thể, được phép",
+      "meaning_en": "can; may; to be able to; possible; permissible; not bad; pretty good",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 15,
+      "hanzi": "抢救",
+      "pinyin": "qiǎng jiù",
+      "pinyin_base": "qiǎng jiù",
+      "chars": [
+        {
+          "char": "抢",
+          "pinyin": "qiǎng",
+          "pinyin_base": "qiǎng",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "救",
+          "pinyin": "jiù",
+          "pinyin_base": "jiù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "我觉得我还可以抢救一下",
+      "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thưởng cứu",
+      "meaning_vi": "cấp cứu, cứu chữa khẩn cấp",
+      "meaning_en": "to rescue",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 16,
+      "hanzi": "一下",
+      "pinyin": "yí xià",
+      "pinyin_base": "yī xià",
+      "chars": [
+        {
+          "char": "一",
+          "pinyin": "yí",
+          "pinyin_base": "yī",
+          "tone": 2,
+          "tone_base": 1,
+          "sandhi_rule": "yi_before_tone4"
+        },
+        {
+          "char": "下",
+          "pinyin": "xià",
+          "pinyin_base": "xià",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "我觉得我还可以抢救一下",
+      "sentence_vi": "Tôi thấy mình vẫn còn cứu vãn được một chút",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhất hạ",
+      "meaning_vi": "một chút, một lát (đặt sau động từ, làm nhẹ giọng); bỗng chốc",
+      "meaning_en": "(after a verb) a bit; a little (indicating brief duration, or softening the tone, or suggesting giving sth a try); all at once; suddenly",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 17,
+      "hanzi": "加油",
+      "pinyin": "jiā yóu",
+      "pinyin_base": "jiā yóu",
+      "chars": [
+        {
+          "char": "加",
+          "pinyin": "jiā",
+          "pinyin_base": "jiā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "油",
+          "pinyin": "yóu",
+          "pinyin_base": "yóu",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "加油，一定能通过",
+      "sentence_vi": "Cố lên, nhất định sẽ thi đậu!",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "gia du",
+      "meaning_vi": "cố lên; đổ xăng, tiếp nhiên liệu",
+      "meaning_en": "to add oil; to top up with gas; to refuel; to accelerate; to step on the gas; (fig.) to make an extra effort; to cheer sb on",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 18,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "加油，一定能通过",
+      "sentence_vi": "Cố lên, nhất định sẽ thi đậu!",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 19,
+      "hanzi": "一定",
+      "pinyin": "yí dìng",
+      "pinyin_base": "yī dìng",
+      "chars": [
+        {
+          "char": "一",
+          "pinyin": "yí",
+          "pinyin_base": "yī",
+          "tone": 2,
+          "tone_base": 1,
+          "sandhi_rule": "yi_before_tone4"
+        },
+        {
+          "char": "定",
+          "pinyin": "dìng",
+          "pinyin_base": "dìng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "加油，一定能通过",
+      "sentence_vi": "Cố lên, nhất định sẽ thi đậu!",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhất định",
+      "meaning_vi": "nhất định, chắc chắn",
+      "meaning_en": "surely; certainly; definitely; fixed; settled; a certain ...; a given ...",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 20,
+      "hanzi": "能",
+      "pinyin": "néng",
+      "pinyin_base": "néng",
+      "chars": [
+        {
+          "char": "能",
+          "pinyin": "néng",
+          "pinyin_base": "néng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "加油，一定能通过",
+      "sentence_vi": "Cố lên, nhất định sẽ thi đậu!",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "năng",
+      "meaning_vi": "có thể",
+      "meaning_en": "can; to be able to; might possibly; ability; (physics) energy",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 21,
+      "hanzi": "通过",
+      "pinyin": "tōng guò",
+      "pinyin_base": "tōng guò",
+      "chars": [
+        {
+          "char": "通",
+          "pinyin": "tōng",
+          "pinyin_base": "tōng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "过",
+          "pinyin": "guò",
+          "pinyin_base": "guò",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "加油，一定能通过",
+      "sentence_vi": "Cố lên, nhất định sẽ thi đậu!",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thông quá",
+      "meaning_vi": "vượt qua, thông qua",
+      "meaning_en": "to pass through; to get through; to adopt (a resolution); to pass (legislation); to pass (a test); by means of; through; via",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    }
+  ]
+}

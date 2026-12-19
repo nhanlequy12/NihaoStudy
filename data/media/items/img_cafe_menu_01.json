@@ -1,0 +1,1420 @@
+{
+  "schema_version": "1.2",
+  "content_id": "img_cafe_menu_01",
+  "title": "Thực đơn quán trà sữa & cà phê (奶茶咖啡菜单)",
+  "content_type": "image",
+  "topic": "Ảnh thực tế · Ẩm thực",
+  "artist": "Nǐ hǎo",
+  "status": "published",
+  "source": {
+    "source_type": "self_created",
+    "source_name": "Nǐ hǎo Studio — Ảnh minh họa thực đơn tự thiết kế",
+    "author": "Nǐ hǎo",
+    "license": "Tự sáng tác (chủ sở hữu toàn quyền)",
+    "source_url": "",
+    "permission_proof": "",
+    "embed_platform": null,
+    "embed_id": "",
+    "thumbnail_url": "data/media/assets/img_cafe_menu_01.png",
+    "public_thumbnail_url": "data/media/assets/img_cafe_menu_01.png"
+  },
+  "media_url": "data/media/assets/img_cafe_menu_01.png",
+  "public_media_url": "data/media/assets/img_cafe_menu_01.png",
+  "media_filename": "media.png",
+  "image_width": 900,
+  "image_height": 1080,
+  "duration": 0.0,
+  "asr_engine": "PaddleOCR-PP-OCRv6 (Apache-2.0)",
+  "translation_engine": "Helsinki-NLP/opus-mt-zh-vi (Apache-2.0)",
+  "subtitle_mode": "full",
+  "created_at": "2026-12-18T08:55:26+00:00",
+  "updated_at": "2026-12-18T08:55:26+00:00",
+  "stats": {
+    "total_words": 15,
+    "total_segments": 4,
+    "low_confidence_words": 0,
+    "low_confidence_segments": 0,
+    "pinyin_engine": "pypinyin+g2pW",
+    "ocr_engine": "PaddleOCR-PP-OCRv6 (Apache-2.0)",
+    "hsk_estimate": {
+      "estimated_level": 4,
+      "coverage": 0.333,
+      "distribution": {
+        "1": 2,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "今日特调饮品",
+      "pinyin": "jīn rì tè tiáo yín pǐn",
+      "pinyin_base": "jīn rì tè tiáo yǐn pǐn",
+      "vi": "Thức uống pha chế đặc biệt hôm nay",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.3044,
+        "y": 0.1259,
+        "w": 0.3878,
+        "h": 0.0685,
+        "polygon": [
+          [
+            0.3044,
+            0.1259
+          ],
+          [
+            0.6922,
+            0.1259
+          ],
+          [
+            0.6922,
+            0.1944
+          ],
+          [
+            0.3044,
+            0.1944
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 0,
+          "hanzi": "今日",
+          "pinyin": "jīn rì",
+          "pinyin_base": "jīn rì",
+          "chars": [
+            {
+              "char": "今",
+              "pinyin": "jīn",
+              "pinyin_base": "jīn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "日",
+              "pinyin": "rì",
+              "pinyin_base": "rì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "今日特调饮品",
+          "sentence_vi": "Thức uống pha chế đặc biệt hôm nay",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "kim nhật",
+          "meaning_vi": "hôm nay; ngày nay (văn viết)",
+          "meaning_en": "today",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 1,
+          "hanzi": "特调",
+          "pinyin": "tè tiáo",
+          "pinyin_base": "tè tiáo",
+          "chars": [
+            {
+              "char": "特",
+              "pinyin": "tè",
+              "pinyin_base": "tè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "调",
+              "pinyin": "tiáo",
+              "pinyin_base": "tiáo",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "今日特调饮品",
+          "sentence_vi": "Thức uống pha chế đặc biệt hôm nay",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đặc điều",
+          "meaning_vi": "pha chế đặc biệt; pha trộn đặc biệt",
+          "meaning_en": "special blend; house blend",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 2,
+          "hanzi": "饮品",
+          "pinyin": "yín pǐn",
+          "pinyin_base": "yǐn pǐn",
+          "chars": [
+            {
+              "char": "饮",
+              "pinyin": "yín",
+              "pinyin_base": "yǐn",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
+            },
+            {
+              "char": "品",
+              "pinyin": "pǐn",
+              "pinyin_base": "pǐn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "今日特调饮品",
+          "sentence_vi": "Thức uống pha chế đặc biệt hôm nay",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ẩm phẩm",
+          "meaning_vi": "đồ uống",
+          "meaning_en": "beverage",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "珍珠奶茶大杯二十元",
+      "pinyin": "zhēn zhū nǎi chá dà bēi èr shí yuán",
+      "pinyin_base": "zhēn zhū nǎi chá dà bēi èr shí yuán",
+      "vi": "Trà sữa trân châu ly lớn 20 tệ",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.23,
+        "y": 0.4574,
+        "w": 0.5344,
+        "h": 0.0583,
+        "polygon": [
+          [
+            0.2311,
+            0.4574
+          ],
+          [
+            0.7644,
+            0.4583
+          ],
+          [
+            0.7644,
+            0.5157
+          ],
+          [
+            0.23,
+            0.5139
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 3,
+          "hanzi": "珍珠奶茶",
+          "pinyin": "zhēn zhū nǎi chá",
+          "pinyin_base": "zhēn zhū nǎi chá",
+          "chars": [
+            {
+              "char": "珍",
+              "pinyin": "zhēn",
+              "pinyin_base": "zhēn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "珠",
+              "pinyin": "zhū",
+              "pinyin_base": "zhū",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "奶",
+              "pinyin": "nǎi",
+              "pinyin_base": "nǎi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "茶",
+              "pinyin": "chá",
+              "pinyin_base": "chá",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "珍珠奶茶大杯二十元",
+          "sentence_vi": "Trà sữa trân châu ly lớn 20 tệ",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "trân châu nãi trà",
+          "meaning_vi": "trà sữa trân châu; trà sữa bột lọc; trà sữa bong bóng",
+          "meaning_en": "pearl milk tea; tapioca milk tea; bubble milk tea",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 4,
+          "hanzi": "大",
+          "pinyin": "dà",
+          "pinyin_base": "dà",
+          "chars": [
+            {
+              "char": "大",
+              "pinyin": "dà",
+              "pinyin_base": "dà",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "珍珠奶茶大杯二十元",
+          "sentence_vi": "Trà sữa trân châu ly lớn 20 tệ",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đại",
+          "meaning_vi": "to, lớn",
+          "meaning_en": "big; large; great; older (than another person); eldest (as in 大姐[da4 jie3]); greatly; freely; fully; (dialect) father; (dialect) uncle (father's brother)",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 5,
+          "hanzi": "杯",
+          "pinyin": "bēi",
+          "pinyin_base": "bēi",
+          "chars": [
+            {
+              "char": "杯",
+              "pinyin": "bēi",
+              "pinyin_base": "bēi",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "珍珠奶茶大杯二十元",
+          "sentence_vi": "Trà sữa trân châu ly lớn 20 tệ",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "bôi",
+          "meaning_vi": "cốc, ly, chén; (lượng từ) cốc, ly",
+          "meaning_en": "cup; trophy cup; classifier for certain containers of liquids: glass, cup",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 6,
+          "hanzi": "二十元",
+          "pinyin": "èr shí yuán",
+          "pinyin_base": "èr shí yuán",
+          "chars": [
+            {
+              "char": "二",
+              "pinyin": "èr",
+              "pinyin_base": "èr",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "十",
+              "pinyin": "shí",
+              "pinyin_base": "shí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "元",
+              "pinyin": "yuán",
+              "pinyin_base": "yuán",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "珍珠奶茶大杯二十元",
+          "sentence_vi": "Trà sữa trân châu ly lớn 20 tệ",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhị thập nguyên",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "一杯冰美式少冰半糖",
+      "pinyin": "yì bēi bīng měi shì shǎo bīng bàn táng",
+      "pinyin_base": "yī bēi bīng měi shì shǎo bīng bàn táng",
+      "vi": "Một ly Americano đá, ít đá nửa đường",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2344,
+        "y": 0.6241,
+        "w": 0.5312,
+        "h": 0.0583,
+        "polygon": [
+          [
+            0.2344,
+            0.6241
+          ],
+          [
+            0.7656,
+            0.6241
+          ],
+          [
+            0.7656,
+            0.6824
+          ],
+          [
+            0.2344,
+            0.6824
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 7,
+          "hanzi": "一杯",
+          "pinyin": "yì bēi",
+          "pinyin_base": "yī bēi",
+          "chars": [
+            {
+              "char": "一",
+              "pinyin": "yì",
+              "pinyin_base": "yī",
+              "tone": 4,
+              "tone_base": 1,
+              "sandhi_rule": "yi_before_tone123"
+            },
+            {
+              "char": "杯",
+              "pinyin": "bēi",
+              "pinyin_base": "bēi",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "一杯冰美式少冰半糖",
+          "sentence_vi": "Một ly Americano đá, ít đá nửa đường",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhất bôi",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 8,
+          "hanzi": "冰",
+          "pinyin": "bīng",
+          "pinyin_base": "bīng",
+          "chars": [
+            {
+              "char": "冰",
+              "pinyin": "bīng",
+              "pinyin_base": "bīng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "一杯冰美式少冰半糖",
+          "sentence_vi": "Một ly Americano đá, ít đá nửa đường",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "băng",
+          "meaning_vi": "băng, nước đá; lạnh buốt; ướp lạnh",
+          "meaning_en": "ice; CL:塊|块[kuai4]; to chill sth; (of an object or substance) to feel cold; (of a person) cold; unfriendly; (slang) methamphetamine",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 9,
+          "hanzi": "美式",
+          "pinyin": "měi shì",
+          "pinyin_base": "měi shì",
+          "chars": [
+            {
+              "char": "美",
+              "pinyin": "měi",
+              "pinyin_base": "měi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "式",
+              "pinyin": "shì",
+              "pinyin_base": "shì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "一杯冰美式少冰半糖",
+          "sentence_vi": "Một ly Americano đá, ít đá nửa đường",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mỹ thức",
+          "meaning_vi": "phong cách Mỹ",
+          "meaning_en": "American-style",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 10,
+          "hanzi": "少冰半糖",
+          "pinyin": "shǎo bīng bàn táng",
+          "pinyin_base": "shǎo bīng bàn táng",
+          "chars": [
+            {
+              "char": "少",
+              "pinyin": "shǎo",
+              "pinyin_base": "shǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "冰",
+              "pinyin": "bīng",
+              "pinyin_base": "bīng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "半",
+              "pinyin": "bàn",
+              "pinyin_base": "bàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "糖",
+              "pinyin": "táng",
+              "pinyin_base": "táng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "一杯冰美式少冰半糖",
+          "sentence_vi": "Một ly Americano đá, ít đá nửa đường",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thiểu băng bán đường",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "扫码点单，谢谢惠顾",
+      "pinyin": "sáo má diǎn dān xiè xie huì gù",
+      "pinyin_base": "sǎo mǎ diǎn dān xiè xie huì gù",
+      "vi": "Quét mã gọi món, cảm ơn quý khách đã ghé thăm",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2511,
+        "y": 0.8148,
+        "w": 0.4956,
+        "h": 0.0574,
+        "polygon": [
+          [
+            0.2511,
+            0.8167
+          ],
+          [
+            0.7467,
+            0.8148
+          ],
+          [
+            0.7467,
+            0.8704
+          ],
+          [
+            0.2522,
+            0.8722
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 11,
+          "hanzi": "扫码",
+          "pinyin": "sáo má",
+          "pinyin_base": "sǎo mǎ",
+          "chars": [
+            {
+              "char": "扫",
+              "pinyin": "sáo",
+              "pinyin_base": "sǎo",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_triple_2_1"
+            },
+            {
+              "char": "码",
+              "pinyin": "má",
+              "pinyin_base": "mǎ",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_triple_2_1"
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "扫码点单，谢谢惠顾",
+          "sentence_vi": "Quét mã gọi món, cảm ơn quý khách đã ghé thăm",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tảo mã",
+          "meaning_vi": "quét mã (QR, mã vạch)",
+          "meaning_en": "to scan a QR code or barcode",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 12,
+          "hanzi": "点单",
+          "pinyin": "diǎn dān",
+          "pinyin_base": "diǎn dān",
+          "chars": [
+            {
+              "char": "点",
+              "pinyin": "diǎn",
+              "pinyin_base": "diǎn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "单",
+              "pinyin": "dān",
+              "pinyin_base": "dān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "扫码点单，谢谢惠顾",
+          "sentence_vi": "Quét mã gọi món, cảm ơn quý khách đã ghé thăm",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "điểm đơn",
+          "meaning_vi": "",
+          "meaning_en": "to place an order; to order",
+          "hsk_level": null,
+          "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 13,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "扫码点单，谢谢惠顾",
+          "sentence_vi": "Quét mã gọi món, cảm ơn quý khách đã ghé thăm",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 14,
+          "hanzi": "谢谢",
+          "pinyin": "xiè xie",
+          "pinyin_base": "xiè xie",
+          "chars": [
+            {
+              "char": "谢",
+              "pinyin": "xiè",
+              "pinyin_base": "xiè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "谢",
+              "pinyin": "xie",
+              "pinyin_base": "xie",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "扫码点单，谢谢惠顾",
+          "sentence_vi": "Quét mã gọi món, cảm ơn quý khách đã ghé thăm",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tạ tạ",
+          "meaning_vi": "cảm ơn",
+          "meaning_en": "to thank; thanks; thank you",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 15,
+          "hanzi": "惠顾",
+          "pinyin": "huì gù",
+          "pinyin_base": "huì gù",
+          "chars": [
+            {
+              "char": "惠",
+              "pinyin": "huì",
+              "pinyin_base": "huì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "顾",
+              "pinyin": "gù",
+              "pinyin_base": "gù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "扫码点单，谢谢惠顾",
+          "sentence_vi": "Quét mã gọi món, cảm ơn quý khách đã ghé thăm",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "huệ cố",
+          "meaning_vi": "sự chiếu cố của bạn",
+          "meaning_en": "your patronage",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "hanzi": "今日",
+      "pinyin": "jīn rì",
+      "pinyin_base": "jīn rì",
+      "chars": [
+        {
+          "char": "今",
+          "pinyin": "jīn",
+          "pinyin_base": "jīn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "日",
+          "pinyin": "rì",
+          "pinyin_base": "rì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "今日特调饮品",
+      "sentence_vi": "Thức uống pha chế đặc biệt hôm nay",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "kim nhật",
+      "meaning_vi": "hôm nay; ngày nay (văn viết)",
+      "meaning_en": "today",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 1,
+      "hanzi": "特调",
+      "pinyin": "tè tiáo",
+      "pinyin_base": "tè tiáo",
+      "chars": [
+        {
+          "char": "特",
+          "pinyin": "tè",
+          "pinyin_base": "tè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "调",
+          "pinyin": "tiáo",
+          "pinyin_base": "tiáo",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "今日特调饮品",
+      "sentence_vi": "Thức uống pha chế đặc biệt hôm nay",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đặc điều",
+      "meaning_vi": "pha chế đặc biệt; pha trộn đặc biệt",
+      "meaning_en": "special blend; house blend",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 2,
+      "hanzi": "饮品",
+      "pinyin": "yín pǐn",
+      "pinyin_base": "yǐn pǐn",
+      "chars": [
+        {
+          "char": "饮",
+          "pinyin": "yín",
+          "pinyin_base": "yǐn",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
+        },
+        {
+          "char": "品",
+          "pinyin": "pǐn",
+          "pinyin_base": "pǐn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "今日特调饮品",
+      "sentence_vi": "Thức uống pha chế đặc biệt hôm nay",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ẩm phẩm",
+      "meaning_vi": "đồ uống",
+      "meaning_en": "beverage",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 3,
+      "hanzi": "珍珠奶茶",
+      "pinyin": "zhēn zhū nǎi chá",
+      "pinyin_base": "zhēn zhū nǎi chá",
+      "chars": [
+        {
+          "char": "珍",
+          "pinyin": "zhēn",
+          "pinyin_base": "zhēn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "珠",
+          "pinyin": "zhū",
+          "pinyin_base": "zhū",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "奶",
+          "pinyin": "nǎi",
+          "pinyin_base": "nǎi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "茶",
+          "pinyin": "chá",
+          "pinyin_base": "chá",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "珍珠奶茶大杯二十元",
+      "sentence_vi": "Trà sữa trân châu ly lớn 20 tệ",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "trân châu nãi trà",
+      "meaning_vi": "trà sữa trân châu; trà sữa bột lọc; trà sữa bong bóng",
+      "meaning_en": "pearl milk tea; tapioca milk tea; bubble milk tea",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 4,
+      "hanzi": "大",
+      "pinyin": "dà",
+      "pinyin_base": "dà",
+      "chars": [
+        {
+          "char": "大",
+          "pinyin": "dà",
+          "pinyin_base": "dà",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "珍珠奶茶大杯二十元",
+      "sentence_vi": "Trà sữa trân châu ly lớn 20 tệ",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đại",
+      "meaning_vi": "to, lớn",
+      "meaning_en": "big; large; great; older (than another person); eldest (as in 大姐[da4 jie3]); greatly; freely; fully; (dialect) father; (dialect) uncle (father's brother)",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 5,
+      "hanzi": "杯",
+      "pinyin": "bēi",
+      "pinyin_base": "bēi",
+      "chars": [
+        {
+          "char": "杯",
+          "pinyin": "bēi",
+          "pinyin_base": "bēi",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "珍珠奶茶大杯二十元",
+      "sentence_vi": "Trà sữa trân châu ly lớn 20 tệ",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "bôi",
+      "meaning_vi": "cốc, ly, chén; (lượng từ) cốc, ly",
+      "meaning_en": "cup; trophy cup; classifier for certain containers of liquids: glass, cup",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 6,
+      "hanzi": "二十元",
+      "pinyin": "èr shí yuán",
+      "pinyin_base": "èr shí yuán",
+      "chars": [
+        {
+          "char": "二",
+          "pinyin": "èr",
+          "pinyin_base": "èr",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "十",
+          "pinyin": "shí",
+          "pinyin_base": "shí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "元",
+          "pinyin": "yuán",
+          "pinyin_base": "yuán",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "珍珠奶茶大杯二十元",
+      "sentence_vi": "Trà sữa trân châu ly lớn 20 tệ",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhị thập nguyên",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 7,
+      "hanzi": "一杯",
+      "pinyin": "yì bēi",
+      "pinyin_base": "yī bēi",
+      "chars": [
+        {
+          "char": "一",
+          "pinyin": "yì",
+          "pinyin_base": "yī",
+          "tone": 4,
+          "tone_base": 1,
+          "sandhi_rule": "yi_before_tone123"
+        },
+        {
+          "char": "杯",
+          "pinyin": "bēi",
+          "pinyin_base": "bēi",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "一杯冰美式少冰半糖",
+      "sentence_vi": "Một ly Americano đá, ít đá nửa đường",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhất bôi",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 8,
+      "hanzi": "冰",
+      "pinyin": "bīng",
+      "pinyin_base": "bīng",
+      "chars": [
+        {
+          "char": "冰",
+          "pinyin": "bīng",
+          "pinyin_base": "bīng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "一杯冰美式少冰半糖",
+      "sentence_vi": "Một ly Americano đá, ít đá nửa đường",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "băng",
+      "meaning_vi": "băng, nước đá; lạnh buốt; ướp lạnh",
+      "meaning_en": "ice; CL:塊|块[kuai4]; to chill sth; (of an object or substance) to feel cold; (of a person) cold; unfriendly; (slang) methamphetamine",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 9,
+      "hanzi": "美式",
+      "pinyin": "měi shì",
+      "pinyin_base": "měi shì",
+      "chars": [
+        {
+          "char": "美",
+          "pinyin": "měi",
+          "pinyin_base": "měi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "式",
+          "pinyin": "shì",
+          "pinyin_base": "shì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "一杯冰美式少冰半糖",
+      "sentence_vi": "Một ly Americano đá, ít đá nửa đường",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mỹ thức",
+      "meaning_vi": "phong cách Mỹ",
+      "meaning_en": "American-style",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 10,
+      "hanzi": "少冰半糖",
+      "pinyin": "shǎo bīng bàn táng",
+      "pinyin_base": "shǎo bīng bàn táng",
+      "chars": [
+        {
+          "char": "少",
+          "pinyin": "shǎo",
+          "pinyin_base": "shǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "冰",
+          "pinyin": "bīng",
+          "pinyin_base": "bīng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "半",
+          "pinyin": "bàn",
+          "pinyin_base": "bàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "糖",
+          "pinyin": "táng",
+          "pinyin_base": "táng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "一杯冰美式少冰半糖",
+      "sentence_vi": "Một ly Americano đá, ít đá nửa đường",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thiểu băng bán đường",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 11,
+      "hanzi": "扫码",
+      "pinyin": "sáo má",
+      "pinyin_base": "sǎo mǎ",
+      "chars": [
+        {
+          "char": "扫",
+          "pinyin": "sáo",
+          "pinyin_base": "sǎo",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_triple_2_1"
+        },
+        {
+          "char": "码",
+          "pinyin": "má",
+          "pinyin_base": "mǎ",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_triple_2_1"
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "扫码点单，谢谢惠顾",
+      "sentence_vi": "Quét mã gọi món, cảm ơn quý khách đã ghé thăm",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tảo mã",
+      "meaning_vi": "quét mã (QR, mã vạch)",
+      "meaning_en": "to scan a QR code or barcode",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 12,
+      "hanzi": "点单",
+      "pinyin": "diǎn dān",
+      "pinyin_base": "diǎn dān",
+      "chars": [
+        {
+          "char": "点",
+          "pinyin": "diǎn",
+          "pinyin_base": "diǎn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "单",
+          "pinyin": "dān",
+          "pinyin_base": "dān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "扫码点单，谢谢惠顾",
+      "sentence_vi": "Quét mã gọi món, cảm ơn quý khách đã ghé thăm",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "điểm đơn",
+      "meaning_vi": "",
+      "meaning_en": "to place an order; to order",
+      "hsk_level": null,
+      "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 13,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "扫码点单，谢谢惠顾",
+      "sentence_vi": "Quét mã gọi món, cảm ơn quý khách đã ghé thăm",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 14,
+      "hanzi": "谢谢",
+      "pinyin": "xiè xie",
+      "pinyin_base": "xiè xie",
+      "chars": [
+        {
+          "char": "谢",
+          "pinyin": "xiè",
+          "pinyin_base": "xiè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "谢",
+          "pinyin": "xie",
+          "pinyin_base": "xie",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "扫码点单，谢谢惠顾",
+      "sentence_vi": "Quét mã gọi món, cảm ơn quý khách đã ghé thăm",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tạ tạ",
+      "meaning_vi": "cảm ơn",
+      "meaning_en": "to thank; thanks; thank you",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 15,
+      "hanzi": "惠顾",
+      "pinyin": "huì gù",
+      "pinyin_base": "huì gù",
+      "chars": [
+        {
+          "char": "惠",
+          "pinyin": "huì",
+          "pinyin_base": "huì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "顾",
+          "pinyin": "gù",
+          "pinyin_base": "gù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "扫码点单，谢谢惠顾",
+      "sentence_vi": "Quét mã gọi món, cảm ơn quý khách đã ghé thăm",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "huệ cố",
+      "meaning_vi": "sự chiếu cố của bạn",
+      "meaning_en": "your patronage",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    }
+  ]
+}

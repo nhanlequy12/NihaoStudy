@@ -922,28 +922,14 @@
   }
 
   // ---------- Bài đọc ----------
-  // Tách đoạn văn thành từ theo từ điển (ghép dài nhất trước)
-  let DICT = null;
-  function buildDict(extra) {
-    if (!DICT) { DICT = new Map(); VOCAB.forEach((w) => { if (!DICT.has(w.hz)) DICT.set(w.hz, w); }); }
-    const d = new Map(DICT);
-    (extra || []).forEach((e) => d.set(e.hz, Object.assign({ hv: "", extra: true }, e)));
-    return d;
-  }
-  function segment(text, extra) {
-    const d = buildDict(extra), out = [];
-    let i = 0;
-    while (i < text.length) {
-      let hit = null;
-      for (let len = Math.min(6, text.length - i); len >= 1; len--) { const s = text.slice(i, i + len); if (d.has(s)) { hit = d.get(s); break; } }
-      if (hit) { out.push({ t: hit.hz, w: hit }); i += hit.hz.length; }
-      else if (/[一-鿿]/.test(text[i])) {
-        // chữ đứng riêng chỉ có trong từ ghép đã học: chỉ ra từ chứa nó
-        const c = text[i], host = VOCAB.filter((w) => w.hz.includes(c)).sort((a, b) => a.hz.length - b.hz.length)[0];
-        out.push({ t: c, w: host ? { hz: c, py: sylsOf(host.py)[host.hz.indexOf(c)] || "", hv: "", vi: `chữ trong từ ${host.hz} (${host.py}: ${host.vi})`, l: host.l, host } : null }); i++;
-      } else { out.push({ t: text[i], w: null }); i++; }
-    }
-    return out;
+  // Dùng chung bộ tách từ của Lookup (1 bảng từ điển duy nhất trong bộ nhớ)
+  function segmentReading(text, extra) {
+    const extraMap = extra && extra.length ? new Map(extra.map((e) => [e.hz, Object.assign({ hv: "", extra: true }, e)])) : null;
+    return Lookup.segment(text, extraMap).map((k) => {
+      if (k.w || !k.miss) return k;
+      const host = Lookup.hostOf(k.t);
+      return { t: k.t, w: host ? { hz: k.t, py: sylsOf(host.py)[host.hz.indexOf(k.t)] || "", hv: "", vi: `chữ trong từ ${host.hz} (${host.py}: ${host.vi})`, l: host.l, host } : null };
+    });
   }
 
   function readList() {
@@ -957,7 +943,7 @@
   function reading(id) {
     const r = READINGS.find((x) => x.id === id);
     if (!r) return notFound("Không tìm thấy bài đọc", "Bài này không tồn tại.", "#/read", "Xem danh sách bài đọc");
-    const toks = segment(r.zh, r.extra);
+    const toks = segmentReading(r.zh, r.extra);
     const html = `<a href="#/read" class="backlink">${ic("back")} Đọc hiểu</a>
       <div class="row between"><div><div class="eyebrow">Bài đọc · sau bài ${r.after} · ${LEVELS[r.level].name}</div><h1>${esc(r.title)}</h1></div></div>
       <div class="row mb">${speakBtn(r.zh, "btn")}<button class="btn" id="slow">${ic("volume")} Đọc chậm</button><button class="btn" id="tpy">Hiện pinyin</button><button class="btn" id="tvi">Hiện bản dịch</button></div>

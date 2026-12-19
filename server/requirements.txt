@@ -1,0 +1,34 @@
+# Verified against PyPI & HuggingFace official metadata (2026-12-18)
+# Every package below uses a permissive open-source license compatible with commercial/public websites.
+
+# Web server & API
+fastapi==0.168.3                # MIT (https://github.com/fastapi/fastapi)
+uvicorn==0.58.0                 # BSD-3-Clause (https://uvicorn.dev/)
+python-multipart==0.0.36        # Apache-2.0 (https://github.com/Kludex/python-multipart)
+
+# ASR (Speech-to-Text with word/character timestamps)
+funasr==1.4.29                  # MIT; models funasr/paraformer-zh, fsmn-vad, ct-punc: Apache-2.0 (https://github.com/modelscope/FunASR)
+modelscope==1.40.3              # Apache-2.0 (https://github.com/modelscope/modelscope)
+faster-whisper==1.2.1           # MIT; model Systran/faster-whisper-large-v3: MIT (https://github.com/SYSTRAN/faster-whisper)
+
+# Chinese word segmentation, phrase Pinyin & polyphone disambiguation
+jieba==0.42.1                   # MIT (https://github.com/fxsjy/jieba)
+pypinyin==0.55.0                # MIT (https://github.com/mozillazg/python-pinyin)
+pypinyin-g2pw==0.4.0            # MIT (https://github.com/mozillazg/pypinyin-g2pW)
+g2pw==0.1.2                     # Apache-2.0 (https://github.com/GitYCC/g2pW)
+onnxruntime==1.32.0             # MIT (https://onnxruntime.ai)
+opencc-python-reimplemented==0.1.7  # Apache-2.0 (https://github.com/yichen0831/opencc-python)
+
+# Local Chinese->Vietnamese translation fallback (Helsinki-NLP/opus-mt-zh-vi: Apache-2.0)
+transformers>=4.44.0,<5.0.0     # Apache-2.0 (pinned <5 for g2pW BertTokenizer & MarianMT compatibility)
+sentencepiece==0.2.3            # Apache-2.0 (https://github.com/google/sentencepiece)
+sacremoses==0.2.0               # MIT (https://github.com/hplt-project/sacremoses)
+
+# Image & Meme Chinese OCR (Step 3)
+paddlepaddle==3.3.1             # Apache-2.0 (https://github.com/PaddlePaddle/Paddle)
+paddleocr==3.8.0                # Apache-2.0 (https://github.com/PaddlePaddle/PaddleOCR)
+pillow==13.0.0                  # MIT-CMU (https://python-pillow.org)
+
+# Utilities
+httpx>=0.27.0                   # BSD-3-Clause
+pytest>=8.0.0                   # MIT

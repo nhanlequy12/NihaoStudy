@@ -4,7 +4,7 @@
 // - Điều hướng (mở trang): trả index.html trong bộ nhớ đệm khi mất mạng.
 // - CDN (dữ liệu nét chữ, Google Fonts): lưu khi dùng, để chữ đã xem vẫn luyện viết được khi offline.
 // Đổi VERSION khi sửa chính tệp này (hoặc muốn ép tải lại toàn bộ); nội dung js/css tự cập nhật qua stale-while-revalidate.
-const VERSION = "v5";
+const VERSION = "v12";
 const SHELL = "nihao-shell-" + VERSION;
 const CDN = "nihao-cdn-v1"; // giữ qua các phiên bản: tệp CDN đều có số phiên bản cố định
 const KEEP = [SHELL, CDN];
@@ -65,6 +65,7 @@ self.addEventListener("install", (event) => {
     });
     // Một tệp lỗi không làm hỏng cả lần cài; index.html thì bắt buộc (đã kiểm ở trên)
     await Promise.allSettled(jobs);
+    self.skipWaiting();
   })());
   // Lần cài đầu tiên: không có bản cũ nên tự kích hoạt. Bản cập nhật: chờ người dùng bấm "Tải lại".
 });
@@ -170,7 +171,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   if (inScope(req.url)) {
-    if (url.pathname.endsWith("/sw.js")) return;
+    if (url.pathname.endsWith("/sw.js") || url.pathname.startsWith("/api/") || url.pathname.startsWith("/media-files/")) return;
     // Bỏ ?query để khớp tệp đã lưu sẵn (vd. css/style.css?v=2)
     const key = url.origin + url.pathname;
     event.respondWith(staleWhileRevalidate(event, key, req));

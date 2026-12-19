@@ -1,0 +1,1592 @@
+{
+  "schema_version": "1.2",
+  "content_id": "img_tang_chunxiao_03",
+  "title": "Thơ Đường: Xuân Hiểu (春晓 · 孟浩然)",
+  "content_type": "image",
+  "topic": "Thơ & Dân ca",
+  "artist": "Mạnh Hạo Nhiên (孟浩然)",
+  "status": "published",
+  "source": {
+    "source_type": "public_domain",
+    "source_name": "Thơ Đường — Xuân Hiểu (孟浩然, đời Đường)",
+    "author": "Mạnh Hạo Nhiên (孟浩然)",
+    "license": "Phạm vi công cộng (Public Domain)",
+    "source_url": "",
+    "permission_proof": "",
+    "embed_platform": null,
+    "embed_id": "",
+    "thumbnail_url": "data/media/assets/img_tang_chunxiao_03.png",
+    "public_thumbnail_url": "data/media/assets/img_tang_chunxiao_03.png"
+  },
+  "media_url": "data/media/assets/img_tang_chunxiao_03.png",
+  "public_media_url": "data/media/assets/img_tang_chunxiao_03.png",
+  "media_filename": "media.png",
+  "image_width": 900,
+  "image_height": 1080,
+  "duration": 0.0,
+  "asr_engine": "PaddleOCR-PP-OCRv6 (Apache-2.0)",
+  "translation_engine": "Helsinki-NLP/opus-mt-zh-vi (Apache-2.0)",
+  "subtitle_mode": "full",
+  "created_at": "2026-12-18T08:56:21+00:00",
+  "updated_at": "2026-12-18T08:56:21+00:00",
+  "stats": {
+    "total_words": 14,
+    "total_segments": 7,
+    "low_confidence_words": 0,
+    "low_confidence_segments": 0,
+    "pinyin_engine": "pypinyin+g2pW",
+    "ocr_engine": "PaddleOCR-PP-OCRv6 (Apache-2.0)",
+    "hsk_estimate": {
+      "estimated_level": 6,
+      "coverage": 0.214,
+      "distribution": {
+        "3": 1,
+        "6": 2
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "春晓",
+      "pinyin": "chūn xiǎo",
+      "pinyin_base": "chūn xiǎo",
+      "vi": "Xuân Hiểu (Buổi sáng mùa xuân)",
+      "confidence": 0.999,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.4189,
+        "y": 0.1083,
+        "w": 0.1644,
+        "h": 0.075,
+        "polygon": [
+          [
+            0.4189,
+            0.1083
+          ],
+          [
+            0.5833,
+            0.1083
+          ],
+          [
+            0.5833,
+            0.1833
+          ],
+          [
+            0.4189,
+            0.1833
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 0,
+          "hanzi": "春晓",
+          "pinyin": "chūn xiǎo",
+          "pinyin_base": "chūn xiǎo",
+          "chars": [
+            {
+              "char": "春",
+              "pinyin": "chūn",
+              "pinyin_base": "chūn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "晓",
+              "pinyin": "xiǎo",
+              "pinyin_base": "xiǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "春晓",
+          "sentence_vi": "Xuân Hiểu (Buổi sáng mùa xuân)",
+          "is_punct": false,
+          "confidence": 0.999,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "xuân hiểu",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "唐诗",
+      "pinyin": "táng shī",
+      "pinyin_base": "táng shī",
+      "vi": "Thơ Đường",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.79,
+        "y": 0.1074,
+        "w": 0.0767,
+        "h": 0.0417,
+        "polygon": [
+          [
+            0.79,
+            0.1074
+          ],
+          [
+            0.8667,
+            0.1074
+          ],
+          [
+            0.8667,
+            0.1491
+          ],
+          [
+            0.79,
+            0.1491
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 1,
+          "hanzi": "唐诗",
+          "pinyin": "táng shī",
+          "pinyin_base": "táng shī",
+          "chars": [
+            {
+              "char": "唐",
+              "pinyin": "táng",
+              "pinyin_base": "táng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "诗",
+              "pinyin": "shī",
+              "pinyin_base": "shī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "唐诗",
+          "sentence_vi": "Thơ Đường",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đường thi",
+          "meaning_vi": "thơ Đường; bài thơ Đường",
+          "meaning_en": "Tang poetry; a Tang poem",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "春眠不觉晓，",
+      "pinyin": "chūn mián bù jué xiǎo",
+      "pinyin_base": "chūn mián bù jué xiǎo",
+      "vi": "Giấc xuân ngủ quên trời đã sáng,",
+      "confidence": 0.999,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2978,
+        "y": 0.2778,
+        "w": 0.3622,
+        "h": 0.0592,
+        "polygon": [
+          [
+            0.2978,
+            0.2778
+          ],
+          [
+            0.66,
+            0.2778
+          ],
+          [
+            0.66,
+            0.337
+          ],
+          [
+            0.2978,
+            0.337
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 2,
+          "hanzi": "春眠",
+          "pinyin": "chūn mián",
+          "pinyin_base": "chūn mián",
+          "chars": [
+            {
+              "char": "春",
+              "pinyin": "chūn",
+              "pinyin_base": "chūn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "眠",
+              "pinyin": "mián",
+              "pinyin_base": "mián",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "春眠不觉晓，",
+          "sentence_vi": "Giấc xuân ngủ quên trời đã sáng,",
+          "is_punct": false,
+          "confidence": 0.999,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "xuân miên",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 3,
+          "hanzi": "不觉",
+          "pinyin": "bù jué",
+          "pinyin_base": "bù jué",
+          "chars": [
+            {
+              "char": "不",
+              "pinyin": "bù",
+              "pinyin_base": "bù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "觉",
+              "pinyin": "jué",
+              "pinyin_base": "jué",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "春眠不觉晓，",
+          "sentence_vi": "Giấc xuân ngủ quên trời đã sáng,",
+          "is_punct": false,
+          "confidence": 0.999,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "bất giác",
+          "meaning_vi": "một cách vô thức",
+          "meaning_en": "unconsciously",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 4,
+          "hanzi": "晓",
+          "pinyin": "xiǎo",
+          "pinyin_base": "xiǎo",
+          "chars": [
+            {
+              "char": "晓",
+              "pinyin": "xiǎo",
+              "pinyin_base": "xiǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "春眠不觉晓，",
+          "sentence_vi": "Giấc xuân ngủ quên trời đã sáng,",
+          "is_punct": false,
+          "confidence": 0.999,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hiểu",
+          "meaning_vi": "bình minh; rạng đông; biết; cho ai đó biết; làm rõ",
+          "meaning_en": "dawn; daybreak; to know; to let sb know; to make explicit",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 5,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "春眠不觉晓，",
+          "sentence_vi": "Giấc xuân ngủ quên trời đã sáng,",
+          "is_punct": true,
+          "confidence": 0.999,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "处处闻啼鸟。",
+      "pinyin": "chù chù wén tí niǎo",
+      "pinyin_base": "chù chù wén tí niǎo",
+      "vi": "Khắp nơi nghe tiếng chim hót vang.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2944,
+        "y": 0.4167,
+        "w": 0.3712,
+        "h": 0.0583,
+        "polygon": [
+          [
+            0.2944,
+            0.4167
+          ],
+          [
+            0.6656,
+            0.4176
+          ],
+          [
+            0.6656,
+            0.475
+          ],
+          [
+            0.2944,
+            0.4731
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 6,
+          "hanzi": "处处",
+          "pinyin": "chù chù",
+          "pinyin_base": "chù chù",
+          "chars": [
+            {
+              "char": "处",
+              "pinyin": "chù",
+              "pinyin_base": "chù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "处",
+              "pinyin": "chù",
+              "pinyin_base": "chù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "处处闻啼鸟。",
+          "sentence_vi": "Khắp nơi nghe tiếng chim hót vang.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "xứ xứ",
+          "meaning_vi": "khắp nơi, mọi nơi; về mọi mặt",
+          "meaning_en": "everywhere; in all respects",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 7,
+          "hanzi": "闻啼鸟",
+          "pinyin": "wén tí niǎo",
+          "pinyin_base": "wén tí niǎo",
+          "chars": [
+            {
+              "char": "闻",
+              "pinyin": "wén",
+              "pinyin_base": "wén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "啼",
+              "pinyin": "tí",
+              "pinyin_base": "tí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "鸟",
+              "pinyin": "niǎo",
+              "pinyin_base": "niǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "处处闻啼鸟。",
+          "sentence_vi": "Khắp nơi nghe tiếng chim hót vang.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "văn ? điểu",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 8,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "处处闻啼鸟。",
+          "sentence_vi": "Khắp nơi nghe tiếng chim hót vang.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "夜来风雨声，",
+      "pinyin": "yè lái fēng yǔ shēng",
+      "pinyin_base": "yè lái fēng yǔ shēng",
+      "vi": "Đêm qua nghe tiếng gió mưa,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2956,
+        "y": 0.5556,
+        "w": 0.3666,
+        "h": 0.0574,
+        "polygon": [
+          [
+            0.2956,
+            0.5556
+          ],
+          [
+            0.6622,
+            0.5556
+          ],
+          [
+            0.6622,
+            0.613
+          ],
+          [
+            0.2956,
+            0.613
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 9,
+          "hanzi": "夜来",
+          "pinyin": "yè lái",
+          "pinyin_base": "yè lái",
+          "chars": [
+            {
+              "char": "夜",
+              "pinyin": "yè",
+              "pinyin_base": "yè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "来",
+              "pinyin": "lái",
+              "pinyin_base": "lái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 4,
+          "sentence_zh": "夜来风雨声，",
+          "sentence_vi": "Đêm qua nghe tiếng gió mưa,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "dạ lai",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 10,
+          "hanzi": "风雨",
+          "pinyin": "fēng yǔ",
+          "pinyin_base": "fēng yǔ",
+          "chars": [
+            {
+              "char": "风",
+              "pinyin": "fēng",
+              "pinyin_base": "fēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "雨",
+              "pinyin": "yǔ",
+              "pinyin_base": "yǔ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 4,
+          "sentence_zh": "夜来风雨声，",
+          "sentence_vi": "Đêm qua nghe tiếng gió mưa,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "phong vũ",
+          "meaning_vi": "mưa gió; (nghĩa bóng) gian nan, sóng gió",
+          "meaning_en": "wind and rain; the elements; (fig.) trials and hardships",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 11,
+          "hanzi": "声",
+          "pinyin": "shēng",
+          "pinyin_base": "shēng",
+          "chars": [
+            {
+              "char": "声",
+              "pinyin": "shēng",
+              "pinyin_base": "shēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 4,
+          "sentence_zh": "夜来风雨声，",
+          "sentence_vi": "Đêm qua nghe tiếng gió mưa,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thanh",
+          "meaning_vi": "tiếng, âm thanh; tiếng (lượng từ cho số lần phát ra âm thanh)",
+          "meaning_en": "sound; voice; tone; noise; reputation; classifier for sounds",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 12,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 4,
+          "sentence_zh": "夜来风雨声，",
+          "sentence_vi": "Đêm qua nghe tiếng gió mưa,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "花落知多少。",
+      "pinyin": "huā luò zhī duō shǎo",
+      "pinyin_base": "huā luò zhī duō shǎo",
+      "vi": "Hoa rụng biết bao nhiêu bông.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2956,
+        "y": 0.6935,
+        "w": 0.3755,
+        "h": 0.0584,
+        "polygon": [
+          [
+            0.2956,
+            0.6935
+          ],
+          [
+            0.6711,
+            0.6935
+          ],
+          [
+            0.6711,
+            0.7519
+          ],
+          [
+            0.2956,
+            0.7519
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 13,
+          "hanzi": "花落",
+          "pinyin": "huā luò",
+          "pinyin_base": "huā luò",
+          "chars": [
+            {
+              "char": "花",
+              "pinyin": "huā",
+              "pinyin_base": "huā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "落",
+              "pinyin": "luò",
+              "pinyin_base": "luò",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 5,
+          "sentence_zh": "花落知多少。",
+          "sentence_vi": "Hoa rụng biết bao nhiêu bông.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hoa lạc",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 14,
+          "hanzi": "知多少",
+          "pinyin": "zhī duō shǎo",
+          "pinyin_base": "zhī duō shǎo",
+          "chars": [
+            {
+              "char": "知",
+              "pinyin": "zhī",
+              "pinyin_base": "zhī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "多",
+              "pinyin": "duō",
+              "pinyin_base": "duō",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "少",
+              "pinyin": "shǎo",
+              "pinyin_base": "shǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 5,
+          "sentence_zh": "花落知多少。",
+          "sentence_vi": "Hoa rụng biết bao nhiêu bông.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tri đa thiểu",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 15,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 5,
+          "sentence_zh": "花落知多少。",
+          "sentence_vi": "Hoa rụng biết bao nhiêu bông.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "唐 ·孟浩然",
+      "pinyin": "táng mèng hào rán",
+      "pinyin_base": "táng mèng hào rán",
+      "vi": "Đời Đường · Mạnh Hạo Nhiên",
+      "confidence": 0.925,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.3711,
+        "y": 0.8444,
+        "w": 0.2556,
+        "h": 0.0426,
+        "polygon": [
+          [
+            0.3711,
+            0.8444
+          ],
+          [
+            0.6267,
+            0.8444
+          ],
+          [
+            0.6267,
+            0.887
+          ],
+          [
+            0.3711,
+            0.887
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 16,
+          "hanzi": "唐",
+          "pinyin": "táng",
+          "pinyin_base": "táng",
+          "chars": [
+            {
+              "char": "唐",
+              "pinyin": "táng",
+              "pinyin_base": "táng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 6,
+          "sentence_zh": "唐 ·孟浩然",
+          "sentence_vi": "Đời Đường · Mạnh Hạo Nhiên",
+          "is_punct": false,
+          "confidence": 0.925,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đường",
+          "meaning_vi": "khoa trương; trống rỗng; uổng phí; biến thể cũ của 螗[tang2]",
+          "meaning_en": "to exaggerate; empty; in vain; old variant of 螗[tang2]",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 17,
+          "hanzi": "·",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 6,
+          "sentence_zh": "唐 ·孟浩然",
+          "sentence_vi": "Đời Đường · Mạnh Hạo Nhiên",
+          "is_punct": true,
+          "confidence": 0.925,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 18,
+          "hanzi": "孟浩然",
+          "pinyin": "mèng hào rán",
+          "pinyin_base": "mèng hào rán",
+          "chars": [
+            {
+              "char": "孟",
+              "pinyin": "mèng",
+              "pinyin_base": "mèng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "浩",
+              "pinyin": "hào",
+              "pinyin_base": "hào",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "然",
+              "pinyin": "rán",
+              "pinyin_base": "rán",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 6,
+          "sentence_zh": "唐 ·孟浩然",
+          "sentence_vi": "Đời Đường · Mạnh Hạo Nhiên",
+          "is_punct": false,
+          "confidence": 0.925,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "? hạo nhiên",
+          "meaning_vi": "Mạnh Hạo Nhiên (689-740), nhà thơ thời Đường",
+          "meaning_en": "Meng Haoran (689-740), Tang Dynasty Poet",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "hanzi": "春晓",
+      "pinyin": "chūn xiǎo",
+      "pinyin_base": "chūn xiǎo",
+      "chars": [
+        {
+          "char": "春",
+          "pinyin": "chūn",
+          "pinyin_base": "chūn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "晓",
+          "pinyin": "xiǎo",
+          "pinyin_base": "xiǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "春晓",
+      "sentence_vi": "Xuân Hiểu (Buổi sáng mùa xuân)",
+      "is_punct": false,
+      "confidence": 0.999,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "xuân hiểu",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 1,
+      "hanzi": "唐诗",
+      "pinyin": "táng shī",
+      "pinyin_base": "táng shī",
+      "chars": [
+        {
+          "char": "唐",
+          "pinyin": "táng",
+          "pinyin_base": "táng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "诗",
+          "pinyin": "shī",
+          "pinyin_base": "shī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "唐诗",
+      "sentence_vi": "Thơ Đường",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đường thi",
+      "meaning_vi": "thơ Đường; bài thơ Đường",
+      "meaning_en": "Tang poetry; a Tang poem",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 2,
+      "hanzi": "春眠",
+      "pinyin": "chūn mián",
+      "pinyin_base": "chūn mián",
+      "chars": [
+        {
+          "char": "春",
+          "pinyin": "chūn",
+          "pinyin_base": "chūn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "眠",
+          "pinyin": "mián",
+          "pinyin_base": "mián",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "春眠不觉晓，",
+      "sentence_vi": "Giấc xuân ngủ quên trời đã sáng,",
+      "is_punct": false,
+      "confidence": 0.999,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "xuân miên",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 3,
+      "hanzi": "不觉",
+      "pinyin": "bù jué",
+      "pinyin_base": "bù jué",
+      "chars": [
+        {
+          "char": "不",
+          "pinyin": "bù",
+          "pinyin_base": "bù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "觉",
+          "pinyin": "jué",
+          "pinyin_base": "jué",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "春眠不觉晓，",
+      "sentence_vi": "Giấc xuân ngủ quên trời đã sáng,",
+      "is_punct": false,
+      "confidence": 0.999,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "bất giác",
+      "meaning_vi": "một cách vô thức",
+      "meaning_en": "unconsciously",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 4,
+      "hanzi": "晓",
+      "pinyin": "xiǎo",
+      "pinyin_base": "xiǎo",
+      "chars": [
+        {
+          "char": "晓",
+          "pinyin": "xiǎo",
+          "pinyin_base": "xiǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "春眠不觉晓，",
+      "sentence_vi": "Giấc xuân ngủ quên trời đã sáng,",
+      "is_punct": false,
+      "confidence": 0.999,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hiểu",
+      "meaning_vi": "bình minh; rạng đông; biết; cho ai đó biết; làm rõ",
+      "meaning_en": "dawn; daybreak; to know; to let sb know; to make explicit",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 5,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "春眠不觉晓，",
+      "sentence_vi": "Giấc xuân ngủ quên trời đã sáng,",
+      "is_punct": true,
+      "confidence": 0.999,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 6,
+      "hanzi": "处处",
+      "pinyin": "chù chù",
+      "pinyin_base": "chù chù",
+      "chars": [
+        {
+          "char": "处",
+          "pinyin": "chù",
+          "pinyin_base": "chù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "处",
+          "pinyin": "chù",
+          "pinyin_base": "chù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "处处闻啼鸟。",
+      "sentence_vi": "Khắp nơi nghe tiếng chim hót vang.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "xứ xứ",
+      "meaning_vi": "khắp nơi, mọi nơi; về mọi mặt",
+      "meaning_en": "everywhere; in all respects",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 7,
+      "hanzi": "闻啼鸟",
+      "pinyin": "wén tí niǎo",
+      "pinyin_base": "wén tí niǎo",
+      "chars": [
+        {
+          "char": "闻",
+          "pinyin": "wén",
+          "pinyin_base": "wén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "啼",
+          "pinyin": "tí",
+          "pinyin_base": "tí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "鸟",
+          "pinyin": "niǎo",
+          "pinyin_base": "niǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "处处闻啼鸟。",
+      "sentence_vi": "Khắp nơi nghe tiếng chim hót vang.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "văn ? điểu",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 8,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "处处闻啼鸟。",
+      "sentence_vi": "Khắp nơi nghe tiếng chim hót vang.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 9,
+      "hanzi": "夜来",
+      "pinyin": "yè lái",
+      "pinyin_base": "yè lái",
+      "chars": [
+        {
+          "char": "夜",
+          "pinyin": "yè",
+          "pinyin_base": "yè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "来",
+          "pinyin": "lái",
+          "pinyin_base": "lái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 4,
+      "sentence_zh": "夜来风雨声，",
+      "sentence_vi": "Đêm qua nghe tiếng gió mưa,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "dạ lai",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 10,
+      "hanzi": "风雨",
+      "pinyin": "fēng yǔ",
+      "pinyin_base": "fēng yǔ",
+      "chars": [
+        {
+          "char": "风",
+          "pinyin": "fēng",
+          "pinyin_base": "fēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "雨",
+          "pinyin": "yǔ",
+          "pinyin_base": "yǔ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 4,
+      "sentence_zh": "夜来风雨声，",
+      "sentence_vi": "Đêm qua nghe tiếng gió mưa,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "phong vũ",
+      "meaning_vi": "mưa gió; (nghĩa bóng) gian nan, sóng gió",
+      "meaning_en": "wind and rain; the elements; (fig.) trials and hardships",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 11,
+      "hanzi": "声",
+      "pinyin": "shēng",
+      "pinyin_base": "shēng",
+      "chars": [
+        {
+          "char": "声",
+          "pinyin": "shēng",
+          "pinyin_base": "shēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 4,
+      "sentence_zh": "夜来风雨声，",
+      "sentence_vi": "Đêm qua nghe tiếng gió mưa,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thanh",
+      "meaning_vi": "tiếng, âm thanh; tiếng (lượng từ cho số lần phát ra âm thanh)",
+      "meaning_en": "sound; voice; tone; noise; reputation; classifier for sounds",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 12,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 4,
+      "sentence_zh": "夜来风雨声，",
+      "sentence_vi": "Đêm qua nghe tiếng gió mưa,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 13,
+      "hanzi": "花落",
+      "pinyin": "huā luò",
+      "pinyin_base": "huā luò",
+      "chars": [
+        {
+          "char": "花",
+          "pinyin": "huā",
+          "pinyin_base": "huā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "落",
+          "pinyin": "luò",
+          "pinyin_base": "luò",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 5,
+      "sentence_zh": "花落知多少。",
+      "sentence_vi": "Hoa rụng biết bao nhiêu bông.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hoa lạc",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 14,
+      "hanzi": "知多少",
+      "pinyin": "zhī duō shǎo",
+      "pinyin_base": "zhī duō shǎo",
+      "chars": [
+        {
+          "char": "知",
+          "pinyin": "zhī",
+          "pinyin_base": "zhī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "多",
+          "pinyin": "duō",
+          "pinyin_base": "duō",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "少",
+          "pinyin": "shǎo",
+          "pinyin_base": "shǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 5,
+      "sentence_zh": "花落知多少。",
+      "sentence_vi": "Hoa rụng biết bao nhiêu bông.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tri đa thiểu",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 15,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 5,
+      "sentence_zh": "花落知多少。",
+      "sentence_vi": "Hoa rụng biết bao nhiêu bông.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 16,
+      "hanzi": "唐",
+      "pinyin": "táng",
+      "pinyin_base": "táng",
+      "chars": [
+        {
+          "char": "唐",
+          "pinyin": "táng",
+          "pinyin_base": "táng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 6,
+      "sentence_zh": "唐 ·孟浩然",
+      "sentence_vi": "Đời Đường · Mạnh Hạo Nhiên",
+      "is_punct": false,
+      "confidence": 0.925,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đường",
+      "meaning_vi": "khoa trương; trống rỗng; uổng phí; biến thể cũ của 螗[tang2]",
+      "meaning_en": "to exaggerate; empty; in vain; old variant of 螗[tang2]",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 17,
+      "hanzi": "·",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 6,
+      "sentence_zh": "唐 ·孟浩然",
+      "sentence_vi": "Đời Đường · Mạnh Hạo Nhiên",
+      "is_punct": true,
+      "confidence": 0.925,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 18,
+      "hanzi": "孟浩然",
+      "pinyin": "mèng hào rán",
+      "pinyin_base": "mèng hào rán",
+      "chars": [
+        {
+          "char": "孟",
+          "pinyin": "mèng",
+          "pinyin_base": "mèng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "浩",
+          "pinyin": "hào",
+          "pinyin_base": "hào",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "然",
+          "pinyin": "rán",
+          "pinyin_base": "rán",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 6,
+      "sentence_zh": "唐 ·孟浩然",
+      "sentence_vi": "Đời Đường · Mạnh Hạo Nhiên",
+      "is_punct": false,
+      "confidence": 0.925,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "? hạo nhiên",
+      "meaning_vi": "Mạnh Hạo Nhiên (689-740), nhà thơ thời Đường",
+      "meaning_en": "Meng Haoran (689-740), Tang Dynasty Poet",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    }
+  ]
+}

@@ -1,0 +1,1526 @@
+{
+  "schema_version": "1.2",
+  "content_id": "meme_coffee_morning_05",
+  "title": "Meme sáng đi làm: Cà phê cứu rỗi (早起上班)",
+  "content_type": "meme",
+  "topic": "Meme · Công sở",
+  "artist": "Nǐ hǎo",
+  "status": "published",
+  "source": {
+    "source_type": "self_created",
+    "source_name": "Nǐ hǎo Studio — Meme đời sống tự thiết kế",
+    "author": "Nǐ hǎo",
+    "license": "Tự sáng tác (chủ sở hữu toàn quyền)",
+    "source_url": "",
+    "permission_proof": "",
+    "embed_platform": null,
+    "embed_id": "",
+    "thumbnail_url": "data/media/assets/meme_coffee_morning_05.png",
+    "public_thumbnail_url": "data/media/assets/meme_coffee_morning_05.png"
+  },
+  "media_url": "data/media/assets/meme_coffee_morning_05.png",
+  "public_media_url": "data/media/assets/meme_coffee_morning_05.png",
+  "media_filename": "media.png",
+  "image_width": 900,
+  "image_height": 940,
+  "duration": 0.0,
+  "asr_engine": "PaddleOCR-PP-OCRv6 (Apache-2.0)",
+  "translation_engine": "Helsinki-NLP/opus-mt-zh-vi (Apache-2.0)",
+  "subtitle_mode": "full",
+  "created_at": "2026-12-18T08:57:23+00:00",
+  "updated_at": "2026-12-18T08:57:23+00:00",
+  "stats": {
+    "total_words": 18,
+    "total_segments": 4,
+    "low_confidence_words": 0,
+    "low_confidence_segments": 0,
+    "pinyin_engine": "pypinyin+g2pW",
+    "ocr_engine": "PaddleOCR-PP-OCRv6 (Apache-2.0)",
+    "hsk_estimate": {
+      "estimated_level": 3,
+      "coverage": 0.611,
+      "distribution": {
+        "1": 6,
+        "3": 3,
+        "4": 1,
+        "5": 1
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "每天早上起床的我",
+      "pinyin": "měi tiān zǎo shàng qǐ chuáng de wǒ",
+      "pinyin_base": "měi tiān zǎo shàng qǐ chuáng de wǒ",
+      "vi": "Tôi mỗi buổi sáng thức dậy",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2611,
+        "y": 0.0883,
+        "w": 0.4756,
+        "h": 0.0691,
+        "polygon": [
+          [
+            0.2611,
+            0.0883
+          ],
+          [
+            0.7367,
+            0.0883
+          ],
+          [
+            0.7367,
+            0.1574
+          ],
+          [
+            0.2611,
+            0.1574
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 0,
+          "hanzi": "每天",
+          "pinyin": "měi tiān",
+          "pinyin_base": "měi tiān",
+          "chars": [
+            {
+              "char": "每",
+              "pinyin": "měi",
+              "pinyin_base": "měi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "天",
+              "pinyin": "tiān",
+              "pinyin_base": "tiān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "每天早上起床的我",
+          "sentence_vi": "Tôi mỗi buổi sáng thức dậy",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mỗi thiên",
+          "meaning_vi": "mỗi ngày; hàng ngày",
+          "meaning_en": "every day",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 1,
+          "hanzi": "早上",
+          "pinyin": "zǎo shàng",
+          "pinyin_base": "zǎo shàng",
+          "chars": [
+            {
+              "char": "早",
+              "pinyin": "zǎo",
+              "pinyin_base": "zǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "每天早上起床的我",
+          "sentence_vi": "Tôi mỗi buổi sáng thức dậy",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tảo thượng",
+          "meaning_vi": "buổi sáng (sớm)",
+          "meaning_en": "early morning; CL:個|个[ge4]",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 2,
+          "hanzi": "起床",
+          "pinyin": "qǐ chuáng",
+          "pinyin_base": "qǐ chuáng",
+          "chars": [
+            {
+              "char": "起",
+              "pinyin": "qǐ",
+              "pinyin_base": "qǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "床",
+              "pinyin": "chuáng",
+              "pinyin_base": "chuáng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "每天早上起床的我",
+          "sentence_vi": "Tôi mỗi buổi sáng thức dậy",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "khởi sàng",
+          "meaning_vi": "thức dậy, ra khỏi giường",
+          "meaning_en": "to get out of bed; to get up",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 3,
+          "hanzi": "的",
+          "pinyin": "de",
+          "pinyin_base": "de",
+          "chars": [
+            {
+              "char": "的",
+              "pinyin": "de",
+              "pinyin_base": "de",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "每天早上起床的我",
+          "sentence_vi": "Tôi mỗi buổi sáng thức dậy",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đích",
+          "meaning_vi": "của (trợ từ sở hữu)",
+          "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 4,
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "chars": [
+            {
+              "char": "我",
+              "pinyin": "wǒ",
+              "pinyin_base": "wǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 0,
+          "sentence_zh": "每天早上起床的我",
+          "sentence_vi": "Tôi mỗi buổi sáng thức dậy",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ngã",
+          "meaning_vi": "tôi, mình",
+          "meaning_en": "I; me; my",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "先来一杯冰美式再说",
+      "pinyin": "xiān lái yì bēi bīng měi shì zài shuō",
+      "pinyin_base": "xiān lái yī bēi bīng měi shì zài shuō",
+      "vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2533,
+        "y": 0.6149,
+        "w": 0.4923,
+        "h": 0.0628,
+        "polygon": [
+          [
+            0.2533,
+            0.6149
+          ],
+          [
+            0.7456,
+            0.6149
+          ],
+          [
+            0.7456,
+            0.6777
+          ],
+          [
+            0.2533,
+            0.6777
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 5,
+          "hanzi": "先",
+          "pinyin": "xiān",
+          "pinyin_base": "xiān",
+          "chars": [
+            {
+              "char": "先",
+              "pinyin": "xiān",
+              "pinyin_base": "xiān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "先来一杯冰美式再说",
+          "sentence_vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tiên",
+          "meaning_vi": "trước, trước tiên",
+          "meaning_en": "beforehand; first; earlier; at first; originally; for the time being; for now; (prefix) my late (in referring to deceased relatives older than oneself)",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 6,
+          "hanzi": "来",
+          "pinyin": "lái",
+          "pinyin_base": "lái",
+          "chars": [
+            {
+              "char": "来",
+              "pinyin": "lái",
+              "pinyin_base": "lái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "先来一杯冰美式再说",
+          "sentence_vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "lai",
+          "meaning_vi": "đến, tới",
+          "meaning_en": "to come; (used as a substitute for a more specific verb); hither (directional complement for motion toward the speaker, as in 回來|回来[hui2 lai5]); ever since (as in 自古以來|自古以来[zi4 gu3 yi3 lai2]); for the past (amount of time); (prefix) the coming ...; the next ... (as in 來世|来世[lai2 shi4]); (between two verbs) in order to; (after a round number) approximately; (used after 得[de2] to indicate possibility, as in 談得來|谈得来[tan2 de5 lai2], or after 不[bu4] to indicate impossibility, as in 吃不來|吃不来[chi1 bu5 lai2])",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 7,
+          "hanzi": "一杯",
+          "pinyin": "yì bēi",
+          "pinyin_base": "yī bēi",
+          "chars": [
+            {
+              "char": "一",
+              "pinyin": "yì",
+              "pinyin_base": "yī",
+              "tone": 4,
+              "tone_base": 1,
+              "sandhi_rule": "yi_before_tone123"
+            },
+            {
+              "char": "杯",
+              "pinyin": "bēi",
+              "pinyin_base": "bēi",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "先来一杯冰美式再说",
+          "sentence_vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhất bôi",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 8,
+          "hanzi": "冰",
+          "pinyin": "bīng",
+          "pinyin_base": "bīng",
+          "chars": [
+            {
+              "char": "冰",
+              "pinyin": "bīng",
+              "pinyin_base": "bīng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "先来一杯冰美式再说",
+          "sentence_vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "băng",
+          "meaning_vi": "băng, nước đá; lạnh buốt; ướp lạnh",
+          "meaning_en": "ice; CL:塊|块[kuai4]; to chill sth; (of an object or substance) to feel cold; (of a person) cold; unfriendly; (slang) methamphetamine",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 9,
+          "hanzi": "美式",
+          "pinyin": "měi shì",
+          "pinyin_base": "měi shì",
+          "chars": [
+            {
+              "char": "美",
+              "pinyin": "měi",
+              "pinyin_base": "měi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "式",
+              "pinyin": "shì",
+              "pinyin_base": "shì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "先来一杯冰美式再说",
+          "sentence_vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mỹ thức",
+          "meaning_vi": "phong cách Mỹ",
+          "meaning_en": "American-style",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 10,
+          "hanzi": "再说",
+          "pinyin": "zài shuō",
+          "pinyin_base": "zài shuō",
+          "chars": [
+            {
+              "char": "再",
+              "pinyin": "zài",
+              "pinyin_base": "zài",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "说",
+              "pinyin": "shuō",
+              "pinyin_base": "shuō",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 1,
+          "sentence_zh": "先来一杯冰美式再说",
+          "sentence_vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tái thuyết",
+          "meaning_vi": "hơn nữa, vả lại; để sau hãy tính; nói lại",
+          "meaning_en": "to say again; to put off a discussion until later; moreover; what's more; besides",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "不喝咖啡真的不行",
+      "pinyin": "bù hē kā fēi zhēn de bù xíng",
+      "pinyin_base": "bù hē kā fēi zhēn de bù xíng",
+      "vi": "Không uống cà phê thật sự không chịu nổi",
+      "confidence": 0.999,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.2822,
+        "y": 0.767,
+        "w": 0.4345,
+        "h": 0.0585,
+        "polygon": [
+          [
+            0.2822,
+            0.767
+          ],
+          [
+            0.7167,
+            0.767
+          ],
+          [
+            0.7167,
+            0.8255
+          ],
+          [
+            0.2822,
+            0.8255
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 11,
+          "hanzi": "不",
+          "pinyin": "bù",
+          "pinyin_base": "bù",
+          "chars": [
+            {
+              "char": "不",
+              "pinyin": "bù",
+              "pinyin_base": "bù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "不喝咖啡真的不行",
+          "sentence_vi": "Không uống cà phê thật sự không chịu nổi",
+          "is_punct": false,
+          "confidence": 0.999,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "bất",
+          "meaning_vi": "không",
+          "meaning_en": "no; not so; (bound form) not; un-",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 12,
+          "hanzi": "喝咖啡",
+          "pinyin": "hē kā fēi",
+          "pinyin_base": "hē kā fēi",
+          "chars": [
+            {
+              "char": "喝",
+              "pinyin": "hē",
+              "pinyin_base": "hē",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "咖",
+              "pinyin": "kā",
+              "pinyin_base": "kā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "啡",
+              "pinyin": "fēi",
+              "pinyin_base": "fēi",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "不喝咖啡真的不行",
+          "sentence_vi": "Không uống cà phê thật sự không chịu nổi",
+          "is_punct": false,
+          "confidence": 0.999,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hát ca phê",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 13,
+          "hanzi": "真的",
+          "pinyin": "zhēn de",
+          "pinyin_base": "zhēn de",
+          "chars": [
+            {
+              "char": "真",
+              "pinyin": "zhēn",
+              "pinyin_base": "zhēn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "的",
+              "pinyin": "de",
+              "pinyin_base": "de",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "不喝咖啡真的不行",
+          "sentence_vi": "Không uống cà phê thật sự không chịu nổi",
+          "is_punct": false,
+          "confidence": 0.999,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "chân đích",
+          "meaning_vi": "thật, thật sự; thật à (hỏi lại)",
+          "meaning_en": "really; truly; indeed; real; true; genuine; (math.) proper",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 14,
+          "hanzi": "不行",
+          "pinyin": "bù xíng",
+          "pinyin_base": "bù xíng",
+          "chars": [
+            {
+              "char": "不",
+              "pinyin": "bù",
+              "pinyin_base": "bù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "行",
+              "pinyin": "xíng",
+              "pinyin_base": "xíng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 2,
+          "sentence_zh": "不喝咖啡真的不行",
+          "sentence_vi": "Không uống cà phê thật sự không chịu nổi",
+          "is_punct": false,
+          "confidence": 0.999,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "bất hành",
+          "meaning_vi": "không được, không ổn; kém, không giỏi; (khẩu ngữ) quá, lắm",
+          "meaning_en": "won't do; be out of the question; be no good; not work; not be capable",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 0.0,
+      "end": 0.0,
+      "zh": "喝完立刻精神百倍",
+      "pinyin": "hē wán lì kè jīng shén bǎi bèi",
+      "pinyin_base": "hē wán lì kè jīng shén bǎi bèi",
+      "vi": "Uống xong lập tức tỉnh táo gấp trăm lần",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": {
+        "x": 0.3011,
+        "y": 0.9043,
+        "w": 0.3978,
+        "h": 0.0531,
+        "polygon": [
+          [
+            0.3011,
+            0.9043
+          ],
+          [
+            0.6989,
+            0.9043
+          ],
+          [
+            0.6989,
+            0.9574
+          ],
+          [
+            0.3011,
+            0.9574
+          ]
+        ]
+      },
+      "words": [
+        {
+          "index": 15,
+          "hanzi": "喝完",
+          "pinyin": "hē wán",
+          "pinyin_base": "hē wán",
+          "chars": [
+            {
+              "char": "喝",
+              "pinyin": "hē",
+              "pinyin_base": "hē",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "完",
+              "pinyin": "wán",
+              "pinyin_base": "wán",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "喝完立刻精神百倍",
+          "sentence_vi": "Uống xong lập tức tỉnh táo gấp trăm lần",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hát hoàn",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 16,
+          "hanzi": "立刻",
+          "pinyin": "lì kè",
+          "pinyin_base": "lì kè",
+          "chars": [
+            {
+              "char": "立",
+              "pinyin": "lì",
+              "pinyin_base": "lì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "刻",
+              "pinyin": "kè",
+              "pinyin_base": "kè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "喝完立刻精神百倍",
+          "sentence_vi": "Uống xong lập tức tỉnh táo gấp trăm lần",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "lập khắc",
+          "meaning_vi": "lập tức, ngay",
+          "meaning_en": "immediately; at once; right away",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 17,
+          "hanzi": "精神百倍",
+          "pinyin": "jīng shén bǎi bèi",
+          "pinyin_base": "jīng shén bǎi bèi",
+          "chars": [
+            {
+              "char": "精",
+              "pinyin": "jīng",
+              "pinyin_base": "jīng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "神",
+              "pinyin": "shén",
+              "pinyin_base": "shén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "百",
+              "pinyin": "bǎi",
+              "pinyin_base": "bǎi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "倍",
+              "pinyin": "bèi",
+              "pinyin_base": "bèi",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 0.0,
+          "end": 0.0,
+          "segment_id": 3,
+          "sentence_zh": "喝完立刻精神百倍",
+          "sentence_vi": "Uống xong lập tức tỉnh táo gấp trăm lần",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tinh thần bách bội",
+          "meaning_vi": "nghĩa đen: sức sống gấp trăm lần (thành ngữ); sảng khoái; sinh lực được khôi phục hoàn toàn",
+          "meaning_en": "lit. vitality a hundredfold (idiom); refreshed; one's vigor thoroughly restored",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "hanzi": "每天",
+      "pinyin": "měi tiān",
+      "pinyin_base": "měi tiān",
+      "chars": [
+        {
+          "char": "每",
+          "pinyin": "měi",
+          "pinyin_base": "měi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān",
+          "pinyin_base": "tiān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "每天早上起床的我",
+      "sentence_vi": "Tôi mỗi buổi sáng thức dậy",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mỗi thiên",
+      "meaning_vi": "mỗi ngày; hàng ngày",
+      "meaning_en": "every day",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 1,
+      "hanzi": "早上",
+      "pinyin": "zǎo shàng",
+      "pinyin_base": "zǎo shàng",
+      "chars": [
+        {
+          "char": "早",
+          "pinyin": "zǎo",
+          "pinyin_base": "zǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "每天早上起床的我",
+      "sentence_vi": "Tôi mỗi buổi sáng thức dậy",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tảo thượng",
+      "meaning_vi": "buổi sáng (sớm)",
+      "meaning_en": "early morning; CL:個|个[ge4]",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 2,
+      "hanzi": "起床",
+      "pinyin": "qǐ chuáng",
+      "pinyin_base": "qǐ chuáng",
+      "chars": [
+        {
+          "char": "起",
+          "pinyin": "qǐ",
+          "pinyin_base": "qǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "床",
+          "pinyin": "chuáng",
+          "pinyin_base": "chuáng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "每天早上起床的我",
+      "sentence_vi": "Tôi mỗi buổi sáng thức dậy",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "khởi sàng",
+      "meaning_vi": "thức dậy, ra khỏi giường",
+      "meaning_en": "to get out of bed; to get up",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 3,
+      "hanzi": "的",
+      "pinyin": "de",
+      "pinyin_base": "de",
+      "chars": [
+        {
+          "char": "的",
+          "pinyin": "de",
+          "pinyin_base": "de",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "每天早上起床的我",
+      "sentence_vi": "Tôi mỗi buổi sáng thức dậy",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đích",
+      "meaning_vi": "của (trợ từ sở hữu)",
+      "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 4,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pinyin_base": "wǒ",
+      "chars": [
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 0,
+      "sentence_zh": "每天早上起床的我",
+      "sentence_vi": "Tôi mỗi buổi sáng thức dậy",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ngã",
+      "meaning_vi": "tôi, mình",
+      "meaning_en": "I; me; my",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 5,
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "pinyin_base": "xiān",
+      "chars": [
+        {
+          "char": "先",
+          "pinyin": "xiān",
+          "pinyin_base": "xiān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "先来一杯冰美式再说",
+      "sentence_vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tiên",
+      "meaning_vi": "trước, trước tiên",
+      "meaning_en": "beforehand; first; earlier; at first; originally; for the time being; for now; (prefix) my late (in referring to deceased relatives older than oneself)",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 6,
+      "hanzi": "来",
+      "pinyin": "lái",
+      "pinyin_base": "lái",
+      "chars": [
+        {
+          "char": "来",
+          "pinyin": "lái",
+          "pinyin_base": "lái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "先来一杯冰美式再说",
+      "sentence_vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "lai",
+      "meaning_vi": "đến, tới",
+      "meaning_en": "to come; (used as a substitute for a more specific verb); hither (directional complement for motion toward the speaker, as in 回來|回来[hui2 lai5]); ever since (as in 自古以來|自古以来[zi4 gu3 yi3 lai2]); for the past (amount of time); (prefix) the coming ...; the next ... (as in 來世|来世[lai2 shi4]); (between two verbs) in order to; (after a round number) approximately; (used after 得[de2] to indicate possibility, as in 談得來|谈得来[tan2 de5 lai2], or after 不[bu4] to indicate impossibility, as in 吃不來|吃不来[chi1 bu5 lai2])",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 7,
+      "hanzi": "一杯",
+      "pinyin": "yì bēi",
+      "pinyin_base": "yī bēi",
+      "chars": [
+        {
+          "char": "一",
+          "pinyin": "yì",
+          "pinyin_base": "yī",
+          "tone": 4,
+          "tone_base": 1,
+          "sandhi_rule": "yi_before_tone123"
+        },
+        {
+          "char": "杯",
+          "pinyin": "bēi",
+          "pinyin_base": "bēi",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "先来一杯冰美式再说",
+      "sentence_vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhất bôi",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 8,
+      "hanzi": "冰",
+      "pinyin": "bīng",
+      "pinyin_base": "bīng",
+      "chars": [
+        {
+          "char": "冰",
+          "pinyin": "bīng",
+          "pinyin_base": "bīng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "先来一杯冰美式再说",
+      "sentence_vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "băng",
+      "meaning_vi": "băng, nước đá; lạnh buốt; ướp lạnh",
+      "meaning_en": "ice; CL:塊|块[kuai4]; to chill sth; (of an object or substance) to feel cold; (of a person) cold; unfriendly; (slang) methamphetamine",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 9,
+      "hanzi": "美式",
+      "pinyin": "měi shì",
+      "pinyin_base": "měi shì",
+      "chars": [
+        {
+          "char": "美",
+          "pinyin": "měi",
+          "pinyin_base": "měi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "式",
+          "pinyin": "shì",
+          "pinyin_base": "shì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "先来一杯冰美式再说",
+      "sentence_vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mỹ thức",
+      "meaning_vi": "phong cách Mỹ",
+      "meaning_en": "American-style",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 10,
+      "hanzi": "再说",
+      "pinyin": "zài shuō",
+      "pinyin_base": "zài shuō",
+      "chars": [
+        {
+          "char": "再",
+          "pinyin": "zài",
+          "pinyin_base": "zài",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "说",
+          "pinyin": "shuō",
+          "pinyin_base": "shuō",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 1,
+      "sentence_zh": "先来一杯冰美式再说",
+      "sentence_vi": "Cứ làm một ly Americano đá rồi tính tiếp",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tái thuyết",
+      "meaning_vi": "hơn nữa, vả lại; để sau hãy tính; nói lại",
+      "meaning_en": "to say again; to put off a discussion until later; moreover; what's more; besides",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 11,
+      "hanzi": "不",
+      "pinyin": "bù",
+      "pinyin_base": "bù",
+      "chars": [
+        {
+          "char": "不",
+          "pinyin": "bù",
+          "pinyin_base": "bù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "不喝咖啡真的不行",
+      "sentence_vi": "Không uống cà phê thật sự không chịu nổi",
+      "is_punct": false,
+      "confidence": 0.999,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "bất",
+      "meaning_vi": "không",
+      "meaning_en": "no; not so; (bound form) not; un-",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 12,
+      "hanzi": "喝咖啡",
+      "pinyin": "hē kā fēi",
+      "pinyin_base": "hē kā fēi",
+      "chars": [
+        {
+          "char": "喝",
+          "pinyin": "hē",
+          "pinyin_base": "hē",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "咖",
+          "pinyin": "kā",
+          "pinyin_base": "kā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "啡",
+          "pinyin": "fēi",
+          "pinyin_base": "fēi",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "不喝咖啡真的不行",
+      "sentence_vi": "Không uống cà phê thật sự không chịu nổi",
+      "is_punct": false,
+      "confidence": 0.999,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hát ca phê",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 13,
+      "hanzi": "真的",
+      "pinyin": "zhēn de",
+      "pinyin_base": "zhēn de",
+      "chars": [
+        {
+          "char": "真",
+          "pinyin": "zhēn",
+          "pinyin_base": "zhēn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "的",
+          "pinyin": "de",
+          "pinyin_base": "de",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "不喝咖啡真的不行",
+      "sentence_vi": "Không uống cà phê thật sự không chịu nổi",
+      "is_punct": false,
+      "confidence": 0.999,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "chân đích",
+      "meaning_vi": "thật, thật sự; thật à (hỏi lại)",
+      "meaning_en": "really; truly; indeed; real; true; genuine; (math.) proper",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 14,
+      "hanzi": "不行",
+      "pinyin": "bù xíng",
+      "pinyin_base": "bù xíng",
+      "chars": [
+        {
+          "char": "不",
+          "pinyin": "bù",
+          "pinyin_base": "bù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "行",
+          "pinyin": "xíng",
+          "pinyin_base": "xíng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 2,
+      "sentence_zh": "不喝咖啡真的不行",
+      "sentence_vi": "Không uống cà phê thật sự không chịu nổi",
+      "is_punct": false,
+      "confidence": 0.999,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "bất hành",
+      "meaning_vi": "không được, không ổn; kém, không giỏi; (khẩu ngữ) quá, lắm",
+      "meaning_en": "won't do; be out of the question; be no good; not work; not be capable",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 15,
+      "hanzi": "喝完",
+      "pinyin": "hē wán",
+      "pinyin_base": "hē wán",
+      "chars": [
+        {
+          "char": "喝",
+          "pinyin": "hē",
+          "pinyin_base": "hē",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "完",
+          "pinyin": "wán",
+          "pinyin_base": "wán",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "喝完立刻精神百倍",
+      "sentence_vi": "Uống xong lập tức tỉnh táo gấp trăm lần",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hát hoàn",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 16,
+      "hanzi": "立刻",
+      "pinyin": "lì kè",
+      "pinyin_base": "lì kè",
+      "chars": [
+        {
+          "char": "立",
+          "pinyin": "lì",
+          "pinyin_base": "lì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "刻",
+          "pinyin": "kè",
+          "pinyin_base": "kè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "喝完立刻精神百倍",
+      "sentence_vi": "Uống xong lập tức tỉnh táo gấp trăm lần",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "lập khắc",
+      "meaning_vi": "lập tức, ngay",
+      "meaning_en": "immediately; at once; right away",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 17,
+      "hanzi": "精神百倍",
+      "pinyin": "jīng shén bǎi bèi",
+      "pinyin_base": "jīng shén bǎi bèi",
+      "chars": [
+        {
+          "char": "精",
+          "pinyin": "jīng",
+          "pinyin_base": "jīng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "神",
+          "pinyin": "shén",
+          "pinyin_base": "shén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "百",
+          "pinyin": "bǎi",
+          "pinyin_base": "bǎi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "倍",
+          "pinyin": "bèi",
+          "pinyin_base": "bèi",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 0.0,
+      "end": 0.0,
+      "segment_id": 3,
+      "sentence_zh": "喝完立刻精神百倍",
+      "sentence_vi": "Uống xong lập tức tỉnh táo gấp trăm lần",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tinh thần bách bội",
+      "meaning_vi": "nghĩa đen: sức sống gấp trăm lần (thành ngữ); sảng khoái; sinh lực được khôi phục hoàn toàn",
+      "meaning_en": "lit. vitality a hundredfold (idiom); refreshed; one's vigor thoroughly restored",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    }
+  ]
+}

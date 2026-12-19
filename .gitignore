@@ -5,3 +5,12 @@ Thumbs.db
 
 # Dữ liệu nguồn tải về (chạy data/scripts/fetch_sources.sh)
 data/raw/
+
+# Backend xử lý phụ đề cục bộ & dữ liệu tải lên
+server/.venv/
+server/__pycache__/
+server/**/__pycache__/
+.pytest_cache/
+server/models_cache/
+media_store/
+.env

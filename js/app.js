@@ -3,10 +3,10 @@
   const view = document.getElementById("view");
 
   // Nhóm của từng trang, để tô sáng đúng mục trên thanh tab điện thoại
-  const TAB_OF = { "": "home", start: "learn", path: "learn", step: "learn", lessons: "learn", lesson: "learn", words: "learn", dialogues: "learn", read: "learn", pinyin: "learn", radicals: "learn", roadmap: "learn", review: "review", practice: "practice", notebook: "practice" };
-  const SIDE_OF = { lesson: "/lessons", notebook: "/notebook", path: "/start", step: "/start" };
-  const LEARN = [["lessons", "Bài học", "book"], ["words", "Từ vựng", "words"], ["dialogues", "Hội thoại", "chat"], ["read", "Đọc hiểu", "read"], ["radicals", "Bộ thủ", "radical"], ["pinyin", "Pinyin", "pinyin"]];
-  const LEARN_OF = { lessons: "lessons", words: "words", dialogues: "dialogues", read: "read", radicals: "radicals", pinyin: "pinyin" };
+  const TAB_OF = { "": "home", start: "learn", path: "learn", step: "learn", lessons: "learn", lesson: "learn", words: "learn", dialogues: "learn", read: "learn", media: "learn", pinyin: "learn", radicals: "learn", roadmap: "learn", review: "review", practice: "practice", notebook: "practice" };
+  const SIDE_OF = { lesson: "/lessons", notebook: "/notebook", path: "/start", step: "/start", media: "/media" };
+  const LEARN = [["lessons", "Bài học", "book"], ["words", "Từ vựng", "words"], ["dialogues", "Hội thoại", "chat"], ["read", "Đọc hiểu", "read"], ["media", "Video 3 dòng", "video"], ["radicals", "Bộ thủ", "radical"], ["pinyin", "Pinyin", "pinyin"]];
+  const LEARN_OF = { lessons: "lessons", words: "words", dialogues: "dialogues", read: "read", media: "media", radicals: "radicals", pinyin: "pinyin" };
   const learnNav = (cur) => `<nav class="learn-nav" aria-label="Mục học">${LEARN.map(([k, v, i]) => `<a href="#/${k}" class="${k === cur ? "active" : ""}"${k === cur ? ' aria-current="page"' : ""}>${ic(i)}<span>${v}</span></a>`).join("")}</nav>`;
 
   function route() {
@@ -15,6 +15,7 @@
     App.keyHandler = null;
     setFocus(false);
     UI.closeSheet();
+    if (window.MediaPlayer && MediaPlayer.closePopover) MediaPlayer.closePopover();
     TTS.stop();
     let r;
     try {
@@ -31,6 +32,7 @@
         case "review": r = Views.review(); break;
         case "write": r = Views.write(parts[1], parts[2]); break;
         case "read": r = parts[1] ? Views.reading(parts[1]) : Views.readList(); break;
+        case "media": r = parts[1] === "admin" ? MediaViews.admin() : parts[1] === "watch" ? MediaViews.watch(parts[2]) : parts[1] === "edit" ? MediaViews.edit(parts[2]) : MediaViews.list(); break;
         case "speak": r = Views.speak(); break;
         case "dictionary": r = Views.dictionary(); break;
         case "exam": r = parts[1] && parts[1].startsWith("h3-") ? H3V.exam(parts[1]) : Views.exam(parts[1]); break;
@@ -48,7 +50,7 @@
       r = { html: `<div class="card center empty"><h2>Trang gặp lỗi</h2><p class="muted">${Views.util.esc(err.message || err)}</p><a class="btn btn-primary" href="#/">Về trang chủ</a></div>` };
     }
     // Dải mục "Học" trên điện thoại: Bài học · Từ vựng · Hội thoại · Đọc hiểu · Bộ thủ · Pinyin, một chạm là tới
-    const learnKey = LEARN_OF[name] && !(name === "read" && parts[1]) ? LEARN_OF[name] : null;
+    const learnKey = LEARN_OF[name] && !(name === "read" && parts[1]) && !(name === "media" && parts[1]) ? LEARN_OF[name] : null;
     view.innerHTML = (learnKey ? learnNav(learnKey) : "") + r.html;
     if (r.after) r.after(view);
     // trang không có h2: báo h3 là cấp 2 để trình đọc màn hình không bị nhảy cấp
@@ -112,9 +114,6 @@
     });
   }
   addEventListener("resize", () => fitTabs(view));
-  // các trang tự vẽ lại một phần (đổi tab trong trang) cũng cần kiểm tra lại
-  let fitRaf = 0;
-  new MutationObserver(() => { cancelAnimationFrame(fitRaf); fitRaf = requestAnimationFrame(() => fitTabs(view)); }).observe(view, { childList: true, subtree: true });
 
   function updateBadge() {
     const n = SRS.dueIds().length;
@@ -141,7 +140,7 @@
     Store.state.settings.zhSize = size || "normal"; Store.save();
   }
 
-  window.App = { route, updateBadge, setTheme, setZh, setFocus, keyHandler: null };
+  window.App = { route, updateBadge, setTheme, setZh, setFocus, fitTabs: () => fitTabs(view), keyHandler: null };
 
   // init
   setTheme(Store.state.settings.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
