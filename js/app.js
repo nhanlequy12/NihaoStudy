@@ -32,7 +32,7 @@
         case "review": r = Views.review(); break;
         case "write": r = Views.write(parts[1], parts[2]); break;
         case "read": r = parts[1] ? Views.reading(parts[1]) : Views.readList(); break;
-        case "media": r = parts[1] === "admin" ? MediaViews.admin() : parts[1] === "watch" ? MediaViews.watch(parts[2]) : parts[1] === "edit" ? MediaViews.edit(parts[2]) : MediaViews.list(); break;
+        case "media": r = parts[1] === "admin" ? MediaViews.admin() : parts[1] === "watch" ? MediaViews.watch(parts[2]) : parts[1] === "lyrics" ? MediaViews.lyrics(parts[2]) : parts[1] === "edit" ? MediaViews.edit(parts[2]) : MediaViews.list(); break;
         case "speak": r = Views.speak(); break;
         case "dictionary": r = Views.dictionary(); break;
         case "exam": r = parts[1] && parts[1].startsWith("h3-") ? H3V.exam(parts[1]) : Views.exam(parts[1]); break;
@@ -114,6 +114,13 @@
     });
   }
   addEventListener("resize", () => fitTabs(view));
+  // các trang tự vẽ lại một phần (đổi tab trong trang) cũng cần kiểm tra lại; bỏ qua trình phát video (đổi chữ liên tục)
+  let fitRaf = 0;
+  new MutationObserver((ms) => {
+    if (ms.every((m) => m.target.closest && m.target.closest(".mp-layout, .ly-sync"))) return;
+    cancelAnimationFrame(fitRaf);
+    fitRaf = requestAnimationFrame(() => fitTabs(view));
+  }).observe(view, { childList: true, subtree: true });
 
   function updateBadge() {
     const n = SRS.dueIds().length;

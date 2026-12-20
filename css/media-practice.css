@@ -1,0 +1,44 @@
+/* Bước 7 – Luyện tập từ chính video / ảnh (js/media-practice.js) */
+.mpx { min-width: 0; overflow-wrap: anywhere; }
+.mpx-title { margin: 0 0 12px; }
+.mpx-modes { margin-bottom: 14px; }
+.mpx-intro { margin: 0 0 10px; }
+.mpx-zh { font-size: calc(1.3rem * var(--zh-scale)); margin: 4px 0 2px; }
+.mpx-py { margin-bottom: 2px; }
+.mpx-key { margin-top: 8px; }
+.mpx-input { margin-top: 12px; }
+.mpx-input:not(:placeholder-shown) { font-family: var(--font-mix); }
+
+/* Điền từ */
+.mpx-sent { font-size: calc(1.4rem * var(--zh-scale)); line-height: 1.8; }
+.mpx-blank { display: inline-block; color: var(--muted); letter-spacing: 1px; }
+.mpx-hit { padding: 0 4px; border-radius: var(--radius-2xs); background: var(--green-soft); color: var(--green); }
+.mpx-hit.bad { background: var(--danger-soft); color: var(--danger); }
+.mpx-opts .option { font-size: calc(1.2rem * var(--zh-scale)); }
+
+/* Sắp xếp câu */
+.mpx-ans { min-height: 60px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 12px; margin-bottom: 12px; border: 2px dashed var(--border-strong); border-radius: var(--radius-sm); background: var(--surface-2); }
+.mpx-bank { display: flex; flex-wrap: wrap; gap: 10px; min-height: 48px; }
+.mpx-chip { max-width: 100%; min-height: 44px; padding: 6px 14px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--surface); color: var(--text);
+  font-size: calc(1.25rem * var(--zh-scale)); cursor: pointer; box-shadow: var(--shadow-sm); transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .mpx-chip:hover:not(:disabled) { border-color: var(--text-2); } }
+.mpx-ans .mpx-chip { border-color: var(--text-2); }
+.mpx-chip.good { background: var(--green-soft); border-color: var(--green); color: var(--green); }
+.mpx-chip.bad { background: var(--danger-soft); border-color: var(--danger); color: var(--danger); }
+.mpx-chip:disabled { cursor: default; }
+.mpx-model { display: flex; flex-wrap: wrap; gap: 4px; margin: 2px 0 6px; font-size: calc(1.25rem * var(--zh-scale)); }
+.mpx-model span { padding: 0 6px; border-radius: 6px; background: var(--green-soft); color: var(--green); }
+
+/* Kết quả */
+.mpx-done h3 { margin: 4px 0; }
+.mpx-wrong { list-style: none; margin: 14px 0 0; padding: 0; text-align: left; display: grid; gap: 6px; }
+.mpx-wrong li { display: flex; flex-direction: column; padding: 8px 12px; border-radius: var(--radius-sm); background: var(--surface-2); }
+
+/* Nghe chép: làm mờ phụ đề và lời thoại của trình phát cho tới khi kiểm tra xong */
+.mpx-listening :is(.mp-sub-card, .mp-tr-list) { filter: blur(8px); pointer-events: none; user-select: none; }
+
+@media (max-width: 600px) {
+  .mpx-sent { font-size: calc(1.25rem * var(--zh-scale)); }
+  .mpx-chip { font-size: calc(1.1rem * var(--zh-scale)); padding: 6px 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .mpx-chip { transition: none; } }

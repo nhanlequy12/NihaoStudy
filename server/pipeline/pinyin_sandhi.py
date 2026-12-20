@@ -29,6 +29,17 @@ logger = logging.getLogger(__name__)
 _HAN_RE = re.compile(r"[\u3400-\u9fff\uf900-\ufaff]")
 _PUNCT_RE = re.compile(r"^[\s，。！？、；：“”‘’（）《》【】…—,.!?;:\"'()\-·~`]+$")
 
+# g2pW học từ dữ liệu Đài Loan nên hay cho cách đọc Đài Loan (和 hàn, 期 qí, 垃圾 lèsè…): đổi về cách đọc phổ thông đại lục.
+TW_TO_MAINLAND = {
+    ("和", "hàn"): "hé", ("期", "qí"): "qī", ("质", "zhí"): "zhì", ("识", "shì"): "shí", ("突", "tú"): "tū",
+    ("括", "guā"): "kuò", ("暂", "zhàn"): "zàn", ("播", "bò"): "bō", ("综", "zòng"): "zōng", ("企", "qì"): "qǐ",
+    ("息", "xí"): "xī", ("拥", "yǒng"): "yōng", ("微", "wéi"): "wēi", ("垃", "lè"): "lā", ("圾", "sè"): "jī",
+    ("究", "jiù"): "jiū", ("携", "xī"): "xié", ("酵", "xiào"): "jiào", ("迹", "jī"): "jì", ("绩", "jī"): "jì",
+    ("骤", "zòu"): "zhòu", ("蹈", "dào"): "dǎo", ("咋", "zé"): "zǎ", ("熟", "shóu"): "shú", ("会", "huǐ"): "huì",
+    ("儿", "ēr"): "er",
+}
+PHRASE_FIX = {"丽水": ("lí", None), "人为": (None, "wéi"), "踏实地": ("tā", "shi", "de"), "尽量": ("jǐn", None)}
+
 _TONE_CHARS = {
     "ā": ("a", 1), "á": ("a", 2), "ǎ": ("a", 3), "à": ("a", 4),
     "ē": ("e", 1), "é": ("e", 2), "ě": ("e", 3), "è": ("e", 4),
@@ -139,6 +150,7 @@ class PinyinEngine:
         if not self._jieba_ready:
             jieba.setLogLevel(logging.WARNING)
             jieba.initialize()
+            jieba.add_word("非遗", freq=100000)  # không thì 非遗传承 bị tách thành 非/遗传/承
             self._jieba_ready = True
 
     def _download_g2pw_model(self, target_dir: Path) -> bool:
@@ -234,6 +246,15 @@ class PinyinEngine:
         """Return one citation pinyin string per character in `sentence` (non-Han returns char itself)."""
         if not sentence:
             return []
+        out = [TW_TO_MAINLAND.get((ch, py), py) for ch, py in zip(sentence, self._raw_char_pinyins_model(sentence))]
+        for phrase, fix in PHRASE_FIX.items():
+            for m in re.finditer(phrase, sentence):
+                for k, py in enumerate(fix):
+                    if py:
+                        out[m.start() + k] = py
+        return out
+
+    def _raw_char_pinyins_model(self, sentence: str) -> list[str]:
         use_g2pw = self.ensure_g2pw()
         if use_g2pw and self._g2pw is not None:
             try:

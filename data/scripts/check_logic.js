@@ -92,5 +92,27 @@ ok("bộ câu Điền từ và Chọn vị trí từ dựng lại đủ, đáp �
   const n = ["hsk2", "hsk3"].flatMap((std) => [1, 2, 3, 4, 5, 6].map((l) => [w.FillDrill.itemsOf(std, l).length, w.PositionDrill.itemsOf(std, l).length]));
   assert(n.every(([f, p]) => f >= 4 && p >= 4), JSON.stringify(n));
 });
+ok("lời tự thêm: đọc .lrc, tách pinyin theo chữ, chữ lạ được đánh dấu", () => {
+  const L = w.MediaLocal;
+  const p = L.parse("[ar:x]\n[00:01.50]我喜欢饺子\n[00:04.00][00:09.00]嗯，好\nla la", "Tôi thích sủi cảo\nỪ, được");
+  assert(p.timed); assert.deepEqual(p.lines.map((l) => [l.zh, l.start]), [["我喜欢饺子", 1.5], ["嗯，好", 4], ["嗯，好", 9]]);
+  assert.equal(p.lines[0].end, 3.95); assert.equal(p.lines[0].vi, "Tôi thích sủi cảo");
+  const seg = L.buildSegments([{ zh: "我喜欢饺子。", start: 0, end: 3 }])[0];
+  assert.equal(seg.words.map((x) => x.chars.map((c) => c.pinyin).join(" ")).join("|"), "wǒ|xǐ huan|jiǎo zi|");
+  assert.equal(new Set(L.buildSegments([{ zh: "你好" }, { zh: "再见" }]).flatMap((s) => s.words.map((x) => x.index))).size, 2);
+  assert(L.buildSegments([{ zh: "龘" }])[0].words[0].low_confidence);
+});
+ok("thư viện video: thơ có lời nhưng chưa khớp nhạc thì không chạy theo thời gian", () => {
+  assert(w.MediaLocal.apply({ content_id: "x", subtitle_mode: "full", asr_engine: "public_domain_lyrics" })._unsynced);
+  assert(!w.MediaLocal.apply({ content_id: "y", subtitle_mode: "full", asr_engine: "funasr-paraformer-zh" })._unsynced);
+});
+ok("luyện tập từ video: câu hỏi cố định, đáp án nằm trong phương án", () => {
+  const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "data/media/items/cc_19a4163107.json"), "utf8"));
+  for (const m of ["listen", "fill", "order"]) {
+    const a = w.MediaPractice.build(doc, m), b = w.MediaPractice.build(doc, m);
+    assert(a.length >= 4, m); assert.equal(JSON.stringify(a), JSON.stringify(b));
+  }
+  assert(w.MediaPractice.build(doc, "fill").every((it) => it.opts.some((o) => o.hz === it.hz)));
+});
 console.log("Không có lỗi");
 process.exit(0);

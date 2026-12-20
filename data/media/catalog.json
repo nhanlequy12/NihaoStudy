@@ -1,6 +1,106 @@
 {
   "items": [
     {
+      "content_id": "cc_035e66c281",
+      "title": "Khai mạc Lễ hội Băng tuyết Cáp Nhĩ Tân",
+      "content_type": "video",
+      "topic": "Phim ngắn",
+      "artist": "中国新闻网",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "cc-by",
+        "source_name": "Wikimedia Commons (File:2019年1月5日哈尔滨国际冰雪节开幕 亚洲最长冰滑梯人气火爆.webm)",
+        "author": "中国新闻网",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2019%E5%B9%B41%E6%9C%885%E6%97%A5%E5%93%88%E5%B0%94%E6%BB%A8%E5%9B%BD%E9%99%85%E5%86%B0%E9%9B%AA%E8%8A%82%E5%BC%80%E5%B9%95_%E4%BA%9A%E6%B4%B2%E6%9C%80%E9%95%BF%E5%86%B0%E6%BB%91%E6%A2%AF%E4%BA%BA%E6%B0%94%E7%81%AB%E7%88%86.webm",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2019%E5%B9%B41%E6%9C%885%E6%97%A5%E5%93%88%E5%B0%94%E6%BB%A8%E5%9B%BD%E9%99%85%E5%86%B0%E9%9B%AA%E8%8A%82%E5%BC%80%E5%B9%95_%E4%BA%9A%E6%B4%B2%E6%9C%80%E9%95%BF%E5%86%B0%E6%BB%91%E6%A2%AF%E4%BA%BA%E6%B0%94%E7%81%AB%E7%88%86.webm/500px-2019%E5%B9%B41%E6%9C%885%E6%97%A5%E5%93%88%E5%B0%94%E6%BB%A8%E5%9B%BD%E9%99%85%E5%86%B0%E9%9B%AA%E8%8A%82%E5%BC%80%E5%B9%95_%E4%BA%9A%E6%B4%B2%E6%9C%80%E9%95%BF%E5%86%B0%E6%BB%91%E6%A2%AF%E4%BA%BA%E6%B0%94%E7%81%AB%E7%88%86.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "public_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2019%E5%B9%B41%E6%9C%885%E6%97%A5%E5%93%88%E5%B0%94%E6%BB%A8%E5%9B%BD%E9%99%85%E5%86%B0%E9%9B%AA%E8%8A%82%E5%BC%80%E5%B9%95_%E4%BA%9A%E6%B4%B2%E6%9C%80%E9%95%BF%E5%86%B0%E6%BB%91%E6%A2%AF%E4%BA%BA%E6%B0%94%E7%81%AB%E7%88%86.webm/500px-2019%E5%B9%B41%E6%9C%885%E6%97%A5%E5%93%88%E5%B0%94%E6%BB%A8%E5%9B%BD%E9%99%85%E5%86%B0%E9%9B%AA%E8%8A%82%E5%BC%80%E5%B9%95_%E4%BA%9A%E6%B4%B2%E6%9C%80%E9%95%BF%E5%86%B0%E6%BB%91%E6%A2%AF%E4%BA%BA%E6%B0%94%E7%81%AB%E7%88%86.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/2019%E5%B9%B41%E6%9C%885%E6%97%A5%E5%93%88%E5%B0%94%E6%BB%A8%E5%9B%BD%E9%99%85%E5%86%B0%E9%9B%AA%E8%8A%82%E5%BC%80%E5%B9%95_%E4%BA%9A%E6%B4%B2%E6%9C%80%E9%95%BF%E5%86%B0%E6%BB%91%E6%A2%AF%E4%BA%BA%E6%B0%94%E7%81%AB%E7%88%86.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/2019%E5%B9%B41%E6%9C%885%E6%97%A5%E5%93%88%E5%B0%94%E6%BB%A8%E5%9B%BD%E9%99%85%E5%86%B0%E9%9B%AA%E8%8A%82%E5%BC%80%E5%B9%95_%E4%BA%9A%E6%B4%B2%E6%9C%80%E9%95%BF%E5%86%B0%E6%BB%91%E6%A2%AF%E4%BA%BA%E6%B0%94%E7%81%AB%E7%88%86.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 128.072,
+      "asr_engine": "funasr-paraformer-zh",
+      "translation_engine": "manual-claude",
+      "created_at": "2026-12-20T05:14:35+00:00",
+      "updated_at": "2026-12-20T05:14:35+00:00",
+      "stats": {
+        "total_words": 294,
+        "total_segments": 25,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 4,
+          "coverage": 0.741,
+          "distribution": {
+            "1": 103,
+            "2": 17,
+            "3": 31,
+            "4": 28,
+            "5": 27,
+            "6": 3,
+            "7": 9
+          }
+        }
+      }
+    },
+    {
+      "content_id": "cc_035e9f96f9",
+      "title": "Hội chứng sau kỳ nghỉ lễ và cách vượt qua",
+      "content_type": "video",
+      "topic": "Hội thoại thực tế",
+      "artist": "中国新闻网",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "cc-by",
+        "source_name": "Wikimedia Commons (File:2020年10月8日 假期没了“余额”？教你如何应对“节后综合征”.webm)",
+        "author": "中国新闻网",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E5%81%87%E6%9C%9F%E6%B2%A1%E4%BA%86%E2%80%9C%E4%BD%99%E9%A2%9D%E2%80%9D%EF%BC%9F%E6%95%99%E4%BD%A0%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%E2%80%9C%E8%8A%82%E5%90%8E%E7%BB%BC%E5%90%88%E5%BE%81%E2%80%9D.webm",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E5%81%87%E6%9C%9F%E6%B2%A1%E4%BA%86%E2%80%9C%E4%BD%99%E9%A2%9D%E2%80%9D%EF%BC%9F%E6%95%99%E4%BD%A0%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%E2%80%9C%E8%8A%82%E5%90%8E%E7%BB%BC%E5%90%88%E5%BE%81%E2%80%9D.webm/960px-2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E5%81%87%E6%9C%9F%E6%B2%A1%E4%BA%86%E2%80%9C%E4%BD%99%E9%A2%9D%E2%80%9D%EF%BC%9F%E6%95%99%E4%BD%A0%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%E2%80%9C%E8%8A%82%E5%90%8E%E7%BB%BC%E5%90%88%E5%BE%81%E2%80%9D.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "public_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E5%81%87%E6%9C%9F%E6%B2%A1%E4%BA%86%E2%80%9C%E4%BD%99%E9%A2%9D%E2%80%9D%EF%BC%9F%E6%95%99%E4%BD%A0%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%E2%80%9C%E8%8A%82%E5%90%8E%E7%BB%BC%E5%90%88%E5%BE%81%E2%80%9D.webm/960px-2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E5%81%87%E6%9C%9F%E6%B2%A1%E4%BA%86%E2%80%9C%E4%BD%99%E9%A2%9D%E2%80%9D%EF%BC%9F%E6%95%99%E4%BD%A0%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%E2%80%9C%E8%8A%82%E5%90%8E%E7%BB%BC%E5%90%88%E5%BE%81%E2%80%9D.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E5%81%87%E6%9C%9F%E6%B2%A1%E4%BA%86%E2%80%9C%E4%BD%99%E9%A2%9D%E2%80%9D%EF%BC%9F%E6%95%99%E4%BD%A0%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%E2%80%9C%E8%8A%82%E5%90%8E%E7%BB%BC%E5%90%88%E5%BE%81%E2%80%9D.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E5%81%87%E6%9C%9F%E6%B2%A1%E4%BA%86%E2%80%9C%E4%BD%99%E9%A2%9D%E2%80%9D%EF%BC%9F%E6%95%99%E4%BD%A0%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%E2%80%9C%E8%8A%82%E5%90%8E%E7%BB%BC%E5%90%88%E5%BE%81%E2%80%9D.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 220.975,
+      "asr_engine": "funasr-paraformer-zh",
+      "translation_engine": "manual-claude",
+      "created_at": "2026-12-20T05:14:48+00:00",
+      "updated_at": "2026-12-20T05:14:48+00:00",
+      "stats": {
+        "total_words": 488,
+        "total_segments": 39,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 3,
+          "coverage": 0.838,
+          "distribution": {
+            "1": 222,
+            "2": 60,
+            "3": 54,
+            "4": 38,
+            "5": 17,
+            "6": 12,
+            "7": 6
+          }
+        }
+      }
+    },
+    {
       "content_id": "cc_07a732686e",
       "title": "Chăn lạc đà bằng định vị vệ tinh ở Tân Cương",
       "content_type": "video",
@@ -28,7 +128,7 @@
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
       "created_at": "2026-12-18T06:54:38+00:00",
-      "updated_at": "2026-12-18T08:34:04+00:00",
+      "updated_at": "2026-12-20T05:25:20+00:00",
       "stats": {
         "total_words": 420,
         "total_segments": 32,
@@ -128,7 +228,7 @@
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
       "created_at": "2026-12-18T06:53:49+00:00",
-      "updated_at": "2026-12-18T08:34:04+00:00",
+      "updated_at": "2026-12-20T05:25:25+00:00",
       "stats": {
         "total_words": 200,
         "total_segments": 19,
@@ -146,6 +246,256 @@
             "5": 14,
             "6": 3,
             "7": 6
+          }
+        }
+      }
+    },
+    {
+      "content_id": "cc_30fb4c22b5",
+      "title": "Dạo quanh 5 bảo tàng ẩm thực trên thế giới",
+      "content_type": "video",
+      "topic": "Phim ngắn",
+      "artist": "China News Service",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "cc-by",
+        "source_name": "Wikimedia Commons (File:150秒带你看全球五大美食博物馆.webm)",
+        "author": "China News Service",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A150%E7%A7%92%E5%B8%A6%E4%BD%A0%E7%9C%8B%E5%85%A8%E7%90%83%E4%BA%94%E5%A4%A7%E7%BE%8E%E9%A3%9F%E5%8D%9A%E7%89%A9%E9%A6%86.webm",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/150%E7%A7%92%E5%B8%A6%E4%BD%A0%E7%9C%8B%E5%85%A8%E7%90%83%E4%BA%94%E5%A4%A7%E7%BE%8E%E9%A3%9F%E5%8D%9A%E7%89%A9%E9%A6%86.webm/960px-150%E7%A7%92%E5%B8%A6%E4%BD%A0%E7%9C%8B%E5%85%A8%E7%90%83%E4%BA%94%E5%A4%A7%E7%BE%8E%E9%A3%9F%E5%8D%9A%E7%89%A9%E9%A6%86.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "public_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/150%E7%A7%92%E5%B8%A6%E4%BD%A0%E7%9C%8B%E5%85%A8%E7%90%83%E4%BA%94%E5%A4%A7%E7%BE%8E%E9%A3%9F%E5%8D%9A%E7%89%A9%E9%A6%86.webm/960px-150%E7%A7%92%E5%B8%A6%E4%BD%A0%E7%9C%8B%E5%85%A8%E7%90%83%E4%BA%94%E5%A4%A7%E7%BE%8E%E9%A3%9F%E5%8D%9A%E7%89%A9%E9%A6%86.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/150%E7%A7%92%E5%B8%A6%E4%BD%A0%E7%9C%8B%E5%85%A8%E7%90%83%E4%BA%94%E5%A4%A7%E7%BE%8E%E9%A3%9F%E5%8D%9A%E7%89%A9%E9%A6%86.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/150%E7%A7%92%E5%B8%A6%E4%BD%A0%E7%9C%8B%E5%85%A8%E7%90%83%E4%BA%94%E5%A4%A7%E7%BE%8E%E9%A3%9F%E5%8D%9A%E7%89%A9%E9%A6%86.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 148.831,
+      "asr_engine": "funasr-paraformer-zh",
+      "translation_engine": "manual-claude",
+      "created_at": "2026-12-20T05:14:23+00:00",
+      "updated_at": "2026-12-20T05:14:23+00:00",
+      "stats": {
+        "total_words": 364,
+        "total_segments": 33,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 5,
+          "coverage": 0.701,
+          "distribution": {
+            "1": 91,
+            "2": 13,
+            "3": 27,
+            "4": 32,
+            "5": 60,
+            "6": 15,
+            "7": 17
+          }
+        }
+      }
+    },
+    {
+      "content_id": "cc_3f2db8f0f4",
+      "title": "Máy pha trà thông minh và hộp trà ở hội chợ trà",
+      "content_type": "video",
+      "topic": "Phim ngắn",
+      "artist": "中国新闻网",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "cc-by",
+        "source_name": "Wikimedia Commons (File:2020年11月18日 自动泡茶设备、多功能茶盒 海峡茶博会新品吸睛.webm)",
+        "author": "中国新闻网",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2020%E5%B9%B411%E6%9C%8818%E6%97%A5_%E8%87%AA%E5%8A%A8%E6%B3%A1%E8%8C%B6%E8%AE%BE%E5%A4%87%E3%80%81%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%8C%B6%E7%9B%92_%E6%B5%B7%E5%B3%A1%E8%8C%B6%E5%8D%9A%E4%BC%9A%E6%96%B0%E5%93%81%E5%90%B8%E7%9D%9B.webm",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2020%E5%B9%B411%E6%9C%8818%E6%97%A5_%E8%87%AA%E5%8A%A8%E6%B3%A1%E8%8C%B6%E8%AE%BE%E5%A4%87%E3%80%81%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%8C%B6%E7%9B%92_%E6%B5%B7%E5%B3%A1%E8%8C%B6%E5%8D%9A%E4%BC%9A%E6%96%B0%E5%93%81%E5%90%B8%E7%9D%9B.webm/960px-2020%E5%B9%B411%E6%9C%8818%E6%97%A5_%E8%87%AA%E5%8A%A8%E6%B3%A1%E8%8C%B6%E8%AE%BE%E5%A4%87%E3%80%81%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%8C%B6%E7%9B%92_%E6%B5%B7%E5%B3%A1%E8%8C%B6%E5%8D%9A%E4%BC%9A%E6%96%B0%E5%93%81%E5%90%B8%E7%9D%9B.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "public_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2020%E5%B9%B411%E6%9C%8818%E6%97%A5_%E8%87%AA%E5%8A%A8%E6%B3%A1%E8%8C%B6%E8%AE%BE%E5%A4%87%E3%80%81%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%8C%B6%E7%9B%92_%E6%B5%B7%E5%B3%A1%E8%8C%B6%E5%8D%9A%E4%BC%9A%E6%96%B0%E5%93%81%E5%90%B8%E7%9D%9B.webm/960px-2020%E5%B9%B411%E6%9C%8818%E6%97%A5_%E8%87%AA%E5%8A%A8%E6%B3%A1%E8%8C%B6%E8%AE%BE%E5%A4%87%E3%80%81%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%8C%B6%E7%9B%92_%E6%B5%B7%E5%B3%A1%E8%8C%B6%E5%8D%9A%E4%BC%9A%E6%96%B0%E5%93%81%E5%90%B8%E7%9D%9B.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/2020%E5%B9%B411%E6%9C%8818%E6%97%A5_%E8%87%AA%E5%8A%A8%E6%B3%A1%E8%8C%B6%E8%AE%BE%E5%A4%87%E3%80%81%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%8C%B6%E7%9B%92_%E6%B5%B7%E5%B3%A1%E8%8C%B6%E5%8D%9A%E4%BC%9A%E6%96%B0%E5%93%81%E5%90%B8%E7%9D%9B.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/2020%E5%B9%B411%E6%9C%8818%E6%97%A5_%E8%87%AA%E5%8A%A8%E6%B3%A1%E8%8C%B6%E8%AE%BE%E5%A4%87%E3%80%81%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%8C%B6%E7%9B%92_%E6%B5%B7%E5%B3%A1%E8%8C%B6%E5%8D%9A%E4%BC%9A%E6%96%B0%E5%93%81%E5%90%B8%E7%9D%9B.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 238.228,
+      "asr_engine": "funasr-paraformer-zh",
+      "translation_engine": "manual-claude",
+      "created_at": "2026-12-20T05:15:04+00:00",
+      "updated_at": "2026-12-20T05:15:04+00:00",
+      "stats": {
+        "total_words": 543,
+        "total_segments": 38,
+        "low_confidence_words": 1,
+        "low_confidence_segments": 1,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 5,
+          "coverage": 0.731,
+          "distribution": {
+            "1": 158,
+            "2": 31,
+            "3": 26,
+            "4": 61,
+            "5": 64,
+            "6": 39,
+            "7": 18
+          }
+        }
+      }
+    },
+    {
+      "content_id": "cc_551991058a",
+      "title": "“Cô gái lật đật” Tây An rời sân khấu, bắt đầu lại",
+      "content_type": "video",
+      "topic": "Hội thoại thực tế",
+      "artist": "中国新闻社",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "cc-by",
+        "source_name": "Wikimedia Commons (File:西安“不倒翁小姐姐”：告别舞台 重新出发.webm)",
+        "author": "中国新闻社",
+        "license": "CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%E8%A5%BF%E5%AE%89%E2%80%9C%E4%B8%8D%E5%80%92%E7%BF%81%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%EF%BC%9A%E5%91%8A%E5%88%AB%E8%88%9E%E5%8F%B0_%E9%87%8D%E6%96%B0%E5%87%BA%E5%8F%91.webm",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/%E8%A5%BF%E5%AE%89%E2%80%9C%E4%B8%8D%E5%80%92%E7%BF%81%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%EF%BC%9A%E5%91%8A%E5%88%AB%E8%88%9E%E5%8F%B0_%E9%87%8D%E6%96%B0%E5%87%BA%E5%8F%91.webm/960px-%E8%A5%BF%E5%AE%89%E2%80%9C%E4%B8%8D%E5%80%92%E7%BF%81%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%EF%BC%9A%E5%91%8A%E5%88%AB%E8%88%9E%E5%8F%B0_%E9%87%8D%E6%96%B0%E5%87%BA%E5%8F%91.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "public_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/%E8%A5%BF%E5%AE%89%E2%80%9C%E4%B8%8D%E5%80%92%E7%BF%81%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%EF%BC%9A%E5%91%8A%E5%88%AB%E8%88%9E%E5%8F%B0_%E9%87%8D%E6%96%B0%E5%87%BA%E5%8F%91.webm/960px-%E8%A5%BF%E5%AE%89%E2%80%9C%E4%B8%8D%E5%80%92%E7%BF%81%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%EF%BC%9A%E5%91%8A%E5%88%AB%E8%88%9E%E5%8F%B0_%E9%87%8D%E6%96%B0%E5%87%BA%E5%8F%91.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/%E8%A5%BF%E5%AE%89%E2%80%9C%E4%B8%8D%E5%80%92%E7%BF%81%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%EF%BC%9A%E5%91%8A%E5%88%AB%E8%88%9E%E5%8F%B0_%E9%87%8D%E6%96%B0%E5%87%BA%E5%8F%91.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/%E8%A5%BF%E5%AE%89%E2%80%9C%E4%B8%8D%E5%80%92%E7%BF%81%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%EF%BC%9A%E5%91%8A%E5%88%AB%E8%88%9E%E5%8F%B0_%E9%87%8D%E6%96%B0%E5%87%BA%E5%8F%91.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 199.368,
+      "asr_engine": "funasr-paraformer-zh",
+      "translation_engine": "manual-claude",
+      "created_at": "2026-12-20T05:15:26+00:00",
+      "updated_at": "2026-12-20T05:15:26+00:00",
+      "stats": {
+        "total_words": 520,
+        "total_segments": 36,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 5,
+          "coverage": 0.808,
+          "distribution": {
+            "1": 165,
+            "2": 49,
+            "3": 44,
+            "4": 66,
+            "5": 55,
+            "6": 23,
+            "7": 18
+          }
+        }
+      }
+    },
+    {
+      "content_id": "cc_76e1eb37df",
+      "title": "Học sinh tiến bộ được ăn cơm cùng hiệu trưởng",
+      "content_type": "video",
+      "topic": "Hội thoại thực tế",
+      "artist": "China News Service (缙云电视台记者李鑫鑫, 浙江缙云报道)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "cc-by",
+        "source_name": "Wikimedia Commons (File:2019-04-13 浙江一小学学生表现好能和校长一起吃饭 校长称不怕争议.webm)",
+        "author": "China News Service (缙云电视台记者李鑫鑫, 浙江缙云报道)",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2019-04-13_%E6%B5%99%E6%B1%9F%E4%B8%80%E5%B0%8F%E5%AD%A6%E5%AD%A6%E7%94%9F%E8%A1%A8%E7%8E%B0%E5%A5%BD%E8%83%BD%E5%92%8C%E6%A0%A1%E9%95%BF%E4%B8%80%E8%B5%B7%E5%90%83%E9%A5%AD_%E6%A0%A1%E9%95%BF%E7%A7%B0%E4%B8%8D%E6%80%95%E4%BA%89%E8%AE%AE.webm",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2019-04-13_%E6%B5%99%E6%B1%9F%E4%B8%80%E5%B0%8F%E5%AD%A6%E5%AD%A6%E7%94%9F%E8%A1%A8%E7%8E%B0%E5%A5%BD%E8%83%BD%E5%92%8C%E6%A0%A1%E9%95%BF%E4%B8%80%E8%B5%B7%E5%90%83%E9%A5%AD_%E6%A0%A1%E9%95%BF%E7%A7%B0%E4%B8%8D%E6%80%95%E4%BA%89%E8%AE%AE.webm/960px-2019-04-13_%E6%B5%99%E6%B1%9F%E4%B8%80%E5%B0%8F%E5%AD%A6%E5%AD%A6%E7%94%9F%E8%A1%A8%E7%8E%B0%E5%A5%BD%E8%83%BD%E5%92%8C%E6%A0%A1%E9%95%BF%E4%B8%80%E8%B5%B7%E5%90%83%E9%A5%AD_%E6%A0%A1%E9%95%BF%E7%A7%B0%E4%B8%8D%E6%80%95%E4%BA%89%E8%AE%AE.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "public_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2019-04-13_%E6%B5%99%E6%B1%9F%E4%B8%80%E5%B0%8F%E5%AD%A6%E5%AD%A6%E7%94%9F%E8%A1%A8%E7%8E%B0%E5%A5%BD%E8%83%BD%E5%92%8C%E6%A0%A1%E9%95%BF%E4%B8%80%E8%B5%B7%E5%90%83%E9%A5%AD_%E6%A0%A1%E9%95%BF%E7%A7%B0%E4%B8%8D%E6%80%95%E4%BA%89%E8%AE%AE.webm/960px-2019-04-13_%E6%B5%99%E6%B1%9F%E4%B8%80%E5%B0%8F%E5%AD%A6%E5%AD%A6%E7%94%9F%E8%A1%A8%E7%8E%B0%E5%A5%BD%E8%83%BD%E5%92%8C%E6%A0%A1%E9%95%BF%E4%B8%80%E8%B5%B7%E5%90%83%E9%A5%AD_%E6%A0%A1%E9%95%BF%E7%A7%B0%E4%B8%8D%E6%80%95%E4%BA%89%E8%AE%AE.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/2019-04-13_%E6%B5%99%E6%B1%9F%E4%B8%80%E5%B0%8F%E5%AD%A6%E5%AD%A6%E7%94%9F%E8%A1%A8%E7%8E%B0%E5%A5%BD%E8%83%BD%E5%92%8C%E6%A0%A1%E9%95%BF%E4%B8%80%E8%B5%B7%E5%90%83%E9%A5%AD_%E6%A0%A1%E9%95%BF%E7%A7%B0%E4%B8%8D%E6%80%95%E4%BA%89%E8%AE%AE.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/2019-04-13_%E6%B5%99%E6%B1%9F%E4%B8%80%E5%B0%8F%E5%AD%A6%E5%AD%A6%E7%94%9F%E8%A1%A8%E7%8E%B0%E5%A5%BD%E8%83%BD%E5%92%8C%E6%A0%A1%E9%95%BF%E4%B8%80%E8%B5%B7%E5%90%83%E9%A5%AD_%E6%A0%A1%E9%95%BF%E7%A7%B0%E4%B8%8D%E6%80%95%E4%BA%89%E8%AE%AE.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 184.775,
+      "asr_engine": "funasr-paraformer-zh",
+      "translation_engine": "manual-claude",
+      "created_at": "2026-12-20T05:14:55+00:00",
+      "updated_at": "2026-12-20T05:14:55+00:00",
+      "stats": {
+        "total_words": 424,
+        "total_segments": 35,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 4,
+          "coverage": 0.807,
+          "distribution": {
+            "1": 165,
+            "2": 24,
+            "3": 44,
+            "4": 46,
+            "5": 32,
+            "6": 21,
+            "7": 10
+          }
+        }
+      }
+    },
+    {
+      "content_id": "cc_812059bb9a",
+      "title": "Ngày đầu học sinh lớp 9 Bắc Kinh trở lại trường",
+      "content_type": "video",
+      "topic": "Hội thoại thực tế",
+      "artist": "中国新闻网",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "cc-by",
+        "source_name": "Wikimedia Commons (File:2020年5月11日 北京8万余名初三学生迎来疫情后的返校首日.webm)",
+        "author": "中国新闻网",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2020%E5%B9%B45%E6%9C%8811%E6%97%A5_%E5%8C%97%E4%BA%AC8%E4%B8%87%E4%BD%99%E5%90%8D%E5%88%9D%E4%B8%89%E5%AD%A6%E7%94%9F%E8%BF%8E%E6%9D%A5%E7%96%AB%E6%83%85%E5%90%8E%E7%9A%84%E8%BF%94%E6%A0%A1%E9%A6%96%E6%97%A5.webm",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2020%E5%B9%B45%E6%9C%8811%E6%97%A5_%E5%8C%97%E4%BA%AC8%E4%B8%87%E4%BD%99%E5%90%8D%E5%88%9D%E4%B8%89%E5%AD%A6%E7%94%9F%E8%BF%8E%E6%9D%A5%E7%96%AB%E6%83%85%E5%90%8E%E7%9A%84%E8%BF%94%E6%A0%A1%E9%A6%96%E6%97%A5.webm/500px-2020%E5%B9%B45%E6%9C%8811%E6%97%A5_%E5%8C%97%E4%BA%AC8%E4%B8%87%E4%BD%99%E5%90%8D%E5%88%9D%E4%B8%89%E5%AD%A6%E7%94%9F%E8%BF%8E%E6%9D%A5%E7%96%AB%E6%83%85%E5%90%8E%E7%9A%84%E8%BF%94%E6%A0%A1%E9%A6%96%E6%97%A5.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "public_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2020%E5%B9%B45%E6%9C%8811%E6%97%A5_%E5%8C%97%E4%BA%AC8%E4%B8%87%E4%BD%99%E5%90%8D%E5%88%9D%E4%B8%89%E5%AD%A6%E7%94%9F%E8%BF%8E%E6%9D%A5%E7%96%AB%E6%83%85%E5%90%8E%E7%9A%84%E8%BF%94%E6%A0%A1%E9%A6%96%E6%97%A5.webm/500px-2020%E5%B9%B45%E6%9C%8811%E6%97%A5_%E5%8C%97%E4%BA%AC8%E4%B8%87%E4%BD%99%E5%90%8D%E5%88%9D%E4%B8%89%E5%AD%A6%E7%94%9F%E8%BF%8E%E6%9D%A5%E7%96%AB%E6%83%85%E5%90%8E%E7%9A%84%E8%BF%94%E6%A0%A1%E9%A6%96%E6%97%A5.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/2020%E5%B9%B45%E6%9C%8811%E6%97%A5_%E5%8C%97%E4%BA%AC8%E4%B8%87%E4%BD%99%E5%90%8D%E5%88%9D%E4%B8%89%E5%AD%A6%E7%94%9F%E8%BF%8E%E6%9D%A5%E7%96%AB%E6%83%85%E5%90%8E%E7%9A%84%E8%BF%94%E6%A0%A1%E9%A6%96%E6%97%A5.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/2020%E5%B9%B45%E6%9C%8811%E6%97%A5_%E5%8C%97%E4%BA%AC8%E4%B8%87%E4%BD%99%E5%90%8D%E5%88%9D%E4%B8%89%E5%AD%A6%E7%94%9F%E8%BF%8E%E6%9D%A5%E7%96%AB%E6%83%85%E5%90%8E%E7%9A%84%E8%BF%94%E6%A0%A1%E9%A6%96%E6%97%A5.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 165.828,
+      "asr_engine": "funasr-paraformer-zh",
+      "translation_engine": "manual-claude",
+      "created_at": "2026-12-20T05:15:33+00:00",
+      "updated_at": "2026-12-20T05:15:33+00:00",
+      "stats": {
+        "total_words": 422,
+        "total_segments": 30,
+        "low_confidence_words": 2,
+        "low_confidence_segments": 1,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 4,
+          "coverage": 0.768,
+          "distribution": {
+            "1": 156,
+            "2": 43,
+            "3": 28,
+            "4": 46,
+            "5": 31,
+            "6": 5,
+            "7": 15
           }
         }
       }
@@ -178,7 +528,7 @@
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
       "created_at": "2026-12-18T06:55:27+00:00",
-      "updated_at": "2026-12-18T08:34:04+00:00",
+      "updated_at": "2026-12-20T05:26:08+00:00",
       "stats": {
         "total_words": 422,
         "total_segments": 40,
@@ -196,6 +546,56 @@
             "5": 46,
             "6": 18,
             "7": 30
+          }
+        }
+      }
+    },
+    {
+      "content_id": "cc_95a3547c34",
+      "title": "Học trò 18 nước bái sư học di sản phi vật thể ở Trùng Khánh",
+      "content_type": "video",
+      "topic": "Phim ngắn",
+      "artist": "China News Service",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "cc-by",
+        "source_name": "Wikimedia Commons (File:18国洋徒弟在重庆拜师学“非遗”.webm)",
+        "author": "China News Service",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A18%E5%9B%BD%E6%B4%8B%E5%BE%92%E5%BC%9F%E5%9C%A8%E9%87%8D%E5%BA%86%E6%8B%9C%E5%B8%88%E5%AD%A6%E2%80%9C%E9%9D%9E%E9%81%97%E2%80%9D.webm",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/18%E5%9B%BD%E6%B4%8B%E5%BE%92%E5%BC%9F%E5%9C%A8%E9%87%8D%E5%BA%86%E6%8B%9C%E5%B8%88%E5%AD%A6%E2%80%9C%E9%9D%9E%E9%81%97%E2%80%9D.webm/960px-18%E5%9B%BD%E6%B4%8B%E5%BE%92%E5%BC%9F%E5%9C%A8%E9%87%8D%E5%BA%86%E6%8B%9C%E5%B8%88%E5%AD%A6%E2%80%9C%E9%9D%9E%E9%81%97%E2%80%9D.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "public_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/18%E5%9B%BD%E6%B4%8B%E5%BE%92%E5%BC%9F%E5%9C%A8%E9%87%8D%E5%BA%86%E6%8B%9C%E5%B8%88%E5%AD%A6%E2%80%9C%E9%9D%9E%E9%81%97%E2%80%9D.webm/960px-18%E5%9B%BD%E6%B4%8B%E5%BE%92%E5%BC%9F%E5%9C%A8%E9%87%8D%E5%BA%86%E6%8B%9C%E5%B8%88%E5%AD%A6%E2%80%9C%E9%9D%9E%E9%81%97%E2%80%9D.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/18%E5%9B%BD%E6%B4%8B%E5%BE%92%E5%BC%9F%E5%9C%A8%E9%87%8D%E5%BA%86%E6%8B%9C%E5%B8%88%E5%AD%A6%E2%80%9C%E9%9D%9E%E9%81%97%E2%80%9D.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/18%E5%9B%BD%E6%B4%8B%E5%BE%92%E5%BC%9F%E5%9C%A8%E9%87%8D%E5%BA%86%E6%8B%9C%E5%B8%88%E5%AD%A6%E2%80%9C%E9%9D%9E%E9%81%97%E2%80%9D.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 159.698,
+      "asr_engine": "funasr-paraformer-zh",
+      "translation_engine": "manual-claude",
+      "created_at": "2026-12-20T05:14:30+00:00",
+      "updated_at": "2026-12-20T05:14:30+00:00",
+      "stats": {
+        "total_words": 349,
+        "total_segments": 26,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 5,
+          "coverage": 0.665,
+          "distribution": {
+            "1": 95,
+            "2": 23,
+            "3": 30,
+            "4": 19,
+            "5": 34,
+            "6": 16,
+            "7": 15
           }
         }
       }
@@ -228,7 +628,7 @@
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
       "created_at": "2026-12-18T06:53:09+00:00",
-      "updated_at": "2026-12-18T08:34:04+00:00",
+      "updated_at": "2026-12-20T05:26:15+00:00",
       "stats": {
         "total_words": 125,
         "total_segments": 16,
@@ -246,6 +646,56 @@
             "5": 11,
             "6": 5,
             "7": 8
+          }
+        }
+      }
+    },
+    {
+      "content_id": "cc_b0c862eb5d",
+      "title": "Ngọc Thố 2 để lại vết bánh đầu tiên ở mặt sau Mặt Trăng",
+      "content_type": "video",
+      "topic": "Phim ngắn",
+      "artist": "中国新闻网",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "cc-by",
+        "source_name": "Wikimedia Commons (File:2019年1月3日 玉兔二号在月球背面留下第一行脚印.webm)",
+        "author": "中国新闻网",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2019%E5%B9%B41%E6%9C%883%E6%97%A5_%E7%8E%89%E5%85%94%E4%BA%8C%E5%8F%B7%E5%9C%A8%E6%9C%88%E7%90%83%E8%83%8C%E9%9D%A2%E7%95%99%E4%B8%8B%E7%AC%AC%E4%B8%80%E8%A1%8C%E8%84%9A%E5%8D%B0.webm",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2019%E5%B9%B41%E6%9C%883%E6%97%A5_%E7%8E%89%E5%85%94%E4%BA%8C%E5%8F%B7%E5%9C%A8%E6%9C%88%E7%90%83%E8%83%8C%E9%9D%A2%E7%95%99%E4%B8%8B%E7%AC%AC%E4%B8%80%E8%A1%8C%E8%84%9A%E5%8D%B0.webm/500px-2019%E5%B9%B41%E6%9C%883%E6%97%A5_%E7%8E%89%E5%85%94%E4%BA%8C%E5%8F%B7%E5%9C%A8%E6%9C%88%E7%90%83%E8%83%8C%E9%9D%A2%E7%95%99%E4%B8%8B%E7%AC%AC%E4%B8%80%E8%A1%8C%E8%84%9A%E5%8D%B0.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "public_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2019%E5%B9%B41%E6%9C%883%E6%97%A5_%E7%8E%89%E5%85%94%E4%BA%8C%E5%8F%B7%E5%9C%A8%E6%9C%88%E7%90%83%E8%83%8C%E9%9D%A2%E7%95%99%E4%B8%8B%E7%AC%AC%E4%B8%80%E8%A1%8C%E8%84%9A%E5%8D%B0.webm/500px-2019%E5%B9%B41%E6%9C%883%E6%97%A5_%E7%8E%89%E5%85%94%E4%BA%8C%E5%8F%B7%E5%9C%A8%E6%9C%88%E7%90%83%E8%83%8C%E9%9D%A2%E7%95%99%E4%B8%8B%E7%AC%AC%E4%B8%80%E8%A1%8C%E8%84%9A%E5%8D%B0.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/2019%E5%B9%B41%E6%9C%883%E6%97%A5_%E7%8E%89%E5%85%94%E4%BA%8C%E5%8F%B7%E5%9C%A8%E6%9C%88%E7%90%83%E8%83%8C%E9%9D%A2%E7%95%99%E4%B8%8B%E7%AC%AC%E4%B8%80%E8%A1%8C%E8%84%9A%E5%8D%B0.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/2019%E5%B9%B41%E6%9C%883%E6%97%A5_%E7%8E%89%E5%85%94%E4%BA%8C%E5%8F%B7%E5%9C%A8%E6%9C%88%E7%90%83%E8%83%8C%E9%9D%A2%E7%95%99%E4%B8%8B%E7%AC%AC%E4%B8%80%E8%A1%8C%E8%84%9A%E5%8D%B0.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 87.391,
+      "asr_engine": "funasr-paraformer-zh",
+      "translation_engine": "manual-claude",
+      "created_at": "2026-12-20T05:15:16+00:00",
+      "updated_at": "2026-12-20T05:15:16+00:00",
+      "stats": {
+        "total_words": 207,
+        "total_segments": 15,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 6,
+          "coverage": 0.604,
+          "distribution": {
+            "1": 28,
+            "2": 6,
+            "3": 6,
+            "4": 22,
+            "5": 23,
+            "6": 20,
+            "7": 20
           }
         }
       }
@@ -278,7 +728,7 @@
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
       "created_at": "2026-12-18T06:55:56+00:00",
-      "updated_at": "2026-12-18T08:34:04+00:00",
+      "updated_at": "2026-12-20T05:26:22+00:00",
       "stats": {
         "total_words": 295,
         "total_segments": 25,
@@ -296,6 +746,156 @@
             "5": 7,
             "6": 4,
             "7": 4
+          }
+        }
+      }
+    },
+    {
+      "content_id": "cc_cd94571a31",
+      "title": "Ẩm thực Trung Hoa thành di sản phi vật thể của UNESCO",
+      "content_type": "video",
+      "topic": "Phim ngắn",
+      "artist": "中国新闻社",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "cc-by",
+        "source_name": "Wikimedia Commons (File:专家：“中餐”申遗成功彰显整体性文化价值.webm)",
+        "author": "中国新闻社",
+        "license": "CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%E4%B8%93%E5%AE%B6%EF%BC%9A%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F%E5%BD%B0%E6%98%BE%E6%95%B4%E4%BD%93%E6%80%A7%E6%96%87%E5%8C%96%E4%BB%B7%E5%80%BC.webm",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%E4%B8%93%E5%AE%B6%EF%BC%9A%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F%E5%BD%B0%E6%98%BE%E6%95%B4%E4%BD%93%E6%80%A7%E6%96%87%E5%8C%96%E4%BB%B7%E5%80%BC.webm/960px-%E4%B8%93%E5%AE%B6%EF%BC%9A%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F%E5%BD%B0%E6%98%BE%E6%95%B4%E4%BD%93%E6%80%A7%E6%96%87%E5%8C%96%E4%BB%B7%E5%80%BC.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "public_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%E4%B8%93%E5%AE%B6%EF%BC%9A%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F%E5%BD%B0%E6%98%BE%E6%95%B4%E4%BD%93%E6%80%A7%E6%96%87%E5%8C%96%E4%BB%B7%E5%80%BC.webm/960px-%E4%B8%93%E5%AE%B6%EF%BC%9A%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F%E5%BD%B0%E6%98%BE%E6%95%B4%E4%BD%93%E6%80%A7%E6%96%87%E5%8C%96%E4%BB%B7%E5%80%BC.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%E4%B8%93%E5%AE%B6%EF%BC%9A%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F%E5%BD%B0%E6%98%BE%E6%95%B4%E4%BD%93%E6%80%A7%E6%96%87%E5%8C%96%E4%BB%B7%E5%80%BC.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%E4%B8%93%E5%AE%B6%EF%BC%9A%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F%E5%BD%B0%E6%98%BE%E6%95%B4%E4%BD%93%E6%80%A7%E6%96%87%E5%8C%96%E4%BB%B7%E5%80%BC.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 162.461,
+      "asr_engine": "funasr-paraformer-zh",
+      "translation_engine": "manual-claude",
+      "created_at": "2026-12-20T05:15:11+00:00",
+      "updated_at": "2026-12-20T05:15:11+00:00",
+      "stats": {
+        "total_words": 367,
+        "total_segments": 24,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 5,
+          "coverage": 0.76,
+          "distribution": {
+            "1": 99,
+            "2": 11,
+            "3": 25,
+            "4": 49,
+            "5": 42,
+            "6": 15,
+            "7": 38
+          }
+        }
+      }
+    },
+    {
+      "content_id": "cc_e81f8acbcc",
+      "title": "Nhà hàng đông khách trở lại, gọi vừa đủ và gói đồ thừa",
+      "content_type": "video",
+      "topic": "Phim ngắn",
+      "artist": "中国新闻网",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "cc-by",
+        "source_name": "Wikimedia Commons (File:2020年10月8日 餐饮业复苏 少点菜和餐后打包成“食”尚.webm)",
+        "author": "中国新闻网",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E9%A4%90%E9%A5%AE%E4%B8%9A%E5%A4%8D%E8%8B%8F_%E5%B0%91%E7%82%B9%E8%8F%9C%E5%92%8C%E9%A4%90%E5%90%8E%E6%89%93%E5%8C%85%E6%88%90%E2%80%9C%E9%A3%9F%E2%80%9D%E5%B0%9A.webm",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E9%A4%90%E9%A5%AE%E4%B8%9A%E5%A4%8D%E8%8B%8F_%E5%B0%91%E7%82%B9%E8%8F%9C%E5%92%8C%E9%A4%90%E5%90%8E%E6%89%93%E5%8C%85%E6%88%90%E2%80%9C%E9%A3%9F%E2%80%9D%E5%B0%9A.webm/960px-2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E9%A4%90%E9%A5%AE%E4%B8%9A%E5%A4%8D%E8%8B%8F_%E5%B0%91%E7%82%B9%E8%8F%9C%E5%92%8C%E9%A4%90%E5%90%8E%E6%89%93%E5%8C%85%E6%88%90%E2%80%9C%E9%A3%9F%E2%80%9D%E5%B0%9A.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "public_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E9%A4%90%E9%A5%AE%E4%B8%9A%E5%A4%8D%E8%8B%8F_%E5%B0%91%E7%82%B9%E8%8F%9C%E5%92%8C%E9%A4%90%E5%90%8E%E6%89%93%E5%8C%85%E6%88%90%E2%80%9C%E9%A3%9F%E2%80%9D%E5%B0%9A.webm/960px-2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E9%A4%90%E9%A5%AE%E4%B8%9A%E5%A4%8D%E8%8B%8F_%E5%B0%91%E7%82%B9%E8%8F%9C%E5%92%8C%E9%A4%90%E5%90%8E%E6%89%93%E5%8C%85%E6%88%90%E2%80%9C%E9%A3%9F%E2%80%9D%E5%B0%9A.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E9%A4%90%E9%A5%AE%E4%B8%9A%E5%A4%8D%E8%8B%8F_%E5%B0%91%E7%82%B9%E8%8F%9C%E5%92%8C%E9%A4%90%E5%90%8E%E6%89%93%E5%8C%85%E6%88%90%E2%80%9C%E9%A3%9F%E2%80%9D%E5%B0%9A.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2020%E5%B9%B410%E6%9C%888%E6%97%A5_%E9%A4%90%E9%A5%AE%E4%B8%9A%E5%A4%8D%E8%8B%8F_%E5%B0%91%E7%82%B9%E8%8F%9C%E5%92%8C%E9%A4%90%E5%90%8E%E6%89%93%E5%8C%85%E6%88%90%E2%80%9C%E9%A3%9F%E2%80%9D%E5%B0%9A.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 145.557,
+      "asr_engine": "funasr-paraformer-zh",
+      "translation_engine": "manual-claude",
+      "created_at": "2026-12-20T05:14:40+00:00",
+      "updated_at": "2026-12-20T05:14:40+00:00",
+      "stats": {
+        "total_words": 340,
+        "total_segments": 25,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 5,
+          "coverage": 0.668,
+          "distribution": {
+            "1": 85,
+            "2": 22,
+            "3": 22,
+            "4": 48,
+            "5": 33,
+            "6": 7,
+            "7": 10
+          }
+        }
+      }
+    },
+    {
+      "content_id": "cc_f3502acc76",
+      "title": "Disneyland Thượng Hải mở cửa trở lại sau dịch",
+      "content_type": "video",
+      "topic": "Phim ngắn",
+      "artist": "中国新闻网",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "cc-by",
+        "source_name": "Wikimedia Commons (File:2020年5月10日 上海迪士尼重新开园 游客：快乐又回来了.webm)",
+        "author": "中国新闻网",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2020%E5%B9%B45%E6%9C%8810%E6%97%A5_%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E9%87%8D%E6%96%B0%E5%BC%80%E5%9B%AD_%E6%B8%B8%E5%AE%A2%EF%BC%9A%E5%BF%AB%E4%B9%90%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86.webm",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/2020%E5%B9%B45%E6%9C%8810%E6%97%A5_%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E9%87%8D%E6%96%B0%E5%BC%80%E5%9B%AD_%E6%B8%B8%E5%AE%A2%EF%BC%9A%E5%BF%AB%E4%B9%90%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86.webm/960px-2020%E5%B9%B45%E6%9C%8810%E6%97%A5_%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E9%87%8D%E6%96%B0%E5%BC%80%E5%9B%AD_%E6%B8%B8%E5%AE%A2%EF%BC%9A%E5%BF%AB%E4%B9%90%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "public_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/2020%E5%B9%B45%E6%9C%8810%E6%97%A5_%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E9%87%8D%E6%96%B0%E5%BC%80%E5%9B%AD_%E6%B8%B8%E5%AE%A2%EF%BC%9A%E5%BF%AB%E4%B9%90%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86.webm/960px-2020%E5%B9%B45%E6%9C%8810%E6%97%A5_%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E9%87%8D%E6%96%B0%E5%BC%80%E5%9B%AD_%E6%B8%B8%E5%AE%A2%EF%BC%9A%E5%BF%AB%E4%B9%90%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/2020%E5%B9%B45%E6%9C%8810%E6%97%A5_%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E9%87%8D%E6%96%B0%E5%BC%80%E5%9B%AD_%E6%B8%B8%E5%AE%A2%EF%BC%9A%E5%BF%AB%E4%B9%90%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/2020%E5%B9%B45%E6%9C%8810%E6%97%A5_%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E9%87%8D%E6%96%B0%E5%BC%80%E5%9B%AD_%E6%B8%B8%E5%AE%A2%EF%BC%9A%E5%BF%AB%E4%B9%90%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 74.666,
+      "asr_engine": "funasr-paraformer-zh",
+      "translation_engine": "manual-claude",
+      "created_at": "2026-12-20T05:14:18+00:00",
+      "updated_at": "2026-12-20T05:14:18+00:00",
+      "stats": {
+        "total_words": 196,
+        "total_segments": 16,
+        "low_confidence_words": 1,
+        "low_confidence_segments": 1,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 5,
+          "coverage": 0.74,
+          "distribution": {
+            "1": 40,
+            "2": 18,
+            "3": 18,
+            "4": 26,
+            "5": 27,
+            "6": 8,
+            "7": 8
           }
         }
       }
@@ -569,7 +1169,7 @@
       "asr_engine": "PaddleOCR-PP-OCRv6 (Apache-2.0)",
       "translation_engine": "Helsinki-NLP/opus-mt-zh-vi (Apache-2.0)",
       "created_at": "2026-12-18T08:56:49+00:00",
-      "updated_at": "2026-12-18T08:58:09+00:00",
+      "updated_at": "2026-12-20T05:26:39+00:00",
       "stats": {
         "total_words": 19,
         "total_segments": 3,
@@ -6137,5 +6737,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-18T08:58:09+00:00"
+  "updated_at": "2026-12-20T05:26:43+00:00"
 }

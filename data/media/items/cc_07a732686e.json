@@ -21,12 +21,14 @@
   "media_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Mongol_shepherd_in_Xinjiang.webm",
   "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Mongol_shepherd_in_Xinjiang.webm",
   "media_filename": "media.webm",
+  "image_width": 0,
+  "image_height": 0,
   "duration": 180.001,
   "asr_engine": "funasr-paraformer-zh",
   "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
   "subtitle_mode": "full",
   "created_at": "2026-12-18T06:54:38+00:00",
-  "updated_at": "2026-12-18T08:34:04+00:00",
+  "updated_at": "2026-12-20T05:25:20+00:00",
   "stats": {
     "total_words": 420,
     "total_segments": 32,
@@ -59,6 +61,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 0,
@@ -889,6 +892,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 23,
@@ -1310,6 +1314,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 35,
@@ -2001,12 +2006,13 @@
       "start": 20.53,
       "end": 23.41,
       "zh": "这是微信定位，这个东西放宽吗？",
-      "pinyin": "zhè shì wéi xìn dìng wèi zhè ge dōng xi fàng kuān ma",
-      "pinyin_base": "zhè shì wéi xìn dìng wèi zhè ge dōng xi fàng kuān ma",
+      "pinyin": "zhè shì wēi xìn dìng wèi zhè ge dōng xi fàng kuān ma",
+      "pinyin_base": "zhè shì wēi xìn dìng wèi zhè ge dōng xi fàng kuān ma",
       "vi": "Đây là định vị qua WeChat, dùng cái này có tiện không?",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 55,
@@ -2049,15 +2055,15 @@
         {
           "index": 56,
           "hanzi": "微信",
-          "pinyin": "wéi xìn",
-          "pinyin_base": "wéi xìn",
+          "pinyin": "wēi xìn",
+          "pinyin_base": "wēi xìn",
           "chars": [
             {
               "char": "微",
-              "pinyin": "wéi",
-              "pinyin_base": "wéi",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "wēi",
+              "pinyin_base": "wēi",
+              "tone": 1,
+              "tone_base": 1,
               "sandhi_rule": null
             },
             {
@@ -2321,6 +2327,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 64,
@@ -2486,12 +2493,13 @@
       "start": 25.09,
       "end": 30.77,
       "zh": "村子南村汽车，你叫微信，把这个手机上息巴都。",
-      "pinyin": "cūn zi nán cūn qì chē nǐ jiào wéi xìn bǎ zhè ge shǒu jī shàng xí bā dū",
-      "pinyin_base": "cūn zi nán cūn qì chē nǐ jiào wéi xìn bǎ zhè ge shǒu jī shàng xí bā dū",
+      "pinyin": "cūn zi nán cūn qì chē nǐ jiào wēi xìn bǎ zhè ge shǒu jī shàng xī bā dū",
+      "pinyin_base": "cūn zi nán cūn qì chē nǐ jiào wēi xìn bǎ zhè ge shǒu jī shàng xī bā dū",
       "vi": "Ở phía nam thôn đấy, mở WeChat lên là xem được ngay trên điện thoại này.",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 69,
@@ -2691,15 +2699,15 @@
         {
           "index": 75,
           "hanzi": "微信",
-          "pinyin": "wéi xìn",
-          "pinyin_base": "wéi xìn",
+          "pinyin": "wēi xìn",
+          "pinyin_base": "wēi xìn",
           "chars": [
             {
               "char": "微",
-              "pinyin": "wéi",
-              "pinyin_base": "wéi",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "wēi",
+              "pinyin_base": "wēi",
+              "tone": 1,
+              "tone_base": 1,
               "sandhi_rule": null
             },
             {
@@ -2856,8 +2864,8 @@
         {
           "index": 80,
           "hanzi": "上息巴",
-          "pinyin": "shàng xí bā",
-          "pinyin_base": "shàng xí bā",
+          "pinyin": "shàng xī bā",
+          "pinyin_base": "shàng xī bā",
           "chars": [
             {
               "char": "上",
@@ -2869,10 +2877,10 @@
             },
             {
               "char": "息",
-              "pinyin": "xí",
-              "pinyin_base": "xí",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "xī",
+              "pinyin_base": "xī",
+              "tone": 1,
+              "tone_base": 1,
               "sandhi_rule": null
             },
             {
@@ -2963,6 +2971,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 83,
@@ -3646,6 +3655,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 103,
@@ -3991,6 +4001,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 113,
@@ -4397,12 +4408,13 @@
       "start": 43.47,
       "end": 49.79,
       "zh": "植入电子芯片的骆驼，可以通过手持阅读器，轻松识别出芯片编码信息，",
-      "pinyin": "zhí rù diàn zǐ xīn piàn de luò tuó ké yǐ tōng guò shǒu chí yuè dú qì qīng sōng shì bié chū xīn piàn biān mǎ xìn xí",
-      "pinyin_base": "zhí rù diàn zǐ xīn piàn de luò tuó kě yǐ tōng guò shǒu chí yuè dú qì qīng sōng shì bié chū xīn piàn biān mǎ xìn xí",
+      "pinyin": "zhí rù diàn zǐ xīn piàn de luò tuó ké yǐ tōng guò shǒu chí yuè dú qì qīng sōng shí bié chū xīn piàn biān mǎ xìn xī",
+      "pinyin_base": "zhí rù diàn zǐ xīn piàn de luò tuó kě yǐ tōng guò shǒu chí yuè dú qì qīng sōng shí bié chū xīn piàn biān mǎ xìn xī",
       "vi": "Những con lạc đà gắn chip điện tử có thể dễ dàng nhận diện mã số qua máy đọc cầm tay,",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 125,
@@ -4829,15 +4841,15 @@
         {
           "index": 137,
           "hanzi": "识别",
-          "pinyin": "shì bié",
-          "pinyin_base": "shì bié",
+          "pinyin": "shí bié",
+          "pinyin_base": "shí bié",
           "chars": [
             {
               "char": "识",
-              "pinyin": "shì",
-              "pinyin_base": "shì",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "shí",
+              "pinyin_base": "shí",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             },
             {
@@ -4973,8 +4985,8 @@
         {
           "index": 141,
           "hanzi": "信息",
-          "pinyin": "xìn xí",
-          "pinyin_base": "xìn xí",
+          "pinyin": "xìn xī",
+          "pinyin_base": "xìn xī",
           "chars": [
             {
               "char": "信",
@@ -4986,10 +4998,10 @@
             },
             {
               "char": "息",
-              "pinyin": "xí",
-              "pinyin_base": "xí",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "xī",
+              "pinyin_base": "xī",
+              "tone": 1,
+              "tone_base": 1,
               "sandhi_rule": null
             }
           ],
@@ -5036,12 +5048,13 @@
       "start": 49.85,
       "end": 55.13,
       "zh": "通过手机远程就能实时掌握驼群的位置和移动的速度。",
-      "pinyin": "tōng guò shǒu jī yuǎn chéng jiù néng shí shí zhǎng wò tuó qún de wèi zhì hàn yí dòng de sù dù",
-      "pinyin_base": "tōng guò shǒu jī yuǎn chéng jiù néng shí shí zhǎng wò tuó qún de wèi zhì hàn yí dòng de sù dù",
+      "pinyin": "tōng guò shǒu jī yuǎn chéng jiù néng shí shí zhǎng wò tuó qún de wèi zhì hé yí dòng de sù dù",
+      "pinyin_base": "tōng guò shǒu jī yuǎn chéng jiù néng shí shí zhǎng wò tuó qún de wèi zhì hé yí dòng de sù dù",
       "vi": "nhờ điện thoại điều khiển từ xa có thể nắm bắt vị trí và tốc độ di chuyển của đàn lạc đà theo thời gian thực.",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 143,
@@ -5402,15 +5415,15 @@
         {
           "index": 153,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -5569,6 +5582,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 158,
@@ -5862,12 +5876,13 @@
       "start": 58.47,
       "end": 66.01,
       "zh": "啊，骑到他这个骆驼一到那一会嘛，就一一一两天时间到到了一会儿吃的没样，",
-      "pinyin": "ā qí dào tā zhè ge luò tuó yí dào nà yì huǐ ma jiù yī yi yī liǎng tiān shí jiān dào dào le yì huǐ ēr chī de méi yàng",
-      "pinyin_base": "ā qí dào tā zhè ge luò tuó yī dào nà yī huǐ ma jiù yī yī yī liǎng tiān shí jiān dào dào le yī huǐ ēr chī de méi yàng",
+      "pinyin": "ā qí dào tā zhè ge luò tuó yí dào nà yí huì ma jiù yī yi yī liǎng tiān shí jiān dào dào le yí huì er chī de méi yàng",
+      "pinyin_base": "ā qí dào tā zhè ge luò tuó yī dào nà yī huì ma jiù yī yī yī liǎng tiān shí jiān dào dào le yī huì er chī de méi yàng",
       "vi": "chạy đi tìm một chuyến mất cả một hai ngày, ăn uống dọc đường chẳng ra bữa,",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 167,
@@ -6135,23 +6150,23 @@
         {
           "index": 175,
           "hanzi": "一会",
-          "pinyin": "yì huǐ",
-          "pinyin_base": "yī huǐ",
+          "pinyin": "yí huì",
+          "pinyin_base": "yī huì",
           "chars": [
             {
               "char": "一",
-              "pinyin": "yì",
+              "pinyin": "yí",
               "pinyin_base": "yī",
-              "tone": 4,
+              "tone": 2,
               "tone_base": 1,
-              "sandhi_rule": "yi_before_tone123"
+              "sandhi_rule": "yi_before_tone4"
             },
             {
               "char": "会",
-              "pinyin": "huǐ",
-              "pinyin_base": "huǐ",
-              "tone": 3,
-              "tone_base": 3,
+              "pinyin": "huì",
+              "pinyin_base": "huì",
+              "tone": 4,
+              "tone_base": 4,
               "sandhi_rule": null
             }
           ],
@@ -6466,31 +6481,31 @@
         {
           "index": 185,
           "hanzi": "一会儿",
-          "pinyin": "yì huǐ ēr",
-          "pinyin_base": "yī huǐ ēr",
+          "pinyin": "yí huì er",
+          "pinyin_base": "yī huì er",
           "chars": [
             {
               "char": "一",
-              "pinyin": "yì",
+              "pinyin": "yí",
               "pinyin_base": "yī",
-              "tone": 4,
+              "tone": 2,
               "tone_base": 1,
-              "sandhi_rule": "yi_before_tone123"
+              "sandhi_rule": "yi_before_tone4"
             },
             {
               "char": "会",
-              "pinyin": "huǐ",
-              "pinyin_base": "huǐ",
-              "tone": 3,
-              "tone_base": 3,
+              "pinyin": "huì",
+              "pinyin_base": "huì",
+              "tone": 4,
+              "tone_base": 4,
               "sandhi_rule": null
             },
             {
               "char": "儿",
-              "pinyin": "ēr",
-              "pinyin_base": "ēr",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "er",
+              "pinyin_base": "er",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -6641,6 +6656,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 190,
@@ -7231,12 +7247,13 @@
       "start": 71.45,
       "end": 76.59,
       "zh": "我们现在微信用微信盯了一会儿嘛，我们就方便我们的骆驼也不干，",
-      "pinyin": "wǒ men xiàn zài wéi xìn yòng wéi xìn dīng le yì huǐ ēr ma wǒ men jiù fāng biàn wǒ men de luò tuó yě bù gān",
-      "pinyin_base": "wǒ men xiàn zài wéi xìn yòng wéi xìn dīng le yī huǐ ēr ma wǒ men jiù fāng biàn wǒ men de luò tuó yě bù gān",
+      "pinyin": "wǒ men xiàn zài wēi xìn yòng wēi xìn dīng le yí huì er ma wǒ men jiù fāng biàn wǒ men de luò tuó yě bù gān",
+      "pinyin_base": "wǒ men xiàn zài wēi xìn yòng wēi xìn dīng le yī huì er ma wǒ men jiù fāng biàn wǒ men de luò tuó yě bù gān",
       "vi": "Giờ mở WeChat xem một lát là biết ngay, rất tiện mà đàn lạc đà cũng chẳng lo thất lạc,",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 209,
@@ -7317,15 +7334,15 @@
         {
           "index": 211,
           "hanzi": "微",
-          "pinyin": "wéi",
-          "pinyin_base": "wéi",
+          "pinyin": "wēi",
+          "pinyin_base": "wēi",
           "chars": [
             {
               "char": "微",
-              "pinyin": "wéi",
-              "pinyin_base": "wéi",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "wēi",
+              "pinyin_base": "wēi",
+              "tone": 1,
+              "tone_base": 1,
               "sandhi_rule": null
             }
           ],
@@ -7385,15 +7402,15 @@
         {
           "index": 213,
           "hanzi": "微信",
-          "pinyin": "wéi xìn",
-          "pinyin_base": "wéi xìn",
+          "pinyin": "wēi xìn",
+          "pinyin_base": "wēi xìn",
           "chars": [
             {
               "char": "微",
-              "pinyin": "wéi",
-              "pinyin_base": "wéi",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "wēi",
+              "pinyin_base": "wēi",
+              "tone": 1,
+              "tone_base": 1,
               "sandhi_rule": null
             },
             {
@@ -7483,31 +7500,31 @@
         {
           "index": 216,
           "hanzi": "一会儿",
-          "pinyin": "yì huǐ ēr",
-          "pinyin_base": "yī huǐ ēr",
+          "pinyin": "yí huì er",
+          "pinyin_base": "yī huì er",
           "chars": [
             {
               "char": "一",
-              "pinyin": "yì",
+              "pinyin": "yí",
               "pinyin_base": "yī",
-              "tone": 4,
+              "tone": 2,
               "tone_base": 1,
-              "sandhi_rule": "yi_before_tone123"
+              "sandhi_rule": "yi_before_tone4"
             },
             {
               "char": "会",
-              "pinyin": "huǐ",
-              "pinyin_base": "huǐ",
-              "tone": 3,
-              "tone_base": 3,
+              "pinyin": "huì",
+              "pinyin_base": "huì",
+              "tone": 4,
+              "tone_base": 4,
               "sandhi_rule": null
             },
             {
               "char": "儿",
-              "pinyin": "ēr",
-              "pinyin_base": "ēr",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "er",
+              "pinyin_base": "er",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -7913,6 +7930,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 229,
@@ -8236,6 +8254,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 238,
@@ -8556,6 +8575,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 248,
@@ -8990,6 +9010,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 261,
@@ -9789,12 +9810,13 @@
       "start": 96.18,
       "end": 102.14,
       "zh": "他还想把北斗卫星导航项圈中的计步器和体温监测等功能利用起来，",
-      "pinyin": "tā hái xiáng bǎ béi dǒu wèi xīng dǎo háng xiàng quān zhōng de jì bù qì hàn tǐ wēn jiān cè děng gōng néng lì yòng qǐ lái",
-      "pinyin_base": "tā hái xiǎng bǎ běi dǒu wèi xīng dǎo háng xiàng quān zhōng de jì bù qì hàn tǐ wēn jiān cè děng gōng néng lì yòng qǐ lái",
+      "pinyin": "tā hái xiáng bǎ béi dǒu wèi xīng dǎo háng xiàng quān zhōng de jì bù qì hé tǐ wēn jiān cè děng gōng néng lì yòng qǐ lái",
+      "pinyin_base": "tā hái xiǎng bǎ běi dǒu wèi xīng dǎo háng xiàng quān zhōng de jì bù qì hé tǐ wēn jiān cè děng gōng néng lì yòng qǐ lái",
       "vi": "Anh còn muốn tận dụng thêm chức năng đếm bước chân và theo dõi thân nhiệt trên vòng định vị Bắc Đẩu,",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 284,
@@ -10177,15 +10199,15 @@
         {
           "index": 295,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -10458,6 +10480,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 303,
@@ -11284,6 +11307,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 327,
@@ -11689,6 +11713,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 339,
@@ -12575,12 +12600,13 @@
       "start": 124.18,
       "end": 130.92,
       "zh": "在巩固完善基本经营制度的基础上，还实施了新型牧民和适用人才培育工程，",
-      "pinyin": "zài gǒng gù wán shàn jī běn jīng yíng zhì dù de jī chǔ shàng hái shí shī le xīn xíng mù mín hàn shì yòng rén cái péi yù gōng chéng",
-      "pinyin_base": "zài gǒng gù wán shàn jī běn jīng yíng zhì dù de jī chǔ shàng hái shí shī le xīn xíng mù mín hàn shì yòng rén cái péi yù gōng chéng",
+      "pinyin": "zài gǒng gù wán shàn jī běn jīng yíng zhì dù de jī chǔ shàng hái shí shī le xīn xíng mù mín hé shì yòng rén cái péi yù gōng chéng",
+      "pinyin_base": "zài gǒng gù wán shàn jī běn jīng yíng zhì dù de jī chǔ shàng hái shí shī le xīn xíng mù mín hé shì yòng rén cái péi yù gōng chéng",
       "vi": "Trên nền tảng củng cố mô hình sản xuất cơ bản, địa phương còn triển khai chương trình đào tạo mục dân kiểu mới và nhân lực thực hành,",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 363,
@@ -13098,15 +13124,15 @@
         {
           "index": 378,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -13311,6 +13337,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 384,
@@ -13882,12 +13909,13 @@
       "start": 136.88,
       "end": 145.2,
       "zh": "我们通过政策和技术支持，积极引导村民啊发展特色养殖业，拓宽增收渠道，",
-      "pinyin": "wǒ men tōng guò zhèng cè hàn jì shù zhī chí jī jí yín dǎo cūn mín a fā zhǎn tè sè yǎng zhí yè tuò kuān zēng shōu qú dào",
-      "pinyin_base": "wǒ men tōng guò zhèng cè hàn jì shù zhī chí jī jí yǐn dǎo cūn mín a fā zhǎn tè sè yǎng zhí yè tuò kuān zēng shōu qú dào",
+      "pinyin": "wǒ men tōng guò zhèng cè hé jì shù zhī chí jī jí yín dǎo cūn mín a fā zhǎn tè sè yǎng zhí yè tuò kuān zēng shōu qú dào",
+      "pinyin_base": "wǒ men tōng guò zhèng cè hé jì shù zhī chí jī jí yǐn dǎo cūn mín a fā zhǎn tè sè yǎng zhí yè tuò kuān zēng shōu qú dào",
       "vi": "Thông qua hỗ trợ chính sách và kỹ thuật, chúng tôi tích cực hướng dẫn bà con phát triển chăn nuôi đặc sản, mở rộng nguồn thu nhập,",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 401,
@@ -14006,15 +14034,15 @@
         {
           "index": 404,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -14543,6 +14571,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 419,
@@ -14760,6 +14789,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 425,
@@ -15120,6 +15150,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 435,
@@ -15803,6 +15834,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 455,
@@ -16190,6 +16222,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 467,
@@ -16567,6 +16600,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 477,

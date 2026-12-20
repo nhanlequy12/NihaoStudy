@@ -21,12 +21,14 @@
   "media_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Narantsetseg_designs_folk_costume_for_Mongols_in_Gansu%2C_China.webm",
   "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Narantsetseg_designs_folk_costume_for_Mongols_in_Gansu%2C_China.webm",
   "media_filename": "media.webm",
+  "image_width": 0,
+  "image_height": 0,
   "duration": 169.041,
   "asr_engine": "funasr-paraformer-zh",
   "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
   "subtitle_mode": "full",
   "created_at": "2026-12-18T06:55:27+00:00",
-  "updated_at": "2026-12-18T08:34:04+00:00",
+  "updated_at": "2026-12-20T05:26:08+00:00",
   "stats": {
     "total_words": 422,
     "total_segments": 40,
@@ -53,12 +55,13 @@
       "start": 0.29,
       "end": 6.17,
       "zh": "今年六十岁的纳仁齐西格是国家级非物质文化遗产肃北蒙古族服饰的传承人，",
-      "pinyin": "jīn nián liù shí suì de nà rén qí xī gé shì guó jiā jí fēi wù zhí wén huà yí chǎn sù běi méng gǔ zú fú shì de chuán chéng rén",
-      "pinyin_base": "jīn nián liù shí suì de nà rén qí xī gé shì guó jiā jí fēi wù zhí wén huà yí chǎn sù běi méng gǔ zú fú shì de chuán chéng rén",
+      "pinyin": "jīn nián liù shí suì de nà rén qí xī gé shì guó jiā jí fēi wù zhì wén huà yí chǎn sù běi méng gǔ zú fú shì de chuán chéng rén",
+      "pinyin_base": "jīn nián liù shí suì de nà rén qí xī gé shì guó jiā jí fēi wù zhì wén huà yí chǎn sù běi méng gǔ zú fú shì de chuán chéng rén",
       "vi": "Bà Na Nhân Tề Tề Cách năm nay 60 tuổi là nghệ nhân kế thừa Di sản Văn hóa Phi vật thể cấp quốc gia về trang phục dân tộc Mông Cổ Túc Bắc.",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 0,
@@ -367,8 +370,8 @@
         {
           "index": 8,
           "hanzi": "物质",
-          "pinyin": "wù zhí",
-          "pinyin_base": "wù zhí",
+          "pinyin": "wù zhì",
+          "pinyin_base": "wù zhì",
           "chars": [
             {
               "char": "物",
@@ -380,10 +383,10 @@
             },
             {
               "char": "质",
-              "pinyin": "zhí",
-              "pinyin_base": "zhí",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "zhì",
+              "pinyin_base": "zhì",
+              "tone": 4,
+              "tone_base": 4,
               "sandhi_rule": null
             }
           ],
@@ -710,6 +713,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 17,
@@ -1283,6 +1287,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 33,
@@ -1811,6 +1816,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 47,
@@ -2369,6 +2375,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 62,
@@ -2618,12 +2625,13 @@
       "start": 23.95,
       "end": 27.25,
       "zh": "二零零八年被列入国家级非物质文化遗产名录。",
-      "pinyin": "èr líng líng bā nián bèi liè rù guó jiā jí fēi wù zhí wén huà yí chǎn míng lù",
-      "pinyin_base": "èr líng líng bā nián bèi liè rù guó jiā jí fēi wù zhí wén huà yí chǎn míng lù",
+      "pinyin": "èr líng líng bā nián bèi liè rù guó jiā jí fēi wù zhì wén huà yí chǎn míng lù",
+      "pinyin_base": "èr líng líng bā nián bèi liè rù guó jiā jí fēi wù zhì wén huà yí chǎn míng lù",
       "vi": "Năm 2008, trang phục này được đưa vào danh sách Di sản Văn hóa Phi vật thể cấp quốc gia.",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 69,
@@ -2834,8 +2842,8 @@
         {
           "index": 74,
           "hanzi": "物质",
-          "pinyin": "wù zhí",
-          "pinyin_base": "wù zhí",
+          "pinyin": "wù zhì",
+          "pinyin_base": "wù zhì",
           "chars": [
             {
               "char": "物",
@@ -2847,10 +2855,10 @@
             },
             {
               "char": "质",
-              "pinyin": "zhí",
-              "pinyin_base": "zhí",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "zhì",
+              "pinyin_base": "zhì",
+              "tone": 4,
+              "tone_base": 4,
               "sandhi_rule": null
             }
           ],
@@ -2989,12 +2997,13 @@
       "start": 27.67,
       "end": 35.23,
       "zh": "近日，纳仁齐齐格在接受记者采访时介绍，随着社会的发展，当地政府对传统文化的重视和保护，",
-      "pinyin": "jìn rì nà rén qí qí gé zài jiē shòu jì zhě cái fǎng shí jiè shào suí zhe shè huì de fā zhǎn dāng dì zhèng fǔ duì chuán tǒng wén huà de zhòng shì hàn bǎo hù",
-      "pinyin_base": "jìn rì nà rén qí qí gé zài jiē shòu jì zhě cǎi fǎng shí jiè shào suí zhe shè huì de fā zhǎn dāng dì zhèng fǔ duì chuán tǒng wén huà de zhòng shì hàn bǎo hù",
+      "pinyin": "jìn rì nà rén qí qí gé zài jiē shòu jì zhě cái fǎng shí jiè shào suí zhe shè huì de fā zhǎn dāng dì zhèng fǔ duì chuán tǒng wén huà de zhòng shì hé bǎo hù",
+      "pinyin_base": "jìn rì nà rén qí qí gé zài jiē shòu jì zhě cǎi fǎng shí jiè shào suí zhe shè huì de fā zhǎn dāng dì zhèng fǔ duì chuán tǒng wén huà de zhòng shì hé bǎo hù",
       "vi": "Gần đây, khi trả lời phỏng vấn, bà Na Nhân Tề Tề Cách chia sẻ rằng cùng với sự phát triển của xã hội và sự quan tâm bảo tồn văn hóa truyền thống của địa phương,",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 78,
@@ -3790,15 +3799,15 @@
         {
           "index": 101,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -3889,6 +3898,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 104,
@@ -4550,6 +4560,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 123,
@@ -5306,6 +5317,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 146,
@@ -5949,6 +5961,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 165,
@@ -6339,6 +6352,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 176,
@@ -6467,6 +6481,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 179,
@@ -6837,6 +6852,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 189,
@@ -6910,6 +6926,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 191,
@@ -7130,12 +7147,13 @@
       "start": 67.57,
       "end": 75.91,
       "zh": "础上，还有这个创新稍微短一点，所谓那个合身一点，还有一个中长的短的各式各样的。",
-      "pinyin": "chǔ shàng hái yǒu zhè ge chuàng xīn shāo wéi duǎn yì diǎn suǒ wèi nà ge hé shēn yì diǎn hái yǒu yí ge zhōng cháng de duǎn de gè shì gè yàng de",
-      "pinyin_base": "chǔ shàng hái yǒu zhè ge chuàng xīn shāo wéi duǎn yī diǎn suǒ wèi nà ge hé shēn yī diǎn hái yǒu yī ge zhōng cháng de duǎn de gè shì gè yàng de",
+      "pinyin": "chǔ shàng hái yǒu zhè ge chuàng xīn shāo wēi duǎn yì diǎn suǒ wèi nà ge hé shēn yì diǎn hái yǒu yí ge zhōng cháng de duǎn de gè shì gè yàng de",
+      "pinyin_base": "chǔ shàng hái yǒu zhè ge chuàng xīn shāo wēi duǎn yī diǎn suǒ wèi nà ge hé shēn yī diǎn hái yǒu yī ge zhōng cháng de duǎn de gè shì gè yàng de",
       "vi": "chúng tôi cách tân ngắn hơn một chút, vừa vặn hơn một chút, có cả dáng lửng lẫn dáng ngắn đủ mọi kiểu.",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 197,
@@ -7335,8 +7353,8 @@
         {
           "index": 203,
           "hanzi": "稍微",
-          "pinyin": "shāo wéi",
-          "pinyin_base": "shāo wéi",
+          "pinyin": "shāo wēi",
+          "pinyin_base": "shāo wēi",
           "chars": [
             {
               "char": "稍",
@@ -7348,10 +7366,10 @@
             },
             {
               "char": "微",
-              "pinyin": "wéi",
-              "pinyin_base": "wéi",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "wēi",
+              "pinyin_base": "wēi",
+              "tone": 1,
+              "tone_base": 1,
               "sandhi_rule": null
             }
           ],
@@ -7954,6 +7972,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 221,
@@ -8480,6 +8499,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 236,
@@ -8883,6 +8903,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 248,
@@ -9567,6 +9588,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 268,
@@ -9679,6 +9701,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 271,
@@ -9768,12 +9791,13 @@
       "start": 93.06,
       "end": 102.18,
       "zh": "齐齐格说，雪山蒙古族服饰是苏北蒙古族民众在长期游牧生活和实践生产中不断传承和发展而成的、",
-      "pinyin": "qí qí gé shuō xuě shān méng gǔ zú fú shì shì sū běi méng gǔ zú mín zhòng zài cháng qí yóu mù shēng huó hàn shí jiàn shēng chǎn zhōng bú duàn chuán chéng hàn fā zhǎn ér chéng de",
-      "pinyin_base": "qí qí gé shuō xuě shān méng gǔ zú fú shì shì sū běi méng gǔ zú mín zhòng zài cháng qí yóu mù shēng huó hàn shí jiàn shēng chǎn zhōng bù duàn chuán chéng hàn fā zhǎn ér chéng de",
+      "pinyin": "qí qí gé shuō xuě shān méng gǔ zú fú shì shì sū běi méng gǔ zú mín zhòng zài cháng qī yóu mù shēng huó hé shí jiàn shēng chǎn zhōng bú duàn chuán chéng hé fā zhǎn ér chéng de",
+      "pinyin_base": "qí qí gé shuō xuě shān méng gǔ zú fú shì shì sū běi méng gǔ zú mín zhòng zài cháng qī yóu mù shēng huó hé shí jiàn shēng chǎn zhōng bù duàn chuán chéng hé fā zhǎn ér chéng de",
       "vi": "Tề Tề Cách cho biết trang phục Mông Cổ Tuyết Sơn hình thành và phát triển qua quá trình du mục và lao động lâu dài của người Mông Cổ Túc Bắc,",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 274,
@@ -10179,8 +10203,8 @@
         {
           "index": 285,
           "hanzi": "长期",
-          "pinyin": "cháng qí",
-          "pinyin_base": "cháng qí",
+          "pinyin": "cháng qī",
+          "pinyin_base": "cháng qī",
           "chars": [
             {
               "char": "长",
@@ -10192,10 +10216,10 @@
             },
             {
               "char": "期",
-              "pinyin": "qí",
-              "pinyin_base": "qí",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "qī",
+              "pinyin_base": "qī",
+              "tone": 1,
+              "tone_base": 1,
               "sandhi_rule": null
             }
           ],
@@ -10293,15 +10317,15 @@
         {
           "index": 288,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -10505,15 +10529,15 @@
         {
           "index": 294,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -10666,12 +10690,13 @@
       "start": 102.18,
       "end": 105.14,
       "zh": "具有鲜明的防寒保暖和便于骑射的",
-      "pinyin": "jù yǒu xiān míng de fáng hán báo nuǎn hàn biàn yú qí shè de",
-      "pinyin_base": "jù yǒu xiān míng de fáng hán bǎo nuǎn hàn biàn yú qí shè de",
+      "pinyin": "jù yǒu xiān míng de fáng hán báo nuǎn hé biàn yú qí shè de",
+      "pinyin_base": "jù yǒu xiān míng de fáng hán bǎo nuǎn hé biàn yú qí shè de",
       "vi": "mang đặc trưng rõ nét là giữ ấm chống rét và thuận tiện khi cưỡi ngựa bắn cung.",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 299,
@@ -10836,15 +10861,15 @@
         {
           "index": 303,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -10982,6 +11007,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 307,
@@ -11055,6 +11081,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 309,
@@ -11627,12 +11654,13 @@
       "start": 110.76,
       "end": 116.16,
       "zh": "最忙的时候，他和妹妹每天只睡几个小时，几乎一整天都待在房子里。",
-      "pinyin": "zuì máng de shí hòu tā hàn mèi mei měi tiān zhǐ shuì jǐ ge xiǎo shí jī hū yì zhěng tiān dōu dāi zài fáng zi lǐ",
-      "pinyin_base": "zuì máng de shí hòu tā hàn mèi mei měi tiān zhǐ shuì jǐ ge xiǎo shí jī hū yī zhěng tiān dōu dāi zài fáng zi lǐ",
+      "pinyin": "zuì máng de shí hòu tā hé mèi mei měi tiān zhǐ shuì jǐ ge xiǎo shí jī hū yì zhěng tiān dōu dāi zài fáng zi lǐ",
+      "pinyin_base": "zuì máng de shí hòu tā hé mèi mei měi tiān zhǐ shuì jǐ ge xiǎo shí jī hū yī zhěng tiān dōu dāi zài fáng zi lǐ",
       "vi": "Lúc bận nhất, bà và em gái mỗi ngày chỉ ngủ vài tiếng, hầu như cả ngày ở trong xưởng may.",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 326,
@@ -11794,15 +11822,15 @@
         {
           "index": 331,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -12330,6 +12358,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 347,
@@ -12623,6 +12652,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 355,
@@ -13077,6 +13107,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 367,
@@ -13294,6 +13325,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 373,
@@ -13400,12 +13432,13 @@
       "start": 128.47,
       "end": 134.855,
       "zh": "貂皮辫儿呀，还有这个这个夏天衣服，冬天的衣服都有这个貂皮垫。",
-      "pinyin": "diāo pí biàn ēr ya hái yǒu zhè ge zhè ge xià tiān yī fú dōng tiān de yī fú dōu yǒu zhè ge diāo pí diàn",
-      "pinyin_base": "diāo pí biàn ēr ya hái yǒu zhè ge zhè ge xià tiān yī fú dōng tiān de yī fú dōu yǒu zhè ge diāo pí diàn",
+      "pinyin": "diāo pí biàn er ya hái yǒu zhè ge zhè ge xià tiān yī fú dōng tiān de yī fú dōu yǒu zhè ge diāo pí diàn",
+      "pinyin_base": "diāo pí biàn er ya hái yǒu zhè ge zhè ge xià tiān yī fú dōng tiān de yī fú dōu yǒu zhè ge diāo pí diàn",
       "vi": "viền lông chồn; cả trang phục mùa hè lẫn mùa đông đều có phần viền lông này.",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 376,
@@ -13448,8 +13481,8 @@
         {
           "index": 377,
           "hanzi": "辫儿",
-          "pinyin": "biàn ēr",
-          "pinyin_base": "biàn ēr",
+          "pinyin": "biàn er",
+          "pinyin_base": "biàn er",
           "chars": [
             {
               "char": "辫",
@@ -13461,10 +13494,10 @@
             },
             {
               "char": "儿",
-              "pinyin": "ēr",
-              "pinyin_base": "ēr",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "er",
+              "pinyin_base": "er",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -14051,6 +14084,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 395,
@@ -14285,6 +14319,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 401,
@@ -14546,6 +14581,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 409,
@@ -15035,6 +15071,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 423,
@@ -15100,6 +15137,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 425,
@@ -15746,6 +15784,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 444,
@@ -15935,12 +15974,13 @@
       "start": 153.91,
       "end": 160.69,
       "zh": "近年来，为传承和发扬传统民族文化，当地官方还举办各类刺绣服饰、",
-      "pinyin": "jìn nián lái wèi chuán chéng hàn fā yáng chuán tǒng mín zú wén huà dāng dì guān fāng hái jǔ bàn gè lèi cì xiù fú shì",
-      "pinyin_base": "jìn nián lái wèi chuán chéng hàn fā yáng chuán tǒng mín zú wén huà dāng dì guān fāng hái jǔ bàn gè lèi cì xiù fú shì",
+      "pinyin": "jìn nián lái wèi chuán chéng hé fā yáng chuán tǒng mín zú wén huà dāng dì guān fāng hái jǔ bàn gè lèi cì xiù fú shì",
+      "pinyin_base": "jìn nián lái wèi chuán chéng hé fā yáng chuán tǒng mín zú wén huà dāng dì guān fāng hái jǔ bàn gè lèi cì xiù fú shì",
       "vi": "Những năm gần đây, để gìn giữ và phát huy văn hóa dân tộc, chính quyền địa phương còn mở nhiều lớp thêu trang phục",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 449,
@@ -16080,15 +16120,15 @@
         {
           "index": 453,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -16572,6 +16612,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 467,
@@ -16691,6 +16732,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 470,

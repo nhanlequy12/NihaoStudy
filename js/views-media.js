@@ -23,11 +23,13 @@
 
   const FORBIDDEN_ND_RE = /(?:\b(?:cc[\s_-]*by(?:[\s_-]*nc)?[\s_-]*nd|nd\s*\d|no[\s_-]*deriv|noderivs?)\b|all\s+rights?\s+reserved)/i;
 
-  // Ưu tiên hiển thị các bài được yêu cầu và video có đủ phụ đề 3 dòng lên đầu
-  const FEATURED_IDS = new Set([
-    "song_177a0cea36", // 绿色 (Màu Xanh)
-    "song_e71086373f", // 红色高跟鞋 (Giày Cao Gót Màu Đỏ)
-  ]);
+  // Thêm, sửa, xuất bản cần máy chủ cục bộ (server/run.ps1); trên GitHub Pages thì không có
+  let serverP = null;
+  const hasServer = () => serverP || (serverP = fetch("/api/health")
+    .then((r) => r.ok && (r.headers.get("content-type") || "").includes("json"))
+    .catch(() => false));
+  // Mục học được: có phụ đề thật, hoặc đã tự thêm lời trên máy này. Mục giữ chỗ (study_starter) chỉ nằm ở nhóm "Tự thêm lời"
+  const learnable = (it) => it.subtitle_mode === "full" || !!(window.MediaLocal && MediaLocal.get(it.content_id));
 
   function fmtDur(sec) {
     const s = Math.max(0, Math.round(sec || 0));
@@ -36,7 +38,6 @@
   }
 
   function itemRank(it) {
-    if (FEATURED_IDS.has(it.content_id)) return 0;
     if (it.content_type === "image" || it.content_type === "meme") return 1;
     if (it.subtitle_mode === "full" && (it.source || {}).source_type !== "official_embed") return 2;
     if (it.subtitle_mode === "full") return 3;
@@ -93,28 +94,23 @@
           <h1 style="margin:0">Video, Nhạc Hoa &amp; Ảnh</h1>
           <p class="subtitle" style="margin:6px 0 0">Học nghe và đọc qua bài hát, phim ngắn, ảnh thực tế và meme với chú thích 3 dòng Pinyin, chữ Hán và tiếng Việt.</p>
         </div>
-        <a class="btn btn-primary" href="#/media/admin">${ic("plus")}<span>Thêm nội dung</span></a>
+        <a class="btn btn-primary hidden" id="media-add" href="#/media/admin">${ic("plus")}<span>Thêm nội dung</span></a>
       </div>
 
       <div class="tabs mt" id="media-tabs" role="tablist" aria-label="Danh mục nội dung">
         <button type="button" role="tab" aria-selected="true" class="active" data-cat="all">Tất cả</button>
-        <button type="button" role="tab" aria-selected="false" data-cat="song">Nhạc Hoa</button>
-        <button type="button" role="tab" aria-selected="false" data-cat="short">Phim ngắn</button>
-        <button type="button" role="tab" aria-selected="false" data-cat="dialogue">Hội thoại</button>
+        <button type="button" role="tab" aria-selected="false" data-cat="song">Bài hát &amp; thơ</button>
+        <button type="button" role="tab" aria-selected="false" data-cat="video">Video</button>
         <button type="button" role="tab" aria-selected="false" data-cat="visual">Ảnh &amp; Meme</button>
+        <button type="button" role="tab" aria-selected="false" data-cat="mine">Tự thêm lời</button>
       </div>
 
       <div class="media-toolbar">
-        <input id="media-q" class="media-search" type="search" placeholder="Tìm bài hát, phim ngắn, ảnh, meme…">
-        <select id="media-sub-filter" class="media-select" aria-label="Lọc theo phụ đề và nguồn">
-          <option value="all">Mọi nội dung</option>
-          <option value="full">Đủ phụ đề / chú thích 3 dòng</option>
-          <option value="pd">Thơ &amp; Dân ca</option>
-          <option value="local">Nội dung tải sẵn (CC / tự tạo)</option>
-        </select>
+        <input id="media-q" class="media-search" type="search" placeholder="Tìm bài hát, video, ảnh, meme…">
         <span class="small muted media-count" id="media-count"></span>
       </div>
 
+      <p class="small muted hidden" id="media-mine-note">Những bài hát và video dưới đây chưa có phụ đề trên trang (lời nhạc có bản quyền nên không đăng). Dán lời vào rồi bấm theo nhạc là có phụ đề 3 dòng, chỉ lưu trên trình duyệt này.</p>
       <div id="media-list" class="mt"><div class="skeleton-list" aria-busy="true">${"<div class='skeleton'></div>".repeat(4)}</div></div>
       <div id="media-more-wrap" class="center mt hidden"><button type="button" class="btn" id="media-more">Xem thêm</button></div>
     `;
@@ -124,7 +120,6 @@
         const box = el.querySelector("#media-list");
         const countEl = el.querySelector("#media-count");
         const qIn = el.querySelector("#media-q");
-        const subFilter = el.querySelector("#media-sub-filter");
         const moreWrap = el.querySelector("#media-more-wrap");
         const moreBtn = el.querySelector("#media-more");
         const tabs = el.querySelector("#media-tabs");
@@ -133,22 +128,13 @@
         let cat = "all";
         let pageSize = 24;
 
-        // 5 nhóm hoàn toàn tách biệt, không trùng lặp số lượng
         const isVisual = (it) => it.content_type === "image" || it.content_type === "meme";
         function matchesCat(it) {
+          if (cat === "mine") return !learnable(it);
+          if (!learnable(it)) return false;
           if (cat === "song") return it.content_type === "song";
           if (cat === "visual") return isVisual(it);
-          if (cat === "short") return !isVisual(it) && it.content_type !== "song" && it.topic === "Phim ngắn";
-          if (cat === "dialogue") return !isVisual(it) && it.content_type !== "song" && it.topic !== "Phim ngắn";
-          return true;
-        }
-
-        function matchesSubFilter(it) {
-          const v = subFilter.value;
-          const src = it.source || {};
-          if (v === "full") return it.subtitle_mode === "full";
-          if (v === "pd") return it.topic === "Thơ & Dân ca";
-          if (v === "local") return src.source_type !== "official_embed";
+          if (cat === "video") return !isVisual(it) && it.content_type !== "song";
           return true;
         }
 
@@ -157,7 +143,6 @@
           const bareQ = bare(rawQ);
           const filtered = allItems.filter((it) => {
             if (!matchesCat(it)) return false;
-            if (!matchesSubFilter(it)) return false;
             if (bareQ) {
               const src = it.source || {};
               const hay = `${it.title || ""} ${it.artist || ""} ${it.topic || ""} ${src.author || ""} ${src.source_name || ""}`;
@@ -171,8 +156,7 @@
             box.innerHTML = `<div class="card center empty">
               <div class="big-ic">${ic("video")}</div>
               <h2>Không tìm thấy nội dung phù hợp</h2>
-              <p class="muted">Thử đổi từ khóa hoặc chọn mục Thêm nội dung để dán link YouTube, Bilibili hay tải video, ảnh, meme từ máy.</p>
-              <a class="btn btn-primary" href="#/media/admin">${ic("plus")} Thêm nội dung</a>
+              <p class="muted">Thử đổi từ khóa hoặc chọn nhóm khác.</p>
             </div>`;
             moreWrap.classList.add("hidden");
             return;
@@ -181,6 +165,7 @@
           const shown = filtered.slice(0, pageSize);
           box.innerHTML = `<div class="media-grid">${shown.map((it) => {
             const src = it.source || {};
+            const local = !!(window.MediaLocal && MediaLocal.get(it.content_id));
             const isFull = it.subtitle_mode === "full";
             const vis = isVisual(it);
             const thumb = src.thumbnail_url || (vis ? it.media_url : "") || "";
@@ -193,7 +178,7 @@
             const durText = vis
               ? (it.stats && it.stats.total_segments ? `${it.stats.total_segments} dòng` : "")
               : fmtDur(it.duration);
-            const subLine = [it.artist, hsk ? `HSK ${hsk}` : ""].filter(Boolean).join(" · ");
+            const subLine = [it.artist, learnable(it) && hsk ? `HSK ${hsk > 6 ? "7–9" : hsk}` : ""].filter(Boolean).join(" · ");
             return `<a class="card media-card" href="#/media/watch/${encodeURIComponent(it.content_id)}">
               <div class="media-thumb">
                 ${thumb
@@ -206,9 +191,11 @@
                 <div class="media-card-title">${esc(it.title)}</div>
                 ${subLine ? `<div class="small muted media-card-sub">${esc(subLine)}</div>` : ""}
                 <div class="media-card-foot">
-                  ${isFull
-                    ? `<span class="pill green">${vis ? "Chú thích 3 dòng" : "Đủ phụ đề 3 dòng"}</span>`
-                    : `<span class="small muted">${it.content_type === "song" ? "Từ vựng chính · Thêm lời LRC" : "Câu mẫu · Thêm phụ đề SRT"}</span>`}
+                  ${learnable(it) && window.MediaLevel ? MediaLevel.badgeHtml(it.content_id) : ""}
+                  ${local ? `<span class="pill blue">Lời tự thêm</span>`
+                    : !isFull ? `<span class="small muted">Chưa có lời · tự thêm trên máy</span>`
+                    : it.asr_engine === "public_domain_lyrics" ? `<span class="pill gold">Lời 3 dòng · chưa khớp nhạc</span>`
+                    : `<span class="pill green">${vis ? "Chú thích 3 dòng" : "Đủ phụ đề 3 dòng"}</span>`}
                 </div>
               </div>
             </a>`;
@@ -232,44 +219,35 @@
             x.classList.toggle("active", on);
             x.setAttribute("aria-selected", String(on));
           });
+          el.querySelector("#media-mine-note").classList.toggle("hidden", cat !== "mine");
           render();
         });
         qIn.oninput = () => { pageSize = 24; render(); };
-        subFilter.onchange = () => { pageSize = 24; render(); };
         moreBtn.onclick = () => { pageSize += 24; render(); };
 
-        fetchPublishedCatalog()
-          .then((items) => {
+        Promise.all([fetchPublishedCatalog(), window.MediaLevel ? MediaLevel.load() : null])
+          .then(([items]) => {
             allItems = items.slice().sort((a, b) => itemRank(a) - itemRank(b));
-            const cSong = allItems.filter((i) => i.content_type === "song").length;
-            const cVis = allItems.filter(isVisual).length;
-            const cShort = allItems.filter((i) => !isVisual(i) && i.content_type !== "song" && i.topic === "Phim ngắn").length;
-            const cDial = allItems.filter((i) => !isVisual(i) && i.content_type !== "song" && i.topic !== "Phim ngắn").length;
-            const cFull = allItems.filter((i) => i.subtitle_mode === "full").length;
-            const cPd = allItems.filter((i) => i.topic === "Thơ & Dân ca").length;
-            const cLoc = allItems.filter((i) => (i.source || {}).source_type !== "official_embed").length;
+            const ok = allItems.filter(learnable);
+            const cSong = ok.filter((i) => i.content_type === "song").length;
+            const cVis = ok.filter(isVisual).length;
+            const cVid = ok.length - cSong - cVis;
 
             const setTab = (k, lbl, n) => {
               const b = tabs.querySelector(`[data-cat="${k}"]`);
               if (b) b.innerHTML = `${lbl} <span class="muted small">${n}</span>`;
             };
-            setTab("all", "Tất cả", allItems.length);
-            setTab("song", "Nhạc Hoa", cSong);
-            setTab("short", "Phim ngắn", cShort);
-            setTab("dialogue", "Hội thoại", cDial);
+            setTab("all", "Tất cả", ok.length);
+            setTab("song", "Bài hát & thơ", cSong);
+            setTab("video", "Video", cVid);
             setTab("visual", "Ảnh & Meme", cVis);
-
-            const optFull = subFilter.querySelector('option[value="full"]');
-            const optPd = subFilter.querySelector('option[value="pd"]');
-            const optLoc = subFilter.querySelector('option[value="local"]');
-            if (optFull) optFull.textContent = `Đủ phụ đề / chú thích (${cFull})`;
-            if (optPd) optPd.textContent = `Thơ & Dân ca (${cPd})`;
-            if (optLoc) optLoc.textContent = `Nội dung tải sẵn (${cLoc})`;
+            setTab("mine", "Tự thêm lời", allItems.length - ok.length);
 
             render();
             if (window.App && App.fitTabs) App.fitTabs();
           })
-          .catch(() => { box.innerHTML = serverHintHtml(); });
+          .catch(() => { box.innerHTML = `<div class="card center empty"><h2>Chưa tải được thư viện</h2><p class="muted">Kiểm tra kết nối mạng rồi mở lại trang.</p></div>`; });
+        hasServer().then((on) => { if (on) el.querySelector("#media-add").classList.remove("hidden"); });
       },
     };
   }
@@ -280,13 +258,12 @@
     const html = `
       <div class="row between mb">
         <a class="backlink" style="margin:0" href="#/media">${ic("back")} Thư viện video</a>
-        <div class="row">
-          <a class="btn btn-sm" href="#/media/edit/${encodeURIComponent(id)}">${ic("pen")}<span>Sửa phụ đề</span></a>
-          <a class="btn btn-sm" href="#/media/admin">${ic("settings")}<span>Quản lý</span></a>
-        </div>
+        <div class="row" id="mp-actions"></div>
       </div>
       <div id="mp-head"></div>
       <div id="mp-mount" class="mt"><div class="skeleton-list" aria-busy="true">${"<div class='skeleton'></div>".repeat(3)}</div></div>
+      <div id="mp-words" class="mt"></div>
+      <div id="mp-practice" class="mt"></div>
     `;
     return {
       html,
@@ -294,10 +271,16 @@
         const head = el.querySelector("#mp-head");
         const mountEl = el.querySelector("#mp-mount");
         fetchItemDoc(id)
-          .then((doc) => {
+          .then((raw) => {
+            const doc = window.MediaLocal ? MediaLocal.apply(raw) : raw;
             const isImg = doc.content_type === "image" || doc.content_type === "meme";
-            const editLink = el.querySelector('a[href^="#/media/edit/"] span');
-            if (editLink && isImg) editLink.textContent = "Sửa chú thích";
+            const starter = doc.subtitle_mode === "study_starter";
+            const actions = el.querySelector("#mp-actions");
+            const lyricsLabel = starter ? (doc.content_type === "song" ? "Thêm lời" : "Thêm phụ đề") : doc._local ? "Sửa lời" : doc._unsynced ? "Khớp lời theo nhạc" : "";
+            if (!isImg && lyricsLabel) actions.insertAdjacentHTML("beforeend", `<a class="btn btn-sm" href="#/media/lyrics/${encodeURIComponent(id)}">${ic("pen")}<span>${lyricsLabel}</span></a>`);
+            hasServer().then((on) => {
+              if (on && el.isConnected) actions.insertAdjacentHTML("beforeend", `<a class="btn btn-sm" href="#/media/edit/${encodeURIComponent(id)}">${ic("pen")}<span>${isImg ? "Sửa chú thích" : "Sửa phụ đề"}</span></a><a class="btn btn-sm" href="#/media/admin">${ic("settings")}<span>Quản lý</span></a>`);
+            });
             const st = STATUS_META[doc.status] || STATUS_META.draft_auto;
             const metaParts = [
               doc.artist,
@@ -321,12 +304,15 @@
               </div>
             `;
             const setStatus = async (nextStatus) => {
-              const res = await fetch(`/api/media/${encodeURIComponent(doc.content_id)}/status`, {
-                method: "PATCH",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ status: nextStatus }),
-              });
-              const d = await res.json();
+              let res, d = {};
+              try {
+                res = await fetch(`/api/media/${encodeURIComponent(doc.content_id)}/status`, {
+                  method: "PATCH",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({ status: nextStatus }),
+                });
+                d = await res.json().catch(() => ({}));
+              } catch (e) { toast("Cần bật máy chủ cục bộ để đổi trạng thái", { type: "error" }); return; }
               if (!res.ok) { toast(d.detail || "Không cập nhật được trạng thái", { type: "error" }); return; }
               toast(nextStatus === "published" ? "Đã xuất bản" : "Đã chuyển sang Đã duyệt");
               App.route();
@@ -336,8 +322,26 @@
             const pubBtn = head.querySelector("#q-pub");
             if (pubBtn) pubBtn.onclick = () => setStatus("published");
 
+            let player = null;
             if (isImg && window.MediaImageViewer) MediaImageViewer.mount(mountEl, doc);
-            else MediaPlayer.mount(mountEl, doc);
+            else if (starter) {
+              // phụ đề giữ chỗ không khớp với video: chỉ phát video, mời tự thêm lời
+              mountEl.innerHTML = `<div class="mp-video-wrap" id="st-video"></div>
+                <div class="card mt">
+                  <h3 style="margin-top:0">Chưa có ${doc.content_type === "song" ? "lời" : "phụ đề"} cho mục này</h3>
+                  <p class="small muted">Dán lời tiếng Trung (hoặc tệp .lrc), thêm lời dịch nếu có, rồi bấm theo nhạc để khớp thời gian. Lời chỉ lưu trên trình duyệt này.</p>
+                  <a class="btn btn-primary" href="#/media/lyrics/${encodeURIComponent(id)}">${ic("pen")}<span>${lyricsLabel}</span></a>
+                </div>`;
+              const c = MediaPlayer.mountMediaEngine(mountEl.querySelector("#st-video"), doc, 1, () => {});
+              const stop = () => { if (!mountEl.isConnected) { c.destroy(); return; } requestAnimationFrame(stop); };
+              stop();
+            } else player = MediaPlayer.mount(mountEl, doc);
+            if (!starter) {
+              // từ mới trong video và bài luyện từ chính các câu của video (Nghe chép cần mốc thời gian thật)
+              const wordsEl = el.querySelector("#mp-words");
+              if (window.MediaLevel && !doc._local) MediaLevel.load().then(() => { if (!el.isConnected) return; wordsEl.innerHTML = MediaLevel.newWordsHtml(id); MediaLevel.bind(wordsEl); });
+              if (window.MediaPractice) MediaPractice.mount(el.querySelector("#mp-practice"), doc, player && !doc._unsynced ? player.controller : null);
+            }
           })
           .catch((err) => {
             mountEl.innerHTML = err.message === "NOT_FOUND"
@@ -368,6 +372,37 @@
   }
 
   // ---------- #/media/admin : Quản lý video chia 3 tab rõ ràng ----------
+  // Trang chỉ chạy với máy chủ cục bộ: trên GitHub Pages thì báo cách bật
+  function needServer(view) {
+    return {
+      html: `<div class="skeleton-list" aria-busy="true">${"<div class='skeleton'></div>".repeat(3)}</div>`,
+      after(el) {
+        hasServer().then((on) => {
+          if (!el.isConnected) return;
+          if (!on) { el.innerHTML = `<a class="backlink" href="#/media">${ic("back")} Thư viện video</a>${serverHintHtml()}`; return; }
+          const v = view();
+          el.innerHTML = v.html;
+          if (v.after) v.after(el);
+          if (window.App && App.fitTabs) App.fitTabs();
+        });
+      },
+    };
+  }
+
+  // ---------- #/media/lyrics/:id : tự thêm lời, lưu trên máy ----------
+  function lyrics(id) {
+    if (!id) return list();
+    return {
+      html: `<a class="backlink" href="#/media/watch/${encodeURIComponent(id)}">${ic("back")} Quay lại video</a><h1 id="ly-title">Thêm lời</h1><div id="ly-root"><div class="skeleton-list" aria-busy="true"><div class='skeleton'></div></div></div>`,
+      after(el) {
+        const root = el.querySelector("#ly-root");
+        fetchItemDoc(id)
+          .then((doc) => { el.querySelector("#ly-title").textContent = doc.title; MediaLyrics.mount(root, doc); })
+          .catch(() => { root.innerHTML = `<div class="card center empty"><h2>Không tìm thấy mục này</h2><a class="btn btn-primary" href="#/media">Về thư viện</a></div>`; });
+      },
+    };
+  }
+
   function admin() {
     const html = `
       <a class="backlink" href="#/media">${ic("back")} Thư viện nội dung</a>
@@ -681,7 +716,7 @@
 
       <!-- Tab 3: Đo độ chính xác phụ đề -->
       <section class="card hidden" id="adm-panel-acc">
-        <p class="small muted" style="margin-top:0">Đối chiếu bản phụ đề máy tạo với bản bạn đã sửa tay để xem tỉ lệ chính xác của chữ Hán, Pinyin, chữ đa âm và độ lệch thời gian.</p>
+        <p class="small muted" style="margin-top:0">Đối chiếu bản phụ đề máy tạo với bản đã sửa tay để xem tỉ lệ chính xác của chữ Hán, Pinyin, chữ đa âm và độ lệch thời gian.</p>
         <div class="adm-form">
           <div class="adm-grid">
             <div class="adm-field">
@@ -704,7 +739,7 @@
           </div>
           <div class="adm-field">
             <label for="acc-ref">Nội dung bản sửa tay</label>
-            <textarea id="acc-ref" placeholder="你好，今天我们一起去银行。 | ní hǎo jīn tiān wǒ men yì qǐ qù yín háng | Chào bạn, hôm nay chúng ta cùng đi ngân hàng."></textarea>
+            <textarea id="acc-ref" placeholder="你好，今天我们一起去银行。 | ní hǎo jīn tiān wǒ men yì qǐ qù yín háng | Xin chào, hôm nay chúng ta cùng đi ngân hàng."></textarea>
           </div>
           <div class="row">
             <button type="button" class="btn btn-primary" id="acc-run">${ic("chart")}<span>So sánh độ chính xác</span></button>
@@ -1132,5 +1167,5 @@
     };
   }
 
-  window.MediaViews = { list, watch, edit, admin };
+  window.MediaViews = { list, watch, lyrics, edit: (id) => needServer(() => edit(id)), admin: () => needServer(admin), hasServer };
 })();

@@ -925,3 +925,14 @@
   .mi-f-hz { font-size: 0.86rem; }
   .mi-f-vi { font-size: 0.75rem; }
 }
+
+/* ---------- Tự thêm lời (#/media/lyrics/:id) ---------- */
+.ly-grid { display: grid; gap: 12px; grid-template-columns: 1fr; margin: 12px 0; }
+@media (min-width: 768px) { .ly-grid { grid-template-columns: 1fr 1fr; } }
+.ly-field { display: flex; flex-direction: column; gap: 6px; font-size: 0.9rem; }
+.ly-field textarea { width: 100%; min-height: 220px; resize: vertical; padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-input); background: var(--surface); color: var(--text); font: inherit; line-height: 1.7; }
+.ly-sync { display: grid; gap: 14px; }
+.ly-board { display: flex; flex-direction: column; gap: 10px; }
+.ly-now { font-size: 1.6rem; line-height: 1.4; min-height: 2.2em; }
+.ly-next { font-size: 1.05rem; min-height: 1.5em; }
+.ly-board kbd { font-size: 0.75em; opacity: 0.75; margin-left: 4px; }

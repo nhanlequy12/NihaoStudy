@@ -28,7 +28,7 @@
   "translation_engine": "Helsinki-NLP/opus-mt-zh-vi (Apache-2.0)",
   "subtitle_mode": "full",
   "created_at": "2026-12-18T08:56:49+00:00",
-  "updated_at": "2026-12-18T08:58:09+00:00",
+  "updated_at": "2026-12-20T05:26:39+00:00",
   "stats": {
     "total_words": 19,
     "total_segments": 3,
@@ -53,7 +53,7 @@
       "start": 0.0,
       "end": 0.0,
       "zh": "银行很行，我却不行",
-      "pinyin": "yín háng hěn xíng wǒ què bù xíng",
+      "pinyin": "yín háng hěn háng wǒ què bù xíng",
       "pinyin_base": "yín háng hěn háng wǒ què bù xíng",
       "vi": "Ngân hàng rất giỏi, còn tôi thì chịu thua",
       "confidence": 1.0,
@@ -125,7 +125,7 @@
         {
           "index": 1,
           "hanzi": "很行",
-          "pinyin": "hěn xíng",
+          "pinyin": "hěn háng",
           "pinyin_base": "hěn háng",
           "chars": [
             {
@@ -138,7 +138,7 @@
             },
             {
               "char": "行",
-              "pinyin": "xíng",
+              "pinyin": "háng",
               "pinyin_base": "háng",
               "tone": 2,
               "tone_base": 2,
@@ -286,7 +286,7 @@
       "start": 0.0,
       "end": 0.0,
       "zh": "我长大了，头发也长了",
-      "pinyin": "wó zhǎng dà le tóu fa yě cháng le",
+      "pinyin": "wó zhǎng dà le tóu fā yě cháng le",
       "pinyin_base": "wǒ zhǎng dà le tóu fā yě cháng le",
       "vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
       "confidence": 1.0,
@@ -439,7 +439,7 @@
         {
           "index": 10,
           "hanzi": "头发",
-          "pinyin": "tóu fa",
+          "pinyin": "tóu fā",
           "pinyin_base": "tóu fā",
           "chars": [
             {
@@ -452,9 +452,9 @@
             },
             {
               "char": "发",
-              "pinyin": "fa",
+              "pinyin": "fā",
               "pinyin_base": "fā",
-              "tone": 5,
+              "tone": 1,
               "tone_base": 1,
               "sandhi_rule": null
             }

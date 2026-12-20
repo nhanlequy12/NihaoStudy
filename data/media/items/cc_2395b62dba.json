@@ -21,12 +21,14 @@
   "media_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kazakhstan_students_made_mooncakes_in_Nanjing%2C_China.webm",
   "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kazakhstan_students_made_mooncakes_in_Nanjing%2C_China.webm",
   "media_filename": "media.webm",
+  "image_width": 0,
+  "image_height": 0,
   "duration": 86.581,
   "asr_engine": "funasr-paraformer-zh",
   "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
   "subtitle_mode": "full",
   "created_at": "2026-12-18T06:53:49+00:00",
-  "updated_at": "2026-12-18T08:34:04+00:00",
+  "updated_at": "2026-12-20T05:25:25+00:00",
   "stats": {
     "total_words": 200,
     "total_segments": 19,
@@ -59,6 +61,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 0,
@@ -833,12 +836,13 @@
       "start": 9.23,
       "end": 17.03,
       "zh": "众多外国留学生和中国学生一起体验中华传统文化，寄托对父母的感恩之情和对家乡的思念，",
-      "pinyin": "zhòng duō wài guó liú xué shēng hàn zhōng guó xué shēng yì qí tǐ yàn zhōng huá chuán tǒng wén huà jì tuō duì fù mǔ de gǎn ēn zhī qíng hàn duì jiā xiāng de sī niàn",
-      "pinyin_base": "zhòng duō wài guó liú xué shēng hàn zhōng guó xué shēng yī qǐ tǐ yàn zhōng huá chuán tǒng wén huà jì tuō duì fù mǔ de gǎn ēn zhī qíng hàn duì jiā xiāng de sī niàn",
+      "pinyin": "zhòng duō wài guó liú xué shēng hé zhōng guó xué shēng yì qí tǐ yàn zhōng huá chuán tǒng wén huà jì tuō duì fù mǔ de gǎn ēn zhī qíng hé duì jiā xiāng de sī niàn",
+      "pinyin_base": "zhòng duō wài guó liú xué shēng hé zhōng guó xué shēng yī qǐ tǐ yàn zhōng huá chuán tǒng wén huà jì tuō duì fù mǔ de gǎn ēn zhī qíng hé duì jiā xiāng de sī niàn",
       "vi": "Đông đảo du học sinh nước ngoài cùng sinh viên Trung Quốc trải nghiệm văn hóa truyền thống Trung Hoa, gửi gắm lòng biết ơn cha mẹ và nỗi nhớ quê nhà.",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 20,
@@ -965,15 +969,15 @@
         {
           "index": 23,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -1494,15 +1498,15 @@
         {
           "index": 38,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -1691,6 +1695,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 44,
@@ -1803,6 +1808,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 47,
@@ -1974,6 +1980,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 52,
@@ -2146,6 +2153,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 57,
@@ -2249,6 +2257,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 60,
@@ -2360,6 +2369,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 63,
@@ -2510,6 +2520,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 67,
@@ -2949,6 +2960,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 81,
@@ -3383,6 +3395,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 94,
@@ -4039,12 +4052,13 @@
       "start": 43.25,
       "end": 47.27,
       "zh": "各式各样，月饼馅有红豆、抹茶和巧克力。",
-      "pinyin": "gè shì gè yàng yuè bǐng xiàn yǒu hóng dòu mǒ chá hàn qiǎo kè lì",
-      "pinyin_base": "gè shì gè yàng yuè bǐng xiàn yǒu hóng dòu mǒ chá hàn qiǎo kè lì",
+      "pinyin": "gè shì gè yàng yuè bǐng xiàn yǒu hóng dòu mǒ chá hé qiǎo kè lì",
+      "pinyin_base": "gè shì gè yàng yuè bǐng xiàn yǒu hóng dòu mǒ chá hé qiǎo kè lì",
       "vi": "đủ mọi kiểu dáng, nhân bánh có đậu đỏ, trà xanh matcha và sô-cô-la.",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 113,
@@ -4341,15 +4355,15 @@
         {
           "index": 122,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -4448,6 +4462,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 125,
@@ -5005,6 +5020,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 141,
@@ -5730,6 +5746,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 161,
@@ -6653,6 +6670,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 189,
@@ -7027,6 +7045,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 200,
@@ -7139,6 +7158,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 203,
@@ -7671,6 +7691,7 @@
       "confidence": 0.918,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 219,

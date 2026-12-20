@@ -92,6 +92,7 @@
       </section>`}
 
       ${cont && !fresh ? `<div class="mt">${Path.homeCard()}</div>` : ""}
+      <div id="ml-today"></div>
       <div class="row between mt course-row"><h2 style="margin:0">Tiến độ</h2>
         <div class="segmented" role="tablist" aria-label="Chương trình">${[["hsk3", "HSK 3.0"], ["hsk2", "HSK 2.0"]].map(([k, v]) => `<button role="tab" aria-selected="${course === k}" class="${course === k ? "active" : ""}" data-course="${k}">${v}</button>`).join("")}</div></div>
       <div class="mt">${course === "hsk3" && window.H3V ? H3V.homeCard() : hsk2Progress}</div>
@@ -132,6 +133,8 @@
       html,
       after(el) {
         el.querySelectorAll("[data-course]").forEach((b) => b.onclick = () => { s.settings.course = b.dataset.course; Store.save(); App.route(); });
+        // cấp hiện tại: giai đoạn lộ trình đang học (Giai đoạn 0 tính cấp 1), không thì cấp của bài HSK tiếp theo
+        if (window.MediaLevel) MediaLevel.mount(el.querySelector("#ml-today"), { level: cont ? cont.stage.level || 1 : next ? levelOfLesson(next) : maxLevel(), seed: Store.today(), title: "Video hôm nay" });
       },
     };
   }

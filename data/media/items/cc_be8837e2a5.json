@@ -21,12 +21,14 @@
   "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/WIKITONGUES-_Tao_speaking_Yunnan_Mandarin_with_Thai_and_Taiwanese_accent.webm",
   "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/WIKITONGUES-_Tao_speaking_Yunnan_Mandarin_with_Thai_and_Taiwanese_accent.webm",
   "media_filename": "media.webm",
+  "image_width": 0,
+  "image_height": 0,
   "duration": 128.207,
   "asr_engine": "funasr-paraformer-zh",
   "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
   "subtitle_mode": "full",
   "created_at": "2026-12-18T06:55:56+00:00",
-  "updated_at": "2026-12-18T08:34:04+00:00",
+  "updated_at": "2026-12-20T05:26:22+00:00",
   "stats": {
     "total_words": 295,
     "total_segments": 25,
@@ -59,6 +61,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 0,
@@ -417,6 +420,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 11,
@@ -776,6 +780,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 22,
@@ -1223,6 +1228,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 36,
@@ -1921,6 +1927,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 57,
@@ -2722,6 +2729,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 82,
@@ -3043,6 +3051,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 92,
@@ -3342,6 +3351,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 101,
@@ -3522,6 +3532,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 106,
@@ -4431,6 +4442,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 133,
@@ -4912,6 +4924,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 147,
@@ -5690,6 +5703,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 171,
@@ -5899,6 +5913,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 177,
@@ -6499,6 +6514,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 195,
@@ -6687,6 +6703,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 200,
@@ -6925,6 +6942,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 207,
@@ -7347,6 +7365,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 219,
@@ -7526,6 +7545,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 224,
@@ -7931,6 +7951,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 236,
@@ -8246,6 +8267,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 245,
@@ -9087,6 +9109,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 270,
@@ -9228,6 +9251,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 274,
@@ -9680,12 +9704,13 @@
       "start": 108.56,
       "end": 112.84,
       "zh": "这边的位置嘛是挨着这个桃园和火车站子鼓。",
-      "pinyin": "zhè biān de wèi zhì ma shì āi zhe zhè ge táo yuán hàn huǒ chē zhàn zi gǔ",
-      "pinyin_base": "zhè biān de wèi zhì ma shì āi zhe zhè ge táo yuán hàn huǒ chē zhàn zi gǔ",
+      "pinyin": "zhè biān de wèi zhì ma shì āi zhe zhè ge táo yuán hé huǒ chē zhàn zi gǔ",
+      "pinyin_base": "zhè biān de wèi zhì ma shì āi zhe zhè ge táo yuán hé huǒ chē zhàn zi gǔ",
       "vi": "Vị trí ở đây nằm ngay gần ga tàu hỏa Đào Viên.",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 287,
@@ -9970,15 +9995,15 @@
         {
           "index": 295,
           "hanzi": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
           "chars": [
             {
               "char": "和",
-              "pinyin": "hàn",
-              "pinyin_base": "hàn",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
@@ -10115,6 +10140,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 299,
@@ -10860,6 +10886,7 @@
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 321,

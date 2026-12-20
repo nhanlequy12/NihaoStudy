@@ -465,6 +465,9 @@
     const lowCount = segs.filter((s) => s.low_confidence).length;
     const src = doc.source || {};
     const isStarter = doc.subtitle_mode === "study_starter";
+    // lời đúng nhưng mốc thời gian chưa khớp nhạc: không tự chạy theo video, bấm từng câu để xem
+    const unsynced = !!doc._unsynced;
+    const manual = isStarter || unsynced;
     const isBili = src.source_type === "official_embed" && src.embed_platform === "bilibili";
 
     container.innerHTML = `
@@ -472,11 +475,9 @@
         <div class="mp-stage-col">
           <div class="mp-video-wrap" id="mp-media-wrap"></div>
 
-          ${isStarter ? `<div class="mp-starter-bar">
-            <span>${doc.content_type === "song"
-              ? "Đang hiển thị bộ từ vựng chính của bài hát. Bạn có thể dán tệp lời (.lrc / .srt) để xem phụ đề 3 dòng đầy đủ."
-              : "Đang hiển thị mẫu câu làm quen. Bạn có thể dán tệp phụ đề (.srt / .vtt) để xem phụ đề 3 dòng đầy đủ."}</span>
-            <a class="btn btn-sm btn-primary" href="#/media/edit/${encodeURIComponent(doc.content_id)}">${ic("pen")}<span>${doc.content_type === "song" ? "Thêm lời bài hát" : "Thêm phụ đề"}</span></a>
+          ${manual ? `<div class="mp-starter-bar">
+            <span>Lời chưa khớp thời gian với nhạc: bấm từng câu bên cạnh để xem. Khớp lời một lần là phụ đề tự chạy theo video.</span>
+            <a class="btn btn-sm btn-primary" href="#/media/lyrics/${encodeURIComponent(doc.content_id)}">${ic("pen")}<span>Khớp lời theo nhạc</span></a>
           </div>` : ""}
 
           ${isBili ? `<div class="small muted">Với video Bilibili, hãy bấm Phát trên khung video đồng thời bấm nút Phát bên dưới để đồng bộ phụ đề.</div>` : ""}
@@ -665,6 +666,7 @@
       activeWordIdx = -1;
       renderActiveSubtitle(seg);
       highlightTranscriptCue(clamped);
+      if (manual) return;   // mốc giả: không tua video
       ctrl.seek(seg.start + 0.01);
       if (autoPlay) ctrl.play();
     }
@@ -673,17 +675,16 @@
       if (!container.isConnected) { cancelAnimationFrame(rafId); ctrl.destroy(); return; }
       const t = ctrl.getTime();
 
-      if (abLoop.active && abLoop.a != null && abLoop.b != null && !ctrl.isPaused()) {
+      if (manual) { /* mốc thời gian không đúng: không lặp theo câu */ }
+      else if (abLoop.active && abLoop.a != null && abLoop.b != null && !ctrl.isPaused()) {
         if (t >= abLoop.b || t < abLoop.a - 0.15) ctrl.seek(abLoop.a);
       } else if (loopSentence && activeSegIdx >= 0 && !ctrl.isPaused()) {
         const curSeg = segs[activeSegIdx];
         if (curSeg && t >= curSeg.end + 0.04) ctrl.seek(curSeg.start + 0.01);
       }
 
-      let idx = findSegmentAt(t);
-      if (idx < 0 && ctrl.isPaused() && t < 0.05 && segs.length) idx = 0;
-      // Ở chế độ study_starter (chưa nhập full LRC), giữ nguyên câu người dùng đang chọn thay vì ẩn trống
-      if (idx < 0 && isStarter && activeSegIdx >= 0) idx = activeSegIdx;
+      let idx = manual ? activeSegIdx : findSegmentAt(t);
+      if (idx < 0 && segs.length && (manual || (ctrl.isPaused() && t < 0.05))) idx = 0;
 
       if (idx !== activeSegIdx) {
         activeSegIdx = idx;
@@ -691,7 +692,7 @@
         renderActiveSubtitle(idx >= 0 ? segs[idx] : null);
         highlightTranscriptCue(idx);
       }
-      if (idx >= 0) updateKaraokeHighlight(t);
+      if (idx >= 0 && !manual) updateKaraokeHighlight(t);
 
       rafId = requestAnimationFrame(tick);
     }
@@ -720,7 +721,7 @@
       const cue = e.target.closest(".mp-cue");
       if (!cue) return;
       closePopover();
-      jumpToSegment(+cue.dataset.seg, !isStarter);
+      jumpToSegment(+cue.dataset.seg, !manual);
     });
     trList.addEventListener("scroll", () => {
       userScrolledTranscript = true;
@@ -732,11 +733,11 @@
 
     container.querySelector("#mp-prev").onclick = () => {
       const cur = activeSegIdx >= 0 ? activeSegIdx : 0;
-      jumpToSegment(Math.max(0, cur - 1), !isStarter);
+      jumpToSegment(Math.max(0, cur - 1), !manual);
     };
     container.querySelector("#mp-next").onclick = () => {
       const cur = activeSegIdx >= 0 ? activeSegIdx : -1;
-      jumpToSegment(Math.min(segs.length - 1, cur + 1), !isStarter);
+      jumpToSegment(Math.min(segs.length - 1, cur + 1), !manual);
     };
 
     loopBtn.onclick = () => {

@@ -581,7 +581,8 @@
         ${cur ? `<a class="btn btn-primary mt" href="${cur.href}">${ic("play")} Tiếp tục: ${esc(cur.i < st.steps.length ? stepName(st.steps[cur.i], cur.i) : "Kiểm tra tổng hợp")}</a>` : ""}</div>
       ${due ? `<div class="tip">${ic("repeat")} Có <b>${due}</b> thẻ từ vựng đến hạn, nên ôn trước khi học bài mới. <a href="#/review">Ôn ngay</a></div>` : ""}
       ${list}`;
-    return { html };
+    // video vừa cấp của giai đoạn (js/media-level.js), điền sau khi trang hiện
+    return { html: html + `<div id="ml-stage"></div>`, after(el) { if (window.MediaLevel) MediaLevel.mount(el.querySelector("#ml-stage"), { level: st.level, n: 2, seed: Store.today() + st.id, title: "Video hợp giai đoạn này" }); } };
   }
 
   // ---------- Giai đoạn 1–6: một phần nhỏ của bài HSK ----------
