@@ -1,0 +1,6332 @@
+{
+  "schema_version": "1.1",
+  "content_id": "pd_song_0a8eb83c8d",
+  "title": "教我如何不想她 (Bảo tôi sao không nhớ nàng · Lưu Bán Nông)",
+  "content_type": "song",
+  "topic": "Thơ & Dân ca",
+  "artist": "Lưu Bán Nông (lời, 1920 · Public Domain)",
+  "status": "published",
+  "source": {
+    "source_type": "official_embed",
+    "source_name": "YouTube · 財團法人點燈文化基金會（點燈文化） (Lời: Public Domain)",
+    "author": "Lưu Bán Nông (lời, 1920 · Public Domain)",
+    "license": "YouTube Official IFrame Embed · Lời là bài thơ năm 1920 của Lưu Bán Nông (1891–1934), tác giả mất đã hơn 70 năm nên lời thuộc phạm vi công cộng; nhạc của Triệu Nguyên Nhậm chỉ được nghe qua trình phát YouTube chính thức",
+    "source_url": "https://www.youtube.com/watch?v=3JwIxFlPeuY",
+    "permission_proof": "",
+    "embed_platform": "youtube",
+    "embed_id": "3JwIxFlPeuY",
+    "thumbnail_url": "https://i.ytimg.com/vi/3JwIxFlPeuY/hqdefault.jpg",
+    "public_thumbnail_url": ""
+  },
+  "media_url": "",
+  "public_media_url": "",
+  "media_filename": "",
+  "image_width": 0,
+  "image_height": 0,
+  "duration": 256.0,
+  "asr_engine": "public_domain_lyrics",
+  "translation_engine": "nihao-authored",
+  "subtitle_mode": "full",
+  "created_at": "2026-12-20T09:19:01+00:00",
+  "updated_at": "2026-12-20T09:19:01+00:00",
+  "stats": {
+    "total_words": 69,
+    "total_segments": 12,
+    "low_confidence_words": 69,
+    "low_confidence_segments": 12,
+    "pinyin_engine": "pypinyin+g2pW",
+    "hsk_estimate": {
+      "estimated_level": 5,
+      "coverage": 0.565,
+      "distribution": {
+        "1": 15,
+        "2": 9,
+        "3": 1,
+        "4": 5,
+        "5": 5,
+        "6": 3,
+        "7": 1
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start": 20.0,
+      "end": 44.19,
+      "zh": "天上飘着些微云，地上吹着些微风。",
+      "pinyin": "tiān shàng piāo zhe xiē wēi yún dì shàng chuī zhe xiē wēi fēng",
+      "pinyin_base": "tiān shàng piāo zhe xiē wēi yún dì shàng chuī zhe xiē wēi fēng",
+      "vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "9 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 0,
+          "hanzi": "天上",
+          "pinyin": "tiān shàng",
+          "pinyin_base": "tiān shàng",
+          "chars": [
+            {
+              "char": "天",
+              "pinyin": "tiān",
+              "pinyin_base": "tiān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 20.0,
+          "end": 23.024,
+          "segment_id": 0,
+          "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+          "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "thiên thượng",
+          "meaning_vi": "trên trời, trên bầu trời",
+          "meaning_en": "the sky; the heavens",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 1,
+          "hanzi": "飘着",
+          "pinyin": "piāo zhe",
+          "pinyin_base": "piāo zhe",
+          "chars": [
+            {
+              "char": "飘",
+              "pinyin": "piāo",
+              "pinyin_base": "piāo",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "着",
+              "pinyin": "zhe",
+              "pinyin_base": "zhe",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 23.024,
+          "end": 26.047,
+          "segment_id": 0,
+          "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+          "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "phiêu trước",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 2,
+          "hanzi": "些微",
+          "pinyin": "xiē wēi",
+          "pinyin_base": "xiē wēi",
+          "chars": [
+            {
+              "char": "些",
+              "pinyin": "xiē",
+              "pinyin_base": "xiē",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "微",
+              "pinyin": "wēi",
+              "pinyin_base": "wēi",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 26.047,
+          "end": 29.071,
+          "segment_id": 0,
+          "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+          "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "ta vi",
+          "meaning_vi": "nhẹ; nhỏ; không đáng kể; hơi hơi",
+          "meaning_en": "slight; minor; small; slightly",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 3,
+          "hanzi": "云",
+          "pinyin": "yún",
+          "pinyin_base": "yún",
+          "chars": [
+            {
+              "char": "云",
+              "pinyin": "yún",
+              "pinyin_base": "yún",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 29.071,
+          "end": 30.583,
+          "segment_id": 0,
+          "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+          "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "vân",
+          "meaning_vi": "mây",
+          "meaning_en": "(classical) to say",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 4,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 30.583,
+          "end": 32.095,
+          "segment_id": 0,
+          "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+          "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 5,
+          "hanzi": "地上",
+          "pinyin": "dì shàng",
+          "pinyin_base": "dì shàng",
+          "chars": [
+            {
+              "char": "地",
+              "pinyin": "dì",
+              "pinyin_base": "dì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 32.095,
+          "end": 35.119,
+          "segment_id": 0,
+          "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+          "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "địa thượng",
+          "meaning_vi": "trên mặt đất, dưới đất, trên sàn",
+          "meaning_en": "on the ground; on the floor",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 6,
+          "hanzi": "吹",
+          "pinyin": "chuī",
+          "pinyin_base": "chuī",
+          "chars": [
+            {
+              "char": "吹",
+              "pinyin": "chuī",
+              "pinyin_base": "chuī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 35.119,
+          "end": 36.631,
+          "segment_id": 0,
+          "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+          "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "xuy",
+          "meaning_vi": "thổi",
+          "meaning_en": "to blow; to play a wind instrument; to blast; to puff; to boast; to brag; to end in failure; to fall through",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 7,
+          "hanzi": "着",
+          "pinyin": "zhe",
+          "pinyin_base": "zhe",
+          "chars": [
+            {
+              "char": "着",
+              "pinyin": "zhe",
+              "pinyin_base": "zhe",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 36.631,
+          "end": 38.142,
+          "segment_id": 0,
+          "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+          "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "trước",
+          "meaning_vi": "đang (trợ từ chỉ trạng thái đang tiếp diễn, 开着门)",
+          "meaning_en": "variant of 著|着[zhao1]",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 8,
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "pinyin_base": "xiē",
+          "chars": [
+            {
+              "char": "些",
+              "pinyin": "xiē",
+              "pinyin_base": "xiē",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 38.142,
+          "end": 39.654,
+          "segment_id": 0,
+          "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+          "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "ta",
+          "meaning_vi": "một số, vài",
+          "meaning_en": "classifier indicating a small amount or small number greater than 1: some, a few, several",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 9,
+          "hanzi": "微风",
+          "pinyin": "wēi fēng",
+          "pinyin_base": "wēi fēng",
+          "chars": [
+            {
+              "char": "微",
+              "pinyin": "wēi",
+              "pinyin_base": "wēi",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "风",
+              "pinyin": "fēng",
+              "pinyin_base": "fēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 39.654,
+          "end": 42.678,
+          "segment_id": 0,
+          "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+          "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "vi phong",
+          "meaning_vi": "gió nhẹ; gió lùa",
+          "meaning_en": "breeze; light wind",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 10,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 42.678,
+          "end": 44.19,
+          "segment_id": 0,
+          "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+          "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 44.69,
+      "end": 61.16,
+      "zh": "啊！微风吹动了我头发，",
+      "pinyin": "ā wēi fēng chuī dòng le wǒ tóu fa",
+      "pinyin_base": "ā wēi fēng chuī dòng le wǒ tóu fa",
+      "vi": "A! Gió nhẹ lay động mái tóc tôi,",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "6 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 11,
+          "hanzi": "啊",
+          "pinyin": "ā",
+          "pinyin_base": "ā",
+          "chars": [
+            {
+              "char": "啊",
+              "pinyin": "ā",
+              "pinyin_base": "ā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 44.69,
+          "end": 46.187,
+          "segment_id": 1,
+          "sentence_zh": "啊！微风吹动了我头发，",
+          "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "a",
+          "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
+          "meaning_en": "interjection of surprise; Ah!; Oh!",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 12,
+          "hanzi": "！",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 46.187,
+          "end": 47.685,
+          "segment_id": 1,
+          "sentence_zh": "啊！微风吹动了我头发，",
+          "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 13,
+          "hanzi": "微风",
+          "pinyin": "wēi fēng",
+          "pinyin_base": "wēi fēng",
+          "chars": [
+            {
+              "char": "微",
+              "pinyin": "wēi",
+              "pinyin_base": "wēi",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "风",
+              "pinyin": "fēng",
+              "pinyin_base": "fēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 47.685,
+          "end": 50.679,
+          "segment_id": 1,
+          "sentence_zh": "啊！微风吹动了我头发，",
+          "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "vi phong",
+          "meaning_vi": "gió nhẹ; gió lùa",
+          "meaning_en": "breeze; light wind",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 14,
+          "hanzi": "吹动",
+          "pinyin": "chuī dòng",
+          "pinyin_base": "chuī dòng",
+          "chars": [
+            {
+              "char": "吹",
+              "pinyin": "chuī",
+              "pinyin_base": "chuī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "动",
+              "pinyin": "dòng",
+              "pinyin_base": "dòng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 50.679,
+          "end": 53.674,
+          "segment_id": 1,
+          "sentence_zh": "啊！微风吹动了我头发，",
+          "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "xuy động",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 15,
+          "hanzi": "了",
+          "pinyin": "le",
+          "pinyin_base": "le",
+          "chars": [
+            {
+              "char": "了",
+              "pinyin": "le",
+              "pinyin_base": "le",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 53.674,
+          "end": 55.171,
+          "segment_id": 1,
+          "sentence_zh": "啊！微风吹动了我头发，",
+          "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "liễu",
+          "meaning_vi": "rồi (trợ từ hoàn thành / thay đổi)",
+          "meaning_en": "(completed action marker); (modal particle indicating change of state, situation now); (modal particle intensifying preceding clause)",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 16,
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "chars": [
+            {
+              "char": "我",
+              "pinyin": "wǒ",
+              "pinyin_base": "wǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 55.171,
+          "end": 56.668,
+          "segment_id": 1,
+          "sentence_zh": "啊！微风吹动了我头发，",
+          "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "ngã",
+          "meaning_vi": "tôi, mình",
+          "meaning_en": "I; me; my",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 17,
+          "hanzi": "头发",
+          "pinyin": "tóu fa",
+          "pinyin_base": "tóu fa",
+          "chars": [
+            {
+              "char": "头",
+              "pinyin": "tóu",
+              "pinyin_base": "tóu",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "发",
+              "pinyin": "fa",
+              "pinyin_base": "fa",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 56.668,
+          "end": 59.663,
+          "segment_id": 1,
+          "sentence_zh": "啊！微风吹动了我头发，",
+          "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "đầu phát",
+          "meaning_vi": "tóc",
+          "meaning_en": "hair (on the head)",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 18,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 59.663,
+          "end": 61.16,
+          "segment_id": 1,
+          "sentence_zh": "啊！微风吹动了我头发，",
+          "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 61.66,
+      "end": 73.5,
+      "zh": "教我如何不想她？",
+      "pinyin": "jiāo wǒ rú hé bù xiǎng tā",
+      "pinyin_base": "jiāo wǒ rú hé bù xiǎng tā",
+      "vi": "Bảo tôi làm sao không nhớ nàng?",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 19,
+          "hanzi": "教我如何",
+          "pinyin": "jiāo wǒ rú hé",
+          "pinyin_base": "jiāo wǒ rú hé",
+          "chars": [
+            {
+              "char": "教",
+              "pinyin": "jiāo",
+              "pinyin_base": "jiāo",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "我",
+              "pinyin": "wǒ",
+              "pinyin_base": "wǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "如",
+              "pinyin": "rú",
+              "pinyin_base": "rú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "何",
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 61.66,
+          "end": 67.58,
+          "segment_id": 2,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.48s/chữ)"
+          ],
+          "han_viet": "giáo ngã như hà",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 20,
+          "hanzi": "不想",
+          "pinyin": "bù xiǎng",
+          "pinyin_base": "bù xiǎng",
+          "chars": [
+            {
+              "char": "不",
+              "pinyin": "bù",
+              "pinyin_base": "bù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "想",
+              "pinyin": "xiǎng",
+              "pinyin_base": "xiǎng",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 67.58,
+          "end": 70.54,
+          "segment_id": 2,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.48s/chữ)"
+          ],
+          "han_viet": "bất tưởng",
+          "meaning_vi": "một cách bất ngờ",
+          "meaning_en": "unexpectedly; to one's surprise",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 21,
+          "hanzi": "她",
+          "pinyin": "tā",
+          "pinyin_base": "tā",
+          "chars": [
+            {
+              "char": "她",
+              "pinyin": "tā",
+              "pinyin_base": "tā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 70.54,
+          "end": 72.02,
+          "segment_id": 2,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.48s/chữ)"
+          ],
+          "han_viet": "tha",
+          "meaning_vi": "cô ấy, chị ấy",
+          "meaning_en": "she",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 22,
+          "hanzi": "？",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 72.02,
+          "end": 73.5,
+          "segment_id": 2,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 74.0,
+      "end": 98.19,
+      "zh": "月光恋爱着海洋，海洋恋爱着月光。",
+      "pinyin": "yuè guāng liàn ài zhe hǎi yáng hǎi yáng liàn ài zhe yuè guāng",
+      "pinyin_base": "yuè guāng liàn ài zhe hǎi yáng hǎi yáng liàn ài zhe yuè guāng",
+      "vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "8 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 23,
+          "hanzi": "月光",
+          "pinyin": "yuè guāng",
+          "pinyin_base": "yuè guāng",
+          "chars": [
+            {
+              "char": "月",
+              "pinyin": "yuè",
+              "pinyin_base": "yuè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "光",
+              "pinyin": "guāng",
+              "pinyin_base": "guāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 74.0,
+          "end": 77.024,
+          "segment_id": 3,
+          "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+          "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "nguyệt quang",
+          "meaning_vi": "ánh trăng",
+          "meaning_en": "moonlight",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 24,
+          "hanzi": "恋爱",
+          "pinyin": "liàn ài",
+          "pinyin_base": "liàn ài",
+          "chars": [
+            {
+              "char": "恋",
+              "pinyin": "liàn",
+              "pinyin_base": "liàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "爱",
+              "pinyin": "ài",
+              "pinyin_base": "ài",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 77.024,
+          "end": 80.048,
+          "segment_id": 3,
+          "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+          "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "luyến ái",
+          "meaning_vi": "yêu đương, tình yêu",
+          "meaning_en": "(romantic) love; CL:個|个[ge4],場|场[chang3]; in love; to have an affair",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 25,
+          "hanzi": "着",
+          "pinyin": "zhe",
+          "pinyin_base": "zhe",
+          "chars": [
+            {
+              "char": "着",
+              "pinyin": "zhe",
+              "pinyin_base": "zhe",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 80.048,
+          "end": 81.559,
+          "segment_id": 3,
+          "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+          "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "trước",
+          "meaning_vi": "đang (trợ từ chỉ trạng thái đang tiếp diễn, 开着门)",
+          "meaning_en": "variant of 著|着[zhao1]",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 26,
+          "hanzi": "海洋",
+          "pinyin": "hǎi yáng",
+          "pinyin_base": "hǎi yáng",
+          "chars": [
+            {
+              "char": "海",
+              "pinyin": "hǎi",
+              "pinyin_base": "hǎi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "洋",
+              "pinyin": "yáng",
+              "pinyin_base": "yáng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 81.559,
+          "end": 84.583,
+          "segment_id": 3,
+          "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+          "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "hải dương",
+          "meaning_vi": "đại dương, biển",
+          "meaning_en": "ocean",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 27,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 84.583,
+          "end": 86.095,
+          "segment_id": 3,
+          "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+          "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 28,
+          "hanzi": "海洋",
+          "pinyin": "hǎi yáng",
+          "pinyin_base": "hǎi yáng",
+          "chars": [
+            {
+              "char": "海",
+              "pinyin": "hǎi",
+              "pinyin_base": "hǎi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "洋",
+              "pinyin": "yáng",
+              "pinyin_base": "yáng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 86.095,
+          "end": 89.119,
+          "segment_id": 3,
+          "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+          "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "hải dương",
+          "meaning_vi": "đại dương, biển",
+          "meaning_en": "ocean",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 29,
+          "hanzi": "恋爱",
+          "pinyin": "liàn ài",
+          "pinyin_base": "liàn ài",
+          "chars": [
+            {
+              "char": "恋",
+              "pinyin": "liàn",
+              "pinyin_base": "liàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "爱",
+              "pinyin": "ài",
+              "pinyin_base": "ài",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 89.119,
+          "end": 92.143,
+          "segment_id": 3,
+          "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+          "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "luyến ái",
+          "meaning_vi": "yêu đương, tình yêu",
+          "meaning_en": "(romantic) love; CL:個|个[ge4],場|场[chang3]; in love; to have an affair",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 30,
+          "hanzi": "着",
+          "pinyin": "zhe",
+          "pinyin_base": "zhe",
+          "chars": [
+            {
+              "char": "着",
+              "pinyin": "zhe",
+              "pinyin_base": "zhe",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 92.143,
+          "end": 93.654,
+          "segment_id": 3,
+          "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+          "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "trước",
+          "meaning_vi": "đang (trợ từ chỉ trạng thái đang tiếp diễn, 开着门)",
+          "meaning_en": "variant of 著|着[zhao1]",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 31,
+          "hanzi": "月光",
+          "pinyin": "yuè guāng",
+          "pinyin_base": "yuè guāng",
+          "chars": [
+            {
+              "char": "月",
+              "pinyin": "yuè",
+              "pinyin_base": "yuè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "光",
+              "pinyin": "guāng",
+              "pinyin_base": "guāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 93.654,
+          "end": 96.678,
+          "segment_id": 3,
+          "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+          "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "nguyệt quang",
+          "meaning_vi": "ánh trăng",
+          "meaning_en": "moonlight",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 32,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 96.678,
+          "end": 98.19,
+          "segment_id": 3,
+          "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+          "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 98.69,
+      "end": 115.16,
+      "zh": "啊！这般蜜也似的银夜，",
+      "pinyin": "ā zhè bān mì yě sì de yín yè",
+      "pinyin_base": "ā zhè bān mì yě sì de yín yè",
+      "vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "6 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 33,
+          "hanzi": "啊",
+          "pinyin": "ā",
+          "pinyin_base": "ā",
+          "chars": [
+            {
+              "char": "啊",
+              "pinyin": "ā",
+              "pinyin_base": "ā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 98.69,
+          "end": 100.187,
+          "segment_id": 4,
+          "sentence_zh": "啊！这般蜜也似的银夜，",
+          "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "a",
+          "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
+          "meaning_en": "interjection of surprise; Ah!; Oh!",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 34,
+          "hanzi": "！",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 100.187,
+          "end": 101.685,
+          "segment_id": 4,
+          "sentence_zh": "啊！这般蜜也似的银夜，",
+          "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 35,
+          "hanzi": "这般",
+          "pinyin": "zhè bān",
+          "pinyin_base": "zhè bān",
+          "chars": [
+            {
+              "char": "这",
+              "pinyin": "zhè",
+              "pinyin_base": "zhè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "般",
+              "pinyin": "bān",
+              "pinyin_base": "bān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 101.685,
+          "end": 104.679,
+          "segment_id": 4,
+          "sentence_zh": "啊！这般蜜也似的银夜，",
+          "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "giá ban",
+          "meaning_vi": "như thế; cách này",
+          "meaning_en": "like this; this way",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 36,
+          "hanzi": "蜜",
+          "pinyin": "mì",
+          "pinyin_base": "mì",
+          "chars": [
+            {
+              "char": "蜜",
+              "pinyin": "mì",
+              "pinyin_base": "mì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 104.679,
+          "end": 106.176,
+          "segment_id": 4,
+          "sentence_zh": "啊！这般蜜也似的银夜，",
+          "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "mật",
+          "meaning_vi": "mật ong",
+          "meaning_en": "honey",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 37,
+          "hanzi": "也",
+          "pinyin": "yě",
+          "pinyin_base": "yě",
+          "chars": [
+            {
+              "char": "也",
+              "pinyin": "yě",
+              "pinyin_base": "yě",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 106.176,
+          "end": 107.674,
+          "segment_id": 4,
+          "sentence_zh": "啊！这般蜜也似的银夜，",
+          "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "dã",
+          "meaning_vi": "cũng",
+          "meaning_en": "also; too; as well; (not ...) either; (used after a verbal or nominal expression X to indicate that X is an extreme or unexpected case) even (X); (literary) particle having functions similar to 啊[a5]",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 38,
+          "hanzi": "似的",
+          "pinyin": "sì de",
+          "pinyin_base": "sì de",
+          "chars": [
+            {
+              "char": "似",
+              "pinyin": "sì",
+              "pinyin_base": "sì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "的",
+              "pinyin": "de",
+              "pinyin_base": "de",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 107.674,
+          "end": 110.668,
+          "segment_id": 4,
+          "sentence_zh": "啊！这般蜜也似的银夜，",
+          "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "tự đích",
+          "meaning_vi": "giống như, tựa như",
+          "meaning_en": "seems as if; rather like; Taiwan pr. [si4 de5]",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 39,
+          "hanzi": "银夜",
+          "pinyin": "yín yè",
+          "pinyin_base": "yín yè",
+          "chars": [
+            {
+              "char": "银",
+              "pinyin": "yín",
+              "pinyin_base": "yín",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "夜",
+              "pinyin": "yè",
+              "pinyin_base": "yè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 110.668,
+          "end": 113.663,
+          "segment_id": 4,
+          "sentence_zh": "啊！这般蜜也似的银夜，",
+          "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "ngân dạ",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 40,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 113.663,
+          "end": 115.16,
+          "segment_id": 4,
+          "sentence_zh": "啊！这般蜜也似的银夜，",
+          "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 115.66,
+      "end": 127.5,
+      "zh": "教我如何不想她？",
+      "pinyin": "jiāo wǒ rú hé bù xiǎng tā",
+      "pinyin_base": "jiāo wǒ rú hé bù xiǎng tā",
+      "vi": "Bảo tôi làm sao không nhớ nàng?",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 41,
+          "hanzi": "教我如何",
+          "pinyin": "jiāo wǒ rú hé",
+          "pinyin_base": "jiāo wǒ rú hé",
+          "chars": [
+            {
+              "char": "教",
+              "pinyin": "jiāo",
+              "pinyin_base": "jiāo",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "我",
+              "pinyin": "wǒ",
+              "pinyin_base": "wǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "如",
+              "pinyin": "rú",
+              "pinyin_base": "rú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "何",
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 115.66,
+          "end": 121.58,
+          "segment_id": 5,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.48s/chữ)"
+          ],
+          "han_viet": "giáo ngã như hà",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 42,
+          "hanzi": "不想",
+          "pinyin": "bù xiǎng",
+          "pinyin_base": "bù xiǎng",
+          "chars": [
+            {
+              "char": "不",
+              "pinyin": "bù",
+              "pinyin_base": "bù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "想",
+              "pinyin": "xiǎng",
+              "pinyin_base": "xiǎng",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 121.58,
+          "end": 124.54,
+          "segment_id": 5,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.48s/chữ)"
+          ],
+          "han_viet": "bất tưởng",
+          "meaning_vi": "một cách bất ngờ",
+          "meaning_en": "unexpectedly; to one's surprise",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 43,
+          "hanzi": "她",
+          "pinyin": "tā",
+          "pinyin_base": "tā",
+          "chars": [
+            {
+              "char": "她",
+              "pinyin": "tā",
+              "pinyin_base": "tā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 124.54,
+          "end": 126.02,
+          "segment_id": 5,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.48s/chữ)"
+          ],
+          "han_viet": "tha",
+          "meaning_vi": "cô ấy, chị ấy",
+          "meaning_en": "she",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 44,
+          "hanzi": "？",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 126.02,
+          "end": 127.5,
+          "segment_id": 5,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 128.0,
+      "end": 152.19,
+      "zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+      "pinyin": "shuǐ miàn luò huā màn màn liú shuí dǐ yú er màn màn yóu",
+      "pinyin_base": "shuǐ miàn luò huā màn màn liú shuǐ dǐ yú er màn màn yóu",
+      "vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "8 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 45,
+          "hanzi": "水面",
+          "pinyin": "shuǐ miàn",
+          "pinyin_base": "shuǐ miàn",
+          "chars": [
+            {
+              "char": "水",
+              "pinyin": "shuǐ",
+              "pinyin_base": "shuǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "面",
+              "pinyin": "miàn",
+              "pinyin_base": "miàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 128.0,
+          "end": 131.024,
+          "segment_id": 6,
+          "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+          "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "thủy diện",
+          "meaning_vi": "mặt nước",
+          "meaning_en": "water surface",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 46,
+          "hanzi": "落花",
+          "pinyin": "luò huā",
+          "pinyin_base": "luò huā",
+          "chars": [
+            {
+              "char": "落",
+              "pinyin": "luò",
+              "pinyin_base": "luò",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "花",
+              "pinyin": "huā",
+              "pinyin_base": "huā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 131.024,
+          "end": 134.048,
+          "segment_id": 6,
+          "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+          "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "lạc hoa",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 47,
+          "hanzi": "慢慢",
+          "pinyin": "màn màn",
+          "pinyin_base": "màn màn",
+          "chars": [
+            {
+              "char": "慢",
+              "pinyin": "màn",
+              "pinyin_base": "màn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "慢",
+              "pinyin": "màn",
+              "pinyin_base": "màn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 134.048,
+          "end": 137.071,
+          "segment_id": 6,
+          "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+          "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "mạn mạn",
+          "meaning_vi": "từ từ, chầm chậm, dần dần",
+          "meaning_en": "slowly; gradually",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 48,
+          "hanzi": "流",
+          "pinyin": "liú",
+          "pinyin_base": "liú",
+          "chars": [
+            {
+              "char": "流",
+              "pinyin": "liú",
+              "pinyin_base": "liú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 137.071,
+          "end": 138.583,
+          "segment_id": 6,
+          "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+          "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "lưu",
+          "meaning_vi": "chảy; lưu thông; dòng",
+          "meaning_en": "to flow; to disseminate; to circulate or spread; to move or drift; to degenerate; to banish or send into exile; stream of water or sth resembling one; class, rate or grade",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 49,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 138.583,
+          "end": 140.095,
+          "segment_id": 6,
+          "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+          "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 50,
+          "hanzi": "水底",
+          "pinyin": "shuí dǐ",
+          "pinyin_base": "shuǐ dǐ",
+          "chars": [
+            {
+              "char": "水",
+              "pinyin": "shuí",
+              "pinyin_base": "shuǐ",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
+            },
+            {
+              "char": "底",
+              "pinyin": "dǐ",
+              "pinyin_base": "dǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 140.095,
+          "end": 143.119,
+          "segment_id": 6,
+          "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+          "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "thủy để",
+          "meaning_vi": "đáy của một vùng nước",
+          "meaning_en": "the bottom of a body of water",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 51,
+          "hanzi": "鱼儿",
+          "pinyin": "yú er",
+          "pinyin_base": "yú er",
+          "chars": [
+            {
+              "char": "鱼",
+              "pinyin": "yú",
+              "pinyin_base": "yú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "儿",
+              "pinyin": "er",
+              "pinyin_base": "er",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 143.119,
+          "end": 146.143,
+          "segment_id": 6,
+          "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+          "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "ngư nhi",
+          "meaning_vi": "cá",
+          "meaning_en": "fish (CL:條|条[tiao2],尾[wei3]); used in the names of various aquatic animals that are not fish (including abalone 鮑魚|鲍鱼[bao4 yu2], alligators and crocodiles 鱷魚|鳄鱼[e4 yu2] and octopi 章魚|章鱼[zhang1 yu2])",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 52,
+          "hanzi": "慢慢",
+          "pinyin": "màn màn",
+          "pinyin_base": "màn màn",
+          "chars": [
+            {
+              "char": "慢",
+              "pinyin": "màn",
+              "pinyin_base": "màn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "慢",
+              "pinyin": "màn",
+              "pinyin_base": "màn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 146.143,
+          "end": 149.166,
+          "segment_id": 6,
+          "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+          "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "mạn mạn",
+          "meaning_vi": "từ từ, chầm chậm, dần dần",
+          "meaning_en": "slowly; gradually",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 53,
+          "hanzi": "游",
+          "pinyin": "yóu",
+          "pinyin_base": "yóu",
+          "chars": [
+            {
+              "char": "游",
+              "pinyin": "yóu",
+              "pinyin_base": "yóu",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 149.166,
+          "end": 150.678,
+          "segment_id": 6,
+          "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+          "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "du",
+          "meaning_vi": "bơi; đi chơi, du ngoạn",
+          "meaning_en": "to swim; variant of 遊|游[you2]",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 54,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 150.678,
+          "end": 152.19,
+          "segment_id": 6,
+          "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+          "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 152.69,
+      "end": 169.16,
+      "zh": "啊！燕子你说些什么话？",
+      "pinyin": "ā yàn zi nǐ shuō xiē shén me huà",
+      "pinyin_base": "ā yàn zi nǐ shuō xiē shén me huà",
+      "vi": "A! Chim én ơi, em đang nói gì thế?",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "6 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 55,
+          "hanzi": "啊",
+          "pinyin": "ā",
+          "pinyin_base": "ā",
+          "chars": [
+            {
+              "char": "啊",
+              "pinyin": "ā",
+              "pinyin_base": "ā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 152.69,
+          "end": 154.187,
+          "segment_id": 7,
+          "sentence_zh": "啊！燕子你说些什么话？",
+          "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "a",
+          "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
+          "meaning_en": "interjection of surprise; Ah!; Oh!",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 56,
+          "hanzi": "！",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 154.187,
+          "end": 155.685,
+          "segment_id": 7,
+          "sentence_zh": "啊！燕子你说些什么话？",
+          "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 57,
+          "hanzi": "燕子",
+          "pinyin": "yàn zi",
+          "pinyin_base": "yàn zi",
+          "chars": [
+            {
+              "char": "燕",
+              "pinyin": "yàn",
+              "pinyin_base": "yàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "子",
+              "pinyin": "zi",
+              "pinyin_base": "zi",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 155.685,
+          "end": 158.679,
+          "segment_id": 7,
+          "sentence_zh": "啊！燕子你说些什么话？",
+          "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "yến tử",
+          "meaning_vi": "chim én",
+          "meaning_en": "swallow",
+          "hsk_level": 7,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 58,
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "pinyin_base": "nǐ",
+          "chars": [
+            {
+              "char": "你",
+              "pinyin": "nǐ",
+              "pinyin_base": "nǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 158.679,
+          "end": 160.176,
+          "segment_id": 7,
+          "sentence_zh": "啊！燕子你说些什么话？",
+          "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "nhĩ",
+          "meaning_vi": "bạn, anh, chị (ngôi 2)",
+          "meaning_en": "you (informal, as opposed to courteous 您[nin2])",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 59,
+          "hanzi": "说些",
+          "pinyin": "shuō xiē",
+          "pinyin_base": "shuō xiē",
+          "chars": [
+            {
+              "char": "说",
+              "pinyin": "shuō",
+              "pinyin_base": "shuō",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "些",
+              "pinyin": "xiē",
+              "pinyin_base": "xiē",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 160.176,
+          "end": 163.171,
+          "segment_id": 7,
+          "sentence_zh": "啊！燕子你说些什么话？",
+          "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "thuyết ta",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 60,
+          "hanzi": "什么",
+          "pinyin": "shén me",
+          "pinyin_base": "shén me",
+          "chars": [
+            {
+              "char": "什",
+              "pinyin": "shén",
+              "pinyin_base": "shén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "么",
+              "pinyin": "me",
+              "pinyin_base": "me",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 163.171,
+          "end": 166.165,
+          "segment_id": 7,
+          "sentence_zh": "啊！燕子你说些什么话？",
+          "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "thập ma",
+          "meaning_vi": "gì, cái gì",
+          "meaning_en": "what?; something; anything",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 61,
+          "hanzi": "话",
+          "pinyin": "huà",
+          "pinyin_base": "huà",
+          "chars": [
+            {
+              "char": "话",
+              "pinyin": "huà",
+              "pinyin_base": "huà",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 166.165,
+          "end": 167.663,
+          "segment_id": 7,
+          "sentence_zh": "啊！燕子你说些什么话？",
+          "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "thoại",
+          "meaning_vi": "lời nói, câu nói",
+          "meaning_en": "dialect; language; spoken words; speech; talk; words; conversation; what sb said; CL:種|种[zhong3],席[xi2],句[ju4],口[kou3],番[fan1]",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 62,
+          "hanzi": "？",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 167.663,
+          "end": 169.16,
+          "segment_id": 7,
+          "sentence_zh": "啊！燕子你说些什么话？",
+          "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 169.66,
+      "end": 181.5,
+      "zh": "教我如何不想她？",
+      "pinyin": "jiāo wǒ rú hé bù xiǎng tā",
+      "pinyin_base": "jiāo wǒ rú hé bù xiǎng tā",
+      "vi": "Bảo tôi làm sao không nhớ nàng?",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 63,
+          "hanzi": "教我如何",
+          "pinyin": "jiāo wǒ rú hé",
+          "pinyin_base": "jiāo wǒ rú hé",
+          "chars": [
+            {
+              "char": "教",
+              "pinyin": "jiāo",
+              "pinyin_base": "jiāo",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "我",
+              "pinyin": "wǒ",
+              "pinyin_base": "wǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "如",
+              "pinyin": "rú",
+              "pinyin_base": "rú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "何",
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 169.66,
+          "end": 175.58,
+          "segment_id": 8,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.48s/chữ)"
+          ],
+          "han_viet": "giáo ngã như hà",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 64,
+          "hanzi": "不想",
+          "pinyin": "bù xiǎng",
+          "pinyin_base": "bù xiǎng",
+          "chars": [
+            {
+              "char": "不",
+              "pinyin": "bù",
+              "pinyin_base": "bù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "想",
+              "pinyin": "xiǎng",
+              "pinyin_base": "xiǎng",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 175.58,
+          "end": 178.54,
+          "segment_id": 8,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.48s/chữ)"
+          ],
+          "han_viet": "bất tưởng",
+          "meaning_vi": "một cách bất ngờ",
+          "meaning_en": "unexpectedly; to one's surprise",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 65,
+          "hanzi": "她",
+          "pinyin": "tā",
+          "pinyin_base": "tā",
+          "chars": [
+            {
+              "char": "她",
+              "pinyin": "tā",
+              "pinyin_base": "tā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 178.54,
+          "end": 180.02,
+          "segment_id": 8,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.48s/chữ)"
+          ],
+          "han_viet": "tha",
+          "meaning_vi": "cô ấy, chị ấy",
+          "meaning_en": "she",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 66,
+          "hanzi": "？",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 180.02,
+          "end": 181.5,
+          "segment_id": 8,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 182.0,
+      "end": 206.19,
+      "zh": "枯树在冷风里摇，野火在暮色中烧。",
+      "pinyin": "kū shù zài lěng fēng lǐ yáo yé huǒ zài mù sè zhōng shāo",
+      "pinyin_base": "kū shù zài lěng fēng lǐ yáo yě huǒ zài mù sè zhōng shāo",
+      "vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "9 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 67,
+          "hanzi": "枯树",
+          "pinyin": "kū shù",
+          "pinyin_base": "kū shù",
+          "chars": [
+            {
+              "char": "枯",
+              "pinyin": "kū",
+              "pinyin_base": "kū",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "树",
+              "pinyin": "shù",
+              "pinyin_base": "shù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 182.0,
+          "end": 185.024,
+          "segment_id": 9,
+          "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+          "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "khô thụ",
+          "meaning_vi": "",
+          "meaning_en": "withered tree",
+          "hsk_level": null,
+          "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 68,
+          "hanzi": "在",
+          "pinyin": "zài",
+          "pinyin_base": "zài",
+          "chars": [
+            {
+              "char": "在",
+              "pinyin": "zài",
+              "pinyin_base": "zài",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 185.024,
+          "end": 186.536,
+          "segment_id": 9,
+          "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+          "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "tại",
+          "meaning_vi": "ở, tại; đang",
+          "meaning_en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 69,
+          "hanzi": "冷风",
+          "pinyin": "lěng fēng",
+          "pinyin_base": "lěng fēng",
+          "chars": [
+            {
+              "char": "冷",
+              "pinyin": "lěng",
+              "pinyin_base": "lěng",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "风",
+              "pinyin": "fēng",
+              "pinyin_base": "fēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 186.536,
+          "end": 189.559,
+          "segment_id": 9,
+          "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+          "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "lãnh phong",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 70,
+          "hanzi": "里",
+          "pinyin": "lǐ",
+          "pinyin_base": "lǐ",
+          "chars": [
+            {
+              "char": "里",
+              "pinyin": "lǐ",
+              "pinyin_base": "lǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 189.559,
+          "end": 191.071,
+          "segment_id": 9,
+          "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+          "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "lý",
+          "meaning_vi": "trong, bên trong",
+          "meaning_en": "variant of 裡|里[li3]",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 71,
+          "hanzi": "摇",
+          "pinyin": "yáo",
+          "pinyin_base": "yáo",
+          "chars": [
+            {
+              "char": "摇",
+              "pinyin": "yáo",
+              "pinyin_base": "yáo",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 191.071,
+          "end": 192.583,
+          "segment_id": 9,
+          "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+          "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "dao",
+          "meaning_vi": "lắc, lay, rung",
+          "meaning_en": "to shake; to rock; to row; to crank",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 72,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 192.583,
+          "end": 194.095,
+          "segment_id": 9,
+          "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+          "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 73,
+          "hanzi": "野火",
+          "pinyin": "yé huǒ",
+          "pinyin_base": "yě huǒ",
+          "chars": [
+            {
+              "char": "野",
+              "pinyin": "yé",
+              "pinyin_base": "yě",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
+            },
+            {
+              "char": "火",
+              "pinyin": "huǒ",
+              "pinyin_base": "huǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 194.095,
+          "end": 197.119,
+          "segment_id": 9,
+          "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+          "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "dã hỏa",
+          "meaning_vi": "cháy rừng; (lan như) cháy rừng; cháy bụi; cháy đồng (để dọn ruộng)",
+          "meaning_en": "wildfire",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 74,
+          "hanzi": "在",
+          "pinyin": "zài",
+          "pinyin_base": "zài",
+          "chars": [
+            {
+              "char": "在",
+              "pinyin": "zài",
+              "pinyin_base": "zài",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 197.119,
+          "end": 198.631,
+          "segment_id": 9,
+          "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+          "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "tại",
+          "meaning_vi": "ở, tại; đang",
+          "meaning_en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 75,
+          "hanzi": "暮色",
+          "pinyin": "mù sè",
+          "pinyin_base": "mù sè",
+          "chars": [
+            {
+              "char": "暮",
+              "pinyin": "mù",
+              "pinyin_base": "mù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "色",
+              "pinyin": "sè",
+              "pinyin_base": "sè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 198.631,
+          "end": 201.654,
+          "segment_id": 9,
+          "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+          "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "mộ sắc",
+          "meaning_vi": "chạng vạng",
+          "meaning_en": "twilight",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0) · Unihan (Unicode License v3)"
+        },
+        {
+          "index": 76,
+          "hanzi": "中烧",
+          "pinyin": "zhōng shāo",
+          "pinyin_base": "zhōng shāo",
+          "chars": [
+            {
+              "char": "中",
+              "pinyin": "zhōng",
+              "pinyin_base": "zhōng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "烧",
+              "pinyin": "shāo",
+              "pinyin_base": "shāo",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 201.654,
+          "end": 204.678,
+          "segment_id": 9,
+          "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+          "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.51s/chữ)"
+          ],
+          "han_viet": "trung thiêu",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 77,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 204.678,
+          "end": 206.19,
+          "segment_id": 9,
+          "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+          "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 206.69,
+      "end": 223.16,
+      "zh": "啊！西天还有些儿残霞，",
+      "pinyin": "ā xī tiān hái yǒu xiē er cán xiá",
+      "pinyin_base": "ā xī tiān hái yǒu xiē er cán xiá",
+      "vi": "A! Trời tây còn sót chút ráng chiều,",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "5 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 78,
+          "hanzi": "啊",
+          "pinyin": "ā",
+          "pinyin_base": "ā",
+          "chars": [
+            {
+              "char": "啊",
+              "pinyin": "ā",
+              "pinyin_base": "ā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 206.69,
+          "end": 208.187,
+          "segment_id": 10,
+          "sentence_zh": "啊！西天还有些儿残霞，",
+          "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "a",
+          "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
+          "meaning_en": "interjection of surprise; Ah!; Oh!",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 79,
+          "hanzi": "！",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 208.187,
+          "end": 209.685,
+          "segment_id": 10,
+          "sentence_zh": "啊！西天还有些儿残霞，",
+          "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 80,
+          "hanzi": "西天",
+          "pinyin": "xī tiān",
+          "pinyin_base": "xī tiān",
+          "chars": [
+            {
+              "char": "西",
+              "pinyin": "xī",
+              "pinyin_base": "xī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "天",
+              "pinyin": "tiān",
+              "pinyin_base": "tiān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 209.685,
+          "end": 212.679,
+          "segment_id": 10,
+          "sentence_zh": "啊！西天还有些儿残霞，",
+          "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "tây thiên",
+          "meaning_vi": "cõi Tây Phương Cực Lạc (Phật giáo)",
+          "meaning_en": "the Western Paradise (Buddhism)",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 81,
+          "hanzi": "还",
+          "pinyin": "hái",
+          "pinyin_base": "hái",
+          "chars": [
+            {
+              "char": "还",
+              "pinyin": "hái",
+              "pinyin_base": "hái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 212.679,
+          "end": 214.176,
+          "segment_id": 10,
+          "sentence_zh": "啊！西天还有些儿残霞，",
+          "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "hoàn",
+          "meaning_vi": "còn, vẫn, thêm nữa",
+          "meaning_en": "still; still in progress; still more; yet; even more; in addition; fairly; passably (good); as early as; even; also; else",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 82,
+          "hanzi": "有些",
+          "pinyin": "yǒu xiē",
+          "pinyin_base": "yǒu xiē",
+          "chars": [
+            {
+              "char": "有",
+              "pinyin": "yǒu",
+              "pinyin_base": "yǒu",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "些",
+              "pinyin": "xiē",
+              "pinyin_base": "xiē",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 214.176,
+          "end": 217.171,
+          "segment_id": 10,
+          "sentence_zh": "啊！西天还有些儿残霞，",
+          "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "hữu ta",
+          "meaning_vi": "có một số, có những; hơi, có phần",
+          "meaning_en": "some; somewhat; rather; a bit",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 83,
+          "hanzi": "儿残霞",
+          "pinyin": "er cán xiá",
+          "pinyin_base": "er cán xiá",
+          "chars": [
+            {
+              "char": "儿",
+              "pinyin": "er",
+              "pinyin_base": "er",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            },
+            {
+              "char": "残",
+              "pinyin": "cán",
+              "pinyin_base": "cán",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "霞",
+              "pinyin": "xiá",
+              "pinyin_base": "xiá",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 217.171,
+          "end": 221.663,
+          "segment_id": 10,
+          "sentence_zh": "啊！西天还有些儿残霞，",
+          "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.50s/chữ)"
+          ],
+          "han_viet": "nhi tàn hà",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 84,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 221.663,
+          "end": 223.16,
+          "segment_id": 10,
+          "sentence_zh": "啊！西天还有些儿残霞，",
+          "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 223.66,
+      "end": 235.5,
+      "zh": "教我如何不想她？",
+      "pinyin": "jiāo wǒ rú hé bù xiǎng tā",
+      "pinyin_base": "jiāo wǒ rú hé bù xiǎng tā",
+      "vi": "Bảo tôi làm sao không nhớ nàng?",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 85,
+          "hanzi": "教我如何",
+          "pinyin": "jiāo wǒ rú hé",
+          "pinyin_base": "jiāo wǒ rú hé",
+          "chars": [
+            {
+              "char": "教",
+              "pinyin": "jiāo",
+              "pinyin_base": "jiāo",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "我",
+              "pinyin": "wǒ",
+              "pinyin_base": "wǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "如",
+              "pinyin": "rú",
+              "pinyin_base": "rú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "何",
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 223.66,
+          "end": 229.58,
+          "segment_id": 11,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.48s/chữ)"
+          ],
+          "han_viet": "giáo ngã như hà",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 86,
+          "hanzi": "不想",
+          "pinyin": "bù xiǎng",
+          "pinyin_base": "bù xiǎng",
+          "chars": [
+            {
+              "char": "不",
+              "pinyin": "bù",
+              "pinyin_base": "bù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "想",
+              "pinyin": "xiǎng",
+              "pinyin_base": "xiǎng",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 229.58,
+          "end": 232.54,
+          "segment_id": 11,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.48s/chữ)"
+          ],
+          "han_viet": "bất tưởng",
+          "meaning_vi": "một cách bất ngờ",
+          "meaning_en": "unexpectedly; to one's surprise",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 87,
+          "hanzi": "她",
+          "pinyin": "tā",
+          "pinyin_base": "tā",
+          "chars": [
+            {
+              "char": "她",
+              "pinyin": "tā",
+              "pinyin_base": "tā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 232.54,
+          "end": 234.02,
+          "segment_id": 11,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.48s/chữ)"
+          ],
+          "han_viet": "tha",
+          "meaning_vi": "cô ấy, chị ấy",
+          "meaning_en": "she",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 88,
+          "hanzi": "？",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 234.02,
+          "end": 235.5,
+          "segment_id": 11,
+          "sentence_zh": "教我如何不想她？",
+          "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "hanzi": "天上",
+      "pinyin": "tiān shàng",
+      "pinyin_base": "tiān shàng",
+      "chars": [
+        {
+          "char": "天",
+          "pinyin": "tiān",
+          "pinyin_base": "tiān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 20.0,
+      "end": 23.024,
+      "segment_id": 0,
+      "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+      "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "thiên thượng",
+      "meaning_vi": "trên trời, trên bầu trời",
+      "meaning_en": "the sky; the heavens",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 1,
+      "hanzi": "飘着",
+      "pinyin": "piāo zhe",
+      "pinyin_base": "piāo zhe",
+      "chars": [
+        {
+          "char": "飘",
+          "pinyin": "piāo",
+          "pinyin_base": "piāo",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "着",
+          "pinyin": "zhe",
+          "pinyin_base": "zhe",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 23.024,
+      "end": 26.047,
+      "segment_id": 0,
+      "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+      "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "phiêu trước",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 2,
+      "hanzi": "些微",
+      "pinyin": "xiē wēi",
+      "pinyin_base": "xiē wēi",
+      "chars": [
+        {
+          "char": "些",
+          "pinyin": "xiē",
+          "pinyin_base": "xiē",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "微",
+          "pinyin": "wēi",
+          "pinyin_base": "wēi",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 26.047,
+      "end": 29.071,
+      "segment_id": 0,
+      "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+      "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "ta vi",
+      "meaning_vi": "nhẹ; nhỏ; không đáng kể; hơi hơi",
+      "meaning_en": "slight; minor; small; slightly",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 3,
+      "hanzi": "云",
+      "pinyin": "yún",
+      "pinyin_base": "yún",
+      "chars": [
+        {
+          "char": "云",
+          "pinyin": "yún",
+          "pinyin_base": "yún",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 29.071,
+      "end": 30.583,
+      "segment_id": 0,
+      "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+      "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "vân",
+      "meaning_vi": "mây",
+      "meaning_en": "(classical) to say",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 4,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 30.583,
+      "end": 32.095,
+      "segment_id": 0,
+      "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+      "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 5,
+      "hanzi": "地上",
+      "pinyin": "dì shàng",
+      "pinyin_base": "dì shàng",
+      "chars": [
+        {
+          "char": "地",
+          "pinyin": "dì",
+          "pinyin_base": "dì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 32.095,
+      "end": 35.119,
+      "segment_id": 0,
+      "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+      "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "địa thượng",
+      "meaning_vi": "trên mặt đất, dưới đất, trên sàn",
+      "meaning_en": "on the ground; on the floor",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 6,
+      "hanzi": "吹",
+      "pinyin": "chuī",
+      "pinyin_base": "chuī",
+      "chars": [
+        {
+          "char": "吹",
+          "pinyin": "chuī",
+          "pinyin_base": "chuī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 35.119,
+      "end": 36.631,
+      "segment_id": 0,
+      "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+      "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "xuy",
+      "meaning_vi": "thổi",
+      "meaning_en": "to blow; to play a wind instrument; to blast; to puff; to boast; to brag; to end in failure; to fall through",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 7,
+      "hanzi": "着",
+      "pinyin": "zhe",
+      "pinyin_base": "zhe",
+      "chars": [
+        {
+          "char": "着",
+          "pinyin": "zhe",
+          "pinyin_base": "zhe",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 36.631,
+      "end": 38.142,
+      "segment_id": 0,
+      "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+      "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "trước",
+      "meaning_vi": "đang (trợ từ chỉ trạng thái đang tiếp diễn, 开着门)",
+      "meaning_en": "variant of 著|着[zhao1]",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 8,
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "pinyin_base": "xiē",
+      "chars": [
+        {
+          "char": "些",
+          "pinyin": "xiē",
+          "pinyin_base": "xiē",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 38.142,
+      "end": 39.654,
+      "segment_id": 0,
+      "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+      "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "ta",
+      "meaning_vi": "một số, vài",
+      "meaning_en": "classifier indicating a small amount or small number greater than 1: some, a few, several",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 9,
+      "hanzi": "微风",
+      "pinyin": "wēi fēng",
+      "pinyin_base": "wēi fēng",
+      "chars": [
+        {
+          "char": "微",
+          "pinyin": "wēi",
+          "pinyin_base": "wēi",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "风",
+          "pinyin": "fēng",
+          "pinyin_base": "fēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 39.654,
+      "end": 42.678,
+      "segment_id": 0,
+      "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+      "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "vi phong",
+      "meaning_vi": "gió nhẹ; gió lùa",
+      "meaning_en": "breeze; light wind",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 10,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 42.678,
+      "end": 44.19,
+      "segment_id": 0,
+      "sentence_zh": "天上飘着些微云，地上吹着些微风。",
+      "sentence_vi": "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 11,
+      "hanzi": "啊",
+      "pinyin": "ā",
+      "pinyin_base": "ā",
+      "chars": [
+        {
+          "char": "啊",
+          "pinyin": "ā",
+          "pinyin_base": "ā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 44.69,
+      "end": 46.187,
+      "segment_id": 1,
+      "sentence_zh": "啊！微风吹动了我头发，",
+      "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "a",
+      "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
+      "meaning_en": "interjection of surprise; Ah!; Oh!",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 12,
+      "hanzi": "！",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 46.187,
+      "end": 47.685,
+      "segment_id": 1,
+      "sentence_zh": "啊！微风吹动了我头发，",
+      "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 13,
+      "hanzi": "微风",
+      "pinyin": "wēi fēng",
+      "pinyin_base": "wēi fēng",
+      "chars": [
+        {
+          "char": "微",
+          "pinyin": "wēi",
+          "pinyin_base": "wēi",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "风",
+          "pinyin": "fēng",
+          "pinyin_base": "fēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 47.685,
+      "end": 50.679,
+      "segment_id": 1,
+      "sentence_zh": "啊！微风吹动了我头发，",
+      "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "vi phong",
+      "meaning_vi": "gió nhẹ; gió lùa",
+      "meaning_en": "breeze; light wind",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 14,
+      "hanzi": "吹动",
+      "pinyin": "chuī dòng",
+      "pinyin_base": "chuī dòng",
+      "chars": [
+        {
+          "char": "吹",
+          "pinyin": "chuī",
+          "pinyin_base": "chuī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "动",
+          "pinyin": "dòng",
+          "pinyin_base": "dòng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 50.679,
+      "end": 53.674,
+      "segment_id": 1,
+      "sentence_zh": "啊！微风吹动了我头发，",
+      "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "xuy động",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 15,
+      "hanzi": "了",
+      "pinyin": "le",
+      "pinyin_base": "le",
+      "chars": [
+        {
+          "char": "了",
+          "pinyin": "le",
+          "pinyin_base": "le",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 53.674,
+      "end": 55.171,
+      "segment_id": 1,
+      "sentence_zh": "啊！微风吹动了我头发，",
+      "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "liễu",
+      "meaning_vi": "rồi (trợ từ hoàn thành / thay đổi)",
+      "meaning_en": "(completed action marker); (modal particle indicating change of state, situation now); (modal particle intensifying preceding clause)",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 16,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pinyin_base": "wǒ",
+      "chars": [
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 55.171,
+      "end": 56.668,
+      "segment_id": 1,
+      "sentence_zh": "啊！微风吹动了我头发，",
+      "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "ngã",
+      "meaning_vi": "tôi, mình",
+      "meaning_en": "I; me; my",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 17,
+      "hanzi": "头发",
+      "pinyin": "tóu fa",
+      "pinyin_base": "tóu fa",
+      "chars": [
+        {
+          "char": "头",
+          "pinyin": "tóu",
+          "pinyin_base": "tóu",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "发",
+          "pinyin": "fa",
+          "pinyin_base": "fa",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 56.668,
+      "end": 59.663,
+      "segment_id": 1,
+      "sentence_zh": "啊！微风吹动了我头发，",
+      "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "đầu phát",
+      "meaning_vi": "tóc",
+      "meaning_en": "hair (on the head)",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 18,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 59.663,
+      "end": 61.16,
+      "segment_id": 1,
+      "sentence_zh": "啊！微风吹动了我头发，",
+      "sentence_vi": "A! Gió nhẹ lay động mái tóc tôi,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 19,
+      "hanzi": "教我如何",
+      "pinyin": "jiāo wǒ rú hé",
+      "pinyin_base": "jiāo wǒ rú hé",
+      "chars": [
+        {
+          "char": "教",
+          "pinyin": "jiāo",
+          "pinyin_base": "jiāo",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "如",
+          "pinyin": "rú",
+          "pinyin_base": "rú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "何",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 61.66,
+      "end": 67.58,
+      "segment_id": 2,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.48s/chữ)"
+      ],
+      "han_viet": "giáo ngã như hà",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 20,
+      "hanzi": "不想",
+      "pinyin": "bù xiǎng",
+      "pinyin_base": "bù xiǎng",
+      "chars": [
+        {
+          "char": "不",
+          "pinyin": "bù",
+          "pinyin_base": "bù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "想",
+          "pinyin": "xiǎng",
+          "pinyin_base": "xiǎng",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 67.58,
+      "end": 70.54,
+      "segment_id": 2,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.48s/chữ)"
+      ],
+      "han_viet": "bất tưởng",
+      "meaning_vi": "một cách bất ngờ",
+      "meaning_en": "unexpectedly; to one's surprise",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 21,
+      "hanzi": "她",
+      "pinyin": "tā",
+      "pinyin_base": "tā",
+      "chars": [
+        {
+          "char": "她",
+          "pinyin": "tā",
+          "pinyin_base": "tā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 70.54,
+      "end": 72.02,
+      "segment_id": 2,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.48s/chữ)"
+      ],
+      "han_viet": "tha",
+      "meaning_vi": "cô ấy, chị ấy",
+      "meaning_en": "she",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 22,
+      "hanzi": "？",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 72.02,
+      "end": 73.5,
+      "segment_id": 2,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 23,
+      "hanzi": "月光",
+      "pinyin": "yuè guāng",
+      "pinyin_base": "yuè guāng",
+      "chars": [
+        {
+          "char": "月",
+          "pinyin": "yuè",
+          "pinyin_base": "yuè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "光",
+          "pinyin": "guāng",
+          "pinyin_base": "guāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 74.0,
+      "end": 77.024,
+      "segment_id": 3,
+      "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+      "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "nguyệt quang",
+      "meaning_vi": "ánh trăng",
+      "meaning_en": "moonlight",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 24,
+      "hanzi": "恋爱",
+      "pinyin": "liàn ài",
+      "pinyin_base": "liàn ài",
+      "chars": [
+        {
+          "char": "恋",
+          "pinyin": "liàn",
+          "pinyin_base": "liàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "爱",
+          "pinyin": "ài",
+          "pinyin_base": "ài",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 77.024,
+      "end": 80.048,
+      "segment_id": 3,
+      "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+      "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "luyến ái",
+      "meaning_vi": "yêu đương, tình yêu",
+      "meaning_en": "(romantic) love; CL:個|个[ge4],場|场[chang3]; in love; to have an affair",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 25,
+      "hanzi": "着",
+      "pinyin": "zhe",
+      "pinyin_base": "zhe",
+      "chars": [
+        {
+          "char": "着",
+          "pinyin": "zhe",
+          "pinyin_base": "zhe",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 80.048,
+      "end": 81.559,
+      "segment_id": 3,
+      "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+      "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "trước",
+      "meaning_vi": "đang (trợ từ chỉ trạng thái đang tiếp diễn, 开着门)",
+      "meaning_en": "variant of 著|着[zhao1]",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 26,
+      "hanzi": "海洋",
+      "pinyin": "hǎi yáng",
+      "pinyin_base": "hǎi yáng",
+      "chars": [
+        {
+          "char": "海",
+          "pinyin": "hǎi",
+          "pinyin_base": "hǎi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "洋",
+          "pinyin": "yáng",
+          "pinyin_base": "yáng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 81.559,
+      "end": 84.583,
+      "segment_id": 3,
+      "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+      "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "hải dương",
+      "meaning_vi": "đại dương, biển",
+      "meaning_en": "ocean",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 27,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 84.583,
+      "end": 86.095,
+      "segment_id": 3,
+      "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+      "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 28,
+      "hanzi": "海洋",
+      "pinyin": "hǎi yáng",
+      "pinyin_base": "hǎi yáng",
+      "chars": [
+        {
+          "char": "海",
+          "pinyin": "hǎi",
+          "pinyin_base": "hǎi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "洋",
+          "pinyin": "yáng",
+          "pinyin_base": "yáng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 86.095,
+      "end": 89.119,
+      "segment_id": 3,
+      "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+      "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "hải dương",
+      "meaning_vi": "đại dương, biển",
+      "meaning_en": "ocean",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 29,
+      "hanzi": "恋爱",
+      "pinyin": "liàn ài",
+      "pinyin_base": "liàn ài",
+      "chars": [
+        {
+          "char": "恋",
+          "pinyin": "liàn",
+          "pinyin_base": "liàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "爱",
+          "pinyin": "ài",
+          "pinyin_base": "ài",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 89.119,
+      "end": 92.143,
+      "segment_id": 3,
+      "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+      "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "luyến ái",
+      "meaning_vi": "yêu đương, tình yêu",
+      "meaning_en": "(romantic) love; CL:個|个[ge4],場|场[chang3]; in love; to have an affair",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 30,
+      "hanzi": "着",
+      "pinyin": "zhe",
+      "pinyin_base": "zhe",
+      "chars": [
+        {
+          "char": "着",
+          "pinyin": "zhe",
+          "pinyin_base": "zhe",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 92.143,
+      "end": 93.654,
+      "segment_id": 3,
+      "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+      "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "trước",
+      "meaning_vi": "đang (trợ từ chỉ trạng thái đang tiếp diễn, 开着门)",
+      "meaning_en": "variant of 著|着[zhao1]",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 31,
+      "hanzi": "月光",
+      "pinyin": "yuè guāng",
+      "pinyin_base": "yuè guāng",
+      "chars": [
+        {
+          "char": "月",
+          "pinyin": "yuè",
+          "pinyin_base": "yuè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "光",
+          "pinyin": "guāng",
+          "pinyin_base": "guāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 93.654,
+      "end": 96.678,
+      "segment_id": 3,
+      "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+      "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "nguyệt quang",
+      "meaning_vi": "ánh trăng",
+      "meaning_en": "moonlight",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 32,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 96.678,
+      "end": 98.19,
+      "segment_id": 3,
+      "sentence_zh": "月光恋爱着海洋，海洋恋爱着月光。",
+      "sentence_vi": "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 33,
+      "hanzi": "啊",
+      "pinyin": "ā",
+      "pinyin_base": "ā",
+      "chars": [
+        {
+          "char": "啊",
+          "pinyin": "ā",
+          "pinyin_base": "ā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 98.69,
+      "end": 100.187,
+      "segment_id": 4,
+      "sentence_zh": "啊！这般蜜也似的银夜，",
+      "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "a",
+      "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
+      "meaning_en": "interjection of surprise; Ah!; Oh!",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 34,
+      "hanzi": "！",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 100.187,
+      "end": 101.685,
+      "segment_id": 4,
+      "sentence_zh": "啊！这般蜜也似的银夜，",
+      "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 35,
+      "hanzi": "这般",
+      "pinyin": "zhè bān",
+      "pinyin_base": "zhè bān",
+      "chars": [
+        {
+          "char": "这",
+          "pinyin": "zhè",
+          "pinyin_base": "zhè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "般",
+          "pinyin": "bān",
+          "pinyin_base": "bān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 101.685,
+      "end": 104.679,
+      "segment_id": 4,
+      "sentence_zh": "啊！这般蜜也似的银夜，",
+      "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "giá ban",
+      "meaning_vi": "như thế; cách này",
+      "meaning_en": "like this; this way",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 36,
+      "hanzi": "蜜",
+      "pinyin": "mì",
+      "pinyin_base": "mì",
+      "chars": [
+        {
+          "char": "蜜",
+          "pinyin": "mì",
+          "pinyin_base": "mì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 104.679,
+      "end": 106.176,
+      "segment_id": 4,
+      "sentence_zh": "啊！这般蜜也似的银夜，",
+      "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "mật",
+      "meaning_vi": "mật ong",
+      "meaning_en": "honey",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 37,
+      "hanzi": "也",
+      "pinyin": "yě",
+      "pinyin_base": "yě",
+      "chars": [
+        {
+          "char": "也",
+          "pinyin": "yě",
+          "pinyin_base": "yě",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 106.176,
+      "end": 107.674,
+      "segment_id": 4,
+      "sentence_zh": "啊！这般蜜也似的银夜，",
+      "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "dã",
+      "meaning_vi": "cũng",
+      "meaning_en": "also; too; as well; (not ...) either; (used after a verbal or nominal expression X to indicate that X is an extreme or unexpected case) even (X); (literary) particle having functions similar to 啊[a5]",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 38,
+      "hanzi": "似的",
+      "pinyin": "sì de",
+      "pinyin_base": "sì de",
+      "chars": [
+        {
+          "char": "似",
+          "pinyin": "sì",
+          "pinyin_base": "sì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "的",
+          "pinyin": "de",
+          "pinyin_base": "de",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 107.674,
+      "end": 110.668,
+      "segment_id": 4,
+      "sentence_zh": "啊！这般蜜也似的银夜，",
+      "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "tự đích",
+      "meaning_vi": "giống như, tựa như",
+      "meaning_en": "seems as if; rather like; Taiwan pr. [si4 de5]",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 39,
+      "hanzi": "银夜",
+      "pinyin": "yín yè",
+      "pinyin_base": "yín yè",
+      "chars": [
+        {
+          "char": "银",
+          "pinyin": "yín",
+          "pinyin_base": "yín",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "夜",
+          "pinyin": "yè",
+          "pinyin_base": "yè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 110.668,
+      "end": 113.663,
+      "segment_id": 4,
+      "sentence_zh": "啊！这般蜜也似的银夜，",
+      "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "ngân dạ",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 40,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 113.663,
+      "end": 115.16,
+      "segment_id": 4,
+      "sentence_zh": "啊！这般蜜也似的银夜，",
+      "sentence_vi": "A! Đêm bạc ngọt ngào như mật thế này,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 41,
+      "hanzi": "教我如何",
+      "pinyin": "jiāo wǒ rú hé",
+      "pinyin_base": "jiāo wǒ rú hé",
+      "chars": [
+        {
+          "char": "教",
+          "pinyin": "jiāo",
+          "pinyin_base": "jiāo",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "如",
+          "pinyin": "rú",
+          "pinyin_base": "rú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "何",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 115.66,
+      "end": 121.58,
+      "segment_id": 5,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.48s/chữ)"
+      ],
+      "han_viet": "giáo ngã như hà",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 42,
+      "hanzi": "不想",
+      "pinyin": "bù xiǎng",
+      "pinyin_base": "bù xiǎng",
+      "chars": [
+        {
+          "char": "不",
+          "pinyin": "bù",
+          "pinyin_base": "bù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "想",
+          "pinyin": "xiǎng",
+          "pinyin_base": "xiǎng",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 121.58,
+      "end": 124.54,
+      "segment_id": 5,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.48s/chữ)"
+      ],
+      "han_viet": "bất tưởng",
+      "meaning_vi": "một cách bất ngờ",
+      "meaning_en": "unexpectedly; to one's surprise",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 43,
+      "hanzi": "她",
+      "pinyin": "tā",
+      "pinyin_base": "tā",
+      "chars": [
+        {
+          "char": "她",
+          "pinyin": "tā",
+          "pinyin_base": "tā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 124.54,
+      "end": 126.02,
+      "segment_id": 5,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.48s/chữ)"
+      ],
+      "han_viet": "tha",
+      "meaning_vi": "cô ấy, chị ấy",
+      "meaning_en": "she",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 44,
+      "hanzi": "？",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 126.02,
+      "end": 127.5,
+      "segment_id": 5,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 45,
+      "hanzi": "水面",
+      "pinyin": "shuǐ miàn",
+      "pinyin_base": "shuǐ miàn",
+      "chars": [
+        {
+          "char": "水",
+          "pinyin": "shuǐ",
+          "pinyin_base": "shuǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "面",
+          "pinyin": "miàn",
+          "pinyin_base": "miàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 128.0,
+      "end": 131.024,
+      "segment_id": 6,
+      "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+      "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "thủy diện",
+      "meaning_vi": "mặt nước",
+      "meaning_en": "water surface",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 46,
+      "hanzi": "落花",
+      "pinyin": "luò huā",
+      "pinyin_base": "luò huā",
+      "chars": [
+        {
+          "char": "落",
+          "pinyin": "luò",
+          "pinyin_base": "luò",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "花",
+          "pinyin": "huā",
+          "pinyin_base": "huā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 131.024,
+      "end": 134.048,
+      "segment_id": 6,
+      "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+      "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "lạc hoa",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 47,
+      "hanzi": "慢慢",
+      "pinyin": "màn màn",
+      "pinyin_base": "màn màn",
+      "chars": [
+        {
+          "char": "慢",
+          "pinyin": "màn",
+          "pinyin_base": "màn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "慢",
+          "pinyin": "màn",
+          "pinyin_base": "màn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 134.048,
+      "end": 137.071,
+      "segment_id": 6,
+      "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+      "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "mạn mạn",
+      "meaning_vi": "từ từ, chầm chậm, dần dần",
+      "meaning_en": "slowly; gradually",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 48,
+      "hanzi": "流",
+      "pinyin": "liú",
+      "pinyin_base": "liú",
+      "chars": [
+        {
+          "char": "流",
+          "pinyin": "liú",
+          "pinyin_base": "liú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 137.071,
+      "end": 138.583,
+      "segment_id": 6,
+      "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+      "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "lưu",
+      "meaning_vi": "chảy; lưu thông; dòng",
+      "meaning_en": "to flow; to disseminate; to circulate or spread; to move or drift; to degenerate; to banish or send into exile; stream of water or sth resembling one; class, rate or grade",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 49,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 138.583,
+      "end": 140.095,
+      "segment_id": 6,
+      "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+      "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 50,
+      "hanzi": "水底",
+      "pinyin": "shuí dǐ",
+      "pinyin_base": "shuǐ dǐ",
+      "chars": [
+        {
+          "char": "水",
+          "pinyin": "shuí",
+          "pinyin_base": "shuǐ",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
+        },
+        {
+          "char": "底",
+          "pinyin": "dǐ",
+          "pinyin_base": "dǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 140.095,
+      "end": 143.119,
+      "segment_id": 6,
+      "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+      "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "thủy để",
+      "meaning_vi": "đáy của một vùng nước",
+      "meaning_en": "the bottom of a body of water",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 51,
+      "hanzi": "鱼儿",
+      "pinyin": "yú er",
+      "pinyin_base": "yú er",
+      "chars": [
+        {
+          "char": "鱼",
+          "pinyin": "yú",
+          "pinyin_base": "yú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "儿",
+          "pinyin": "er",
+          "pinyin_base": "er",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 143.119,
+      "end": 146.143,
+      "segment_id": 6,
+      "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+      "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "ngư nhi",
+      "meaning_vi": "cá",
+      "meaning_en": "fish (CL:條|条[tiao2],尾[wei3]); used in the names of various aquatic animals that are not fish (including abalone 鮑魚|鲍鱼[bao4 yu2], alligators and crocodiles 鱷魚|鳄鱼[e4 yu2] and octopi 章魚|章鱼[zhang1 yu2])",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 52,
+      "hanzi": "慢慢",
+      "pinyin": "màn màn",
+      "pinyin_base": "màn màn",
+      "chars": [
+        {
+          "char": "慢",
+          "pinyin": "màn",
+          "pinyin_base": "màn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "慢",
+          "pinyin": "màn",
+          "pinyin_base": "màn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 146.143,
+      "end": 149.166,
+      "segment_id": 6,
+      "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+      "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "mạn mạn",
+      "meaning_vi": "từ từ, chầm chậm, dần dần",
+      "meaning_en": "slowly; gradually",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 53,
+      "hanzi": "游",
+      "pinyin": "yóu",
+      "pinyin_base": "yóu",
+      "chars": [
+        {
+          "char": "游",
+          "pinyin": "yóu",
+          "pinyin_base": "yóu",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 149.166,
+      "end": 150.678,
+      "segment_id": 6,
+      "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+      "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "du",
+      "meaning_vi": "bơi; đi chơi, du ngoạn",
+      "meaning_en": "to swim; variant of 遊|游[you2]",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 54,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 150.678,
+      "end": 152.19,
+      "segment_id": 6,
+      "sentence_zh": "水面落花慢慢流，水底鱼儿慢慢游。",
+      "sentence_vi": "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 55,
+      "hanzi": "啊",
+      "pinyin": "ā",
+      "pinyin_base": "ā",
+      "chars": [
+        {
+          "char": "啊",
+          "pinyin": "ā",
+          "pinyin_base": "ā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 152.69,
+      "end": 154.187,
+      "segment_id": 7,
+      "sentence_zh": "啊！燕子你说些什么话？",
+      "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "a",
+      "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
+      "meaning_en": "interjection of surprise; Ah!; Oh!",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 56,
+      "hanzi": "！",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 154.187,
+      "end": 155.685,
+      "segment_id": 7,
+      "sentence_zh": "啊！燕子你说些什么话？",
+      "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 57,
+      "hanzi": "燕子",
+      "pinyin": "yàn zi",
+      "pinyin_base": "yàn zi",
+      "chars": [
+        {
+          "char": "燕",
+          "pinyin": "yàn",
+          "pinyin_base": "yàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "子",
+          "pinyin": "zi",
+          "pinyin_base": "zi",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 155.685,
+      "end": 158.679,
+      "segment_id": 7,
+      "sentence_zh": "啊！燕子你说些什么话？",
+      "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "yến tử",
+      "meaning_vi": "chim én",
+      "meaning_en": "swallow",
+      "hsk_level": 7,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 58,
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "pinyin_base": "nǐ",
+      "chars": [
+        {
+          "char": "你",
+          "pinyin": "nǐ",
+          "pinyin_base": "nǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 158.679,
+      "end": 160.176,
+      "segment_id": 7,
+      "sentence_zh": "啊！燕子你说些什么话？",
+      "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "nhĩ",
+      "meaning_vi": "bạn, anh, chị (ngôi 2)",
+      "meaning_en": "you (informal, as opposed to courteous 您[nin2])",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 59,
+      "hanzi": "说些",
+      "pinyin": "shuō xiē",
+      "pinyin_base": "shuō xiē",
+      "chars": [
+        {
+          "char": "说",
+          "pinyin": "shuō",
+          "pinyin_base": "shuō",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "些",
+          "pinyin": "xiē",
+          "pinyin_base": "xiē",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 160.176,
+      "end": 163.171,
+      "segment_id": 7,
+      "sentence_zh": "啊！燕子你说些什么话？",
+      "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "thuyết ta",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 60,
+      "hanzi": "什么",
+      "pinyin": "shén me",
+      "pinyin_base": "shén me",
+      "chars": [
+        {
+          "char": "什",
+          "pinyin": "shén",
+          "pinyin_base": "shén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "么",
+          "pinyin": "me",
+          "pinyin_base": "me",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 163.171,
+      "end": 166.165,
+      "segment_id": 7,
+      "sentence_zh": "啊！燕子你说些什么话？",
+      "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "thập ma",
+      "meaning_vi": "gì, cái gì",
+      "meaning_en": "what?; something; anything",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 61,
+      "hanzi": "话",
+      "pinyin": "huà",
+      "pinyin_base": "huà",
+      "chars": [
+        {
+          "char": "话",
+          "pinyin": "huà",
+          "pinyin_base": "huà",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 166.165,
+      "end": 167.663,
+      "segment_id": 7,
+      "sentence_zh": "啊！燕子你说些什么话？",
+      "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "thoại",
+      "meaning_vi": "lời nói, câu nói",
+      "meaning_en": "dialect; language; spoken words; speech; talk; words; conversation; what sb said; CL:種|种[zhong3],席[xi2],句[ju4],口[kou3],番[fan1]",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 62,
+      "hanzi": "？",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 167.663,
+      "end": 169.16,
+      "segment_id": 7,
+      "sentence_zh": "啊！燕子你说些什么话？",
+      "sentence_vi": "A! Chim én ơi, em đang nói gì thế?",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 63,
+      "hanzi": "教我如何",
+      "pinyin": "jiāo wǒ rú hé",
+      "pinyin_base": "jiāo wǒ rú hé",
+      "chars": [
+        {
+          "char": "教",
+          "pinyin": "jiāo",
+          "pinyin_base": "jiāo",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "如",
+          "pinyin": "rú",
+          "pinyin_base": "rú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "何",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 169.66,
+      "end": 175.58,
+      "segment_id": 8,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.48s/chữ)"
+      ],
+      "han_viet": "giáo ngã như hà",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 64,
+      "hanzi": "不想",
+      "pinyin": "bù xiǎng",
+      "pinyin_base": "bù xiǎng",
+      "chars": [
+        {
+          "char": "不",
+          "pinyin": "bù",
+          "pinyin_base": "bù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "想",
+          "pinyin": "xiǎng",
+          "pinyin_base": "xiǎng",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 175.58,
+      "end": 178.54,
+      "segment_id": 8,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.48s/chữ)"
+      ],
+      "han_viet": "bất tưởng",
+      "meaning_vi": "một cách bất ngờ",
+      "meaning_en": "unexpectedly; to one's surprise",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 65,
+      "hanzi": "她",
+      "pinyin": "tā",
+      "pinyin_base": "tā",
+      "chars": [
+        {
+          "char": "她",
+          "pinyin": "tā",
+          "pinyin_base": "tā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 178.54,
+      "end": 180.02,
+      "segment_id": 8,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.48s/chữ)"
+      ],
+      "han_viet": "tha",
+      "meaning_vi": "cô ấy, chị ấy",
+      "meaning_en": "she",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 66,
+      "hanzi": "？",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 180.02,
+      "end": 181.5,
+      "segment_id": 8,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 67,
+      "hanzi": "枯树",
+      "pinyin": "kū shù",
+      "pinyin_base": "kū shù",
+      "chars": [
+        {
+          "char": "枯",
+          "pinyin": "kū",
+          "pinyin_base": "kū",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "树",
+          "pinyin": "shù",
+          "pinyin_base": "shù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 182.0,
+      "end": 185.024,
+      "segment_id": 9,
+      "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+      "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "khô thụ",
+      "meaning_vi": "",
+      "meaning_en": "withered tree",
+      "hsk_level": null,
+      "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 68,
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pinyin_base": "zài",
+      "chars": [
+        {
+          "char": "在",
+          "pinyin": "zài",
+          "pinyin_base": "zài",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 185.024,
+      "end": 186.536,
+      "segment_id": 9,
+      "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+      "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "tại",
+      "meaning_vi": "ở, tại; đang",
+      "meaning_en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 69,
+      "hanzi": "冷风",
+      "pinyin": "lěng fēng",
+      "pinyin_base": "lěng fēng",
+      "chars": [
+        {
+          "char": "冷",
+          "pinyin": "lěng",
+          "pinyin_base": "lěng",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "风",
+          "pinyin": "fēng",
+          "pinyin_base": "fēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 186.536,
+      "end": 189.559,
+      "segment_id": 9,
+      "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+      "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "lãnh phong",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 70,
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "pinyin_base": "lǐ",
+      "chars": [
+        {
+          "char": "里",
+          "pinyin": "lǐ",
+          "pinyin_base": "lǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 189.559,
+      "end": 191.071,
+      "segment_id": 9,
+      "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+      "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "lý",
+      "meaning_vi": "trong, bên trong",
+      "meaning_en": "variant of 裡|里[li3]",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 71,
+      "hanzi": "摇",
+      "pinyin": "yáo",
+      "pinyin_base": "yáo",
+      "chars": [
+        {
+          "char": "摇",
+          "pinyin": "yáo",
+          "pinyin_base": "yáo",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 191.071,
+      "end": 192.583,
+      "segment_id": 9,
+      "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+      "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "dao",
+      "meaning_vi": "lắc, lay, rung",
+      "meaning_en": "to shake; to rock; to row; to crank",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 72,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 192.583,
+      "end": 194.095,
+      "segment_id": 9,
+      "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+      "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 73,
+      "hanzi": "野火",
+      "pinyin": "yé huǒ",
+      "pinyin_base": "yě huǒ",
+      "chars": [
+        {
+          "char": "野",
+          "pinyin": "yé",
+          "pinyin_base": "yě",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
+        },
+        {
+          "char": "火",
+          "pinyin": "huǒ",
+          "pinyin_base": "huǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 194.095,
+      "end": 197.119,
+      "segment_id": 9,
+      "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+      "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "dã hỏa",
+      "meaning_vi": "cháy rừng; (lan như) cháy rừng; cháy bụi; cháy đồng (để dọn ruộng)",
+      "meaning_en": "wildfire",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 74,
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pinyin_base": "zài",
+      "chars": [
+        {
+          "char": "在",
+          "pinyin": "zài",
+          "pinyin_base": "zài",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 197.119,
+      "end": 198.631,
+      "segment_id": 9,
+      "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+      "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "tại",
+      "meaning_vi": "ở, tại; đang",
+      "meaning_en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 75,
+      "hanzi": "暮色",
+      "pinyin": "mù sè",
+      "pinyin_base": "mù sè",
+      "chars": [
+        {
+          "char": "暮",
+          "pinyin": "mù",
+          "pinyin_base": "mù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "色",
+          "pinyin": "sè",
+          "pinyin_base": "sè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 198.631,
+      "end": 201.654,
+      "segment_id": 9,
+      "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+      "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "mộ sắc",
+      "meaning_vi": "chạng vạng",
+      "meaning_en": "twilight",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0) · Unihan (Unicode License v3)"
+    },
+    {
+      "index": 76,
+      "hanzi": "中烧",
+      "pinyin": "zhōng shāo",
+      "pinyin_base": "zhōng shāo",
+      "chars": [
+        {
+          "char": "中",
+          "pinyin": "zhōng",
+          "pinyin_base": "zhōng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "烧",
+          "pinyin": "shāo",
+          "pinyin_base": "shāo",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 201.654,
+      "end": 204.678,
+      "segment_id": 9,
+      "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+      "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.51s/chữ)"
+      ],
+      "han_viet": "trung thiêu",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 77,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 204.678,
+      "end": 206.19,
+      "segment_id": 9,
+      "sentence_zh": "枯树在冷风里摇，野火在暮色中烧。",
+      "sentence_vi": "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 78,
+      "hanzi": "啊",
+      "pinyin": "ā",
+      "pinyin_base": "ā",
+      "chars": [
+        {
+          "char": "啊",
+          "pinyin": "ā",
+          "pinyin_base": "ā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 206.69,
+      "end": 208.187,
+      "segment_id": 10,
+      "sentence_zh": "啊！西天还有些儿残霞，",
+      "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "a",
+      "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
+      "meaning_en": "interjection of surprise; Ah!; Oh!",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 79,
+      "hanzi": "！",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 208.187,
+      "end": 209.685,
+      "segment_id": 10,
+      "sentence_zh": "啊！西天还有些儿残霞，",
+      "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 80,
+      "hanzi": "西天",
+      "pinyin": "xī tiān",
+      "pinyin_base": "xī tiān",
+      "chars": [
+        {
+          "char": "西",
+          "pinyin": "xī",
+          "pinyin_base": "xī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān",
+          "pinyin_base": "tiān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 209.685,
+      "end": 212.679,
+      "segment_id": 10,
+      "sentence_zh": "啊！西天还有些儿残霞，",
+      "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "tây thiên",
+      "meaning_vi": "cõi Tây Phương Cực Lạc (Phật giáo)",
+      "meaning_en": "the Western Paradise (Buddhism)",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 81,
+      "hanzi": "还",
+      "pinyin": "hái",
+      "pinyin_base": "hái",
+      "chars": [
+        {
+          "char": "还",
+          "pinyin": "hái",
+          "pinyin_base": "hái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 212.679,
+      "end": 214.176,
+      "segment_id": 10,
+      "sentence_zh": "啊！西天还有些儿残霞，",
+      "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "hoàn",
+      "meaning_vi": "còn, vẫn, thêm nữa",
+      "meaning_en": "still; still in progress; still more; yet; even more; in addition; fairly; passably (good); as early as; even; also; else",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 82,
+      "hanzi": "有些",
+      "pinyin": "yǒu xiē",
+      "pinyin_base": "yǒu xiē",
+      "chars": [
+        {
+          "char": "有",
+          "pinyin": "yǒu",
+          "pinyin_base": "yǒu",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "些",
+          "pinyin": "xiē",
+          "pinyin_base": "xiē",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 214.176,
+      "end": 217.171,
+      "segment_id": 10,
+      "sentence_zh": "啊！西天还有些儿残霞，",
+      "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "hữu ta",
+      "meaning_vi": "có một số, có những; hơi, có phần",
+      "meaning_en": "some; somewhat; rather; a bit",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 83,
+      "hanzi": "儿残霞",
+      "pinyin": "er cán xiá",
+      "pinyin_base": "er cán xiá",
+      "chars": [
+        {
+          "char": "儿",
+          "pinyin": "er",
+          "pinyin_base": "er",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        },
+        {
+          "char": "残",
+          "pinyin": "cán",
+          "pinyin_base": "cán",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "霞",
+          "pinyin": "xiá",
+          "pinyin_base": "xiá",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 217.171,
+      "end": 221.663,
+      "segment_id": 10,
+      "sentence_zh": "啊！西天还有些儿残霞，",
+      "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.50s/chữ)"
+      ],
+      "han_viet": "nhi tàn hà",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 84,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 221.663,
+      "end": 223.16,
+      "segment_id": 10,
+      "sentence_zh": "啊！西天还有些儿残霞，",
+      "sentence_vi": "A! Trời tây còn sót chút ráng chiều,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 85,
+      "hanzi": "教我如何",
+      "pinyin": "jiāo wǒ rú hé",
+      "pinyin_base": "jiāo wǒ rú hé",
+      "chars": [
+        {
+          "char": "教",
+          "pinyin": "jiāo",
+          "pinyin_base": "jiāo",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "如",
+          "pinyin": "rú",
+          "pinyin_base": "rú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "何",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 223.66,
+      "end": 229.58,
+      "segment_id": 11,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.48s/chữ)"
+      ],
+      "han_viet": "giáo ngã như hà",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 86,
+      "hanzi": "不想",
+      "pinyin": "bù xiǎng",
+      "pinyin_base": "bù xiǎng",
+      "chars": [
+        {
+          "char": "不",
+          "pinyin": "bù",
+          "pinyin_base": "bù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "想",
+          "pinyin": "xiǎng",
+          "pinyin_base": "xiǎng",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 229.58,
+      "end": 232.54,
+      "segment_id": 11,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.48s/chữ)"
+      ],
+      "han_viet": "bất tưởng",
+      "meaning_vi": "một cách bất ngờ",
+      "meaning_en": "unexpectedly; to one's surprise",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 87,
+      "hanzi": "她",
+      "pinyin": "tā",
+      "pinyin_base": "tā",
+      "chars": [
+        {
+          "char": "她",
+          "pinyin": "tā",
+          "pinyin_base": "tā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 232.54,
+      "end": 234.02,
+      "segment_id": 11,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.48s/chữ)"
+      ],
+      "han_viet": "tha",
+      "meaning_vi": "cô ấy, chị ấy",
+      "meaning_en": "she",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 88,
+      "hanzi": "？",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 234.02,
+      "end": 235.5,
+      "segment_id": 11,
+      "sentence_zh": "教我如何不想她？",
+      "sentence_vi": "Bảo tôi làm sao không nhớ nàng?",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    }
+  ]
+}

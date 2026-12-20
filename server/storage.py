@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import os
 import shutil
+import time
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
@@ -19,7 +20,15 @@ def _atomic_write_text(path: Path, text: str) -> None:
     tmp = path.with_name(f".{path.name}.{uuid.uuid4().hex[:8]}.tmp")
     try:
         tmp.write_text(text, encoding="utf-8")
-        os.replace(tmp, path)
+        for attempt in range(40):
+            try:
+                os.replace(tmp, path)
+                break
+            except PermissionError:
+                # Windows từ chối thay tệp đang có người đọc (vd. trang hỏi tiến độ job): chờ rồi thử lại
+                if attempt == 39:
+                    raise
+                time.sleep(0.05)
     finally:
         if tmp.exists():
             tmp.unlink(missing_ok=True)

@@ -28,7 +28,7 @@
   "translation_engine": "Helsinki-NLP/opus-mt-zh-vi (Apache-2.0)",
   "subtitle_mode": "full",
   "created_at": "2026-12-18T08:56:49+00:00",
-  "updated_at": "2026-12-20T05:26:39+00:00",
+  "updated_at": "2026-12-20T09:21:04+00:00",
   "stats": {
     "total_words": 19,
     "total_segments": 3,
@@ -286,8 +286,8 @@
       "start": 0.0,
       "end": 0.0,
       "zh": "我长大了，头发也长了",
-      "pinyin": "wó zhǎng dà le tóu fā yě cháng le",
-      "pinyin_base": "wǒ zhǎng dà le tóu fā yě cháng le",
+      "pinyin": "wó zhǎng dà le tóu fa yě cháng le",
+      "pinyin_base": "wǒ zhǎng dà le tóu fa yě cháng le",
       "vi": "Tôi lớn lên rồi, tóc cũng dài ra rồi",
       "confidence": 1.0,
       "low_confidence": false,
@@ -439,8 +439,8 @@
         {
           "index": 10,
           "hanzi": "头发",
-          "pinyin": "tóu fā",
-          "pinyin_base": "tóu fā",
+          "pinyin": "tóu fa",
+          "pinyin_base": "tóu fa",
           "chars": [
             {
               "char": "头",
@@ -452,10 +452,10 @@
             },
             {
               "char": "发",
-              "pinyin": "fā",
-              "pinyin_base": "fā",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "fa",
+              "pinyin_base": "fa",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],

@@ -124,7 +124,17 @@
             <label class="ly-field"><span>Tiếng Việt, không bắt buộc, dòng thứ mấy ứng với câu thứ mấy</span>
               <textarea id="ly-vi" rows="12" spellcheck="false">${esc(start.map((l) => l.vi || "").join("\n"))}</textarea></label>
           </div>
+          <div class="ly-auto" id="ly-auto" hidden>
+            <label class="btn">Nghe tệp nhạc trên máy<input type="file" id="ly-file" accept="audio/*,video/*,.mp3,.m4a,.flac,.wav,.ogg"></label>
+            <select id="ly-engine" aria-label="Model nghe lời">
+              <option value="faster-whisper-large-v3">Whisper large-v3: nghe lời hát tốt hơn, 5–10 phút một bài</option>
+              <option value="funasr-sensevoice">SenseVoice: dưới 1 phút, hay sai khi nhạc to</option>
+            </select>
+            <span class="small muted">Model chạy trên máy này, tự điền lời kèm mốc thời gian và bản dịch máy. Tệp không được lưu lại.</span>
+          </div>
           <p class="small muted" id="ly-info" aria-live="polite"></p>
+          <label class="ly-shift small" id="ly-shift-row" hidden>Dời mọi mốc thời gian
+            <input type="number" id="ly-shift" value="0" step="0.5" inputmode="decimal"> giây <span class="muted">(số âm là sớm hơn, dùng khi tệp nhạc và video lệch nhau)</span></label>
           <div class="row" style="flex-wrap:wrap">
             <button type="button" class="btn btn-primary" id="ly-sync">Khớp theo nhạc</button>
             <button type="button" class="btn" id="ly-save">Lưu</button>
@@ -132,13 +142,55 @@
           </div>
         </div>`;
       const zh = root.querySelector("#ly-zh"), vi = root.querySelector("#ly-vi"), info = root.querySelector("#ly-info");
-      const read = () => parse(zh.value, vi.value);
+      const shiftEl = root.querySelector("#ly-shift");
+      const read = () => {
+        const p = parse(zh.value, vi.value);
+        const d = parseFloat(shiftEl.value) || 0;
+        if (p.timed && d) p.lines.forEach((l) => { l.start = +Math.max(0, l.start + d).toFixed(2); l.end = +Math.max(l.start + 0.3, l.end + d).toFixed(2); });
+        return p;
+      };
       const show = () => {
-        const p = read();
-        info.textContent = p.lines.length ? `${p.lines.length} câu${p.timed ? " · đã có mốc thời gian từ tệp .lrc" : ""}` : "Chưa có câu nào có chữ Hán.";
+        const p = parse(zh.value, vi.value);
+        root.querySelector("#ly-shift-row").hidden = !p.timed;
+        info.textContent = p.lines.length ? `${p.lines.length} câu${p.timed ? " · đã có mốc thời gian" : ""}` : "Chưa có câu nào có chữ Hán.";
       };
       zh.oninput = vi.oninput = show;
       show();
+      if (window.MediaViews && MediaViews.hasServer) MediaViews.hasServer().then((ok) => { const a = root.querySelector("#ly-auto"); if (a) a.hidden = !ok; });
+      root.querySelector("#ly-file").onchange = async (e) => {
+        const f = e.target.files[0];
+        e.target.value = "";
+        if (!f) return;
+        if ((zh.value.trim() || vi.value.trim()) && !(await uiConfirm("Lời đang có trong hai ô sẽ được thay bằng lời model nghe được.", { title: "Thay lời hiện tại?", okText: "Thay" }))) return;
+        const box = root.querySelector("#ly-auto");
+        box.classList.add("busy");
+        box.querySelector("label").setAttribute("aria-disabled", "true");
+        box.querySelector("select").disabled = true;
+        const engine = root.querySelector("#ly-engine").value;
+        info.textContent = engine.startsWith("faster-whisper") ? "Đang nghe bài hát bằng Whisper, một bài 4 phút mất khoảng 5–10 phút…" : "Đang nghe bài hát…";
+        try {
+          const fd = new FormData();
+          fd.append("file", f);
+          fd.append("engine", engine);
+          const r = await fetch("/api/lyrics/transcribe", { method: "POST", body: fd });
+          const j = await r.json().catch(() => ({}));
+          if (!r.ok) throw new Error(j.detail || `Lỗi ${r.status}`);
+          if (!j.lines || !j.lines.length) throw new Error("Không nghe ra câu hát nào");
+          const ts = (t) => { const m = Math.floor(t / 60), x = (t - m * 60).toFixed(2).padStart(5, "0"); return `[${String(m).padStart(2, "0")}:${x}]`; };
+          zh.value = j.lines.map((l) => ts(l.start) + l.zh).join("\n");
+          vi.value = j.lines.map((l) => l.vi || "").join("\n");
+          shiftEl.value = "0";
+          show();
+          toast(`Đã nghe xong ${j.lines.length} câu. Đọc lại lời và bản dịch máy rồi bấm Lưu.`);
+        } catch (err) {
+          info.textContent = "";
+          toast("Không nghe được tệp này: " + err.message, { type: "error" });
+        } finally {
+          box.classList.remove("busy");
+          box.querySelector("label").removeAttribute("aria-disabled");
+          box.querySelector("select").disabled = false;
+        }
+      };
       root.querySelector("#ly-save").onclick = () => {
         const p = read();
         if (!p.lines.length) return toast("Chưa có câu nào có chữ Hán", { type: "error" });

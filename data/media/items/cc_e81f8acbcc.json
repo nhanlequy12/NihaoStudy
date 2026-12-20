@@ -27,8 +27,8 @@
   "asr_engine": "funasr-paraformer-zh",
   "translation_engine": "manual-claude",
   "subtitle_mode": "full",
-  "created_at": "2026-12-20T05:14:40+00:00",
-  "updated_at": "2026-12-20T05:14:40+00:00",
+  "created_at": "2026-12-20T09:12:59+00:00",
+  "updated_at": "2026-12-20T09:12:59+00:00",
   "stats": {
     "total_words": 340,
     "total_segments": 25,
@@ -37,15 +37,15 @@
     "pinyin_engine": "pypinyin+g2pW",
     "hsk_estimate": {
       "estimated_level": 5,
-      "coverage": 0.668,
+      "coverage": 0.674,
       "distribution": {
-        "1": 85,
+        "1": 84,
         "2": 22,
-        "3": 22,
+        "3": 23,
         "4": 48,
-        "5": 33,
+        "5": 34,
         "6": 7,
-        "7": 10
+        "7": 11
       }
     }
   },
@@ -1412,11 +1412,11 @@
       "id": 2,
       "start": 12.31,
       "end": 20.77,
-      "zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
-      "pinyin": "guǎng xī mǒu cān yín qǐ yè nán níng fēn bù jīng lǐ zhāng zhì qiáng gào sù jì zhě jīn nián guó qìng zhōng qiū jià qī qī jiān kè liú liàng yǔ qù nián xiāng bǐ lüè yǒu xià huá",
-      "pinyin_base": "guǎng xī mǒu cān yǐn qǐ yè nán níng fēn bù jīng lǐ zhāng zhì qiáng gào sù jì zhě jīn nián guó qìng zhōng qiū jià qī qī jiān kè liú liàng yǔ qù nián xiāng bǐ lüè yǒu xià huá",
+      "zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "pinyin": "guǎng xī mǒu cān yín qǐ yè nán níng zhī bù jīng lǐ zhāng zhì qiáng gào sù jì zhě jīn nián guó qìng zhōng qiū jià qī qī jiān kè liú liàng yǔ qù nián xiāng bǐ lüè yǒu xià huá",
+      "pinyin_base": "guǎng xī mǒu cān yǐn qǐ yè nán níng zhī bù jīng lǐ zhāng zhì qiáng gào sù jì zhě jīn nián guó qìng zhōng qiū jià qī qī jiān kè liú liàng yǔ qù nián xiāng bǐ lüè yǒu xià huá",
       "vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
-      "confidence": 0.935,
+      "confidence": 0.934,
       "low_confidence": false,
       "confidence_reasons": [],
       "bbox": null,
@@ -1447,7 +1447,7 @@
           "start": 12.31,
           "end": 12.75,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -1477,7 +1477,7 @@
           "start": 12.75,
           "end": 12.93,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -1531,7 +1531,7 @@
           "start": 12.93,
           "end": 13.65,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -1569,7 +1569,7 @@
           "start": 13.65,
           "end": 13.95,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -1583,14 +1583,14 @@
         },
         {
           "index": 42,
-          "hanzi": "分部",
-          "pinyin": "fēn bù",
-          "pinyin_base": "fēn bù",
+          "hanzi": "支部",
+          "pinyin": "zhī bù",
+          "pinyin_base": "zhī bù",
           "chars": [
             {
-              "char": "分",
-              "pinyin": "fēn",
-              "pinyin_base": "fēn",
+              "char": "支",
+              "pinyin": "zhī",
+              "pinyin_base": "zhī",
               "tone": 1,
               "tone_base": 1,
               "sandhi_rule": null
@@ -1607,15 +1607,15 @@
           "start": 13.95,
           "end": 14.25,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
-          "confidence": 0.965,
+          "confidence": 0.93,
           "low_confidence": false,
           "confidence_reasons": [],
-          "han_viet": "phân bộ",
-          "meaning_vi": "chi nhánh; phân mục; phân chia",
-          "meaning_en": "branch; subsection; to subdivide",
+          "han_viet": "chi bộ",
+          "meaning_vi": "chi nhánh, đặc biệt là chi nhánh cơ sở của một đảng chính trị",
+          "meaning_en": "branch, esp. grass root branches of a political party",
           "hsk_level": null,
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
@@ -1645,7 +1645,7 @@
           "start": 14.25,
           "end": 14.61,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -1691,7 +1691,7 @@
           "start": 14.61,
           "end": 15.15,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -1729,7 +1729,7 @@
           "start": 15.15,
           "end": 15.45,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -1767,7 +1767,7 @@
           "start": 15.45,
           "end": 15.87,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -1788,7 +1788,7 @@
           "start": 15.87,
           "end": 15.87,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": true,
           "confidence": 1.0,
@@ -1826,7 +1826,7 @@
           "start": 16.17,
           "end": 16.53,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -1864,7 +1864,7 @@
           "start": 16.53,
           "end": 16.99,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -1902,7 +1902,7 @@
           "start": 17.01,
           "end": 17.37,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -1940,7 +1940,7 @@
           "start": 17.37,
           "end": 17.67,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -1978,7 +1978,7 @@
           "start": 17.67,
           "end": 18.09,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -2024,7 +2024,7 @@
           "start": 18.37,
           "end": 18.93,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -2054,7 +2054,7 @@
           "start": 18.93,
           "end": 19.11,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -2092,7 +2092,7 @@
           "start": 19.11,
           "end": 19.47,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -2130,7 +2130,7 @@
           "start": 19.47,
           "end": 19.93,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 1.0,
@@ -2168,7 +2168,7 @@
           "start": 19.95,
           "end": 20.31,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -2206,7 +2206,7 @@
           "start": 20.31,
           "end": 20.77,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": false,
           "confidence": 0.93,
@@ -2227,7 +2227,7 @@
           "start": 20.77,
           "end": 20.77,
           "segment_id": 2,
-          "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+          "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
           "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
           "is_punct": true,
           "confidence": 1.0,
@@ -2245,9 +2245,9 @@
       "id": 3,
       "start": 21.39,
       "end": 28.25,
-      "zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
-      "pinyin": "dàn shì zài jìn jǐ ge yuè nèi de jié jià rì hái shì bǐ jiào lí xiǎng de dà gài yì tiān néng zuò ge wú bǎi duō rén liù bǎi rén ba",
-      "pinyin_base": "dàn shì zài jìn jǐ ge yuè nèi de jié jià rì hái shì bǐ jiào lǐ xiǎng de dà gài yī tiān néng zuò ge wǔ bǎi duō rén liù bǎi rén ba",
+      "zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
+      "pinyin": "dàn shì zài jìn jǐ ge yuè nèi jié jià rì hái shì bǐ jiào lí xiǎng de dà gài yì tiān néng zuò ge wú bǎi duō dào liù bǎi rén ba",
+      "pinyin_base": "dàn shì zài jìn jǐ ge yuè nèi jié jià rì hái shì bǐ jiào lǐ xiǎng de dà gài yī tiān néng zuò ge wǔ bǎi duō dào liù bǎi rén ba",
       "vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "confidence": 0.934,
       "low_confidence": false,
@@ -2280,7 +2280,7 @@
           "start": 21.39,
           "end": 21.87,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2310,7 +2310,7 @@
           "start": 22.07,
           "end": 22.31,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2364,7 +2364,7 @@
           "start": 22.37,
           "end": 23.55,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2394,7 +2394,7 @@
           "start": 23.59,
           "end": 23.83,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2408,33 +2408,24 @@
         },
         {
           "index": 64,
-          "hanzi": "的",
-          "pinyin": "de",
-          "pinyin_base": "de",
-          "chars": [
-            {
-              "char": "的",
-              "pinyin": "de",
-              "pinyin_base": "de",
-              "tone": 5,
-              "tone_base": 5,
-              "sandhi_rule": null
-            }
-          ],
-          "start": 23.91,
-          "end": 24.03,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 23.83,
+          "end": 23.83,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
-          "is_punct": false,
+          "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
           "confidence_reasons": [],
-          "han_viet": "đích",
-          "meaning_vi": "của (trợ từ sở hữu)",
-          "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
-          "hsk_level": 1,
-          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
         },
         {
           "index": 65,
@@ -2470,7 +2461,7 @@
           "start": 24.03,
           "end": 24.49,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2508,7 +2499,7 @@
           "start": 24.49,
           "end": 24.73,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2546,7 +2537,7 @@
           "start": 24.73,
           "end": 24.97,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2584,7 +2575,7 @@
           "start": 24.97,
           "end": 25.39,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2614,7 +2605,7 @@
           "start": 25.39,
           "end": 25.63,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2635,7 +2626,7 @@
           "start": 25.63,
           "end": 25.63,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": true,
           "confidence": 1.0,
@@ -2673,7 +2664,7 @@
           "start": 25.97,
           "end": 26.27,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2711,7 +2702,7 @@
           "start": 26.27,
           "end": 26.57,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2741,7 +2732,7 @@
           "start": 26.57,
           "end": 26.71,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2779,7 +2770,7 @@
           "start": 26.71,
           "end": 26.99,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2825,7 +2816,7 @@
           "start": 26.99,
           "end": 27.39,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2839,57 +2830,36 @@
         },
         {
           "index": 76,
-          "hanzi": "人",
-          "pinyin": "rén",
-          "pinyin_base": "rén",
+          "hanzi": "到",
+          "pinyin": "dào",
+          "pinyin_base": "dào",
           "chars": [
             {
-              "char": "人",
-              "pinyin": "rén",
-              "pinyin_base": "rén",
-              "tone": 2,
-              "tone_base": 2,
+              "char": "到",
+              "pinyin": "dào",
+              "pinyin_base": "dào",
+              "tone": 4,
+              "tone_base": 4,
               "sandhi_rule": null
             }
           ],
           "start": 27.39,
           "end": 27.53,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
-          "confidence": 0.93,
+          "confidence": 1.0,
           "low_confidence": false,
           "confidence_reasons": [],
-          "han_viet": "nhân",
-          "meaning_vi": "người",
-          "meaning_en": "person; people; CL:個|个[ge4],位[wei4],名[ming2]",
+          "han_viet": "đáo",
+          "meaning_vi": "đến, tới",
+          "meaning_en": "to reach; to arrive; to leave for; to go to; to (a place); until (a time); up to (a point); (verb complement indicating arriving at a place or reaching a point); considerate; thoughtful; thorough",
           "hsk_level": 1,
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
           "index": 77,
-          "hanzi": "、",
-          "pinyin": "",
-          "pinyin_base": "",
-          "chars": [],
-          "start": 27.53,
-          "end": 27.53,
-          "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
-          "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
-          "is_punct": true,
-          "confidence": 1.0,
-          "low_confidence": false,
-          "confidence_reasons": [],
-          "han_viet": "",
-          "meaning_vi": "",
-          "meaning_en": "",
-          "hsk_level": null,
-          "dict_source": ""
-        },
-        {
-          "index": 78,
           "hanzi": "六百人",
           "pinyin": "liù bǎi rén",
           "pinyin_base": "liù bǎi rén",
@@ -2922,7 +2892,7 @@
           "start": 27.53,
           "end": 28.01,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2935,7 +2905,7 @@
           "dict_source": ""
         },
         {
-          "index": 79,
+          "index": 78,
           "hanzi": "吧",
           "pinyin": "ba",
           "pinyin_base": "ba",
@@ -2952,7 +2922,7 @@
           "start": 28.01,
           "end": 28.25,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -2965,7 +2935,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 80,
+          "index": 79,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -2973,7 +2943,7 @@
           "start": 28.25,
           "end": 28.25,
           "segment_id": 3,
-          "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+          "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
           "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
           "is_punct": true,
           "confidence": 1.0,
@@ -3001,7 +2971,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 81,
+          "index": 80,
           "hanzi": "在",
           "pinyin": "zài",
           "pinyin_base": "zài",
@@ -3031,7 +3001,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 82,
+          "index": 81,
           "hanzi": "广西",
           "pinyin": "guǎng xī",
           "pinyin_base": "guǎng xī",
@@ -3069,7 +3039,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 83,
+          "index": 82,
           "hanzi": "南宁市",
           "pinyin": "nán níng shì",
           "pinyin_base": "nán níng shì",
@@ -3115,7 +3085,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 84,
+          "index": 83,
           "hanzi": "万象",
           "pinyin": "wàn xiàng",
           "pinyin_base": "wàn xiàng",
@@ -3153,7 +3123,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 85,
+          "index": 84,
           "hanzi": "城",
           "pinyin": "chéng",
           "pinyin_base": "chéng",
@@ -3183,7 +3153,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 86,
+          "index": 85,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -3204,7 +3174,7 @@
           "dict_source": ""
         },
         {
-          "index": 87,
+          "index": 86,
           "hanzi": "某",
           "pinyin": "mǒu",
           "pinyin_base": "mǒu",
@@ -3234,7 +3204,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 88,
+          "index": 87,
           "hanzi": "餐饮店",
           "pinyin": "cān yǐn diàn",
           "pinyin_base": "cān yǐn diàn",
@@ -3280,7 +3250,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 89,
+          "index": 88,
           "hanzi": "店长",
           "pinyin": "diàn zhǎng",
           "pinyin_base": "diàn zhǎng",
@@ -3318,7 +3288,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 90,
+          "index": 89,
           "hanzi": "张金宪",
           "pinyin": "zhāng jīn xiàn",
           "pinyin_base": "zhāng jīn xiàn",
@@ -3364,7 +3334,7 @@
           "dict_source": ""
         },
         {
-          "index": 91,
+          "index": 90,
           "hanzi": "告诉",
           "pinyin": "gào sù",
           "pinyin_base": "gào sù",
@@ -3402,7 +3372,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 92,
+          "index": 91,
           "hanzi": "记者",
           "pinyin": "jì zhě",
           "pinyin_base": "jì zhě",
@@ -3440,7 +3410,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 93,
+          "index": 92,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -3461,7 +3431,7 @@
           "dict_source": ""
         },
         {
-          "index": 94,
+          "index": 93,
           "hanzi": "国庆",
           "pinyin": "guó qìng",
           "pinyin_base": "guó qìng",
@@ -3499,7 +3469,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 95,
+          "index": 94,
           "hanzi": "中秋",
           "pinyin": "zhōng qiū",
           "pinyin_base": "zhōng qiū",
@@ -3537,7 +3507,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 96,
+          "index": 95,
           "hanzi": "假期",
           "pinyin": "jià qī",
           "pinyin_base": "jià qī",
@@ -3575,7 +3545,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 97,
+          "index": 96,
           "hanzi": "期间",
           "pinyin": "qī jiān",
           "pinyin_base": "qī jiān",
@@ -3613,7 +3583,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 98,
+          "index": 97,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -3649,7 +3619,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 99,
+          "index": 98,
           "hanzi": "餐厅",
           "pinyin": "cān tīng",
           "pinyin_base": "cān tīng",
@@ -3687,7 +3657,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 100,
+          "index": 99,
           "hanzi": "接待量",
           "pinyin": "jiē dài liàng",
           "pinyin_base": "jiē dài liàng",
@@ -3733,7 +3703,7 @@
           "dict_source": ""
         },
         {
-          "index": 101,
+          "index": 100,
           "hanzi": "创下",
           "pinyin": "chuàng xià",
           "pinyin_base": "chuàng xià",
@@ -3771,7 +3741,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 102,
+          "index": 101,
           "hanzi": "历史",
           "pinyin": "lì shǐ",
           "pinyin_base": "lì shǐ",
@@ -3809,7 +3779,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 103,
+          "index": 102,
           "hanzi": "新高",
           "pinyin": "xīn gāo",
           "pinyin_base": "xīn gāo",
@@ -3847,7 +3817,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 104,
+          "index": 103,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -3883,7 +3853,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 105,
+          "index": 104,
           "hanzi": "最高峰",
           "pinyin": "zuì gāo fēng",
           "pinyin_base": "zuì gāo fēng",
@@ -3929,7 +3899,7 @@
           "dict_source": ""
         },
         {
-          "index": 106,
+          "index": 105,
           "hanzi": "时",
           "pinyin": "shí",
           "pinyin_base": "shí",
@@ -3959,7 +3929,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 107,
+          "index": 106,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -3980,7 +3950,7 @@
           "dict_source": ""
         },
         {
-          "index": 108,
+          "index": 107,
           "hanzi": "顾客",
           "pinyin": "gù kè",
           "pinyin_base": "gù kè",
@@ -4018,7 +3988,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 109,
+          "index": 108,
           "hanzi": "要",
           "pinyin": "yào",
           "pinyin_base": "yào",
@@ -4048,7 +4018,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 110,
+          "index": 109,
           "hanzi": "在",
           "pinyin": "zài",
           "pinyin_base": "zài",
@@ -4078,7 +4048,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 111,
+          "index": 110,
           "hanzi": "店外",
           "pinyin": "diàn wài",
           "pinyin_base": "diàn wài",
@@ -4116,7 +4086,7 @@
           "dict_source": ""
         },
         {
-          "index": 112,
+          "index": 111,
           "hanzi": "排队",
           "pinyin": "pái duì",
           "pinyin_base": "pái duì",
@@ -4154,7 +4124,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 113,
+          "index": 112,
           "hanzi": "两个",
           "pinyin": "liǎng ge",
           "pinyin_base": "liǎng ge",
@@ -4192,7 +4162,7 @@
           "dict_source": ""
         },
         {
-          "index": 114,
+          "index": 113,
           "hanzi": "小时",
           "pinyin": "xiǎo shí",
           "pinyin_base": "xiǎo shí",
@@ -4230,7 +4200,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 115,
+          "index": 114,
           "hanzi": "才能",
           "pinyin": "cái néng",
           "pinyin_base": "cái néng",
@@ -4268,7 +4238,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 116,
+          "index": 115,
           "hanzi": "用餐",
           "pinyin": "yòng cān",
           "pinyin_base": "yòng cān",
@@ -4306,7 +4276,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 117,
+          "index": 116,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -4342,7 +4312,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 118,
+          "index": 117,
           "hanzi": "我们",
           "pinyin": "wǒ men",
           "pinyin_base": "wǒ men",
@@ -4380,7 +4350,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 119,
+          "index": 118,
           "hanzi": "二",
           "pinyin": "èr",
           "pinyin_base": "èr",
@@ -4410,7 +4380,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 120,
+          "index": 119,
           "hanzi": "、",
           "pinyin": "",
           "pinyin_base": "",
@@ -4431,7 +4401,7 @@
           "dict_source": ""
         },
         {
-          "index": 121,
+          "index": 120,
           "hanzi": "三",
           "pinyin": "sān",
           "pinyin_base": "sān",
@@ -4461,7 +4431,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 122,
+          "index": 121,
           "hanzi": "、",
           "pinyin": "",
           "pinyin_base": "",
@@ -4482,7 +4452,7 @@
           "dict_source": ""
         },
         {
-          "index": 123,
+          "index": 122,
           "hanzi": "四号",
           "pinyin": "sì hào",
           "pinyin_base": "sì hào",
@@ -4520,7 +4490,7 @@
           "dict_source": ""
         },
         {
-          "index": 124,
+          "index": 123,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -4550,7 +4520,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 125,
+          "index": 124,
           "hanzi": "时候",
           "pinyin": "shí hòu",
           "pinyin_base": "shí hòu",
@@ -4588,7 +4558,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 126,
+          "index": 125,
           "hanzi": "是",
           "pinyin": "shì",
           "pinyin_base": "shì",
@@ -4618,7 +4588,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 127,
+          "index": 126,
           "hanzi": "突破",
           "pinyin": "tū pò",
           "pinyin_base": "tū pò",
@@ -4656,7 +4626,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 128,
+          "index": 127,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -4686,7 +4656,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 129,
+          "index": 128,
           "hanzi": "历史",
           "pinyin": "lì shí",
           "pinyin_base": "lì shǐ",
@@ -4724,7 +4694,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 130,
+          "index": 129,
           "hanzi": "以来",
           "pinyin": "yǐ lái",
           "pinyin_base": "yǐ lái",
@@ -4762,7 +4732,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 131,
+          "index": 130,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -4792,7 +4762,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 132,
+          "index": 131,
           "hanzi": "一个",
           "pinyin": "yí ge",
           "pinyin_base": "yī ge",
@@ -4830,7 +4800,7 @@
           "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 133,
+          "index": 132,
           "hanzi": "新高",
           "pinyin": "xīn gāo",
           "pinyin_base": "xīn gāo",
@@ -4868,7 +4838,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 134,
+          "index": 133,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -4889,7 +4859,7 @@
           "dict_source": ""
         },
         {
-          "index": 135,
+          "index": 134,
           "hanzi": "连创",
           "pinyin": "lián chuàng",
           "pinyin_base": "lián chuàng",
@@ -4927,7 +4897,7 @@
           "dict_source": ""
         },
         {
-          "index": 136,
+          "index": 135,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -4957,7 +4927,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 137,
+          "index": 136,
           "hanzi": "三天",
           "pinyin": "sān tiān",
           "pinyin_base": "sān tiān",
@@ -4995,7 +4965,7 @@
           "dict_source": ""
         },
         {
-          "index": 138,
+          "index": 137,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -5025,7 +4995,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 139,
+          "index": 138,
           "hanzi": "一个",
           "pinyin": "yí ge",
           "pinyin_base": "yī ge",
@@ -5063,7 +5033,7 @@
           "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 140,
+          "index": 139,
           "hanzi": "新纪录",
           "pinyin": "xīn jì lù",
           "pinyin_base": "xīn jì lù",
@@ -5109,7 +5079,7 @@
           "dict_source": ""
         },
         {
-          "index": 141,
+          "index": 140,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -5145,7 +5115,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 142,
+          "index": 141,
           "hanzi": "比如说",
           "pinyin": "bǐ rú shuō",
           "pinyin_base": "bǐ rú shuō",
@@ -5191,7 +5161,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 143,
+          "index": 142,
           "hanzi": "我们",
           "pinyin": "wǒ men",
           "pinyin_base": "wǒ men",
@@ -5229,7 +5199,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 144,
+          "index": 143,
           "hanzi": "二号",
           "pinyin": "èr hào",
           "pinyin_base": "èr hào",
@@ -5267,7 +5237,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 145,
+          "index": 144,
           "hanzi": "的话",
           "pinyin": "de huà",
           "pinyin_base": "de huà",
@@ -5305,7 +5275,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 146,
+          "index": 145,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -5326,7 +5296,7 @@
           "dict_source": ""
         },
         {
-          "index": 147,
+          "index": 146,
           "hanzi": "是",
           "pinyin": "shì",
           "pinyin_base": "shì",
@@ -5356,7 +5326,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 148,
+          "index": 147,
           "hanzi": "我们",
           "pinyin": "wǒ men",
           "pinyin_base": "wǒ men",
@@ -5394,7 +5364,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 149,
+          "index": 148,
           "hanzi": "开业",
           "pinyin": "kāi yè",
           "pinyin_base": "kāi yè",
@@ -5432,7 +5402,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 150,
+          "index": 149,
           "hanzi": "八年",
           "pinyin": "bā nián",
           "pinyin_base": "bā nián",
@@ -5470,7 +5440,7 @@
           "dict_source": ""
         },
         {
-          "index": 151,
+          "index": 150,
           "hanzi": "以来",
           "pinyin": "yǐ lái",
           "pinyin_base": "yǐ lái",
@@ -5508,7 +5478,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 152,
+          "index": 151,
           "hanzi": "最高峰",
           "pinyin": "zuì gāo fēng",
           "pinyin_base": "zuì gāo fēng",
@@ -5554,7 +5524,7 @@
           "dict_source": ""
         },
         {
-          "index": 153,
+          "index": 152,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -5584,7 +5554,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 154,
+          "index": 153,
           "hanzi": "一个",
           "pinyin": "yí ge",
           "pinyin_base": "yī ge",
@@ -5622,7 +5592,7 @@
           "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 155,
+          "index": 154,
           "hanzi": "纪录",
           "pinyin": "jì lù",
           "pinyin_base": "jì lù",
@@ -5660,7 +5630,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 156,
+          "index": 155,
           "hanzi": "啊",
           "pinyin": "a",
           "pinyin_base": "a",
@@ -5690,7 +5660,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 157,
+          "index": 156,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -5716,20 +5686,20 @@
       "id": 9,
       "start": 57.38,
       "end": 60.3,
-      "zh": "客流量达到了一千四百五十人。",
-      "pinyin": "kè liú liàng dá dào le yī qiān sì bái wǔ shí rén",
-      "pinyin_base": "kè liú liàng dá dào le yī qiān sì bǎi wǔ shí rén",
+      "zh": "客流的话达到了一千四百五十人。",
+      "pinyin": "kè liú de huà dá dào le yì qiān sì bái wǔ shí rén",
+      "pinyin_base": "kè liú de huà dá dào le yī qiān sì bǎi wǔ shí rén",
       "vi": "lượng khách đạt 1.450 người.",
-      "confidence": 0.934,
+      "confidence": 0.935,
       "low_confidence": false,
       "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
-          "index": 158,
-          "hanzi": "客流量",
-          "pinyin": "kè liú liàng",
-          "pinyin_base": "kè liú liàng",
+          "index": 157,
+          "hanzi": "客流",
+          "pinyin": "kè liú",
+          "pinyin_base": "kè liú",
           "chars": [
             {
               "char": "客",
@@ -5746,30 +5716,60 @@
               "tone": 2,
               "tone_base": 2,
               "sandhi_rule": null
+            }
+          ],
+          "start": 57.38,
+          "end": 57.7,
+          "segment_id": 9,
+          "sentence_zh": "客流的话达到了一千四百五十人。",
+          "sentence_vi": "lượng khách đạt 1.450 người.",
+          "is_punct": false,
+          "confidence": 0.93,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "khách lưu",
+          "meaning_vi": "lưu lượng hành khách; lưu lượng khách hàng",
+          "meaning_en": "passenger flow; customer flow",
+          "hsk_level": 7,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 158,
+          "hanzi": "的话",
+          "pinyin": "de huà",
+          "pinyin_base": "de huà",
+          "chars": [
+            {
+              "char": "的",
+              "pinyin": "de",
+              "pinyin_base": "de",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
             },
             {
-              "char": "量",
-              "pinyin": "liàng",
-              "pinyin_base": "liàng",
+              "char": "话",
+              "pinyin": "huà",
+              "pinyin_base": "huà",
               "tone": 4,
               "tone_base": 4,
               "sandhi_rule": null
             }
           ],
-          "start": 57.38,
+          "start": 57.7,
           "end": 57.899,
           "segment_id": 9,
-          "sentence_zh": "客流量达到了一千四百五十人。",
+          "sentence_zh": "客流的话达到了一千四百五十人。",
           "sentence_vi": "lượng khách đạt 1.450 người.",
           "is_punct": false,
-          "confidence": 0.953,
+          "confidence": 0.965,
           "low_confidence": false,
           "confidence_reasons": [],
-          "han_viet": "khách lưu lượng",
-          "meaning_vi": "",
-          "meaning_en": "",
-          "hsk_level": null,
-          "dict_source": ""
+          "han_viet": "đích thoại",
+          "meaning_vi": "nếu … thì (đặt cuối vế điều kiện)",
+          "meaning_en": "if (coming after a conditional clause)",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
           "index": 159,
@@ -5797,7 +5797,7 @@
           "start": 57.899,
           "end": 58.36,
           "segment_id": 9,
-          "sentence_zh": "客流量达到了一千四百五十人。",
+          "sentence_zh": "客流的话达到了一千四百五十人。",
           "sentence_vi": "lượng khách đạt 1.450 người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -5827,7 +5827,7 @@
           "start": 58.36,
           "end": 58.6,
           "segment_id": 9,
-          "sentence_zh": "客流量达到了一千四百五十人。",
+          "sentence_zh": "客流的话达到了一千四百五十人。",
           "sentence_vi": "lượng khách đạt 1.450 người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -5842,16 +5842,16 @@
         {
           "index": 161,
           "hanzi": "一千",
-          "pinyin": "yī qiān",
+          "pinyin": "yì qiān",
           "pinyin_base": "yī qiān",
           "chars": [
             {
               "char": "一",
-              "pinyin": "yī",
+              "pinyin": "yì",
               "pinyin_base": "yī",
-              "tone": 1,
+              "tone": 4,
               "tone_base": 1,
-              "sandhi_rule": null
+              "sandhi_rule": "yi_before_tone123"
             },
             {
               "char": "千",
@@ -5865,7 +5865,7 @@
           "start": 58.8,
           "end": 59.24,
           "segment_id": 9,
-          "sentence_zh": "客流量达到了一千四百五十人。",
+          "sentence_zh": "客流的话达到了一千四百五十人。",
           "sentence_vi": "lượng khách đạt 1.450 người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -5919,7 +5919,7 @@
           "start": 59.28,
           "end": 60.06,
           "segment_id": 9,
-          "sentence_zh": "客流量达到了一千四百五十人。",
+          "sentence_zh": "客流的话达到了一千四百五十人。",
           "sentence_vi": "lượng khách đạt 1.450 người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -5949,7 +5949,7 @@
           "start": 60.06,
           "end": 60.3,
           "segment_id": 9,
-          "sentence_zh": "客流量达到了一千四百五十人。",
+          "sentence_zh": "客流的话达到了一千四百五十人。",
           "sentence_vi": "lượng khách đạt 1.450 người.",
           "is_punct": false,
           "confidence": 0.93,
@@ -5970,7 +5970,7 @@
           "start": 60.3,
           "end": 60.3,
           "segment_id": 9,
-          "sentence_zh": "客流量达到了一千四百五十人。",
+          "sentence_zh": "客流的话达到了一千四百五十人。",
           "sentence_vi": "lượng khách đạt 1.450 người.",
           "is_punct": true,
           "confidence": 1.0,
@@ -8516,11 +8516,11 @@
       "id": 15,
       "start": 86.01,
       "end": 92.93,
-      "zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "pinyin": "duì zhè jǐ tiān de shēng yì yì zhí dōu wéi chí de hái bú cuò a yí ge wǎn shàng dà gài ké yǐ mài ge yī bǎi duō zhī ba",
+      "zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "pinyin": "duì zhè jǐ tiān de shēng yì yì zhí dōu wéi chí de hái bú cuò a yí ge wǎn shàng dà gài ké yǐ mài ge yì bǎi duō zhī ba",
       "pinyin_base": "duì zhè jǐ tiān de shēng yì yī zhí dōu wéi chí de hái bù cuò a yī ge wǎn shàng dà gài kě yǐ mài ge yī bǎi duō zhī ba",
-      "vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
-      "confidence": 0.934,
+      "vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
+      "confidence": 0.935,
       "low_confidence": false,
       "confidence_reasons": [],
       "bbox": null,
@@ -8543,8 +8543,8 @@
           "start": 86.01,
           "end": 86.21,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -8564,8 +8564,8 @@
           "start": 86.21,
           "end": 86.21,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -8594,8 +8594,8 @@
           "start": 86.21,
           "end": 86.35,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -8632,8 +8632,8 @@
           "start": 86.35,
           "end": 86.65,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -8662,8 +8662,8 @@
           "start": 86.65,
           "end": 86.77,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -8700,8 +8700,8 @@
           "start": 86.77,
           "end": 86.99,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -8738,8 +8738,8 @@
           "start": 86.99,
           "end": 87.25,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -8768,8 +8768,8 @@
           "start": 87.25,
           "end": 87.49,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -8806,8 +8806,8 @@
           "start": 87.73,
           "end": 87.99,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -8836,8 +8836,8 @@
           "start": 87.99,
           "end": 88.11,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 1.0,
           "low_confidence": false,
@@ -8866,8 +8866,8 @@
           "start": 88.11,
           "end": 88.23,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -8904,8 +8904,8 @@
           "start": 88.23,
           "end": 88.69,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -8934,8 +8934,8 @@
           "start": 89.13,
           "end": 89.37,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -8955,8 +8955,8 @@
           "start": 89.37,
           "end": 89.37,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -8993,8 +8993,8 @@
           "start": 89.49,
           "end": 89.77,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -9031,8 +9031,8 @@
           "start": 89.77,
           "end": 90.09,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -9069,8 +9069,8 @@
           "start": 90.09,
           "end": 90.45,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -9107,8 +9107,8 @@
           "start": 90.45,
           "end": 90.77,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -9145,8 +9145,8 @@
           "start": 90.77,
           "end": 91.27,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -9159,17 +9159,17 @@
         },
         {
           "index": 255,
-          "hanzi": "一百多只",
-          "pinyin": "yī bǎi duō zhī",
+          "hanzi": "一百多支",
+          "pinyin": "yì bǎi duō zhī",
           "pinyin_base": "yī bǎi duō zhī",
           "chars": [
             {
               "char": "一",
-              "pinyin": "yī",
+              "pinyin": "yì",
               "pinyin_base": "yī",
-              "tone": 1,
+              "tone": 4,
               "tone_base": 1,
-              "sandhi_rule": null
+              "sandhi_rule": "yi_before_tone123"
             },
             {
               "char": "百",
@@ -9188,7 +9188,7 @@
               "sandhi_rule": null
             },
             {
-              "char": "只",
+              "char": "支",
               "pinyin": "zhī",
               "pinyin_base": "zhī",
               "tone": 1,
@@ -9199,13 +9199,13 @@
           "start": 91.63,
           "end": 92.69,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
-          "confidence": 0.93,
+          "confidence": 0.948,
           "low_confidence": false,
           "confidence_reasons": [],
-          "han_viet": "nhất bách đa chỉ",
+          "han_viet": "nhất bách đa chi",
           "meaning_vi": "",
           "meaning_en": "",
           "hsk_level": null,
@@ -9229,8 +9229,8 @@
           "start": 92.69,
           "end": 92.93,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -9250,8 +9250,8 @@
           "start": 92.93,
           "end": 92.93,
           "segment_id": 15,
-          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+          "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+          "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -11449,52 +11449,44 @@
       "id": 20,
       "start": 115.05,
       "end": 120.51,
-      "zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "pinyin": "cān hòu gù kè shí zài chī bù wán fú wù yuán huì tí xǐng gù kè bǎ shèng yú de cài yáo dǎ bāo dài zǒu",
-      "pinyin_base": "cān hòu gù kè shí zài chī bù wán fú wù yuán huì tí xǐng gù kè bǎ shèng yú de cài yáo dǎ bāo dài zǒu",
-      "vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
-      "confidence": 0.935,
+      "zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "pinyin": "rú gù kè shí zài chī bù wán fú wù yuán huì tí xǐng gù kè bǎ shèng yú de cài yáo dǎ bāo dài zǒu",
+      "pinyin_base": "rú gù kè shí zài chī bù wán fú wù yuán huì tí xǐng gù kè bǎ shèng yú de cài yáo dǎ bāo dài zǒu",
+      "vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "confidence": 0.938,
       "low_confidence": false,
       "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
           "index": 320,
-          "hanzi": "餐后",
-          "pinyin": "cān hòu",
-          "pinyin_base": "cān hòu",
+          "hanzi": "如",
+          "pinyin": "rú",
+          "pinyin_base": "rú",
           "chars": [
             {
-              "char": "餐",
-              "pinyin": "cān",
-              "pinyin_base": "cān",
-              "tone": 1,
-              "tone_base": 1,
-              "sandhi_rule": null
-            },
-            {
-              "char": "后",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "char": "如",
+              "pinyin": "rú",
+              "pinyin_base": "rú",
+              "tone": 2,
+              "tone_base": 2,
               "sandhi_rule": null
             }
           ],
           "start": 115.05,
           "end": 115.25,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
-          "confidence": 0.965,
+          "confidence": 1.0,
           "low_confidence": false,
           "confidence_reasons": [],
-          "han_viet": "xan hậu",
-          "meaning_vi": "",
-          "meaning_en": "",
-          "hsk_level": null,
-          "dict_source": ""
+          "han_viet": "như",
+          "meaning_vi": "như, giống như; ví như; nếu (văn viết)",
+          "meaning_en": "as; as if; such as",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
           "index": 321,
@@ -11522,8 +11514,8 @@
           "start": 115.25,
           "end": 115.67,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -11560,8 +11552,8 @@
           "start": 115.67,
           "end": 116.09,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.965,
           "low_confidence": false,
@@ -11606,8 +11598,8 @@
           "start": 116.09,
           "end": 116.69,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -11627,8 +11619,8 @@
           "start": 116.69,
           "end": 116.69,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -11673,8 +11665,8 @@
           "start": 116.93,
           "end": 117.47,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -11703,8 +11695,8 @@
           "start": 117.47,
           "end": 117.65,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -11741,8 +11733,8 @@
           "start": 117.65,
           "end": 118.01,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -11779,8 +11771,8 @@
           "start": 118.01,
           "end": 118.429,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -11809,8 +11801,8 @@
           "start": 118.429,
           "end": 118.67,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -11847,8 +11839,8 @@
           "start": 118.67,
           "end": 118.97,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -11877,8 +11869,8 @@
           "start": 118.97,
           "end": 119.15,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -11915,8 +11907,8 @@
           "start": 119.15,
           "end": 119.59,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -11961,8 +11953,8 @@
           "start": 119.63,
           "end": 120.27,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -11991,8 +11983,8 @@
           "start": 120.27,
           "end": 120.51,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12012,8 +12004,8 @@
           "start": 120.51,
           "end": 120.51,
           "segment_id": 20,
-          "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-          "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+          "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+          "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -15638,7 +15630,7 @@
       "start": 12.31,
       "end": 12.75,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -15668,7 +15660,7 @@
       "start": 12.75,
       "end": 12.93,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -15722,7 +15714,7 @@
       "start": 12.93,
       "end": 13.65,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -15760,7 +15752,7 @@
       "start": 13.65,
       "end": 13.95,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -15774,14 +15766,14 @@
     },
     {
       "index": 42,
-      "hanzi": "分部",
-      "pinyin": "fēn bù",
-      "pinyin_base": "fēn bù",
+      "hanzi": "支部",
+      "pinyin": "zhī bù",
+      "pinyin_base": "zhī bù",
       "chars": [
         {
-          "char": "分",
-          "pinyin": "fēn",
-          "pinyin_base": "fēn",
+          "char": "支",
+          "pinyin": "zhī",
+          "pinyin_base": "zhī",
           "tone": 1,
           "tone_base": 1,
           "sandhi_rule": null
@@ -15798,15 +15790,15 @@
       "start": 13.95,
       "end": 14.25,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
-      "confidence": 0.965,
+      "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
-      "han_viet": "phân bộ",
-      "meaning_vi": "chi nhánh; phân mục; phân chia",
-      "meaning_en": "branch; subsection; to subdivide",
+      "han_viet": "chi bộ",
+      "meaning_vi": "chi nhánh, đặc biệt là chi nhánh cơ sở của một đảng chính trị",
+      "meaning_en": "branch, esp. grass root branches of a political party",
       "hsk_level": null,
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
@@ -15836,7 +15828,7 @@
       "start": 14.25,
       "end": 14.61,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -15882,7 +15874,7 @@
       "start": 14.61,
       "end": 15.15,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -15920,7 +15912,7 @@
       "start": 15.15,
       "end": 15.45,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -15958,7 +15950,7 @@
       "start": 15.45,
       "end": 15.87,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -15979,7 +15971,7 @@
       "start": 15.87,
       "end": 15.87,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": true,
       "confidence": 1.0,
@@ -16017,7 +16009,7 @@
       "start": 16.17,
       "end": 16.53,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -16055,7 +16047,7 @@
       "start": 16.53,
       "end": 16.99,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -16093,7 +16085,7 @@
       "start": 17.01,
       "end": 17.37,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -16131,7 +16123,7 @@
       "start": 17.37,
       "end": 17.67,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -16169,7 +16161,7 @@
       "start": 17.67,
       "end": 18.09,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -16215,7 +16207,7 @@
       "start": 18.37,
       "end": 18.93,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -16245,7 +16237,7 @@
       "start": 18.93,
       "end": 19.11,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -16283,7 +16275,7 @@
       "start": 19.11,
       "end": 19.47,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -16321,7 +16313,7 @@
       "start": 19.47,
       "end": 19.93,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 1.0,
@@ -16359,7 +16351,7 @@
       "start": 19.95,
       "end": 20.31,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -16397,7 +16389,7 @@
       "start": 20.31,
       "end": 20.77,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": false,
       "confidence": 0.93,
@@ -16418,7 +16410,7 @@
       "start": 20.77,
       "end": 20.77,
       "segment_id": 2,
-      "sentence_zh": "广西某餐饮企业南宁分部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
+      "sentence_zh": "广西某餐饮企业南宁支部经理张志强告诉记者，今年国庆中秋假期期间客流量与去年相比略有下滑，",
       "sentence_vi": "Trương Chí Cường, quản lý chi nhánh Nam Ninh của một doanh nghiệp ăn uống Quảng Tây, cho biết lượng khách dịp lễ năm nay giảm nhẹ so với năm ngoái,",
       "is_punct": true,
       "confidence": 1.0,
@@ -16456,7 +16448,7 @@
       "start": 21.39,
       "end": 21.87,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -16486,7 +16478,7 @@
       "start": 22.07,
       "end": 22.31,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -16540,7 +16532,7 @@
       "start": 22.37,
       "end": 23.55,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -16570,7 +16562,7 @@
       "start": 23.59,
       "end": 23.83,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -16584,33 +16576,24 @@
     },
     {
       "index": 64,
-      "hanzi": "的",
-      "pinyin": "de",
-      "pinyin_base": "de",
-      "chars": [
-        {
-          "char": "的",
-          "pinyin": "de",
-          "pinyin_base": "de",
-          "tone": 5,
-          "tone_base": 5,
-          "sandhi_rule": null
-        }
-      ],
-      "start": 23.91,
-      "end": 24.03,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 23.83,
+      "end": 23.83,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
-      "is_punct": false,
+      "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
       "confidence_reasons": [],
-      "han_viet": "đích",
-      "meaning_vi": "của (trợ từ sở hữu)",
-      "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
-      "hsk_level": 1,
-      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
     },
     {
       "index": 65,
@@ -16646,7 +16629,7 @@
       "start": 24.03,
       "end": 24.49,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -16684,7 +16667,7 @@
       "start": 24.49,
       "end": 24.73,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -16722,7 +16705,7 @@
       "start": 24.73,
       "end": 24.97,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -16760,7 +16743,7 @@
       "start": 24.97,
       "end": 25.39,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -16790,7 +16773,7 @@
       "start": 25.39,
       "end": 25.63,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -16811,7 +16794,7 @@
       "start": 25.63,
       "end": 25.63,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": true,
       "confidence": 1.0,
@@ -16849,7 +16832,7 @@
       "start": 25.97,
       "end": 26.27,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -16887,7 +16870,7 @@
       "start": 26.27,
       "end": 26.57,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -16917,7 +16900,7 @@
       "start": 26.57,
       "end": 26.71,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -16955,7 +16938,7 @@
       "start": 26.71,
       "end": 26.99,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -17001,7 +16984,7 @@
       "start": 26.99,
       "end": 27.39,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -17015,57 +16998,36 @@
     },
     {
       "index": 76,
-      "hanzi": "人",
-      "pinyin": "rén",
-      "pinyin_base": "rén",
+      "hanzi": "到",
+      "pinyin": "dào",
+      "pinyin_base": "dào",
       "chars": [
         {
-          "char": "人",
-          "pinyin": "rén",
-          "pinyin_base": "rén",
-          "tone": 2,
-          "tone_base": 2,
+          "char": "到",
+          "pinyin": "dào",
+          "pinyin_base": "dào",
+          "tone": 4,
+          "tone_base": 4,
           "sandhi_rule": null
         }
       ],
       "start": 27.39,
       "end": 27.53,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
-      "confidence": 0.93,
+      "confidence": 1.0,
       "low_confidence": false,
       "confidence_reasons": [],
-      "han_viet": "nhân",
-      "meaning_vi": "người",
-      "meaning_en": "person; people; CL:個|个[ge4],位[wei4],名[ming2]",
+      "han_viet": "đáo",
+      "meaning_vi": "đến, tới",
+      "meaning_en": "to reach; to arrive; to leave for; to go to; to (a place); until (a time); up to (a point); (verb complement indicating arriving at a place or reaching a point); considerate; thoughtful; thorough",
       "hsk_level": 1,
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
       "index": 77,
-      "hanzi": "、",
-      "pinyin": "",
-      "pinyin_base": "",
-      "chars": [],
-      "start": 27.53,
-      "end": 27.53,
-      "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
-      "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
-      "is_punct": true,
-      "confidence": 1.0,
-      "low_confidence": false,
-      "confidence_reasons": [],
-      "han_viet": "",
-      "meaning_vi": "",
-      "meaning_en": "",
-      "hsk_level": null,
-      "dict_source": ""
-    },
-    {
-      "index": 78,
       "hanzi": "六百人",
       "pinyin": "liù bǎi rén",
       "pinyin_base": "liù bǎi rén",
@@ -17098,7 +17060,7 @@
       "start": 27.53,
       "end": 28.01,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -17111,7 +17073,7 @@
       "dict_source": ""
     },
     {
-      "index": 79,
+      "index": 78,
       "hanzi": "吧",
       "pinyin": "ba",
       "pinyin_base": "ba",
@@ -17128,7 +17090,7 @@
       "start": 28.01,
       "end": 28.25,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -17141,7 +17103,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 80,
+      "index": 79,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -17149,7 +17111,7 @@
       "start": 28.25,
       "end": 28.25,
       "segment_id": 3,
-      "sentence_zh": "但是在近几个月内的节假日还是比较理想的，大概一天能坐个五百多人、六百人吧。",
+      "sentence_zh": "但是在近几个月内，节假日还是比较理想的，大概一天能坐个五百多到六百人吧。",
       "sentence_vi": "nhưng các ngày lễ mấy tháng gần đây vẫn khá ổn, mỗi ngày phục vụ khoảng năm, sáu trăm người.",
       "is_punct": true,
       "confidence": 1.0,
@@ -17162,7 +17124,7 @@
       "dict_source": ""
     },
     {
-      "index": 81,
+      "index": 80,
       "hanzi": "在",
       "pinyin": "zài",
       "pinyin_base": "zài",
@@ -17192,7 +17154,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 82,
+      "index": 81,
       "hanzi": "广西",
       "pinyin": "guǎng xī",
       "pinyin_base": "guǎng xī",
@@ -17230,7 +17192,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 83,
+      "index": 82,
       "hanzi": "南宁市",
       "pinyin": "nán níng shì",
       "pinyin_base": "nán níng shì",
@@ -17276,7 +17238,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 84,
+      "index": 83,
       "hanzi": "万象",
       "pinyin": "wàn xiàng",
       "pinyin_base": "wàn xiàng",
@@ -17314,7 +17276,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 85,
+      "index": 84,
       "hanzi": "城",
       "pinyin": "chéng",
       "pinyin_base": "chéng",
@@ -17344,7 +17306,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 86,
+      "index": 85,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -17365,7 +17327,7 @@
       "dict_source": ""
     },
     {
-      "index": 87,
+      "index": 86,
       "hanzi": "某",
       "pinyin": "mǒu",
       "pinyin_base": "mǒu",
@@ -17395,7 +17357,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 88,
+      "index": 87,
       "hanzi": "餐饮店",
       "pinyin": "cān yǐn diàn",
       "pinyin_base": "cān yǐn diàn",
@@ -17441,7 +17403,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 89,
+      "index": 88,
       "hanzi": "店长",
       "pinyin": "diàn zhǎng",
       "pinyin_base": "diàn zhǎng",
@@ -17479,7 +17441,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 90,
+      "index": 89,
       "hanzi": "张金宪",
       "pinyin": "zhāng jīn xiàn",
       "pinyin_base": "zhāng jīn xiàn",
@@ -17525,7 +17487,7 @@
       "dict_source": ""
     },
     {
-      "index": 91,
+      "index": 90,
       "hanzi": "告诉",
       "pinyin": "gào sù",
       "pinyin_base": "gào sù",
@@ -17563,7 +17525,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 92,
+      "index": 91,
       "hanzi": "记者",
       "pinyin": "jì zhě",
       "pinyin_base": "jì zhě",
@@ -17601,7 +17563,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 93,
+      "index": 92,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -17622,7 +17584,7 @@
       "dict_source": ""
     },
     {
-      "index": 94,
+      "index": 93,
       "hanzi": "国庆",
       "pinyin": "guó qìng",
       "pinyin_base": "guó qìng",
@@ -17660,7 +17622,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 95,
+      "index": 94,
       "hanzi": "中秋",
       "pinyin": "zhōng qiū",
       "pinyin_base": "zhōng qiū",
@@ -17698,7 +17660,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 96,
+      "index": 95,
       "hanzi": "假期",
       "pinyin": "jià qī",
       "pinyin_base": "jià qī",
@@ -17736,7 +17698,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 97,
+      "index": 96,
       "hanzi": "期间",
       "pinyin": "qī jiān",
       "pinyin_base": "qī jiān",
@@ -17774,7 +17736,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 98,
+      "index": 97,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -17795,7 +17757,7 @@
       "dict_source": ""
     },
     {
-      "index": 99,
+      "index": 98,
       "hanzi": "餐厅",
       "pinyin": "cān tīng",
       "pinyin_base": "cān tīng",
@@ -17833,7 +17795,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 100,
+      "index": 99,
       "hanzi": "接待量",
       "pinyin": "jiē dài liàng",
       "pinyin_base": "jiē dài liàng",
@@ -17879,7 +17841,7 @@
       "dict_source": ""
     },
     {
-      "index": 101,
+      "index": 100,
       "hanzi": "创下",
       "pinyin": "chuàng xià",
       "pinyin_base": "chuàng xià",
@@ -17917,7 +17879,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 102,
+      "index": 101,
       "hanzi": "历史",
       "pinyin": "lì shǐ",
       "pinyin_base": "lì shǐ",
@@ -17955,7 +17917,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 103,
+      "index": 102,
       "hanzi": "新高",
       "pinyin": "xīn gāo",
       "pinyin_base": "xīn gāo",
@@ -17993,7 +17955,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 104,
+      "index": 103,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -18014,7 +17976,7 @@
       "dict_source": ""
     },
     {
-      "index": 105,
+      "index": 104,
       "hanzi": "最高峰",
       "pinyin": "zuì gāo fēng",
       "pinyin_base": "zuì gāo fēng",
@@ -18060,7 +18022,7 @@
       "dict_source": ""
     },
     {
-      "index": 106,
+      "index": 105,
       "hanzi": "时",
       "pinyin": "shí",
       "pinyin_base": "shí",
@@ -18090,7 +18052,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 107,
+      "index": 106,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -18111,7 +18073,7 @@
       "dict_source": ""
     },
     {
-      "index": 108,
+      "index": 107,
       "hanzi": "顾客",
       "pinyin": "gù kè",
       "pinyin_base": "gù kè",
@@ -18149,7 +18111,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 109,
+      "index": 108,
       "hanzi": "要",
       "pinyin": "yào",
       "pinyin_base": "yào",
@@ -18179,7 +18141,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 110,
+      "index": 109,
       "hanzi": "在",
       "pinyin": "zài",
       "pinyin_base": "zài",
@@ -18209,7 +18171,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 111,
+      "index": 110,
       "hanzi": "店外",
       "pinyin": "diàn wài",
       "pinyin_base": "diàn wài",
@@ -18247,7 +18209,7 @@
       "dict_source": ""
     },
     {
-      "index": 112,
+      "index": 111,
       "hanzi": "排队",
       "pinyin": "pái duì",
       "pinyin_base": "pái duì",
@@ -18285,7 +18247,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 113,
+      "index": 112,
       "hanzi": "两个",
       "pinyin": "liǎng ge",
       "pinyin_base": "liǎng ge",
@@ -18323,7 +18285,7 @@
       "dict_source": ""
     },
     {
-      "index": 114,
+      "index": 113,
       "hanzi": "小时",
       "pinyin": "xiǎo shí",
       "pinyin_base": "xiǎo shí",
@@ -18361,7 +18323,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 115,
+      "index": 114,
       "hanzi": "才能",
       "pinyin": "cái néng",
       "pinyin_base": "cái néng",
@@ -18399,7 +18361,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 116,
+      "index": 115,
       "hanzi": "用餐",
       "pinyin": "yòng cān",
       "pinyin_base": "yòng cān",
@@ -18437,7 +18399,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 117,
+      "index": 116,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -18458,7 +18420,7 @@
       "dict_source": ""
     },
     {
-      "index": 118,
+      "index": 117,
       "hanzi": "我们",
       "pinyin": "wǒ men",
       "pinyin_base": "wǒ men",
@@ -18496,7 +18458,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 119,
+      "index": 118,
       "hanzi": "二",
       "pinyin": "èr",
       "pinyin_base": "èr",
@@ -18526,7 +18488,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 120,
+      "index": 119,
       "hanzi": "、",
       "pinyin": "",
       "pinyin_base": "",
@@ -18547,7 +18509,7 @@
       "dict_source": ""
     },
     {
-      "index": 121,
+      "index": 120,
       "hanzi": "三",
       "pinyin": "sān",
       "pinyin_base": "sān",
@@ -18577,7 +18539,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 122,
+      "index": 121,
       "hanzi": "、",
       "pinyin": "",
       "pinyin_base": "",
@@ -18598,7 +18560,7 @@
       "dict_source": ""
     },
     {
-      "index": 123,
+      "index": 122,
       "hanzi": "四号",
       "pinyin": "sì hào",
       "pinyin_base": "sì hào",
@@ -18636,7 +18598,7 @@
       "dict_source": ""
     },
     {
-      "index": 124,
+      "index": 123,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -18666,7 +18628,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 125,
+      "index": 124,
       "hanzi": "时候",
       "pinyin": "shí hòu",
       "pinyin_base": "shí hòu",
@@ -18704,7 +18666,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 126,
+      "index": 125,
       "hanzi": "是",
       "pinyin": "shì",
       "pinyin_base": "shì",
@@ -18734,7 +18696,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 127,
+      "index": 126,
       "hanzi": "突破",
       "pinyin": "tū pò",
       "pinyin_base": "tū pò",
@@ -18772,7 +18734,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 128,
+      "index": 127,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -18802,7 +18764,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 129,
+      "index": 128,
       "hanzi": "历史",
       "pinyin": "lì shí",
       "pinyin_base": "lì shǐ",
@@ -18840,7 +18802,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 130,
+      "index": 129,
       "hanzi": "以来",
       "pinyin": "yǐ lái",
       "pinyin_base": "yǐ lái",
@@ -18878,7 +18840,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 131,
+      "index": 130,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -18908,7 +18870,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 132,
+      "index": 131,
       "hanzi": "一个",
       "pinyin": "yí ge",
       "pinyin_base": "yī ge",
@@ -18946,7 +18908,7 @@
       "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 133,
+      "index": 132,
       "hanzi": "新高",
       "pinyin": "xīn gāo",
       "pinyin_base": "xīn gāo",
@@ -18984,7 +18946,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 134,
+      "index": 133,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -19005,7 +18967,7 @@
       "dict_source": ""
     },
     {
-      "index": 135,
+      "index": 134,
       "hanzi": "连创",
       "pinyin": "lián chuàng",
       "pinyin_base": "lián chuàng",
@@ -19043,7 +19005,7 @@
       "dict_source": ""
     },
     {
-      "index": 136,
+      "index": 135,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -19073,7 +19035,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 137,
+      "index": 136,
       "hanzi": "三天",
       "pinyin": "sān tiān",
       "pinyin_base": "sān tiān",
@@ -19111,7 +19073,7 @@
       "dict_source": ""
     },
     {
-      "index": 138,
+      "index": 137,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -19141,7 +19103,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 139,
+      "index": 138,
       "hanzi": "一个",
       "pinyin": "yí ge",
       "pinyin_base": "yī ge",
@@ -19179,7 +19141,7 @@
       "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 140,
+      "index": 139,
       "hanzi": "新纪录",
       "pinyin": "xīn jì lù",
       "pinyin_base": "xīn jì lù",
@@ -19225,7 +19187,7 @@
       "dict_source": ""
     },
     {
-      "index": 141,
+      "index": 140,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -19246,7 +19208,7 @@
       "dict_source": ""
     },
     {
-      "index": 142,
+      "index": 141,
       "hanzi": "比如说",
       "pinyin": "bǐ rú shuō",
       "pinyin_base": "bǐ rú shuō",
@@ -19292,7 +19254,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 143,
+      "index": 142,
       "hanzi": "我们",
       "pinyin": "wǒ men",
       "pinyin_base": "wǒ men",
@@ -19330,7 +19292,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 144,
+      "index": 143,
       "hanzi": "二号",
       "pinyin": "èr hào",
       "pinyin_base": "èr hào",
@@ -19368,7 +19330,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 145,
+      "index": 144,
       "hanzi": "的话",
       "pinyin": "de huà",
       "pinyin_base": "de huà",
@@ -19406,7 +19368,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 146,
+      "index": 145,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -19427,7 +19389,7 @@
       "dict_source": ""
     },
     {
-      "index": 147,
+      "index": 146,
       "hanzi": "是",
       "pinyin": "shì",
       "pinyin_base": "shì",
@@ -19457,7 +19419,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 148,
+      "index": 147,
       "hanzi": "我们",
       "pinyin": "wǒ men",
       "pinyin_base": "wǒ men",
@@ -19495,7 +19457,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 149,
+      "index": 148,
       "hanzi": "开业",
       "pinyin": "kāi yè",
       "pinyin_base": "kāi yè",
@@ -19533,7 +19495,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 150,
+      "index": 149,
       "hanzi": "八年",
       "pinyin": "bā nián",
       "pinyin_base": "bā nián",
@@ -19571,7 +19533,7 @@
       "dict_source": ""
     },
     {
-      "index": 151,
+      "index": 150,
       "hanzi": "以来",
       "pinyin": "yǐ lái",
       "pinyin_base": "yǐ lái",
@@ -19609,7 +19571,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 152,
+      "index": 151,
       "hanzi": "最高峰",
       "pinyin": "zuì gāo fēng",
       "pinyin_base": "zuì gāo fēng",
@@ -19655,7 +19617,7 @@
       "dict_source": ""
     },
     {
-      "index": 153,
+      "index": 152,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -19685,7 +19647,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 154,
+      "index": 153,
       "hanzi": "一个",
       "pinyin": "yí ge",
       "pinyin_base": "yī ge",
@@ -19723,7 +19685,7 @@
       "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 155,
+      "index": 154,
       "hanzi": "纪录",
       "pinyin": "jì lù",
       "pinyin_base": "jì lù",
@@ -19761,7 +19723,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 156,
+      "index": 155,
       "hanzi": "啊",
       "pinyin": "a",
       "pinyin_base": "a",
@@ -19791,7 +19753,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 157,
+      "index": 156,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -19812,10 +19774,10 @@
       "dict_source": ""
     },
     {
-      "index": 158,
-      "hanzi": "客流量",
-      "pinyin": "kè liú liàng",
-      "pinyin_base": "kè liú liàng",
+      "index": 157,
+      "hanzi": "客流",
+      "pinyin": "kè liú",
+      "pinyin_base": "kè liú",
       "chars": [
         {
           "char": "客",
@@ -19832,30 +19794,60 @@
           "tone": 2,
           "tone_base": 2,
           "sandhi_rule": null
+        }
+      ],
+      "start": 57.38,
+      "end": 57.7,
+      "segment_id": 9,
+      "sentence_zh": "客流的话达到了一千四百五十人。",
+      "sentence_vi": "lượng khách đạt 1.450 người.",
+      "is_punct": false,
+      "confidence": 0.93,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "khách lưu",
+      "meaning_vi": "lưu lượng hành khách; lưu lượng khách hàng",
+      "meaning_en": "passenger flow; customer flow",
+      "hsk_level": 7,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 158,
+      "hanzi": "的话",
+      "pinyin": "de huà",
+      "pinyin_base": "de huà",
+      "chars": [
+        {
+          "char": "的",
+          "pinyin": "de",
+          "pinyin_base": "de",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
         },
         {
-          "char": "量",
-          "pinyin": "liàng",
-          "pinyin_base": "liàng",
+          "char": "话",
+          "pinyin": "huà",
+          "pinyin_base": "huà",
           "tone": 4,
           "tone_base": 4,
           "sandhi_rule": null
         }
       ],
-      "start": 57.38,
+      "start": 57.7,
       "end": 57.899,
       "segment_id": 9,
-      "sentence_zh": "客流量达到了一千四百五十人。",
+      "sentence_zh": "客流的话达到了一千四百五十人。",
       "sentence_vi": "lượng khách đạt 1.450 người.",
       "is_punct": false,
-      "confidence": 0.953,
+      "confidence": 0.965,
       "low_confidence": false,
       "confidence_reasons": [],
-      "han_viet": "khách lưu lượng",
-      "meaning_vi": "",
-      "meaning_en": "",
-      "hsk_level": null,
-      "dict_source": ""
+      "han_viet": "đích thoại",
+      "meaning_vi": "nếu … thì (đặt cuối vế điều kiện)",
+      "meaning_en": "if (coming after a conditional clause)",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
       "index": 159,
@@ -19883,7 +19875,7 @@
       "start": 57.899,
       "end": 58.36,
       "segment_id": 9,
-      "sentence_zh": "客流量达到了一千四百五十人。",
+      "sentence_zh": "客流的话达到了一千四百五十人。",
       "sentence_vi": "lượng khách đạt 1.450 người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -19913,7 +19905,7 @@
       "start": 58.36,
       "end": 58.6,
       "segment_id": 9,
-      "sentence_zh": "客流量达到了一千四百五十人。",
+      "sentence_zh": "客流的话达到了一千四百五十人。",
       "sentence_vi": "lượng khách đạt 1.450 người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -19928,16 +19920,16 @@
     {
       "index": 161,
       "hanzi": "一千",
-      "pinyin": "yī qiān",
+      "pinyin": "yì qiān",
       "pinyin_base": "yī qiān",
       "chars": [
         {
           "char": "一",
-          "pinyin": "yī",
+          "pinyin": "yì",
           "pinyin_base": "yī",
-          "tone": 1,
+          "tone": 4,
           "tone_base": 1,
-          "sandhi_rule": null
+          "sandhi_rule": "yi_before_tone123"
         },
         {
           "char": "千",
@@ -19951,7 +19943,7 @@
       "start": 58.8,
       "end": 59.24,
       "segment_id": 9,
-      "sentence_zh": "客流量达到了一千四百五十人。",
+      "sentence_zh": "客流的话达到了一千四百五十人。",
       "sentence_vi": "lượng khách đạt 1.450 người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -20005,7 +19997,7 @@
       "start": 59.28,
       "end": 60.06,
       "segment_id": 9,
-      "sentence_zh": "客流量达到了一千四百五十人。",
+      "sentence_zh": "客流的话达到了一千四百五十人。",
       "sentence_vi": "lượng khách đạt 1.450 người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -20035,7 +20027,7 @@
       "start": 60.06,
       "end": 60.3,
       "segment_id": 9,
-      "sentence_zh": "客流量达到了一千四百五十人。",
+      "sentence_zh": "客流的话达到了一千四百五十人。",
       "sentence_vi": "lượng khách đạt 1.450 người.",
       "is_punct": false,
       "confidence": 0.93,
@@ -20056,7 +20048,7 @@
       "start": 60.3,
       "end": 60.3,
       "segment_id": 9,
-      "sentence_zh": "客流量达到了一千四百五十人。",
+      "sentence_zh": "客流的话达到了一千四百五十人。",
       "sentence_vi": "lượng khách đạt 1.450 người.",
       "is_punct": true,
       "confidence": 1.0,
@@ -22539,8 +22531,8 @@
       "start": 86.01,
       "end": 86.21,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -22560,8 +22552,8 @@
       "start": 86.21,
       "end": 86.21,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -22590,8 +22582,8 @@
       "start": 86.21,
       "end": 86.35,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -22628,8 +22620,8 @@
       "start": 86.35,
       "end": 86.65,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -22658,8 +22650,8 @@
       "start": 86.65,
       "end": 86.77,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -22696,8 +22688,8 @@
       "start": 86.77,
       "end": 86.99,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -22734,8 +22726,8 @@
       "start": 86.99,
       "end": 87.25,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -22764,8 +22756,8 @@
       "start": 87.25,
       "end": 87.49,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -22802,8 +22794,8 @@
       "start": 87.73,
       "end": 87.99,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -22832,8 +22824,8 @@
       "start": 87.99,
       "end": 88.11,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 1.0,
       "low_confidence": false,
@@ -22862,8 +22854,8 @@
       "start": 88.11,
       "end": 88.23,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -22900,8 +22892,8 @@
       "start": 88.23,
       "end": 88.69,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -22930,8 +22922,8 @@
       "start": 89.13,
       "end": 89.37,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -22951,8 +22943,8 @@
       "start": 89.37,
       "end": 89.37,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -22989,8 +22981,8 @@
       "start": 89.49,
       "end": 89.77,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -23027,8 +23019,8 @@
       "start": 89.77,
       "end": 90.09,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -23065,8 +23057,8 @@
       "start": 90.09,
       "end": 90.45,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -23103,8 +23095,8 @@
       "start": 90.45,
       "end": 90.77,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -23141,8 +23133,8 @@
       "start": 90.77,
       "end": 91.27,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -23155,17 +23147,17 @@
     },
     {
       "index": 255,
-      "hanzi": "一百多只",
-      "pinyin": "yī bǎi duō zhī",
+      "hanzi": "一百多支",
+      "pinyin": "yì bǎi duō zhī",
       "pinyin_base": "yī bǎi duō zhī",
       "chars": [
         {
           "char": "一",
-          "pinyin": "yī",
+          "pinyin": "yì",
           "pinyin_base": "yī",
-          "tone": 1,
+          "tone": 4,
           "tone_base": 1,
-          "sandhi_rule": null
+          "sandhi_rule": "yi_before_tone123"
         },
         {
           "char": "百",
@@ -23184,7 +23176,7 @@
           "sandhi_rule": null
         },
         {
-          "char": "只",
+          "char": "支",
           "pinyin": "zhī",
           "pinyin_base": "zhī",
           "tone": 1,
@@ -23195,13 +23187,13 @@
       "start": 91.63,
       "end": 92.69,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
-      "confidence": 0.93,
+      "confidence": 0.948,
       "low_confidence": false,
       "confidence_reasons": [],
-      "han_viet": "nhất bách đa chỉ",
+      "han_viet": "nhất bách đa chi",
       "meaning_vi": "",
       "meaning_en": "",
       "hsk_level": null,
@@ -23225,8 +23217,8 @@
       "start": 92.69,
       "end": 92.93,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -23246,8 +23238,8 @@
       "start": 92.93,
       "end": 92.93,
       "segment_id": 15,
-      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多只吧。",
-      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được hơn trăm con.",
+      "sentence_zh": "对，这几天的生意一直都维持得还不错啊，一个晚上大概可以卖个一百多支吧。",
+      "sentence_vi": "Đúng, mấy hôm nay buôn bán vẫn khá tốt, một tối bán được chừng hơn trăm cây xúc xích.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -25381,41 +25373,33 @@
     },
     {
       "index": 320,
-      "hanzi": "餐后",
-      "pinyin": "cān hòu",
-      "pinyin_base": "cān hòu",
+      "hanzi": "如",
+      "pinyin": "rú",
+      "pinyin_base": "rú",
       "chars": [
         {
-          "char": "餐",
-          "pinyin": "cān",
-          "pinyin_base": "cān",
-          "tone": 1,
-          "tone_base": 1,
-          "sandhi_rule": null
-        },
-        {
-          "char": "后",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "char": "如",
+          "pinyin": "rú",
+          "pinyin_base": "rú",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
       "start": 115.05,
       "end": 115.25,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
-      "confidence": 0.965,
+      "confidence": 1.0,
       "low_confidence": false,
       "confidence_reasons": [],
-      "han_viet": "xan hậu",
-      "meaning_vi": "",
-      "meaning_en": "",
-      "hsk_level": null,
-      "dict_source": ""
+      "han_viet": "như",
+      "meaning_vi": "như, giống như; ví như; nếu (văn viết)",
+      "meaning_en": "as; as if; such as",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
       "index": 321,
@@ -25443,8 +25427,8 @@
       "start": 115.25,
       "end": 115.67,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -25481,8 +25465,8 @@
       "start": 115.67,
       "end": 116.09,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.965,
       "low_confidence": false,
@@ -25527,8 +25511,8 @@
       "start": 116.09,
       "end": 116.69,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -25548,8 +25532,8 @@
       "start": 116.69,
       "end": 116.69,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -25594,8 +25578,8 @@
       "start": 116.93,
       "end": 117.47,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -25624,8 +25608,8 @@
       "start": 117.47,
       "end": 117.65,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -25662,8 +25646,8 @@
       "start": 117.65,
       "end": 118.01,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -25700,8 +25684,8 @@
       "start": 118.01,
       "end": 118.429,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -25730,8 +25714,8 @@
       "start": 118.429,
       "end": 118.67,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -25768,8 +25752,8 @@
       "start": 118.67,
       "end": 118.97,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -25798,8 +25782,8 @@
       "start": 118.97,
       "end": 119.15,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -25836,8 +25820,8 @@
       "start": 119.15,
       "end": 119.59,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -25882,8 +25866,8 @@
       "start": 119.63,
       "end": 120.27,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -25912,8 +25896,8 @@
       "start": 120.27,
       "end": 120.51,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -25933,8 +25917,8 @@
       "start": 120.51,
       "end": 120.51,
       "segment_id": 20,
-      "sentence_zh": "餐后顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
-      "sentence_vi": "Nếu ăn xong vẫn còn thừa, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
+      "sentence_zh": "如顾客实在吃不完，服务员会提醒顾客把剩余的菜肴打包带走。",
+      "sentence_vi": "Nếu khách thật sự ăn không hết, nhân viên sẽ nhắc khách gói phần còn lại mang về.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,

@@ -36,9 +36,17 @@ TW_TO_MAINLAND = {
     ("息", "xí"): "xī", ("拥", "yǒng"): "yōng", ("微", "wéi"): "wēi", ("垃", "lè"): "lā", ("圾", "sè"): "jī",
     ("究", "jiù"): "jiū", ("携", "xī"): "xié", ("酵", "xiào"): "jiào", ("迹", "jī"): "jì", ("绩", "jī"): "jì",
     ("骤", "zòu"): "zhòu", ("蹈", "dào"): "dǎo", ("咋", "zé"): "zǎ", ("熟", "shóu"): "shú", ("会", "huǐ"): "huì",
-    ("儿", "ēr"): "er",
+    ("儿", "ēr"): "er", ("框", "kuāng"): "kuàng",
+    ("寂", "jí"): "jì", ("撷", "jié"): "xié",
 }
-PHRASE_FIX = {"丽水": ("lí", None), "人为": (None, "wéi"), "踏实地": ("tā", "shi", "de"), "尽量": ("jǐn", None)}
+# Khóa là regex (lookaround không tốn ký tự): mỗi phần tử của tuple ứng với một chữ của đoạn khớp, None = giữ nguyên.
+PHRASE_FIX = {
+    "丽水": ("lí", None), "人为": (None, "wéi"), "踏实地": ("tā", "shi", "de"), "尽量": ("jǐn", None), "干了这么": ("gàn",),
+    # 发 = tóc đọc fà (g2pW cho fā); tránh 明白发生, 带头发起
+    "怒发": (None, "fà"), "(?<!明)白发": (None, "fà"), "头发(?![起布表展动生现])": (None, "fa"),
+    "驾长车": (None, "cháng"), "曲项": ("qū",), "匈奴血": (None, None, "xuè"), "(?<=[整成])[日天]价": (None, "jie"),
+    "那里": (None, "li"), "(?<=假期，如果你再)长": ("cháng",),
+}
 
 _TONE_CHARS = {
     "ā": ("a", 1), "á": ("a", 2), "ǎ": ("a", 3), "à": ("a", 4),
@@ -66,8 +74,11 @@ _G2PW_ZIP_URLS = [
 
 # Contexts where 一 stays citation tone yī (ordinals, counting, dates, fixed compounds)
 _YI_KEEP_PREV = set("第初零〇一二三四五六七八九十百千万亿两几星期周唯统万")
-_YI_KEEP_NEXT = set("零〇一二三四五六七八九十百千万亿号月日年楼层班组等")
+# 百千万亿 không nằm đây: 一百/一千 đầu số đọc yì, 一万 yí; 十一万, 第一百 đã giữ yī nhờ _YI_KEEP_PREV
+_YI_KEEP_NEXT = set("零〇一二三四五六七八九十号月日年楼层班组等")
 # Fixed compounds where 一 keeps tone 1 (e.g. 唯一, 统一, 第一, 万一, 单一, 之一)
+# Thành ngữ có 一 đứng trước chữ trong _YI_KEEP_NEXT nhưng vẫn biến điệu (一层 "tầng một" thì giữ yī)
+_YI_SANDHI_WORDS = {"更上一层楼", "一年一度", "一层层"}
 _YI_KEEP_WORDS = {"第一", "唯一", "统一", "万一", "单一", "之一", "专一", "初一", "十一", "二十一", "三十一", "星期一", "周一", "一月", "一号", "一九", "二零"}
 # Neutral-toned classifiers/words whose underlying tone is 4 (so 一 before them becomes yí)
 _UNDERLYING_TONE4_NEUTRAL = {"个"}
@@ -151,6 +162,8 @@ class PinyinEngine:
             jieba.setLogLevel(logging.WARNING)
             jieba.initialize()
             jieba.add_word("非遗", freq=100000)  # không thì 非遗传承 bị tách thành 非/遗传/承
+            jieba.add_word("吹打", freq=100000)  # không thì 吹打发源 bị tách thành 吹/打发/源
+            jieba.add_word("巴渝")
             self._jieba_ready = True
 
     def _download_g2pw_model(self, target_dir: Path) -> bool:
@@ -444,7 +457,7 @@ class PinyinEngine:
                 continue
             if prev_c and prev_c["is_han"] and prev_c["char"] in _YI_KEEP_PREV:
                 continue
-            if next_c["char"] in _YI_KEEP_NEXT:
+            if next_c["char"] in _YI_KEEP_NEXT and c["word_text"] not in _YI_SANDHI_WORDS:
                 continue
 
             nxt_tone = next_c["tone_base"]

@@ -27,23 +27,23 @@
   "asr_engine": "funasr-paraformer-zh",
   "translation_engine": "manual-claude",
   "subtitle_mode": "full",
-  "created_at": "2026-12-20T05:14:23+00:00",
-  "updated_at": "2026-12-20T05:14:23+00:00",
+  "created_at": "2026-12-20T09:12:42+00:00",
+  "updated_at": "2026-12-20T09:12:42+00:00",
   "stats": {
-    "total_words": 364,
+    "total_words": 367,
     "total_segments": 33,
     "low_confidence_words": 0,
     "low_confidence_segments": 0,
     "pinyin_engine": "pypinyin+g2pW",
     "hsk_estimate": {
       "estimated_level": 5,
-      "coverage": 0.701,
+      "coverage": 0.703,
       "distribution": {
-        "1": 91,
+        "1": 92,
         "2": 13,
-        "3": 27,
+        "3": 28,
         "4": 32,
-        "5": 60,
+        "5": 61,
         "6": 15,
         "7": 17
       }
@@ -55,7 +55,7 @@
       "start": 0.62,
       "end": 3.66,
       "zh": "五月十八日是一年一度的国际博物馆日。",
-      "pinyin": "wǔ yuè shí bā rì shì yī nián yí dù de guó jì bó wù guǎn rì",
+      "pinyin": "wǔ yuè shí bā rì shì yì nián yí dù de guó jì bó wù guǎn rì",
       "pinyin_base": "wǔ yuè shí bā rì shì yī nián yī dù de guó jì bó wù guǎn rì",
       "vi": "Ngày 18/5 là Ngày Quốc tế Bảo tàng hằng năm.",
       "confidence": 0.93,
@@ -180,16 +180,16 @@
         {
           "index": 3,
           "hanzi": "一年一度",
-          "pinyin": "yī nián yí dù",
+          "pinyin": "yì nián yí dù",
           "pinyin_base": "yī nián yī dù",
           "chars": [
             {
               "char": "一",
-              "pinyin": "yī",
+              "pinyin": "yì",
               "pinyin_base": "yī",
-              "tone": 1,
+              "tone": 4,
               "tone_base": 1,
-              "sandhi_rule": null
+              "sandhi_rule": "yi_before_tone123"
             },
             {
               "char": "年",
@@ -4451,7 +4451,7 @@
       "start": 42.02,
       "end": 45.68,
       "zh": "喷泉高约九米，会有一千升融化的巧克力液体流出。",
-      "pinyin": "pēn quán gāo yuē jiú mǐ huì yǒu yī qiān shēng róng huà de qiǎo kè lì yè tǐ liú chū",
+      "pinyin": "pēn quán gāo yuē jiú mǐ huì yǒu yì qiān shēng róng huà de qiǎo kè lì yè tǐ liú chū",
       "pinyin_base": "pēn quán gāo yuē jiǔ mǐ huì yǒu yī qiān shēng róng huà de qiǎo kè lì yè tǐ liú chū",
       "vi": "Đài phun cao khoảng 9 mét, có 1.000 lít sô-cô-la tan chảy tuôn ra.",
       "confidence": 0.93,
@@ -4657,16 +4657,16 @@
         {
           "index": 126,
           "hanzi": "一千",
-          "pinyin": "yī qiān",
+          "pinyin": "yì qiān",
           "pinyin_base": "yī qiān",
           "chars": [
             {
               "char": "一",
-              "pinyin": "yī",
+              "pinyin": "yì",
               "pinyin_base": "yī",
-              "tone": 1,
+              "tone": 4,
               "tone_base": 1,
-              "sandhi_rule": null
+              "sandhi_rule": "yi_before_tone123"
             },
             {
               "char": "千",
@@ -5834,12 +5834,12 @@
     {
       "id": 13,
       "start": 53.82,
-      "end": 59.08,
-      "zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "pinyin": "wèi yú hán guó shóu ěr de pào cài bó wù guǎn zhǎn shì le pào cài de lì shǐ zhǒng lèi yān zhì fāng fǎ",
-      "pinyin_base": "wèi yú hán guó shǒu ěr de pào cài bó wù guǎn zhǎn shì le pào cài de lì shǐ zhǒng lèi yān zhì fāng fǎ",
-      "vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
-      "confidence": 0.93,
+      "end": 59.92,
+      "zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "pinyin": "wèi yú hán guó shóu ěr de pào cài bó wù guǎn zhǎn shì le pào cài de lì shǐ zhǒng lèi yān zhì fāng fǎ hé bǎo cún fāng fǎ",
+      "pinyin_base": "wèi yú hán guó shǒu ěr de pào cài bó wù guǎn zhǎn shì le pào cài de lì shǐ zhǒng lèi yān zhì fāng fǎ hé bǎo cún fāng fǎ",
+      "vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
+      "confidence": 0.942,
       "low_confidence": false,
       "confidence_reasons": [],
       "bbox": null,
@@ -5870,8 +5870,8 @@
           "start": 53.82,
           "end": 54.12,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -5908,8 +5908,8 @@
           "start": 54.12,
           "end": 54.48,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -5946,8 +5946,8 @@
           "start": 54.48,
           "end": 54.74,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -5976,8 +5976,8 @@
           "start": 54.74,
           "end": 54.9,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -6014,8 +6014,8 @@
           "start": 54.9,
           "end": 55.26,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -6060,8 +6060,8 @@
           "start": 55.26,
           "end": 55.8,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -6081,8 +6081,8 @@
           "start": 55.8,
           "end": 55.8,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -6119,8 +6119,8 @@
           "start": 55.86,
           "end": 56.16,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -6149,8 +6149,8 @@
           "start": 56.16,
           "end": 56.28,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -6187,8 +6187,8 @@
           "start": 56.28,
           "end": 56.76,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -6217,8 +6217,8 @@
           "start": 56.76,
           "end": 57.0,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -6255,8 +6255,8 @@
           "start": 57.0,
           "end": 57.6,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -6276,8 +6276,8 @@
           "start": 57.6,
           "end": 57.6,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -6314,8 +6314,8 @@
           "start": 57.6,
           "end": 58.2,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -6335,8 +6335,8 @@
           "start": 58.2,
           "end": 58.2,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -6373,8 +6373,8 @@
           "start": 58.2,
           "end": 58.62,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -6411,8 +6411,8 @@
           "start": 58.64,
           "end": 59.08,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -6425,15 +6425,121 @@
         },
         {
           "index": 176,
+          "hanzi": "和",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "chars": [
+            {
+              "char": "和",
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 59.08,
+          "end": 59.248,
+          "segment_id": 13,
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hòa",
+          "meaning_vi": "và, với",
+          "meaning_en": "old variant of 和[he2]",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 177,
+          "hanzi": "保存",
+          "pinyin": "bǎo cún",
+          "pinyin_base": "bǎo cún",
+          "chars": [
+            {
+              "char": "保",
+              "pinyin": "bǎo",
+              "pinyin_base": "bǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "存",
+              "pinyin": "cún",
+              "pinyin_base": "cún",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 59.248,
+          "end": 59.584,
+          "segment_id": 13,
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "bảo tồn",
+          "meaning_vi": "bảo quản, cất giữ, lưu",
+          "meaning_en": "to conserve; to preserve; to keep; to store; (computing) to save (a file etc)",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 178,
+          "hanzi": "方法",
+          "pinyin": "fāng fǎ",
+          "pinyin_base": "fāng fǎ",
+          "chars": [
+            {
+              "char": "方",
+              "pinyin": "fāng",
+              "pinyin_base": "fāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "法",
+              "pinyin": "fǎ",
+              "pinyin_base": "fǎ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 59.584,
+          "end": 59.92,
+          "segment_id": 13,
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "phương pháp",
+          "meaning_vi": "phương pháp, cách",
+          "meaning_en": "method; way; technique; procedure",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 179,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 59.08,
-          "end": 59.08,
+          "start": 59.92,
+          "end": 59.92,
           "segment_id": 13,
-          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+          "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+          "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -6460,7 +6566,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 177,
+          "index": 180,
           "hanzi": "小菜",
           "pinyin": "xiǎo cài",
           "pinyin_base": "xiǎo cài",
@@ -6498,7 +6604,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 178,
+          "index": 181,
           "hanzi": "总要",
           "pinyin": "zǒng yào",
           "pinyin_base": "zǒng yào",
@@ -6536,7 +6642,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 179,
+          "index": 182,
           "hanzi": "配",
           "pinyin": "pèi",
           "pinyin_base": "pèi",
@@ -6566,7 +6672,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 180,
+          "index": 183,
           "hanzi": "主食",
           "pinyin": "zhǔ shí",
           "pinyin_base": "zhǔ shí",
@@ -6604,7 +6710,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 181,
+          "index": 184,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -6625,7 +6731,7 @@
           "dict_source": ""
         },
         {
-          "index": 182,
+          "index": 185,
           "hanzi": "下",
           "pinyin": "xià",
           "pinyin_base": "xià",
@@ -6655,7 +6761,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 183,
+          "index": 186,
           "hanzi": "一站",
           "pinyin": "yí zhàn",
           "pinyin_base": "yī zhàn",
@@ -6693,7 +6799,7 @@
           "dict_source": ""
         },
         {
-          "index": 184,
+          "index": 187,
           "hanzi": "小新带",
           "pinyin": "xiǎo xīn dài",
           "pinyin_base": "xiǎo xīn dài",
@@ -6739,7 +6845,7 @@
           "dict_source": ""
         },
         {
-          "index": 185,
+          "index": 188,
           "hanzi": "你",
           "pinyin": "nǐ",
           "pinyin_base": "nǐ",
@@ -6769,7 +6875,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 186,
+          "index": 189,
           "hanzi": "打卡",
           "pinyin": "dá kǎ",
           "pinyin_base": "dǎ kǎ",
@@ -6807,7 +6913,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 187,
+          "index": 190,
           "hanzi": "日本",
           "pinyin": "rì běn",
           "pinyin_base": "rì běn",
@@ -6845,7 +6951,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 188,
+          "index": 191,
           "hanzi": "泡面",
           "pinyin": "pào miàn",
           "pinyin_base": "pào miàn",
@@ -6883,7 +6989,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 189,
+          "index": 192,
           "hanzi": "博物馆",
           "pinyin": "bó wù guǎn",
           "pinyin_base": "bó wù guǎn",
@@ -6929,7 +7035,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 190,
+          "index": 193,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -6965,7 +7071,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 191,
+          "index": 194,
           "hanzi": "一九五八年",
           "pinyin": "yī jiú wǔ bā nián",
           "pinyin_base": "yī jiǔ wǔ bā nián",
@@ -7027,7 +7133,7 @@
           "dict_source": ""
         },
         {
-          "index": 192,
+          "index": 195,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -7048,7 +7154,7 @@
           "dict_source": ""
         },
         {
-          "index": 193,
+          "index": 196,
           "hanzi": "日本",
           "pinyin": "rì běn",
           "pinyin_base": "rì běn",
@@ -7086,7 +7192,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 194,
+          "index": 197,
           "hanzi": "人安藤百福",
           "pinyin": "rén ān téng bǎi fú",
           "pinyin_base": "rén ān téng bǎi fú",
@@ -7148,7 +7254,7 @@
           "dict_source": "Unihan (Unicode License v3)"
         },
         {
-          "index": 195,
+          "index": 198,
           "hanzi": "发明",
           "pinyin": "fā míng",
           "pinyin_base": "fā míng",
@@ -7186,7 +7292,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 196,
+          "index": 199,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -7216,7 +7322,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 197,
+          "index": 200,
           "hanzi": "世界",
           "pinyin": "shì jiè",
           "pinyin_base": "shì jiè",
@@ -7254,7 +7360,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 198,
+          "index": 201,
           "hanzi": "第一",
           "pinyin": "dì yī",
           "pinyin_base": "dì yī",
@@ -7292,7 +7398,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 199,
+          "index": 202,
           "hanzi": "包",
           "pinyin": "bāo",
           "pinyin_base": "bāo",
@@ -7322,7 +7428,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 200,
+          "index": 203,
           "hanzi": "泡面",
           "pinyin": "pào miàn",
           "pinyin_base": "pào miàn",
@@ -7360,7 +7466,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 201,
+          "index": 204,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -7396,7 +7502,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 202,
+          "index": 205,
           "hanzi": "为",
           "pinyin": "wèi",
           "pinyin_base": "wèi",
@@ -7426,7 +7532,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 203,
+          "index": 206,
           "hanzi": "纪念",
           "pinyin": "jì niàn",
           "pinyin_base": "jì niàn",
@@ -7464,7 +7570,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 204,
+          "index": 207,
           "hanzi": "这位",
           "pinyin": "zhè wèi",
           "pinyin_base": "zhè wèi",
@@ -7502,7 +7608,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 205,
+          "index": 208,
           "hanzi": "泡面",
           "pinyin": "pào miàn",
           "pinyin_base": "pào miàn",
@@ -7540,7 +7646,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 206,
+          "index": 209,
           "hanzi": "之",
           "pinyin": "zhī",
           "pinyin_base": "zhī",
@@ -7570,7 +7676,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 207,
+          "index": 210,
           "hanzi": "父",
           "pinyin": "fù",
           "pinyin_base": "fù",
@@ -7600,7 +7706,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 208,
+          "index": 211,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -7621,7 +7727,7 @@
           "dict_source": ""
         },
         {
-          "index": 209,
+          "index": 212,
           "hanzi": "日本",
           "pinyin": "rì běn",
           "pinyin_base": "rì běn",
@@ -7659,7 +7765,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 210,
+          "index": 213,
           "hanzi": "大阪",
           "pinyin": "dà bǎn",
           "pinyin_base": "dà bǎn",
@@ -7697,7 +7803,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 211,
+          "index": 214,
           "hanzi": "于",
           "pinyin": "yú",
           "pinyin_base": "yú",
@@ -7727,7 +7833,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 212,
+          "index": 215,
           "hanzi": "一九九九年",
           "pinyin": "yī jiú jiú jiǔ nián",
           "pinyin_base": "yī jiǔ jiǔ jiǔ nián",
@@ -7789,7 +7895,7 @@
           "dict_source": ""
         },
         {
-          "index": 213,
+          "index": 216,
           "hanzi": "建立",
           "pinyin": "jiàn lì",
           "pinyin_base": "jiàn lì",
@@ -7827,7 +7933,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 214,
+          "index": 217,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -7857,7 +7963,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 215,
+          "index": 218,
           "hanzi": "泡面",
           "pinyin": "pào miàn",
           "pinyin_base": "pào miàn",
@@ -7895,7 +8001,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 216,
+          "index": 219,
           "hanzi": "博物馆",
           "pinyin": "bó wù guǎn",
           "pinyin_base": "bó wù guǎn",
@@ -7941,7 +8047,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 217,
+          "index": 220,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -7977,7 +8083,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 218,
+          "index": 221,
           "hanzi": "博物馆",
           "pinyin": "bó wù guǎn",
           "pinyin_base": "bó wù guǎn",
@@ -8023,7 +8129,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 219,
+          "index": 222,
           "hanzi": "内",
           "pinyin": "nèi",
           "pinyin_base": "nèi",
@@ -8053,7 +8159,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 220,
+          "index": 223,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -8083,7 +8189,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 221,
+          "index": 224,
           "hanzi": "活动",
           "pinyin": "huó dòng",
           "pinyin_base": "huó dòng",
@@ -8121,7 +8227,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 222,
+          "index": 225,
           "hanzi": "非常",
           "pinyin": "fēi cháng",
           "pinyin_base": "fēi cháng",
@@ -8159,7 +8265,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 223,
+          "index": 226,
           "hanzi": "丰富",
           "pinyin": "fēng fù",
           "pinyin_base": "fēng fù",
@@ -8197,7 +8303,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 224,
+          "index": 227,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -8218,7 +8324,7 @@
           "dict_source": ""
         },
         {
-          "index": 225,
+          "index": 228,
           "hanzi": "可以",
           "pinyin": "ké yǐ",
           "pinyin_base": "kě yǐ",
@@ -8256,7 +8362,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 226,
+          "index": 229,
           "hanzi": "现场",
           "pinyin": "xiàn chǎng",
           "pinyin_base": "xiàn chǎng",
@@ -8294,7 +8400,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 227,
+          "index": 230,
           "hanzi": "制作",
           "pinyin": "zhì zuò",
           "pinyin_base": "zhì zuò",
@@ -8332,7 +8438,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 228,
+          "index": 231,
           "hanzi": "符合",
           "pinyin": "fú hé",
           "pinyin_base": "fú hé",
@@ -8370,7 +8476,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 229,
+          "index": 232,
           "hanzi": "自己",
           "pinyin": "zì jí",
           "pinyin_base": "zì jǐ",
@@ -8408,7 +8514,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 230,
+          "index": 233,
           "hanzi": "口味",
           "pinyin": "kǒu wèi",
           "pinyin_base": "kǒu wèi",
@@ -8446,7 +8552,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 231,
+          "index": 234,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -8476,7 +8582,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 232,
+          "index": 235,
           "hanzi": "泡面",
           "pinyin": "pào miàn",
           "pinyin_base": "pào miàn",
@@ -8514,7 +8620,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 233,
+          "index": 236,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -8550,7 +8656,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 234,
+          "index": 237,
           "hanzi": "因而",
           "pinyin": "yīn ér",
           "pinyin_base": "yīn ér",
@@ -8588,7 +8694,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 235,
+          "index": 238,
           "hanzi": "吸引",
           "pinyin": "xī yǐn",
           "pinyin_base": "xī yǐn",
@@ -8626,7 +8732,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 236,
+          "index": 239,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -8656,7 +8762,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 237,
+          "index": 240,
           "hanzi": "全世界",
           "pinyin": "quán shì jiè",
           "pinyin_base": "quán shì jiè",
@@ -8702,7 +8808,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 238,
+          "index": 241,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -8732,7 +8838,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 239,
+          "index": 242,
           "hanzi": "泡面",
           "pinyin": "pào miàn",
           "pinyin_base": "pào miàn",
@@ -8770,7 +8876,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 240,
+          "index": 243,
           "hanzi": "爱好者",
           "pinyin": "ài hào zhě",
           "pinyin_base": "ài hào zhě",
@@ -8816,7 +8922,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 241,
+          "index": 244,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -8852,7 +8958,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 242,
+          "index": 245,
           "hanzi": "吃",
           "pinyin": "chī",
           "pinyin_base": "chī",
@@ -8882,7 +8988,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 243,
+          "index": 246,
           "hanzi": "完",
           "pinyin": "wán",
           "pinyin_base": "wán",
@@ -8912,7 +9018,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 244,
+          "index": 247,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -8942,7 +9048,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 245,
+          "index": 248,
           "hanzi": "主食",
           "pinyin": "zhǔ shí",
           "pinyin_base": "zhǔ shí",
@@ -8980,7 +9086,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 246,
+          "index": 249,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -9001,7 +9107,7 @@
           "dict_source": ""
         },
         {
-          "index": 247,
+          "index": 250,
           "hanzi": "小新带",
           "pinyin": "xiǎo xīn dài",
           "pinyin_base": "xiǎo xīn dài",
@@ -9047,7 +9153,7 @@
           "dict_source": ""
         },
         {
-          "index": 248,
+          "index": 251,
           "hanzi": "你",
           "pinyin": "nǐ",
           "pinyin_base": "nǐ",
@@ -9077,7 +9183,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 249,
+          "index": 252,
           "hanzi": "打卡",
           "pinyin": "dá kǎ",
           "pinyin_base": "dǎ kǎ",
@@ -9115,7 +9221,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 250,
+          "index": 253,
           "hanzi": "一家",
           "pinyin": "yì jiā",
           "pinyin_base": "yī jiā",
@@ -9153,7 +9259,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 251,
+          "index": 254,
           "hanzi": "水果",
           "pinyin": "shuí guǒ",
           "pinyin_base": "shuǐ guǒ",
@@ -9191,7 +9297,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 252,
+          "index": 255,
           "hanzi": "博物馆",
           "pinyin": "bó wù guǎn",
           "pinyin_base": "bó wù guǎn",
@@ -9237,7 +9343,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 253,
+          "index": 256,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -9273,7 +9379,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 254,
+          "index": 257,
           "hanzi": "健康",
           "pinyin": "jiàn kāng",
           "pinyin_base": "jiàn kāng",
@@ -9311,7 +9417,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 255,
+          "index": 258,
           "hanzi": "与",
           "pinyin": "yǔ",
           "pinyin_base": "yǔ",
@@ -9341,7 +9447,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 256,
+          "index": 259,
           "hanzi": "快乐",
           "pinyin": "kuài lè",
           "pinyin_base": "kuài lè",
@@ -9379,7 +9485,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 257,
+          "index": 260,
           "hanzi": "同",
           "pinyin": "tóng",
           "pinyin_base": "tóng",
@@ -9409,7 +9515,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 258,
+          "index": 261,
           "hanzi": "在",
           "pinyin": "zài",
           "pinyin_base": "zài",
@@ -9439,7 +9545,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 259,
+          "index": 262,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -9460,7 +9566,7 @@
           "dict_source": ""
         },
         {
-          "index": 260,
+          "index": 263,
           "hanzi": "这是",
           "pinyin": "zhè shì",
           "pinyin_base": "zhè shì",
@@ -9498,7 +9604,7 @@
           "dict_source": ""
         },
         {
-          "index": 261,
+          "index": 264,
           "hanzi": "创始人",
           "pinyin": "chuàng shǐ rén",
           "pinyin_base": "chuàng shǐ rén",
@@ -9544,7 +9650,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 262,
+          "index": 265,
           "hanzi": "一九七二年",
           "pinyin": "yī jiǔ qī èr nián",
           "pinyin_base": "yī jiǔ qī èr nián",
@@ -9606,7 +9712,7 @@
           "dict_source": ""
         },
         {
-          "index": 263,
+          "index": 266,
           "hanzi": "创建",
           "pinyin": "chuàng jiàn",
           "pinyin_base": "chuàng jiàn",
@@ -9644,7 +9750,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 264,
+          "index": 267,
           "hanzi": "香蕉",
           "pinyin": "xiāng jiāo",
           "pinyin_base": "xiāng jiāo",
@@ -9682,7 +9788,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 265,
+          "index": 268,
           "hanzi": "俱乐部",
           "pinyin": "jù lè bù",
           "pinyin_base": "jù lè bù",
@@ -9728,7 +9834,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 266,
+          "index": 269,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -9758,7 +9864,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 267,
+          "index": 270,
           "hanzi": "初衷",
           "pinyin": "chū zhōng",
           "pinyin_base": "chū zhōng",
@@ -9796,7 +9902,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 268,
+          "index": 271,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -9832,7 +9938,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 269,
+          "index": 272,
           "hanzi": "这所",
           "pinyin": "zhè suǒ",
           "pinyin_base": "zhè suǒ",
@@ -9870,7 +9976,7 @@
           "dict_source": ""
         },
         {
-          "index": 270,
+          "index": 273,
           "hanzi": "博物馆",
           "pinyin": "bó wù guǎn",
           "pinyin_base": "bó wù guǎn",
@@ -9916,7 +10022,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 271,
+          "index": 274,
           "hanzi": "不仅",
           "pinyin": "bù jǐn",
           "pinyin_base": "bù jǐn",
@@ -9954,7 +10060,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 272,
+          "index": 275,
           "hanzi": "收藏",
           "pinyin": "shōu cáng",
           "pinyin_base": "shōu cáng",
@@ -9992,7 +10098,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 273,
+          "index": 276,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -10022,7 +10128,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 274,
+          "index": 277,
           "hanzi": "各类",
           "pinyin": "gè lèi",
           "pinyin_base": "gè lèi",
@@ -10060,7 +10166,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 275,
+          "index": 278,
           "hanzi": "香蕉",
           "pinyin": "xiāng jiāo",
           "pinyin_base": "xiāng jiāo",
@@ -10098,7 +10204,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 276,
+          "index": 279,
           "hanzi": "品种",
           "pinyin": "pín zhǒng",
           "pinyin_base": "pǐn zhǒng",
@@ -10136,7 +10242,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 277,
+          "index": 280,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -10172,7 +10278,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 278,
+          "index": 281,
           "hanzi": "还有",
           "pinyin": "hái yǒu",
           "pinyin_base": "hái yǒu",
@@ -10210,7 +10316,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 279,
+          "index": 282,
           "hanzi": "各种",
           "pinyin": "gè zhǒng",
           "pinyin_base": "gè zhǒng",
@@ -10248,7 +10354,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 280,
+          "index": 283,
           "hanzi": "奇特",
           "pinyin": "qí tè",
           "pinyin_base": "qí tè",
@@ -10286,7 +10392,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 281,
+          "index": 284,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -10316,7 +10422,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 282,
+          "index": 285,
           "hanzi": "香蕉",
           "pinyin": "xiāng jiāo",
           "pinyin_base": "xiāng jiāo",
@@ -10354,7 +10460,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 283,
+          "index": 286,
           "hanzi": "望远镜",
           "pinyin": "wàng yuǎn jìng",
           "pinyin_base": "wàng yuǎn jìng",
@@ -10400,7 +10506,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 284,
+          "index": 287,
           "hanzi": "、",
           "pinyin": "",
           "pinyin_base": "",
@@ -10421,7 +10527,7 @@
           "dict_source": ""
         },
         {
-          "index": 285,
+          "index": 288,
           "hanzi": "香蕉",
           "pinyin": "xiāng jiāo",
           "pinyin_base": "xiāng jiāo",
@@ -10459,7 +10565,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 286,
+          "index": 289,
           "hanzi": "手",
           "pinyin": "shǒu",
           "pinyin_base": "shǒu",
@@ -10489,7 +10595,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 287,
+          "index": 290,
           "hanzi": "包",
           "pinyin": "bāo",
           "pinyin_base": "bāo",
@@ -10519,7 +10625,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 288,
+          "index": 291,
           "hanzi": "、",
           "pinyin": "",
           "pinyin_base": "",
@@ -10540,7 +10646,7 @@
           "dict_source": ""
         },
         {
-          "index": 289,
+          "index": 292,
           "hanzi": "香蕉",
           "pinyin": "xiāng jiāo",
           "pinyin_base": "xiāng jiāo",
@@ -10578,7 +10684,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 290,
+          "index": 293,
           "hanzi": "电话",
           "pinyin": "diàn huà",
           "pinyin_base": "diàn huà",
@@ -10616,7 +10722,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 291,
+          "index": 294,
           "hanzi": "等",
           "pinyin": "děng",
           "pinyin_base": "děng",
@@ -10646,7 +10752,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 292,
+          "index": 295,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -10667,7 +10773,7 @@
           "dict_source": ""
         },
         {
-          "index": 293,
+          "index": 296,
           "hanzi": "令人",
           "pinyin": "lìng rén",
           "pinyin_base": "lìng rén",
@@ -10705,7 +10811,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 294,
+          "index": 297,
           "hanzi": "脑洞",
           "pinyin": "nǎo dòng",
           "pinyin_base": "nǎo dòng",
@@ -10743,7 +10849,7 @@
           "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 295,
+          "index": 298,
           "hanzi": "大开",
           "pinyin": "dà kāi",
           "pinyin_base": "dà kāi",
@@ -10781,7 +10887,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 296,
+          "index": 299,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -10817,7 +10923,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 297,
+          "index": 300,
           "hanzi": "吃遍",
           "pinyin": "chī biàn",
           "pinyin_base": "chī biàn",
@@ -10855,7 +10961,7 @@
           "dict_source": ""
         },
         {
-          "index": 298,
+          "index": 301,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -10885,7 +10991,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 299,
+          "index": 302,
           "hanzi": "世界各地",
           "pinyin": "shì jiè gè dì",
           "pinyin_base": "shì jiè gè dì",
@@ -10939,7 +11045,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 300,
+          "index": 303,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -10960,7 +11066,7 @@
           "dict_source": ""
         },
         {
-          "index": 301,
+          "index": 304,
           "hanzi": "小新",
           "pinyin": "xiǎo xīn",
           "pinyin_base": "xiǎo xīn",
@@ -10998,7 +11104,7 @@
           "dict_source": ""
         },
         {
-          "index": 302,
+          "index": 305,
           "hanzi": "最后",
           "pinyin": "zuì hòu",
           "pinyin_base": "zuì hòu",
@@ -11036,7 +11142,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 303,
+          "index": 306,
           "hanzi": "带",
           "pinyin": "dài",
           "pinyin_base": "dài",
@@ -11066,7 +11172,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 304,
+          "index": 307,
           "hanzi": "你",
           "pinyin": "nǐ",
           "pinyin_base": "nǐ",
@@ -11096,7 +11202,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 305,
+          "index": 308,
           "hanzi": "打卡",
           "pinyin": "dá kǎ",
           "pinyin_base": "dǎ kǎ",
@@ -11134,7 +11240,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 306,
+          "index": 309,
           "hanzi": "中国",
           "pinyin": "zhōng guó",
           "pinyin_base": "zhōng guó",
@@ -11172,7 +11278,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 307,
+          "index": 310,
           "hanzi": "美食",
           "pinyin": "měi shí",
           "pinyin_base": "měi shí",
@@ -11210,7 +11316,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 308,
+          "index": 311,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -11237,7 +11343,7 @@
       "start": 102.62,
       "end": 108.82,
       "zh": "二零一四年，全聚德迎来了开业一百五十周年，在北京开了一家以烤鸭为主题的博物馆，",
-      "pinyin": "èr líng yī sì nián quán jù dé yíng lái le kāi yè yī bái wǔ shí zhōu nián zài běi jīng kāi le yì jiā yí kǎo yā wéi zhǔ tí de bó wù guǎn",
+      "pinyin": "èr líng yī sì nián quán jù dé yíng lái le kāi yè yì bái wǔ shí zhōu nián zài běi jīng kāi le yì jiā yí kǎo yā wéi zhǔ tí de bó wù guǎn",
       "pinyin_base": "èr líng yī sì nián quán jù dé yíng lái le kāi yè yī bǎi wǔ shí zhōu nián zài běi jīng kāi le yī jiā yǐ kǎo yā wéi zhǔ tí de bó wù guǎn",
       "vi": "Năm 2014, nhà hàng Toàn Tụ Đức kỷ niệm 150 năm thành lập và mở ở Bắc Kinh một bảo tàng chủ đề vịt quay,",
       "confidence": 0.93,
@@ -11246,7 +11352,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 309,
+          "index": 312,
           "hanzi": "二零一",
           "pinyin": "èr líng yī",
           "pinyin_base": "èr líng yī",
@@ -11292,7 +11398,7 @@
           "dict_source": ""
         },
         {
-          "index": 310,
+          "index": 313,
           "hanzi": "四年",
           "pinyin": "sì nián",
           "pinyin_base": "sì nián",
@@ -11330,7 +11436,7 @@
           "dict_source": ""
         },
         {
-          "index": 311,
+          "index": 314,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -11351,7 +11457,7 @@
           "dict_source": ""
         },
         {
-          "index": 312,
+          "index": 315,
           "hanzi": "全聚德",
           "pinyin": "quán jù dé",
           "pinyin_base": "quán jù dé",
@@ -11397,7 +11503,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 313,
+          "index": 316,
           "hanzi": "迎来",
           "pinyin": "yíng lái",
           "pinyin_base": "yíng lái",
@@ -11435,7 +11541,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 314,
+          "index": 317,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -11465,7 +11571,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 315,
+          "index": 318,
           "hanzi": "开业",
           "pinyin": "kāi yè",
           "pinyin_base": "kāi yè",
@@ -11503,18 +11609,18 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 316,
+          "index": 319,
           "hanzi": "一百五十",
-          "pinyin": "yī bái wǔ shí",
+          "pinyin": "yì bái wǔ shí",
           "pinyin_base": "yī bǎi wǔ shí",
           "chars": [
             {
               "char": "一",
-              "pinyin": "yī",
+              "pinyin": "yì",
               "pinyin_base": "yī",
-              "tone": 1,
+              "tone": 4,
               "tone_base": 1,
-              "sandhi_rule": null
+              "sandhi_rule": "yi_before_tone123"
             },
             {
               "char": "百",
@@ -11557,7 +11663,7 @@
           "dict_source": ""
         },
         {
-          "index": 317,
+          "index": 320,
           "hanzi": "周年",
           "pinyin": "zhōu nián",
           "pinyin_base": "zhōu nián",
@@ -11595,7 +11701,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 318,
+          "index": 321,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -11616,7 +11722,7 @@
           "dict_source": ""
         },
         {
-          "index": 319,
+          "index": 322,
           "hanzi": "在",
           "pinyin": "zài",
           "pinyin_base": "zài",
@@ -11646,7 +11752,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 320,
+          "index": 323,
           "hanzi": "北京",
           "pinyin": "běi jīng",
           "pinyin_base": "běi jīng",
@@ -11684,7 +11790,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 321,
+          "index": 324,
           "hanzi": "开",
           "pinyin": "kāi",
           "pinyin_base": "kāi",
@@ -11714,7 +11820,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 322,
+          "index": 325,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -11744,7 +11850,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 323,
+          "index": 326,
           "hanzi": "一家",
           "pinyin": "yì jiā",
           "pinyin_base": "yī jiā",
@@ -11782,7 +11888,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 324,
+          "index": 327,
           "hanzi": "以",
           "pinyin": "yí",
           "pinyin_base": "yǐ",
@@ -11812,7 +11918,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 325,
+          "index": 328,
           "hanzi": "烤鸭",
           "pinyin": "kǎo yā",
           "pinyin_base": "kǎo yā",
@@ -11850,7 +11956,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 326,
+          "index": 329,
           "hanzi": "为",
           "pinyin": "wéi",
           "pinyin_base": "wéi",
@@ -11880,7 +11986,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 327,
+          "index": 330,
           "hanzi": "主题",
           "pinyin": "zhǔ tí",
           "pinyin_base": "zhǔ tí",
@@ -11918,7 +12024,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 328,
+          "index": 331,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -11948,7 +12054,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 329,
+          "index": 332,
           "hanzi": "博物馆",
           "pinyin": "bó wù guǎn",
           "pinyin_base": "bó wù guǎn",
@@ -11994,7 +12100,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 330,
+          "index": 333,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -12030,7 +12136,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 331,
+          "index": 334,
           "hanzi": "展示",
           "pinyin": "zhǎn shì",
           "pinyin_base": "zhǎn shì",
@@ -12068,7 +12174,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 332,
+          "index": 335,
           "hanzi": "烤鸭",
           "pinyin": "kǎo yā",
           "pinyin_base": "kǎo yā",
@@ -12106,7 +12212,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 333,
+          "index": 336,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -12136,7 +12242,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 334,
+          "index": 337,
           "hanzi": "历史",
           "pinyin": "lì shǐ",
           "pinyin_base": "lì shǐ",
@@ -12174,7 +12280,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 335,
+          "index": 338,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -12203,14 +12309,14 @@
       "zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
       "pinyin": "zhǎn qū lǐ chén liè le wú bǎi yú jiàn shí wù zhào piàn hé zī liào bāo kuò qīng mò quán jù dé lǎo yā piào mín guó shí qī láo guǎng gào",
       "pinyin_base": "zhǎn qū lǐ chén liè le wǔ bǎi yú jiàn shí wù zhào piàn hé zī liào bāo kuò qīng mò quán jù dé lǎo yā piào mín guó shí qī lǎo guǎng gào",
-      "vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "confidence": 0.932,
       "low_confidence": false,
       "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
-          "index": 336,
+          "index": 339,
           "hanzi": "展区",
           "pinyin": "zhǎn qū",
           "pinyin_base": "zhǎn qū",
@@ -12236,7 +12342,7 @@
           "end": 111.04,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12248,7 +12354,7 @@
           "dict_source": ""
         },
         {
-          "index": 337,
+          "index": 340,
           "hanzi": "里",
           "pinyin": "lǐ",
           "pinyin_base": "lǐ",
@@ -12266,7 +12372,7 @@
           "end": 111.28,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12278,7 +12384,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 338,
+          "index": 341,
           "hanzi": "陈列",
           "pinyin": "chén liè",
           "pinyin_base": "chén liè",
@@ -12304,7 +12410,7 @@
           "end": 111.58,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12316,7 +12422,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 339,
+          "index": 342,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -12334,7 +12440,7 @@
           "end": 111.7,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12346,7 +12452,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 340,
+          "index": 343,
           "hanzi": "五百余",
           "pinyin": "wú bǎi yú",
           "pinyin_base": "wǔ bǎi yú",
@@ -12380,7 +12486,7 @@
           "end": 112.22,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12392,7 +12498,7 @@
           "dict_source": ""
         },
         {
-          "index": 341,
+          "index": 344,
           "hanzi": "件",
           "pinyin": "jiàn",
           "pinyin_base": "jiàn",
@@ -12410,7 +12516,7 @@
           "end": 112.42,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12422,7 +12528,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 342,
+          "index": 345,
           "hanzi": "实物",
           "pinyin": "shí wù",
           "pinyin_base": "shí wù",
@@ -12448,7 +12554,7 @@
           "end": 112.9,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.965,
           "low_confidence": false,
@@ -12460,7 +12566,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 343,
+          "index": 346,
           "hanzi": "、",
           "pinyin": "",
           "pinyin_base": "",
@@ -12469,7 +12575,7 @@
           "end": 112.9,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -12481,7 +12587,7 @@
           "dict_source": ""
         },
         {
-          "index": 344,
+          "index": 347,
           "hanzi": "照片",
           "pinyin": "zhào piàn",
           "pinyin_base": "zhào piàn",
@@ -12507,7 +12613,7 @@
           "end": 113.44,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12519,7 +12625,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 345,
+          "index": 348,
           "hanzi": "和",
           "pinyin": "hé",
           "pinyin_base": "hé",
@@ -12537,7 +12643,7 @@
           "end": 113.62,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12549,7 +12655,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 346,
+          "index": 349,
           "hanzi": "资料",
           "pinyin": "zī liào",
           "pinyin_base": "zī liào",
@@ -12575,7 +12681,7 @@
           "end": 114.06,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12587,7 +12693,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 347,
+          "index": 350,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -12596,7 +12702,7 @@
           "end": 114.06,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -12608,7 +12714,7 @@
           "dict_source": ""
         },
         {
-          "index": 348,
+          "index": 351,
           "hanzi": "包括",
           "pinyin": "bāo kuò",
           "pinyin_base": "bāo kuò",
@@ -12634,7 +12740,7 @@
           "end": 114.62,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12646,7 +12752,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 349,
+          "index": 352,
           "hanzi": "清末",
           "pinyin": "qīng mò",
           "pinyin_base": "qīng mò",
@@ -12672,7 +12778,7 @@
           "end": 115.06,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12684,7 +12790,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 350,
+          "index": 353,
           "hanzi": "全聚德",
           "pinyin": "quán jù dé",
           "pinyin_base": "quán jù dé",
@@ -12718,7 +12824,7 @@
           "end": 115.54,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12730,7 +12836,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 351,
+          "index": 354,
           "hanzi": "老",
           "pinyin": "lǎo",
           "pinyin_base": "lǎo",
@@ -12748,7 +12854,7 @@
           "end": 115.74,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12760,7 +12866,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 352,
+          "index": 355,
           "hanzi": "鸭票",
           "pinyin": "yā piào",
           "pinyin_base": "yā piào",
@@ -12786,7 +12892,7 @@
           "end": 116.24,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12798,7 +12904,7 @@
           "dict_source": ""
         },
         {
-          "index": 353,
+          "index": 356,
           "hanzi": "、",
           "pinyin": "",
           "pinyin_base": "",
@@ -12807,7 +12913,7 @@
           "end": 116.24,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -12819,7 +12925,7 @@
           "dict_source": ""
         },
         {
-          "index": 354,
+          "index": 357,
           "hanzi": "民国时期",
           "pinyin": "mín guó shí qī",
           "pinyin_base": "mín guó shí qī",
@@ -12861,7 +12967,7 @@
           "end": 117.14,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12873,7 +12979,7 @@
           "dict_source": ""
         },
         {
-          "index": 355,
+          "index": 358,
           "hanzi": "老",
           "pinyin": "láo",
           "pinyin_base": "lǎo",
@@ -12891,7 +12997,7 @@
           "end": 117.34,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12903,7 +13009,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 356,
+          "index": 359,
           "hanzi": "广告",
           "pinyin": "guǎng gào",
           "pinyin_base": "guǎng gào",
@@ -12929,7 +13035,7 @@
           "end": 117.82,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -12941,7 +13047,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 357,
+          "index": 360,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -12950,7 +13056,7 @@
           "end": 117.82,
           "segment_id": 26,
           "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+          "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -12977,7 +13083,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 358,
+          "index": 361,
           "hanzi": "博物馆",
           "pinyin": "bó wù guǎn",
           "pinyin_base": "bó wù guǎn",
@@ -13023,7 +13129,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 359,
+          "index": 362,
           "hanzi": "用",
           "pinyin": "yòng",
           "pinyin_base": "yòng",
@@ -13053,7 +13159,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 360,
+          "index": 363,
           "hanzi": "一系列",
           "pinyin": "yí xì liè",
           "pinyin_base": "yī xì liè",
@@ -13099,7 +13205,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 361,
+          "index": 364,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -13129,7 +13235,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 362,
+          "index": 365,
           "hanzi": "雕塑",
           "pinyin": "diāo sù",
           "pinyin_base": "diāo sù",
@@ -13167,7 +13273,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 363,
+          "index": 366,
           "hanzi": "展示",
           "pinyin": "zhǎn shì",
           "pinyin_base": "zhǎn shì",
@@ -13205,7 +13311,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 364,
+          "index": 367,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -13235,7 +13341,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 365,
+          "index": 368,
           "hanzi": "挂",
           "pinyin": "guà",
           "pinyin_base": "guà",
@@ -13265,7 +13371,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 366,
+          "index": 369,
           "hanzi": "炉",
           "pinyin": "lú",
           "pinyin_base": "lú",
@@ -13295,7 +13401,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 367,
+          "index": 370,
           "hanzi": "烤鸭",
           "pinyin": "kǎo yā",
           "pinyin_base": "kǎo yā",
@@ -13333,7 +13439,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 368,
+          "index": 371,
           "hanzi": "制作",
           "pinyin": "zhì zuò",
           "pinyin_base": "zhì zuò",
@@ -13371,7 +13477,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 369,
+          "index": 372,
           "hanzi": "工艺流程",
           "pinyin": "gōng yì liú chéng",
           "pinyin_base": "gōng yì liú chéng",
@@ -13425,7 +13531,7 @@
           "dict_source": ""
         },
         {
-          "index": 370,
+          "index": 373,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -13455,7 +13561,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 371,
+          "index": 374,
           "hanzi": "四大",
           "pinyin": "sì dà",
           "pinyin_base": "sì dà",
@@ -13493,7 +13599,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 372,
+          "index": 375,
           "hanzi": "环节",
           "pinyin": "huán jié",
           "pinyin_base": "huán jié",
@@ -13531,7 +13637,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 373,
+          "index": 376,
           "hanzi": "、",
           "pinyin": "",
           "pinyin_base": "",
@@ -13552,7 +13658,7 @@
           "dict_source": ""
         },
         {
-          "index": 374,
+          "index": 377,
           "hanzi": "三十一",
           "pinyin": "sān shí yī",
           "pinyin_base": "sān shí yī",
@@ -13598,7 +13704,7 @@
           "dict_source": ""
         },
         {
-          "index": 375,
+          "index": 378,
           "hanzi": "道工序",
           "pinyin": "dào gōng xù",
           "pinyin_base": "dào gōng xù",
@@ -13644,7 +13750,7 @@
           "dict_source": ""
         },
         {
-          "index": 376,
+          "index": 379,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -13680,7 +13786,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 377,
+          "index": 380,
           "hanzi": "烤鸭",
           "pinyin": "kǎo yā",
           "pinyin_base": "kǎo yā",
@@ -13718,7 +13824,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 378,
+          "index": 381,
           "hanzi": "吃",
           "pinyin": "chī",
           "pinyin_base": "chī",
@@ -13748,7 +13854,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 379,
+          "index": 382,
           "hanzi": "起来",
           "pinyin": "qǐ lái",
           "pinyin_base": "qǐ lái",
@@ -13786,7 +13892,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 380,
+          "index": 383,
           "hanzi": "外焦里嫩",
           "pinyin": "wài jiāo lǐ nèn",
           "pinyin_base": "wài jiāo lǐ nèn",
@@ -13840,7 +13946,7 @@
           "dict_source": ""
         },
         {
-          "index": 381,
+          "index": 384,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -13861,7 +13967,7 @@
           "dict_source": ""
         },
         {
-          "index": 382,
+          "index": 385,
           "hanzi": "皮脆",
           "pinyin": "pí cuì",
           "pinyin_base": "pí cuì",
@@ -13899,7 +14005,7 @@
           "dict_source": ""
         },
         {
-          "index": 383,
+          "index": 386,
           "hanzi": "肉鲜",
           "pinyin": "ròu xiān",
           "pinyin_base": "ròu xiān",
@@ -13937,7 +14043,7 @@
           "dict_source": ""
         },
         {
-          "index": 384,
+          "index": 387,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -13973,7 +14079,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 385,
+          "index": 388,
           "hanzi": "或许",
           "pinyin": "huò xǔ",
           "pinyin_base": "huò xǔ",
@@ -14011,7 +14117,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 386,
+          "index": 389,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -14032,7 +14138,7 @@
           "dict_source": ""
         },
         {
-          "index": 387,
+          "index": 390,
           "hanzi": "饮食",
           "pinyin": "yǐn shí",
           "pinyin_base": "yǐn shí",
@@ -14070,7 +14176,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 388,
+          "index": 391,
           "hanzi": "是",
           "pinyin": "shì",
           "pinyin_base": "shì",
@@ -14100,7 +14206,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 389,
+          "index": 392,
           "hanzi": "探索",
           "pinyin": "tàn suǒ",
           "pinyin_base": "tàn suǒ",
@@ -14138,7 +14244,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 390,
+          "index": 393,
           "hanzi": "一种",
           "pinyin": "yì zhǒng",
           "pinyin_base": "yī zhǒng",
@@ -14176,7 +14282,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 391,
+          "index": 394,
           "hanzi": "文化",
           "pinyin": "wén huà",
           "pinyin_base": "wén huà",
@@ -14214,7 +14320,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 392,
+          "index": 395,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -14244,7 +14350,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 393,
+          "index": 396,
           "hanzi": "最佳",
           "pinyin": "zuì jiā",
           "pinyin_base": "zuì jiā",
@@ -14282,7 +14388,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 394,
+          "index": 397,
           "hanzi": "方式",
           "pinyin": "fāng shì",
           "pinyin_base": "fāng shì",
@@ -14320,7 +14426,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 395,
+          "index": 398,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -14356,7 +14462,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 396,
+          "index": 399,
           "hanzi": "博物馆",
           "pinyin": "bó wù guǎn",
           "pinyin_base": "bó wù guǎn",
@@ -14402,7 +14508,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 397,
+          "index": 400,
           "hanzi": "承载",
           "pinyin": "chéng zài",
           "pinyin_base": "chéng zài",
@@ -14440,7 +14546,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 398,
+          "index": 401,
           "hanzi": "了",
           "pinyin": "le",
           "pinyin_base": "le",
@@ -14470,7 +14576,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 399,
+          "index": 402,
           "hanzi": "太",
           "pinyin": "tài",
           "pinyin_base": "tài",
@@ -14500,7 +14606,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 400,
+          "index": 403,
           "hanzi": "多",
           "pinyin": "duō",
           "pinyin_base": "duō",
@@ -14530,7 +14636,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 401,
+          "index": 404,
           "hanzi": "人类文明",
           "pinyin": "rén lèi wén míng",
           "pinyin_base": "rén lèi wén míng",
@@ -14584,7 +14690,7 @@
           "dict_source": ""
         },
         {
-          "index": 402,
+          "index": 405,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -14614,7 +14720,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 403,
+          "index": 406,
           "hanzi": "积淀",
           "pinyin": "jī diàn",
           "pinyin_base": "jī diàn",
@@ -14652,7 +14758,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 404,
+          "index": 407,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -14673,7 +14779,7 @@
           "dict_source": ""
         },
         {
-          "index": 405,
+          "index": 408,
           "hanzi": "好似",
           "pinyin": "hǎo sì",
           "pinyin_base": "hǎo sì",
@@ -14711,7 +14817,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 406,
+          "index": 409,
           "hanzi": "一个",
           "pinyin": "yí ge",
           "pinyin_base": "yī ge",
@@ -14749,7 +14855,7 @@
           "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 407,
+          "index": 410,
           "hanzi": "地区",
           "pinyin": "dì qū",
           "pinyin_base": "dì qū",
@@ -14787,7 +14893,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 408,
+          "index": 411,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -14817,7 +14923,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 409,
+          "index": 412,
           "hanzi": "内核",
           "pinyin": "nèi hé",
           "pinyin_base": "nèi hé",
@@ -14855,7 +14961,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 410,
+          "index": 413,
           "hanzi": "与",
           "pinyin": "yú",
           "pinyin_base": "yǔ",
@@ -14885,7 +14991,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 411,
+          "index": 414,
           "hanzi": "宝藏",
           "pinyin": "bǎo zàng",
           "pinyin_base": "bǎo zàng",
@@ -14923,7 +15029,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 412,
+          "index": 415,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -14952,14 +15058,14 @@
       "zh": "值得人们细细品味、慢慢品读。",
       "pinyin": "zhí de rén men xì xì pǐn wèi màn màn pǐn dú",
       "pinyin_base": "zhí de rén men xì xì pǐn wèi màn màn pǐn dú",
-      "vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+      "vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
       "confidence": 0.93,
       "low_confidence": false,
       "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
-          "index": 413,
+          "index": 416,
           "hanzi": "值得",
           "pinyin": "zhí de",
           "pinyin_base": "zhí de",
@@ -14985,7 +15091,7 @@
           "end": 136.92,
           "segment_id": 31,
           "sentence_zh": "值得人们细细品味、慢慢品读。",
-          "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+          "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -14997,7 +15103,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 414,
+          "index": 417,
           "hanzi": "人们",
           "pinyin": "rén men",
           "pinyin_base": "rén men",
@@ -15023,7 +15129,7 @@
           "end": 137.32,
           "segment_id": 31,
           "sentence_zh": "值得人们细细品味、慢慢品读。",
-          "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+          "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -15035,7 +15141,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 415,
+          "index": 418,
           "hanzi": "细细品味",
           "pinyin": "xì xì pǐn wèi",
           "pinyin_base": "xì xì pǐn wèi",
@@ -15077,7 +15183,7 @@
           "end": 138.2,
           "segment_id": 31,
           "sentence_zh": "值得人们细细品味、慢慢品读。",
-          "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+          "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -15089,7 +15195,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 416,
+          "index": 419,
           "hanzi": "、",
           "pinyin": "",
           "pinyin_base": "",
@@ -15098,7 +15204,7 @@
           "end": 138.2,
           "segment_id": 31,
           "sentence_zh": "值得人们细细品味、慢慢品读。",
-          "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+          "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -15110,7 +15216,7 @@
           "dict_source": ""
         },
         {
-          "index": 417,
+          "index": 420,
           "hanzi": "慢慢",
           "pinyin": "màn màn",
           "pinyin_base": "màn màn",
@@ -15136,7 +15242,7 @@
           "end": 138.82,
           "segment_id": 31,
           "sentence_zh": "值得人们细细品味、慢慢品读。",
-          "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+          "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -15148,7 +15254,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 418,
+          "index": 421,
           "hanzi": "品读",
           "pinyin": "pǐn dú",
           "pinyin_base": "pǐn dú",
@@ -15174,7 +15280,7 @@
           "end": 139.34,
           "segment_id": 31,
           "sentence_zh": "值得人们细细品味、慢慢品读。",
-          "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+          "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
           "is_punct": false,
           "confidence": 0.93,
           "low_confidence": false,
@@ -15186,7 +15292,7 @@
           "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 419,
+          "index": 422,
           "hanzi": "。",
           "pinyin": "",
           "pinyin_base": "",
@@ -15195,7 +15301,7 @@
           "end": 139.34,
           "segment_id": 31,
           "sentence_zh": "值得人们细细品味、慢慢品读。",
-          "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+          "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -15222,7 +15328,7 @@
       "bbox": null,
       "words": [
         {
-          "index": 420,
+          "index": 423,
           "hanzi": "留言",
           "pinyin": "liú yán",
           "pinyin_base": "liú yán",
@@ -15260,7 +15366,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 421,
+          "index": 424,
           "hanzi": "告诉",
           "pinyin": "gào sù",
           "pinyin_base": "gào sù",
@@ -15298,7 +15404,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 422,
+          "index": 425,
           "hanzi": "我",
           "pinyin": "wǒ",
           "pinyin_base": "wǒ",
@@ -15328,7 +15434,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 423,
+          "index": 426,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
@@ -15349,7 +15455,7 @@
           "dict_source": ""
         },
         {
-          "index": 424,
+          "index": 427,
           "hanzi": "你",
           "pinyin": "nǐ",
           "pinyin_base": "nǐ",
@@ -15379,7 +15485,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 425,
+          "index": 428,
           "hanzi": "最",
           "pinyin": "zuì",
           "pinyin_base": "zuì",
@@ -15409,7 +15515,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 426,
+          "index": 429,
           "hanzi": "想",
           "pinyin": "xiǎng",
           "pinyin_base": "xiǎng",
@@ -15439,7 +15545,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 427,
+          "index": 430,
           "hanzi": "打卡",
           "pinyin": "dá ká",
           "pinyin_base": "dǎ kǎ",
@@ -15477,7 +15583,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 428,
+          "index": 431,
           "hanzi": "哪家",
           "pinyin": "nǎ jiā",
           "pinyin_base": "nǎ jiā",
@@ -15515,7 +15621,7 @@
           "dict_source": ""
         },
         {
-          "index": 429,
+          "index": 432,
           "hanzi": "博物馆",
           "pinyin": "bó wù guǎn",
           "pinyin_base": "bó wù guǎn",
@@ -15561,7 +15667,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 430,
+          "index": 433,
           "hanzi": "吧",
           "pinyin": "ba",
           "pinyin_base": "ba",
@@ -15591,7 +15697,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 431,
+          "index": 434,
           "hanzi": "！",
           "pinyin": "",
           "pinyin_base": "",
@@ -15732,16 +15838,16 @@
     {
       "index": 3,
       "hanzi": "一年一度",
-      "pinyin": "yī nián yí dù",
+      "pinyin": "yì nián yí dù",
       "pinyin_base": "yī nián yī dù",
       "chars": [
         {
           "char": "一",
-          "pinyin": "yī",
+          "pinyin": "yì",
           "pinyin_base": "yī",
-          "tone": 1,
+          "tone": 4,
           "tone_base": 1,
-          "sandhi_rule": null
+          "sandhi_rule": "yi_before_tone123"
         },
         {
           "char": "年",
@@ -20059,16 +20165,16 @@
     {
       "index": 126,
       "hanzi": "一千",
-      "pinyin": "yī qiān",
+      "pinyin": "yì qiān",
       "pinyin_base": "yī qiān",
       "chars": [
         {
           "char": "一",
-          "pinyin": "yī",
+          "pinyin": "yì",
           "pinyin_base": "yī",
-          "tone": 1,
+          "tone": 4,
           "tone_base": 1,
-          "sandhi_rule": null
+          "sandhi_rule": "yi_before_tone123"
         },
         {
           "char": "千",
@@ -21227,8 +21333,8 @@
       "start": 53.82,
       "end": 54.12,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21265,8 +21371,8 @@
       "start": 54.12,
       "end": 54.48,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21303,8 +21409,8 @@
       "start": 54.48,
       "end": 54.74,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21333,8 +21439,8 @@
       "start": 54.74,
       "end": 54.9,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21371,8 +21477,8 @@
       "start": 54.9,
       "end": 55.26,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21417,8 +21523,8 @@
       "start": 55.26,
       "end": 55.8,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21438,8 +21544,8 @@
       "start": 55.8,
       "end": 55.8,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -21476,8 +21582,8 @@
       "start": 55.86,
       "end": 56.16,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21506,8 +21612,8 @@
       "start": 56.16,
       "end": 56.28,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21544,8 +21650,8 @@
       "start": 56.28,
       "end": 56.76,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21574,8 +21680,8 @@
       "start": 56.76,
       "end": 57.0,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21612,8 +21718,8 @@
       "start": 57.0,
       "end": 57.6,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21633,8 +21739,8 @@
       "start": 57.6,
       "end": 57.6,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -21671,8 +21777,8 @@
       "start": 57.6,
       "end": 58.2,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21692,8 +21798,8 @@
       "start": 58.2,
       "end": 58.2,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -21730,8 +21836,8 @@
       "start": 58.2,
       "end": 58.62,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21768,8 +21874,8 @@
       "start": 58.64,
       "end": 59.08,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -21782,15 +21888,121 @@
     },
     {
       "index": 176,
+      "hanzi": "和",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
+      "chars": [
+        {
+          "char": "和",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 59.08,
+      "end": 59.248,
+      "segment_id": 13,
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hòa",
+      "meaning_vi": "và, với",
+      "meaning_en": "old variant of 和[he2]",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 177,
+      "hanzi": "保存",
+      "pinyin": "bǎo cún",
+      "pinyin_base": "bǎo cún",
+      "chars": [
+        {
+          "char": "保",
+          "pinyin": "bǎo",
+          "pinyin_base": "bǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "存",
+          "pinyin": "cún",
+          "pinyin_base": "cún",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 59.248,
+      "end": 59.584,
+      "segment_id": 13,
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "bảo tồn",
+      "meaning_vi": "bảo quản, cất giữ, lưu",
+      "meaning_en": "to conserve; to preserve; to keep; to store; (computing) to save (a file etc)",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 178,
+      "hanzi": "方法",
+      "pinyin": "fāng fǎ",
+      "pinyin_base": "fāng fǎ",
+      "chars": [
+        {
+          "char": "方",
+          "pinyin": "fāng",
+          "pinyin_base": "fāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "法",
+          "pinyin": "fǎ",
+          "pinyin_base": "fǎ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 59.584,
+      "end": 59.92,
+      "segment_id": 13,
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "phương pháp",
+      "meaning_vi": "phương pháp, cách",
+      "meaning_en": "method; way; technique; procedure",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 179,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 59.08,
-      "end": 59.08,
+      "start": 59.92,
+      "end": 59.92,
       "segment_id": 13,
-      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法。",
-      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi và cách muối.",
+      "sentence_zh": "位于韩国首尔的泡菜博物馆，展示了泡菜的历史、种类、腌制方法和保存方法。",
+      "sentence_vi": "Bảo tàng kim chi ở Seoul giới thiệu lịch sử, các loại kim chi, cách muối và cách bảo quản.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -21802,7 +22014,7 @@
       "dict_source": ""
     },
     {
-      "index": 177,
+      "index": 180,
       "hanzi": "小菜",
       "pinyin": "xiǎo cài",
       "pinyin_base": "xiǎo cài",
@@ -21840,7 +22052,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 178,
+      "index": 181,
       "hanzi": "总要",
       "pinyin": "zǒng yào",
       "pinyin_base": "zǒng yào",
@@ -21878,7 +22090,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 179,
+      "index": 182,
       "hanzi": "配",
       "pinyin": "pèi",
       "pinyin_base": "pèi",
@@ -21908,7 +22120,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 180,
+      "index": 183,
       "hanzi": "主食",
       "pinyin": "zhǔ shí",
       "pinyin_base": "zhǔ shí",
@@ -21946,7 +22158,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 181,
+      "index": 184,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -21967,7 +22179,7 @@
       "dict_source": ""
     },
     {
-      "index": 182,
+      "index": 185,
       "hanzi": "下",
       "pinyin": "xià",
       "pinyin_base": "xià",
@@ -21997,7 +22209,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 183,
+      "index": 186,
       "hanzi": "一站",
       "pinyin": "yí zhàn",
       "pinyin_base": "yī zhàn",
@@ -22035,7 +22247,7 @@
       "dict_source": ""
     },
     {
-      "index": 184,
+      "index": 187,
       "hanzi": "小新带",
       "pinyin": "xiǎo xīn dài",
       "pinyin_base": "xiǎo xīn dài",
@@ -22081,7 +22293,7 @@
       "dict_source": ""
     },
     {
-      "index": 185,
+      "index": 188,
       "hanzi": "你",
       "pinyin": "nǐ",
       "pinyin_base": "nǐ",
@@ -22111,7 +22323,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 186,
+      "index": 189,
       "hanzi": "打卡",
       "pinyin": "dá kǎ",
       "pinyin_base": "dǎ kǎ",
@@ -22149,7 +22361,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 187,
+      "index": 190,
       "hanzi": "日本",
       "pinyin": "rì běn",
       "pinyin_base": "rì běn",
@@ -22187,7 +22399,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 188,
+      "index": 191,
       "hanzi": "泡面",
       "pinyin": "pào miàn",
       "pinyin_base": "pào miàn",
@@ -22225,7 +22437,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 189,
+      "index": 192,
       "hanzi": "博物馆",
       "pinyin": "bó wù guǎn",
       "pinyin_base": "bó wù guǎn",
@@ -22271,7 +22483,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 190,
+      "index": 193,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -22292,7 +22504,7 @@
       "dict_source": ""
     },
     {
-      "index": 191,
+      "index": 194,
       "hanzi": "一九五八年",
       "pinyin": "yī jiú wǔ bā nián",
       "pinyin_base": "yī jiǔ wǔ bā nián",
@@ -22354,7 +22566,7 @@
       "dict_source": ""
     },
     {
-      "index": 192,
+      "index": 195,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -22375,7 +22587,7 @@
       "dict_source": ""
     },
     {
-      "index": 193,
+      "index": 196,
       "hanzi": "日本",
       "pinyin": "rì běn",
       "pinyin_base": "rì běn",
@@ -22413,7 +22625,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 194,
+      "index": 197,
       "hanzi": "人安藤百福",
       "pinyin": "rén ān téng bǎi fú",
       "pinyin_base": "rén ān téng bǎi fú",
@@ -22475,7 +22687,7 @@
       "dict_source": "Unihan (Unicode License v3)"
     },
     {
-      "index": 195,
+      "index": 198,
       "hanzi": "发明",
       "pinyin": "fā míng",
       "pinyin_base": "fā míng",
@@ -22513,7 +22725,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 196,
+      "index": 199,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -22543,7 +22755,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 197,
+      "index": 200,
       "hanzi": "世界",
       "pinyin": "shì jiè",
       "pinyin_base": "shì jiè",
@@ -22581,7 +22793,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 198,
+      "index": 201,
       "hanzi": "第一",
       "pinyin": "dì yī",
       "pinyin_base": "dì yī",
@@ -22619,7 +22831,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 199,
+      "index": 202,
       "hanzi": "包",
       "pinyin": "bāo",
       "pinyin_base": "bāo",
@@ -22649,7 +22861,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 200,
+      "index": 203,
       "hanzi": "泡面",
       "pinyin": "pào miàn",
       "pinyin_base": "pào miàn",
@@ -22687,7 +22899,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 201,
+      "index": 204,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -22708,7 +22920,7 @@
       "dict_source": ""
     },
     {
-      "index": 202,
+      "index": 205,
       "hanzi": "为",
       "pinyin": "wèi",
       "pinyin_base": "wèi",
@@ -22738,7 +22950,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 203,
+      "index": 206,
       "hanzi": "纪念",
       "pinyin": "jì niàn",
       "pinyin_base": "jì niàn",
@@ -22776,7 +22988,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 204,
+      "index": 207,
       "hanzi": "这位",
       "pinyin": "zhè wèi",
       "pinyin_base": "zhè wèi",
@@ -22814,7 +23026,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 205,
+      "index": 208,
       "hanzi": "泡面",
       "pinyin": "pào miàn",
       "pinyin_base": "pào miàn",
@@ -22852,7 +23064,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 206,
+      "index": 209,
       "hanzi": "之",
       "pinyin": "zhī",
       "pinyin_base": "zhī",
@@ -22882,7 +23094,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 207,
+      "index": 210,
       "hanzi": "父",
       "pinyin": "fù",
       "pinyin_base": "fù",
@@ -22912,7 +23124,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 208,
+      "index": 211,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -22933,7 +23145,7 @@
       "dict_source": ""
     },
     {
-      "index": 209,
+      "index": 212,
       "hanzi": "日本",
       "pinyin": "rì běn",
       "pinyin_base": "rì běn",
@@ -22971,7 +23183,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 210,
+      "index": 213,
       "hanzi": "大阪",
       "pinyin": "dà bǎn",
       "pinyin_base": "dà bǎn",
@@ -23009,7 +23221,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 211,
+      "index": 214,
       "hanzi": "于",
       "pinyin": "yú",
       "pinyin_base": "yú",
@@ -23039,7 +23251,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 212,
+      "index": 215,
       "hanzi": "一九九九年",
       "pinyin": "yī jiú jiú jiǔ nián",
       "pinyin_base": "yī jiǔ jiǔ jiǔ nián",
@@ -23101,7 +23313,7 @@
       "dict_source": ""
     },
     {
-      "index": 213,
+      "index": 216,
       "hanzi": "建立",
       "pinyin": "jiàn lì",
       "pinyin_base": "jiàn lì",
@@ -23139,7 +23351,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 214,
+      "index": 217,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -23169,7 +23381,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 215,
+      "index": 218,
       "hanzi": "泡面",
       "pinyin": "pào miàn",
       "pinyin_base": "pào miàn",
@@ -23207,7 +23419,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 216,
+      "index": 219,
       "hanzi": "博物馆",
       "pinyin": "bó wù guǎn",
       "pinyin_base": "bó wù guǎn",
@@ -23253,7 +23465,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 217,
+      "index": 220,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -23274,7 +23486,7 @@
       "dict_source": ""
     },
     {
-      "index": 218,
+      "index": 221,
       "hanzi": "博物馆",
       "pinyin": "bó wù guǎn",
       "pinyin_base": "bó wù guǎn",
@@ -23320,7 +23532,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 219,
+      "index": 222,
       "hanzi": "内",
       "pinyin": "nèi",
       "pinyin_base": "nèi",
@@ -23350,7 +23562,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 220,
+      "index": 223,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -23380,7 +23592,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 221,
+      "index": 224,
       "hanzi": "活动",
       "pinyin": "huó dòng",
       "pinyin_base": "huó dòng",
@@ -23418,7 +23630,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 222,
+      "index": 225,
       "hanzi": "非常",
       "pinyin": "fēi cháng",
       "pinyin_base": "fēi cháng",
@@ -23456,7 +23668,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 223,
+      "index": 226,
       "hanzi": "丰富",
       "pinyin": "fēng fù",
       "pinyin_base": "fēng fù",
@@ -23494,7 +23706,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 224,
+      "index": 227,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -23515,7 +23727,7 @@
       "dict_source": ""
     },
     {
-      "index": 225,
+      "index": 228,
       "hanzi": "可以",
       "pinyin": "ké yǐ",
       "pinyin_base": "kě yǐ",
@@ -23553,7 +23765,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 226,
+      "index": 229,
       "hanzi": "现场",
       "pinyin": "xiàn chǎng",
       "pinyin_base": "xiàn chǎng",
@@ -23591,7 +23803,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 227,
+      "index": 230,
       "hanzi": "制作",
       "pinyin": "zhì zuò",
       "pinyin_base": "zhì zuò",
@@ -23629,7 +23841,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 228,
+      "index": 231,
       "hanzi": "符合",
       "pinyin": "fú hé",
       "pinyin_base": "fú hé",
@@ -23667,7 +23879,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 229,
+      "index": 232,
       "hanzi": "自己",
       "pinyin": "zì jí",
       "pinyin_base": "zì jǐ",
@@ -23705,7 +23917,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 230,
+      "index": 233,
       "hanzi": "口味",
       "pinyin": "kǒu wèi",
       "pinyin_base": "kǒu wèi",
@@ -23743,7 +23955,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 231,
+      "index": 234,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -23773,7 +23985,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 232,
+      "index": 235,
       "hanzi": "泡面",
       "pinyin": "pào miàn",
       "pinyin_base": "pào miàn",
@@ -23811,7 +24023,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 233,
+      "index": 236,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -23832,7 +24044,7 @@
       "dict_source": ""
     },
     {
-      "index": 234,
+      "index": 237,
       "hanzi": "因而",
       "pinyin": "yīn ér",
       "pinyin_base": "yīn ér",
@@ -23870,7 +24082,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 235,
+      "index": 238,
       "hanzi": "吸引",
       "pinyin": "xī yǐn",
       "pinyin_base": "xī yǐn",
@@ -23908,7 +24120,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 236,
+      "index": 239,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -23938,7 +24150,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 237,
+      "index": 240,
       "hanzi": "全世界",
       "pinyin": "quán shì jiè",
       "pinyin_base": "quán shì jiè",
@@ -23984,7 +24196,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 238,
+      "index": 241,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -24014,7 +24226,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 239,
+      "index": 242,
       "hanzi": "泡面",
       "pinyin": "pào miàn",
       "pinyin_base": "pào miàn",
@@ -24052,7 +24264,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 240,
+      "index": 243,
       "hanzi": "爱好者",
       "pinyin": "ài hào zhě",
       "pinyin_base": "ài hào zhě",
@@ -24098,7 +24310,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 241,
+      "index": 244,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -24119,7 +24331,7 @@
       "dict_source": ""
     },
     {
-      "index": 242,
+      "index": 245,
       "hanzi": "吃",
       "pinyin": "chī",
       "pinyin_base": "chī",
@@ -24149,7 +24361,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 243,
+      "index": 246,
       "hanzi": "完",
       "pinyin": "wán",
       "pinyin_base": "wán",
@@ -24179,7 +24391,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 244,
+      "index": 247,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -24209,7 +24421,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 245,
+      "index": 248,
       "hanzi": "主食",
       "pinyin": "zhǔ shí",
       "pinyin_base": "zhǔ shí",
@@ -24247,7 +24459,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 246,
+      "index": 249,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -24268,7 +24480,7 @@
       "dict_source": ""
     },
     {
-      "index": 247,
+      "index": 250,
       "hanzi": "小新带",
       "pinyin": "xiǎo xīn dài",
       "pinyin_base": "xiǎo xīn dài",
@@ -24314,7 +24526,7 @@
       "dict_source": ""
     },
     {
-      "index": 248,
+      "index": 251,
       "hanzi": "你",
       "pinyin": "nǐ",
       "pinyin_base": "nǐ",
@@ -24344,7 +24556,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 249,
+      "index": 252,
       "hanzi": "打卡",
       "pinyin": "dá kǎ",
       "pinyin_base": "dǎ kǎ",
@@ -24382,7 +24594,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 250,
+      "index": 253,
       "hanzi": "一家",
       "pinyin": "yì jiā",
       "pinyin_base": "yī jiā",
@@ -24420,7 +24632,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 251,
+      "index": 254,
       "hanzi": "水果",
       "pinyin": "shuí guǒ",
       "pinyin_base": "shuǐ guǒ",
@@ -24458,7 +24670,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 252,
+      "index": 255,
       "hanzi": "博物馆",
       "pinyin": "bó wù guǎn",
       "pinyin_base": "bó wù guǎn",
@@ -24504,7 +24716,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 253,
+      "index": 256,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -24525,7 +24737,7 @@
       "dict_source": ""
     },
     {
-      "index": 254,
+      "index": 257,
       "hanzi": "健康",
       "pinyin": "jiàn kāng",
       "pinyin_base": "jiàn kāng",
@@ -24563,7 +24775,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 255,
+      "index": 258,
       "hanzi": "与",
       "pinyin": "yǔ",
       "pinyin_base": "yǔ",
@@ -24593,7 +24805,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 256,
+      "index": 259,
       "hanzi": "快乐",
       "pinyin": "kuài lè",
       "pinyin_base": "kuài lè",
@@ -24631,7 +24843,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 257,
+      "index": 260,
       "hanzi": "同",
       "pinyin": "tóng",
       "pinyin_base": "tóng",
@@ -24661,7 +24873,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 258,
+      "index": 261,
       "hanzi": "在",
       "pinyin": "zài",
       "pinyin_base": "zài",
@@ -24691,7 +24903,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 259,
+      "index": 262,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -24712,7 +24924,7 @@
       "dict_source": ""
     },
     {
-      "index": 260,
+      "index": 263,
       "hanzi": "这是",
       "pinyin": "zhè shì",
       "pinyin_base": "zhè shì",
@@ -24750,7 +24962,7 @@
       "dict_source": ""
     },
     {
-      "index": 261,
+      "index": 264,
       "hanzi": "创始人",
       "pinyin": "chuàng shǐ rén",
       "pinyin_base": "chuàng shǐ rén",
@@ -24796,7 +25008,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 262,
+      "index": 265,
       "hanzi": "一九七二年",
       "pinyin": "yī jiǔ qī èr nián",
       "pinyin_base": "yī jiǔ qī èr nián",
@@ -24858,7 +25070,7 @@
       "dict_source": ""
     },
     {
-      "index": 263,
+      "index": 266,
       "hanzi": "创建",
       "pinyin": "chuàng jiàn",
       "pinyin_base": "chuàng jiàn",
@@ -24896,7 +25108,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 264,
+      "index": 267,
       "hanzi": "香蕉",
       "pinyin": "xiāng jiāo",
       "pinyin_base": "xiāng jiāo",
@@ -24934,7 +25146,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 265,
+      "index": 268,
       "hanzi": "俱乐部",
       "pinyin": "jù lè bù",
       "pinyin_base": "jù lè bù",
@@ -24980,7 +25192,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 266,
+      "index": 269,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -25010,7 +25222,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 267,
+      "index": 270,
       "hanzi": "初衷",
       "pinyin": "chū zhōng",
       "pinyin_base": "chū zhōng",
@@ -25048,7 +25260,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 268,
+      "index": 271,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -25069,7 +25281,7 @@
       "dict_source": ""
     },
     {
-      "index": 269,
+      "index": 272,
       "hanzi": "这所",
       "pinyin": "zhè suǒ",
       "pinyin_base": "zhè suǒ",
@@ -25107,7 +25319,7 @@
       "dict_source": ""
     },
     {
-      "index": 270,
+      "index": 273,
       "hanzi": "博物馆",
       "pinyin": "bó wù guǎn",
       "pinyin_base": "bó wù guǎn",
@@ -25153,7 +25365,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 271,
+      "index": 274,
       "hanzi": "不仅",
       "pinyin": "bù jǐn",
       "pinyin_base": "bù jǐn",
@@ -25191,7 +25403,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 272,
+      "index": 275,
       "hanzi": "收藏",
       "pinyin": "shōu cáng",
       "pinyin_base": "shōu cáng",
@@ -25229,7 +25441,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 273,
+      "index": 276,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -25259,7 +25471,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 274,
+      "index": 277,
       "hanzi": "各类",
       "pinyin": "gè lèi",
       "pinyin_base": "gè lèi",
@@ -25297,7 +25509,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 275,
+      "index": 278,
       "hanzi": "香蕉",
       "pinyin": "xiāng jiāo",
       "pinyin_base": "xiāng jiāo",
@@ -25335,7 +25547,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 276,
+      "index": 279,
       "hanzi": "品种",
       "pinyin": "pín zhǒng",
       "pinyin_base": "pǐn zhǒng",
@@ -25373,7 +25585,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 277,
+      "index": 280,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -25394,7 +25606,7 @@
       "dict_source": ""
     },
     {
-      "index": 278,
+      "index": 281,
       "hanzi": "还有",
       "pinyin": "hái yǒu",
       "pinyin_base": "hái yǒu",
@@ -25432,7 +25644,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 279,
+      "index": 282,
       "hanzi": "各种",
       "pinyin": "gè zhǒng",
       "pinyin_base": "gè zhǒng",
@@ -25470,7 +25682,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 280,
+      "index": 283,
       "hanzi": "奇特",
       "pinyin": "qí tè",
       "pinyin_base": "qí tè",
@@ -25508,7 +25720,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 281,
+      "index": 284,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -25538,7 +25750,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 282,
+      "index": 285,
       "hanzi": "香蕉",
       "pinyin": "xiāng jiāo",
       "pinyin_base": "xiāng jiāo",
@@ -25576,7 +25788,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 283,
+      "index": 286,
       "hanzi": "望远镜",
       "pinyin": "wàng yuǎn jìng",
       "pinyin_base": "wàng yuǎn jìng",
@@ -25622,7 +25834,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 284,
+      "index": 287,
       "hanzi": "、",
       "pinyin": "",
       "pinyin_base": "",
@@ -25643,7 +25855,7 @@
       "dict_source": ""
     },
     {
-      "index": 285,
+      "index": 288,
       "hanzi": "香蕉",
       "pinyin": "xiāng jiāo",
       "pinyin_base": "xiāng jiāo",
@@ -25681,7 +25893,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 286,
+      "index": 289,
       "hanzi": "手",
       "pinyin": "shǒu",
       "pinyin_base": "shǒu",
@@ -25711,7 +25923,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 287,
+      "index": 290,
       "hanzi": "包",
       "pinyin": "bāo",
       "pinyin_base": "bāo",
@@ -25741,7 +25953,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 288,
+      "index": 291,
       "hanzi": "、",
       "pinyin": "",
       "pinyin_base": "",
@@ -25762,7 +25974,7 @@
       "dict_source": ""
     },
     {
-      "index": 289,
+      "index": 292,
       "hanzi": "香蕉",
       "pinyin": "xiāng jiāo",
       "pinyin_base": "xiāng jiāo",
@@ -25800,7 +26012,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 290,
+      "index": 293,
       "hanzi": "电话",
       "pinyin": "diàn huà",
       "pinyin_base": "diàn huà",
@@ -25838,7 +26050,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 291,
+      "index": 294,
       "hanzi": "等",
       "pinyin": "děng",
       "pinyin_base": "děng",
@@ -25868,7 +26080,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 292,
+      "index": 295,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -25889,7 +26101,7 @@
       "dict_source": ""
     },
     {
-      "index": 293,
+      "index": 296,
       "hanzi": "令人",
       "pinyin": "lìng rén",
       "pinyin_base": "lìng rén",
@@ -25927,7 +26139,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 294,
+      "index": 297,
       "hanzi": "脑洞",
       "pinyin": "nǎo dòng",
       "pinyin_base": "nǎo dòng",
@@ -25965,7 +26177,7 @@
       "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 295,
+      "index": 298,
       "hanzi": "大开",
       "pinyin": "dà kāi",
       "pinyin_base": "dà kāi",
@@ -26003,7 +26215,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 296,
+      "index": 299,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -26024,7 +26236,7 @@
       "dict_source": ""
     },
     {
-      "index": 297,
+      "index": 300,
       "hanzi": "吃遍",
       "pinyin": "chī biàn",
       "pinyin_base": "chī biàn",
@@ -26062,7 +26274,7 @@
       "dict_source": ""
     },
     {
-      "index": 298,
+      "index": 301,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -26092,7 +26304,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 299,
+      "index": 302,
       "hanzi": "世界各地",
       "pinyin": "shì jiè gè dì",
       "pinyin_base": "shì jiè gè dì",
@@ -26146,7 +26358,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 300,
+      "index": 303,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -26167,7 +26379,7 @@
       "dict_source": ""
     },
     {
-      "index": 301,
+      "index": 304,
       "hanzi": "小新",
       "pinyin": "xiǎo xīn",
       "pinyin_base": "xiǎo xīn",
@@ -26205,7 +26417,7 @@
       "dict_source": ""
     },
     {
-      "index": 302,
+      "index": 305,
       "hanzi": "最后",
       "pinyin": "zuì hòu",
       "pinyin_base": "zuì hòu",
@@ -26243,7 +26455,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 303,
+      "index": 306,
       "hanzi": "带",
       "pinyin": "dài",
       "pinyin_base": "dài",
@@ -26273,7 +26485,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 304,
+      "index": 307,
       "hanzi": "你",
       "pinyin": "nǐ",
       "pinyin_base": "nǐ",
@@ -26303,7 +26515,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 305,
+      "index": 308,
       "hanzi": "打卡",
       "pinyin": "dá kǎ",
       "pinyin_base": "dǎ kǎ",
@@ -26341,7 +26553,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 306,
+      "index": 309,
       "hanzi": "中国",
       "pinyin": "zhōng guó",
       "pinyin_base": "zhōng guó",
@@ -26379,7 +26591,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 307,
+      "index": 310,
       "hanzi": "美食",
       "pinyin": "měi shí",
       "pinyin_base": "měi shí",
@@ -26417,7 +26629,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 308,
+      "index": 311,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -26438,7 +26650,7 @@
       "dict_source": ""
     },
     {
-      "index": 309,
+      "index": 312,
       "hanzi": "二零一",
       "pinyin": "èr líng yī",
       "pinyin_base": "èr líng yī",
@@ -26484,7 +26696,7 @@
       "dict_source": ""
     },
     {
-      "index": 310,
+      "index": 313,
       "hanzi": "四年",
       "pinyin": "sì nián",
       "pinyin_base": "sì nián",
@@ -26522,7 +26734,7 @@
       "dict_source": ""
     },
     {
-      "index": 311,
+      "index": 314,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -26543,7 +26755,7 @@
       "dict_source": ""
     },
     {
-      "index": 312,
+      "index": 315,
       "hanzi": "全聚德",
       "pinyin": "quán jù dé",
       "pinyin_base": "quán jù dé",
@@ -26589,7 +26801,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 313,
+      "index": 316,
       "hanzi": "迎来",
       "pinyin": "yíng lái",
       "pinyin_base": "yíng lái",
@@ -26627,7 +26839,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 314,
+      "index": 317,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -26657,7 +26869,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 315,
+      "index": 318,
       "hanzi": "开业",
       "pinyin": "kāi yè",
       "pinyin_base": "kāi yè",
@@ -26695,18 +26907,18 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 316,
+      "index": 319,
       "hanzi": "一百五十",
-      "pinyin": "yī bái wǔ shí",
+      "pinyin": "yì bái wǔ shí",
       "pinyin_base": "yī bǎi wǔ shí",
       "chars": [
         {
           "char": "一",
-          "pinyin": "yī",
+          "pinyin": "yì",
           "pinyin_base": "yī",
-          "tone": 1,
+          "tone": 4,
           "tone_base": 1,
-          "sandhi_rule": null
+          "sandhi_rule": "yi_before_tone123"
         },
         {
           "char": "百",
@@ -26749,7 +26961,7 @@
       "dict_source": ""
     },
     {
-      "index": 317,
+      "index": 320,
       "hanzi": "周年",
       "pinyin": "zhōu nián",
       "pinyin_base": "zhōu nián",
@@ -26787,7 +26999,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 318,
+      "index": 321,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -26808,7 +27020,7 @@
       "dict_source": ""
     },
     {
-      "index": 319,
+      "index": 322,
       "hanzi": "在",
       "pinyin": "zài",
       "pinyin_base": "zài",
@@ -26838,7 +27050,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 320,
+      "index": 323,
       "hanzi": "北京",
       "pinyin": "běi jīng",
       "pinyin_base": "běi jīng",
@@ -26876,7 +27088,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 321,
+      "index": 324,
       "hanzi": "开",
       "pinyin": "kāi",
       "pinyin_base": "kāi",
@@ -26906,7 +27118,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 322,
+      "index": 325,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -26936,7 +27148,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 323,
+      "index": 326,
       "hanzi": "一家",
       "pinyin": "yì jiā",
       "pinyin_base": "yī jiā",
@@ -26974,7 +27186,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 324,
+      "index": 327,
       "hanzi": "以",
       "pinyin": "yí",
       "pinyin_base": "yǐ",
@@ -27004,7 +27216,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 325,
+      "index": 328,
       "hanzi": "烤鸭",
       "pinyin": "kǎo yā",
       "pinyin_base": "kǎo yā",
@@ -27042,7 +27254,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 326,
+      "index": 329,
       "hanzi": "为",
       "pinyin": "wéi",
       "pinyin_base": "wéi",
@@ -27072,7 +27284,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 327,
+      "index": 330,
       "hanzi": "主题",
       "pinyin": "zhǔ tí",
       "pinyin_base": "zhǔ tí",
@@ -27110,7 +27322,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 328,
+      "index": 331,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -27140,7 +27352,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 329,
+      "index": 332,
       "hanzi": "博物馆",
       "pinyin": "bó wù guǎn",
       "pinyin_base": "bó wù guǎn",
@@ -27186,7 +27398,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 330,
+      "index": 333,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -27207,7 +27419,7 @@
       "dict_source": ""
     },
     {
-      "index": 331,
+      "index": 334,
       "hanzi": "展示",
       "pinyin": "zhǎn shì",
       "pinyin_base": "zhǎn shì",
@@ -27245,7 +27457,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 332,
+      "index": 335,
       "hanzi": "烤鸭",
       "pinyin": "kǎo yā",
       "pinyin_base": "kǎo yā",
@@ -27283,7 +27495,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 333,
+      "index": 336,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -27313,7 +27525,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 334,
+      "index": 337,
       "hanzi": "历史",
       "pinyin": "lì shǐ",
       "pinyin_base": "lì shǐ",
@@ -27351,7 +27563,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 335,
+      "index": 338,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -27372,7 +27584,7 @@
       "dict_source": ""
     },
     {
-      "index": 336,
+      "index": 339,
       "hanzi": "展区",
       "pinyin": "zhǎn qū",
       "pinyin_base": "zhǎn qū",
@@ -27398,7 +27610,7 @@
       "end": 111.04,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27410,7 +27622,7 @@
       "dict_source": ""
     },
     {
-      "index": 337,
+      "index": 340,
       "hanzi": "里",
       "pinyin": "lǐ",
       "pinyin_base": "lǐ",
@@ -27428,7 +27640,7 @@
       "end": 111.28,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27440,7 +27652,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 338,
+      "index": 341,
       "hanzi": "陈列",
       "pinyin": "chén liè",
       "pinyin_base": "chén liè",
@@ -27466,7 +27678,7 @@
       "end": 111.58,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27478,7 +27690,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 339,
+      "index": 342,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -27496,7 +27708,7 @@
       "end": 111.7,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27508,7 +27720,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 340,
+      "index": 343,
       "hanzi": "五百余",
       "pinyin": "wú bǎi yú",
       "pinyin_base": "wǔ bǎi yú",
@@ -27542,7 +27754,7 @@
       "end": 112.22,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27554,7 +27766,7 @@
       "dict_source": ""
     },
     {
-      "index": 341,
+      "index": 344,
       "hanzi": "件",
       "pinyin": "jiàn",
       "pinyin_base": "jiàn",
@@ -27572,7 +27784,7 @@
       "end": 112.42,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27584,7 +27796,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 342,
+      "index": 345,
       "hanzi": "实物",
       "pinyin": "shí wù",
       "pinyin_base": "shí wù",
@@ -27610,7 +27822,7 @@
       "end": 112.9,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.965,
       "low_confidence": false,
@@ -27622,7 +27834,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 343,
+      "index": 346,
       "hanzi": "、",
       "pinyin": "",
       "pinyin_base": "",
@@ -27631,7 +27843,7 @@
       "end": 112.9,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -27643,7 +27855,7 @@
       "dict_source": ""
     },
     {
-      "index": 344,
+      "index": 347,
       "hanzi": "照片",
       "pinyin": "zhào piàn",
       "pinyin_base": "zhào piàn",
@@ -27669,7 +27881,7 @@
       "end": 113.44,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27681,7 +27893,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 345,
+      "index": 348,
       "hanzi": "和",
       "pinyin": "hé",
       "pinyin_base": "hé",
@@ -27699,7 +27911,7 @@
       "end": 113.62,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27711,7 +27923,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 346,
+      "index": 349,
       "hanzi": "资料",
       "pinyin": "zī liào",
       "pinyin_base": "zī liào",
@@ -27737,7 +27949,7 @@
       "end": 114.06,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27749,7 +27961,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 347,
+      "index": 350,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -27758,7 +27970,7 @@
       "end": 114.06,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -27770,7 +27982,7 @@
       "dict_source": ""
     },
     {
-      "index": 348,
+      "index": 351,
       "hanzi": "包括",
       "pinyin": "bāo kuò",
       "pinyin_base": "bāo kuò",
@@ -27796,7 +28008,7 @@
       "end": 114.62,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27808,7 +28020,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 349,
+      "index": 352,
       "hanzi": "清末",
       "pinyin": "qīng mò",
       "pinyin_base": "qīng mò",
@@ -27834,7 +28046,7 @@
       "end": 115.06,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27846,7 +28058,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 350,
+      "index": 353,
       "hanzi": "全聚德",
       "pinyin": "quán jù dé",
       "pinyin_base": "quán jù dé",
@@ -27880,7 +28092,7 @@
       "end": 115.54,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27892,7 +28104,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 351,
+      "index": 354,
       "hanzi": "老",
       "pinyin": "lǎo",
       "pinyin_base": "lǎo",
@@ -27910,7 +28122,7 @@
       "end": 115.74,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27922,7 +28134,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 352,
+      "index": 355,
       "hanzi": "鸭票",
       "pinyin": "yā piào",
       "pinyin_base": "yā piào",
@@ -27948,7 +28160,7 @@
       "end": 116.24,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -27960,7 +28172,7 @@
       "dict_source": ""
     },
     {
-      "index": 353,
+      "index": 356,
       "hanzi": "、",
       "pinyin": "",
       "pinyin_base": "",
@@ -27969,7 +28181,7 @@
       "end": 116.24,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -27981,7 +28193,7 @@
       "dict_source": ""
     },
     {
-      "index": 354,
+      "index": 357,
       "hanzi": "民国时期",
       "pinyin": "mín guó shí qī",
       "pinyin_base": "mín guó shí qī",
@@ -28023,7 +28235,7 @@
       "end": 117.14,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -28035,7 +28247,7 @@
       "dict_source": ""
     },
     {
-      "index": 355,
+      "index": 358,
       "hanzi": "老",
       "pinyin": "láo",
       "pinyin_base": "lǎo",
@@ -28053,7 +28265,7 @@
       "end": 117.34,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -28065,7 +28277,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 356,
+      "index": 359,
       "hanzi": "广告",
       "pinyin": "guǎng gào",
       "pinyin_base": "guǎng gào",
@@ -28091,7 +28303,7 @@
       "end": 117.82,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -28103,7 +28315,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 357,
+      "index": 360,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -28112,7 +28324,7 @@
       "end": 117.82,
       "segment_id": 26,
       "sentence_zh": "展区里陈列了五百余件实物、照片和资料，包括清末全聚德老鸭票、民国时期老广告。",
-      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
+      "sentence_vi": "Khu trưng bày có hơn 500 hiện vật, ảnh và tư liệu, gồm phiếu vịt cũ của Toàn Tụ Đức cuối đời Thanh và quảng cáo cũ thời Dân Quốc.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -28124,7 +28336,7 @@
       "dict_source": ""
     },
     {
-      "index": 358,
+      "index": 361,
       "hanzi": "博物馆",
       "pinyin": "bó wù guǎn",
       "pinyin_base": "bó wù guǎn",
@@ -28170,7 +28382,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 359,
+      "index": 362,
       "hanzi": "用",
       "pinyin": "yòng",
       "pinyin_base": "yòng",
@@ -28200,7 +28412,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 360,
+      "index": 363,
       "hanzi": "一系列",
       "pinyin": "yí xì liè",
       "pinyin_base": "yī xì liè",
@@ -28246,7 +28458,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 361,
+      "index": 364,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -28276,7 +28488,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 362,
+      "index": 365,
       "hanzi": "雕塑",
       "pinyin": "diāo sù",
       "pinyin_base": "diāo sù",
@@ -28314,7 +28526,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 363,
+      "index": 366,
       "hanzi": "展示",
       "pinyin": "zhǎn shì",
       "pinyin_base": "zhǎn shì",
@@ -28352,7 +28564,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 364,
+      "index": 367,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -28382,7 +28594,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 365,
+      "index": 368,
       "hanzi": "挂",
       "pinyin": "guà",
       "pinyin_base": "guà",
@@ -28412,7 +28624,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 366,
+      "index": 369,
       "hanzi": "炉",
       "pinyin": "lú",
       "pinyin_base": "lú",
@@ -28442,7 +28654,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 367,
+      "index": 370,
       "hanzi": "烤鸭",
       "pinyin": "kǎo yā",
       "pinyin_base": "kǎo yā",
@@ -28480,7 +28692,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 368,
+      "index": 371,
       "hanzi": "制作",
       "pinyin": "zhì zuò",
       "pinyin_base": "zhì zuò",
@@ -28518,7 +28730,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 369,
+      "index": 372,
       "hanzi": "工艺流程",
       "pinyin": "gōng yì liú chéng",
       "pinyin_base": "gōng yì liú chéng",
@@ -28572,7 +28784,7 @@
       "dict_source": ""
     },
     {
-      "index": 370,
+      "index": 373,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -28602,7 +28814,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 371,
+      "index": 374,
       "hanzi": "四大",
       "pinyin": "sì dà",
       "pinyin_base": "sì dà",
@@ -28640,7 +28852,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 372,
+      "index": 375,
       "hanzi": "环节",
       "pinyin": "huán jié",
       "pinyin_base": "huán jié",
@@ -28678,7 +28890,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 373,
+      "index": 376,
       "hanzi": "、",
       "pinyin": "",
       "pinyin_base": "",
@@ -28699,7 +28911,7 @@
       "dict_source": ""
     },
     {
-      "index": 374,
+      "index": 377,
       "hanzi": "三十一",
       "pinyin": "sān shí yī",
       "pinyin_base": "sān shí yī",
@@ -28745,7 +28957,7 @@
       "dict_source": ""
     },
     {
-      "index": 375,
+      "index": 378,
       "hanzi": "道工序",
       "pinyin": "dào gōng xù",
       "pinyin_base": "dào gōng xù",
@@ -28791,7 +29003,7 @@
       "dict_source": ""
     },
     {
-      "index": 376,
+      "index": 379,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -28812,7 +29024,7 @@
       "dict_source": ""
     },
     {
-      "index": 377,
+      "index": 380,
       "hanzi": "烤鸭",
       "pinyin": "kǎo yā",
       "pinyin_base": "kǎo yā",
@@ -28850,7 +29062,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 378,
+      "index": 381,
       "hanzi": "吃",
       "pinyin": "chī",
       "pinyin_base": "chī",
@@ -28880,7 +29092,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 379,
+      "index": 382,
       "hanzi": "起来",
       "pinyin": "qǐ lái",
       "pinyin_base": "qǐ lái",
@@ -28918,7 +29130,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 380,
+      "index": 383,
       "hanzi": "外焦里嫩",
       "pinyin": "wài jiāo lǐ nèn",
       "pinyin_base": "wài jiāo lǐ nèn",
@@ -28972,7 +29184,7 @@
       "dict_source": ""
     },
     {
-      "index": 381,
+      "index": 384,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -28993,7 +29205,7 @@
       "dict_source": ""
     },
     {
-      "index": 382,
+      "index": 385,
       "hanzi": "皮脆",
       "pinyin": "pí cuì",
       "pinyin_base": "pí cuì",
@@ -29031,7 +29243,7 @@
       "dict_source": ""
     },
     {
-      "index": 383,
+      "index": 386,
       "hanzi": "肉鲜",
       "pinyin": "ròu xiān",
       "pinyin_base": "ròu xiān",
@@ -29069,7 +29281,7 @@
       "dict_source": ""
     },
     {
-      "index": 384,
+      "index": 387,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -29090,7 +29302,7 @@
       "dict_source": ""
     },
     {
-      "index": 385,
+      "index": 388,
       "hanzi": "或许",
       "pinyin": "huò xǔ",
       "pinyin_base": "huò xǔ",
@@ -29128,7 +29340,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 386,
+      "index": 389,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -29149,7 +29361,7 @@
       "dict_source": ""
     },
     {
-      "index": 387,
+      "index": 390,
       "hanzi": "饮食",
       "pinyin": "yǐn shí",
       "pinyin_base": "yǐn shí",
@@ -29187,7 +29399,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 388,
+      "index": 391,
       "hanzi": "是",
       "pinyin": "shì",
       "pinyin_base": "shì",
@@ -29217,7 +29429,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 389,
+      "index": 392,
       "hanzi": "探索",
       "pinyin": "tàn suǒ",
       "pinyin_base": "tàn suǒ",
@@ -29255,7 +29467,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 390,
+      "index": 393,
       "hanzi": "一种",
       "pinyin": "yì zhǒng",
       "pinyin_base": "yī zhǒng",
@@ -29293,7 +29505,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 391,
+      "index": 394,
       "hanzi": "文化",
       "pinyin": "wén huà",
       "pinyin_base": "wén huà",
@@ -29331,7 +29543,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 392,
+      "index": 395,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -29361,7 +29573,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 393,
+      "index": 396,
       "hanzi": "最佳",
       "pinyin": "zuì jiā",
       "pinyin_base": "zuì jiā",
@@ -29399,7 +29611,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 394,
+      "index": 397,
       "hanzi": "方式",
       "pinyin": "fāng shì",
       "pinyin_base": "fāng shì",
@@ -29437,7 +29649,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 395,
+      "index": 398,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -29458,7 +29670,7 @@
       "dict_source": ""
     },
     {
-      "index": 396,
+      "index": 399,
       "hanzi": "博物馆",
       "pinyin": "bó wù guǎn",
       "pinyin_base": "bó wù guǎn",
@@ -29504,7 +29716,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 397,
+      "index": 400,
       "hanzi": "承载",
       "pinyin": "chéng zài",
       "pinyin_base": "chéng zài",
@@ -29542,7 +29754,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 398,
+      "index": 401,
       "hanzi": "了",
       "pinyin": "le",
       "pinyin_base": "le",
@@ -29572,7 +29784,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 399,
+      "index": 402,
       "hanzi": "太",
       "pinyin": "tài",
       "pinyin_base": "tài",
@@ -29602,7 +29814,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 400,
+      "index": 403,
       "hanzi": "多",
       "pinyin": "duō",
       "pinyin_base": "duō",
@@ -29632,7 +29844,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 401,
+      "index": 404,
       "hanzi": "人类文明",
       "pinyin": "rén lèi wén míng",
       "pinyin_base": "rén lèi wén míng",
@@ -29686,7 +29898,7 @@
       "dict_source": ""
     },
     {
-      "index": 402,
+      "index": 405,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -29716,7 +29928,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 403,
+      "index": 406,
       "hanzi": "积淀",
       "pinyin": "jī diàn",
       "pinyin_base": "jī diàn",
@@ -29754,7 +29966,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 404,
+      "index": 407,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -29775,7 +29987,7 @@
       "dict_source": ""
     },
     {
-      "index": 405,
+      "index": 408,
       "hanzi": "好似",
       "pinyin": "hǎo sì",
       "pinyin_base": "hǎo sì",
@@ -29813,7 +30025,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 406,
+      "index": 409,
       "hanzi": "一个",
       "pinyin": "yí ge",
       "pinyin_base": "yī ge",
@@ -29851,7 +30063,7 @@
       "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 407,
+      "index": 410,
       "hanzi": "地区",
       "pinyin": "dì qū",
       "pinyin_base": "dì qū",
@@ -29889,7 +30101,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 408,
+      "index": 411,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -29919,7 +30131,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 409,
+      "index": 412,
       "hanzi": "内核",
       "pinyin": "nèi hé",
       "pinyin_base": "nèi hé",
@@ -29957,7 +30169,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 410,
+      "index": 413,
       "hanzi": "与",
       "pinyin": "yú",
       "pinyin_base": "yǔ",
@@ -29987,7 +30199,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 411,
+      "index": 414,
       "hanzi": "宝藏",
       "pinyin": "bǎo zàng",
       "pinyin_base": "bǎo zàng",
@@ -30025,7 +30237,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 412,
+      "index": 415,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -30046,7 +30258,7 @@
       "dict_source": ""
     },
     {
-      "index": 413,
+      "index": 416,
       "hanzi": "值得",
       "pinyin": "zhí de",
       "pinyin_base": "zhí de",
@@ -30072,7 +30284,7 @@
       "end": 136.92,
       "segment_id": 31,
       "sentence_zh": "值得人们细细品味、慢慢品读。",
-      "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+      "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -30084,7 +30296,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 414,
+      "index": 417,
       "hanzi": "人们",
       "pinyin": "rén men",
       "pinyin_base": "rén men",
@@ -30110,7 +30322,7 @@
       "end": 137.32,
       "segment_id": 31,
       "sentence_zh": "值得人们细细品味、慢慢品读。",
-      "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+      "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -30122,7 +30334,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 415,
+      "index": 418,
       "hanzi": "细细品味",
       "pinyin": "xì xì pǐn wèi",
       "pinyin_base": "xì xì pǐn wèi",
@@ -30164,7 +30376,7 @@
       "end": 138.2,
       "segment_id": 31,
       "sentence_zh": "值得人们细细品味、慢慢品读。",
-      "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+      "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -30176,7 +30388,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 416,
+      "index": 419,
       "hanzi": "、",
       "pinyin": "",
       "pinyin_base": "",
@@ -30185,7 +30397,7 @@
       "end": 138.2,
       "segment_id": 31,
       "sentence_zh": "值得人们细细品味、慢慢品读。",
-      "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+      "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -30197,7 +30409,7 @@
       "dict_source": ""
     },
     {
-      "index": 417,
+      "index": 420,
       "hanzi": "慢慢",
       "pinyin": "màn màn",
       "pinyin_base": "màn màn",
@@ -30223,7 +30435,7 @@
       "end": 138.82,
       "segment_id": 31,
       "sentence_zh": "值得人们细细品味、慢慢品读。",
-      "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+      "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -30235,7 +30447,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 418,
+      "index": 421,
       "hanzi": "品读",
       "pinyin": "pǐn dú",
       "pinyin_base": "pǐn dú",
@@ -30261,7 +30473,7 @@
       "end": 139.34,
       "segment_id": 31,
       "sentence_zh": "值得人们细细品味、慢慢品读。",
-      "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+      "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
       "is_punct": false,
       "confidence": 0.93,
       "low_confidence": false,
@@ -30273,7 +30485,7 @@
       "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 419,
+      "index": 422,
       "hanzi": "。",
       "pinyin": "",
       "pinyin_base": "",
@@ -30282,7 +30494,7 @@
       "end": 139.34,
       "segment_id": 31,
       "sentence_zh": "值得人们细细品味、慢慢品读。",
-      "sentence_vi": "đáng để người ta thưởng thức và đọc chậm từng chút.",
+      "sentence_vi": "đáng để người ta từ tốn thưởng thức, chậm rãi chiêm nghiệm.",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -30294,7 +30506,7 @@
       "dict_source": ""
     },
     {
-      "index": 420,
+      "index": 423,
       "hanzi": "留言",
       "pinyin": "liú yán",
       "pinyin_base": "liú yán",
@@ -30332,7 +30544,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 421,
+      "index": 424,
       "hanzi": "告诉",
       "pinyin": "gào sù",
       "pinyin_base": "gào sù",
@@ -30370,7 +30582,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 422,
+      "index": 425,
       "hanzi": "我",
       "pinyin": "wǒ",
       "pinyin_base": "wǒ",
@@ -30400,7 +30612,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 423,
+      "index": 426,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
@@ -30421,7 +30633,7 @@
       "dict_source": ""
     },
     {
-      "index": 424,
+      "index": 427,
       "hanzi": "你",
       "pinyin": "nǐ",
       "pinyin_base": "nǐ",
@@ -30451,7 +30663,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 425,
+      "index": 428,
       "hanzi": "最",
       "pinyin": "zuì",
       "pinyin_base": "zuì",
@@ -30481,7 +30693,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 426,
+      "index": 429,
       "hanzi": "想",
       "pinyin": "xiǎng",
       "pinyin_base": "xiǎng",
@@ -30511,7 +30723,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 427,
+      "index": 430,
       "hanzi": "打卡",
       "pinyin": "dá ká",
       "pinyin_base": "dǎ kǎ",
@@ -30549,7 +30761,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 428,
+      "index": 431,
       "hanzi": "哪家",
       "pinyin": "nǎ jiā",
       "pinyin_base": "nǎ jiā",
@@ -30587,7 +30799,7 @@
       "dict_source": ""
     },
     {
-      "index": 429,
+      "index": 432,
       "hanzi": "博物馆",
       "pinyin": "bó wù guǎn",
       "pinyin_base": "bó wù guǎn",
@@ -30633,7 +30845,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 430,
+      "index": 433,
       "hanzi": "吧",
       "pinyin": "ba",
       "pinyin_base": "ba",
@@ -30663,7 +30875,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 431,
+      "index": 434,
       "hanzi": "！",
       "pinyin": "",
       "pinyin_base": "",

@@ -1,0 +1,1360 @@
+{
+  "schema_version": "1.1",
+  "content_id": "pd_song_1c0b833cec",
+  "title": "九月九日忆山东兄弟 (Ngày 9 tháng 9 nhớ anh em ở Sơn Đông · Vương Duy)",
+  "content_type": "song",
+  "topic": "Thơ & Dân ca",
+  "artist": "Vương Duy (Đường triều · Public Domain)",
+  "status": "published",
+  "source": {
+    "source_type": "official_embed",
+    "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+    "author": "Vương Duy (Đường triều · Public Domain)",
+    "license": "YouTube Official IFrame Embed · Thơ Vương Duy (701–761), thuộc phạm vi công cộng",
+    "source_url": "https://www.youtube.com/watch?v=-hCOS4_GL14",
+    "permission_proof": "",
+    "embed_platform": "youtube",
+    "embed_id": "-hCOS4_GL14",
+    "thumbnail_url": "https://i.ytimg.com/vi/-hCOS4_GL14/hqdefault.jpg",
+    "public_thumbnail_url": ""
+  },
+  "media_url": "",
+  "public_media_url": "",
+  "media_filename": "",
+  "image_width": 0,
+  "image_height": 0,
+  "duration": 54.0,
+  "asr_engine": "public_domain_lyrics",
+  "translation_engine": "nihao-authored",
+  "subtitle_mode": "full",
+  "created_at": "2026-12-20T09:18:52+00:00",
+  "updated_at": "2026-12-20T09:18:52+00:00",
+  "stats": {
+    "total_words": 13,
+    "total_segments": 4,
+    "low_confidence_words": 13,
+    "low_confidence_segments": 4,
+    "pinyin_engine": "pypinyin+g2pW",
+    "hsk_estimate": {
+      "estimated_level": 5,
+      "coverage": 0.385,
+      "distribution": {
+        "3": 2,
+        "4": 1,
+        "5": 2
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start": 4.32,
+      "end": 15.16,
+      "zh": "独在异乡为异客，",
+      "pinyin": "dú zài yì xiāng wéi yì kè",
+      "pinyin_base": "dú zài yì xiāng wéi yì kè",
+      "vi": "Một mình nơi đất lạ làm khách lạ,",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "4 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 0,
+          "hanzi": "独在",
+          "pinyin": "dú zài",
+          "pinyin_base": "dú zài",
+          "chars": [
+            {
+              "char": "独",
+              "pinyin": "dú",
+              "pinyin_base": "dú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "在",
+              "pinyin": "zài",
+              "pinyin_base": "zài",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 4.32,
+          "end": 7.03,
+          "segment_id": 0,
+          "sentence_zh": "独在异乡为异客，",
+          "sentence_vi": "Một mình nơi đất lạ làm khách lạ,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.35s/chữ)"
+          ],
+          "han_viet": "độc tại",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 1,
+          "hanzi": "异乡",
+          "pinyin": "yì xiāng",
+          "pinyin_base": "yì xiāng",
+          "chars": [
+            {
+              "char": "异",
+              "pinyin": "yì",
+              "pinyin_base": "yì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "乡",
+              "pinyin": "xiāng",
+              "pinyin_base": "xiāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 7.03,
+          "end": 9.74,
+          "segment_id": 0,
+          "sentence_zh": "独在异乡为异客，",
+          "sentence_vi": "Một mình nơi đất lạ làm khách lạ,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.35s/chữ)"
+          ],
+          "han_viet": "dị hương",
+          "meaning_vi": "vùng đất xa lạ; một nơi xa nhà",
+          "meaning_en": "foreign land; a place far from home",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 2,
+          "hanzi": "为",
+          "pinyin": "wéi",
+          "pinyin_base": "wéi",
+          "chars": [
+            {
+              "char": "为",
+              "pinyin": "wéi",
+              "pinyin_base": "wéi",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 9.74,
+          "end": 11.095,
+          "segment_id": 0,
+          "sentence_zh": "独在异乡为异客，",
+          "sentence_vi": "Một mình nơi đất lạ làm khách lạ,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.36s/chữ)"
+          ],
+          "han_viet": "vị",
+          "meaning_vi": "vì, cho; 为什么 (wèishénme) = vì sao",
+          "meaning_en": "as (in the capacity of); to take sth as; to act as; to serve as; to behave as; to become; to be; to do; by (in the passive voice)",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 3,
+          "hanzi": "异客",
+          "pinyin": "yì kè",
+          "pinyin_base": "yì kè",
+          "chars": [
+            {
+              "char": "异",
+              "pinyin": "yì",
+              "pinyin_base": "yì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "客",
+              "pinyin": "kè",
+              "pinyin_base": "kè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 11.095,
+          "end": 13.805,
+          "segment_id": 0,
+          "sentence_zh": "独在异乡为异客，",
+          "sentence_vi": "Một mình nơi đất lạ làm khách lạ,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.35s/chữ)"
+          ],
+          "han_viet": "dị khách",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 4,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 13.805,
+          "end": 15.16,
+          "segment_id": 0,
+          "sentence_zh": "独在异乡为异客，",
+          "sentence_vi": "Một mình nơi đất lạ làm khách lạ,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 15.66,
+      "end": 26.5,
+      "zh": "每逢佳节倍思亲。",
+      "pinyin": "měi féng jiā jié bèi sī qīn",
+      "pinyin_base": "měi féng jiā jié bèi sī qīn",
+      "vi": "Mỗi dịp lễ tết lại càng nhớ người thân.",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "1 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 5,
+          "hanzi": "每逢佳节倍思亲",
+          "pinyin": "měi féng jiā jié bèi sī qīn",
+          "pinyin_base": "měi féng jiā jié bèi sī qīn",
+          "chars": [
+            {
+              "char": "每",
+              "pinyin": "měi",
+              "pinyin_base": "měi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "逢",
+              "pinyin": "féng",
+              "pinyin_base": "féng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "佳",
+              "pinyin": "jiā",
+              "pinyin_base": "jiā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "节",
+              "pinyin": "jié",
+              "pinyin_base": "jié",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "倍",
+              "pinyin": "bèi",
+              "pinyin_base": "bèi",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "思",
+              "pinyin": "sī",
+              "pinyin_base": "sī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "亲",
+              "pinyin": "qīn",
+              "pinyin_base": "qīn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 15.66,
+          "end": 25.145,
+          "segment_id": 1,
+          "sentence_zh": "每逢佳节倍思亲。",
+          "sentence_vi": "Mỗi dịp lễ tết lại càng nhớ người thân.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.35s/chữ)"
+          ],
+          "han_viet": "mỗi phùng giai tiết bội tư thân",
+          "meaning_vi": "càng thêm nhớ người thân mỗi dịp lễ hội (từ bài thơ của Vương Duy 王維|王维[Wang2 Wei2])",
+          "meaning_en": "doubly homesick for our dear ones at each festive day (from a poem by Wang Wei 王維|王维[Wang2 Wei2])",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 6,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 25.145,
+          "end": 26.5,
+          "segment_id": 1,
+          "sentence_zh": "每逢佳节倍思亲。",
+          "sentence_vi": "Mỗi dịp lễ tết lại càng nhớ người thân.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 27.0,
+      "end": 37.84,
+      "zh": "遥知兄弟登高处，",
+      "pinyin": "yáo zhī xiōng dì dēng gāo chù",
+      "pinyin_base": "yáo zhī xiōng dì dēng gāo chù",
+      "vi": "Ở xa vẫn biết anh em đang lên núi cao,",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "4 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 7,
+          "hanzi": "遥知",
+          "pinyin": "yáo zhī",
+          "pinyin_base": "yáo zhī",
+          "chars": [
+            {
+              "char": "遥",
+              "pinyin": "yáo",
+              "pinyin_base": "yáo",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "知",
+              "pinyin": "zhī",
+              "pinyin_base": "zhī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 27.0,
+          "end": 29.71,
+          "segment_id": 2,
+          "sentence_zh": "遥知兄弟登高处，",
+          "sentence_vi": "Ở xa vẫn biết anh em đang lên núi cao,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.36s/chữ)"
+          ],
+          "han_viet": "dao tri",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 8,
+          "hanzi": "兄弟",
+          "pinyin": "xiōng dì",
+          "pinyin_base": "xiōng dì",
+          "chars": [
+            {
+              "char": "兄",
+              "pinyin": "xiōng",
+              "pinyin_base": "xiōng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "弟",
+              "pinyin": "dì",
+              "pinyin_base": "dì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 29.71,
+          "end": 32.42,
+          "segment_id": 2,
+          "sentence_zh": "遥知兄弟登高处，",
+          "sentence_vi": "Ở xa vẫn biết anh em đang lên núi cao,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.36s/chữ)"
+          ],
+          "han_viet": "huynh đệ",
+          "meaning_vi": "anh em trai; em trai",
+          "meaning_en": "brothers; younger brother; CL:個|个[ge4]; I, me (humble term used by men in public speech); brotherly; fraternal",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 9,
+          "hanzi": "登高",
+          "pinyin": "dēng gāo",
+          "pinyin_base": "dēng gāo",
+          "chars": [
+            {
+              "char": "登",
+              "pinyin": "dēng",
+              "pinyin_base": "dēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "高",
+              "pinyin": "gāo",
+              "pinyin_base": "gāo",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 32.42,
+          "end": 35.13,
+          "segment_id": 2,
+          "sentence_zh": "遥知兄弟登高处，",
+          "sentence_vi": "Ở xa vẫn biết anh em đang lên núi cao,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.36s/chữ)"
+          ],
+          "han_viet": "đăng cao",
+          "meaning_vi": "",
+          "meaning_en": "to go up to a high place",
+          "hsk_level": null,
+          "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 10,
+          "hanzi": "处",
+          "pinyin": "chù",
+          "pinyin_base": "chù",
+          "chars": [
+            {
+              "char": "处",
+              "pinyin": "chù",
+              "pinyin_base": "chù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 35.13,
+          "end": 36.485,
+          "segment_id": 2,
+          "sentence_zh": "遥知兄弟登高处，",
+          "sentence_vi": "Ở xa vẫn biết anh em đang lên núi cao,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.35s/chữ)"
+          ],
+          "han_viet": "xử",
+          "meaning_vi": "ở, sống chung, cư xử; xử lý, xử phạt; (đọc chù: nơi, chỗ; phòng, ban)",
+          "meaning_en": "to reside; to live; to dwell; to be in; to be situated at; to stay; to get along with; to be in a position of; to deal with; to discipline; to punish",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 11,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 36.485,
+          "end": 37.84,
+          "segment_id": 2,
+          "sentence_zh": "遥知兄弟登高处，",
+          "sentence_vi": "Ở xa vẫn biết anh em đang lên núi cao,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 38.34,
+      "end": 49.18,
+      "zh": "遍插茱萸少一人。",
+      "pinyin": "biàn chā zhū yú shǎo yì rén",
+      "pinyin_base": "biàn chā zhū yú shǎo yī rén",
+      "vi": "Ai cũng cài cành thù du, chỉ thiếu một người.",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "4 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 12,
+          "hanzi": "遍",
+          "pinyin": "biàn",
+          "pinyin_base": "biàn",
+          "chars": [
+            {
+              "char": "遍",
+              "pinyin": "biàn",
+              "pinyin_base": "biàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 38.34,
+          "end": 39.695,
+          "segment_id": 3,
+          "sentence_zh": "遍插茱萸少一人。",
+          "sentence_vi": "Ai cũng cài cành thù du, chỉ thiếu một người.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.35s/chữ)"
+          ],
+          "han_viet": "biến",
+          "meaning_vi": "lượt, lần (từ đầu đến cuối)",
+          "meaning_en": "variant of 遍[bian4]",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 13,
+          "hanzi": "插",
+          "pinyin": "chā",
+          "pinyin_base": "chā",
+          "chars": [
+            {
+              "char": "插",
+              "pinyin": "chā",
+              "pinyin_base": "chā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 39.695,
+          "end": 41.05,
+          "segment_id": 3,
+          "sentence_zh": "遍插茱萸少一人。",
+          "sentence_vi": "Ai cũng cài cành thù du, chỉ thiếu một người.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.35s/chữ)"
+          ],
+          "han_viet": "sáp",
+          "meaning_vi": "cắm, cài vào; chen vào",
+          "meaning_en": "to insert; stick in; pierce; to take part in; to interfere; to interpose",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 14,
+          "hanzi": "茱萸",
+          "pinyin": "zhū yú",
+          "pinyin_base": "zhū yú",
+          "chars": [
+            {
+              "char": "茱",
+              "pinyin": "zhū",
+              "pinyin_base": "zhū",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "萸",
+              "pinyin": "yú",
+              "pinyin_base": "yú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 41.05,
+          "end": 43.76,
+          "segment_id": 3,
+          "sentence_zh": "遍插茱萸少一人。",
+          "sentence_vi": "Ai cũng cài cành thù du, chỉ thiếu một người.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.36s/chữ)"
+          ],
+          "han_viet": "",
+          "meaning_vi": "Cornus officinalis (sơn thù du, một loại thảo dược)",
+          "meaning_en": "cornel (Cornus spp.)",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 15,
+          "hanzi": "少一人",
+          "pinyin": "shǎo yì rén",
+          "pinyin_base": "shǎo yī rén",
+          "chars": [
+            {
+              "char": "少",
+              "pinyin": "shǎo",
+              "pinyin_base": "shǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "一",
+              "pinyin": "yì",
+              "pinyin_base": "yī",
+              "tone": 4,
+              "tone_base": 1,
+              "sandhi_rule": "yi_before_tone123"
+            },
+            {
+              "char": "人",
+              "pinyin": "rén",
+              "pinyin_base": "rén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 43.76,
+          "end": 47.825,
+          "segment_id": 3,
+          "sentence_zh": "遍插茱萸少一人。",
+          "sentence_vi": "Ai cũng cài cành thù du, chỉ thiếu một người.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.36s/chữ)"
+          ],
+          "han_viet": "thiểu nhất nhân",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 16,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 47.825,
+          "end": 49.18,
+          "segment_id": 3,
+          "sentence_zh": "遍插茱萸少一人。",
+          "sentence_vi": "Ai cũng cài cành thù du, chỉ thiếu một người.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "hanzi": "独在",
+      "pinyin": "dú zài",
+      "pinyin_base": "dú zài",
+      "chars": [
+        {
+          "char": "独",
+          "pinyin": "dú",
+          "pinyin_base": "dú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "在",
+          "pinyin": "zài",
+          "pinyin_base": "zài",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 4.32,
+      "end": 7.03,
+      "segment_id": 0,
+      "sentence_zh": "独在异乡为异客，",
+      "sentence_vi": "Một mình nơi đất lạ làm khách lạ,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.35s/chữ)"
+      ],
+      "han_viet": "độc tại",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 1,
+      "hanzi": "异乡",
+      "pinyin": "yì xiāng",
+      "pinyin_base": "yì xiāng",
+      "chars": [
+        {
+          "char": "异",
+          "pinyin": "yì",
+          "pinyin_base": "yì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "乡",
+          "pinyin": "xiāng",
+          "pinyin_base": "xiāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 7.03,
+      "end": 9.74,
+      "segment_id": 0,
+      "sentence_zh": "独在异乡为异客，",
+      "sentence_vi": "Một mình nơi đất lạ làm khách lạ,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.35s/chữ)"
+      ],
+      "han_viet": "dị hương",
+      "meaning_vi": "vùng đất xa lạ; một nơi xa nhà",
+      "meaning_en": "foreign land; a place far from home",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 2,
+      "hanzi": "为",
+      "pinyin": "wéi",
+      "pinyin_base": "wéi",
+      "chars": [
+        {
+          "char": "为",
+          "pinyin": "wéi",
+          "pinyin_base": "wéi",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 9.74,
+      "end": 11.095,
+      "segment_id": 0,
+      "sentence_zh": "独在异乡为异客，",
+      "sentence_vi": "Một mình nơi đất lạ làm khách lạ,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.36s/chữ)"
+      ],
+      "han_viet": "vị",
+      "meaning_vi": "vì, cho; 为什么 (wèishénme) = vì sao",
+      "meaning_en": "as (in the capacity of); to take sth as; to act as; to serve as; to behave as; to become; to be; to do; by (in the passive voice)",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 3,
+      "hanzi": "异客",
+      "pinyin": "yì kè",
+      "pinyin_base": "yì kè",
+      "chars": [
+        {
+          "char": "异",
+          "pinyin": "yì",
+          "pinyin_base": "yì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "客",
+          "pinyin": "kè",
+          "pinyin_base": "kè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 11.095,
+      "end": 13.805,
+      "segment_id": 0,
+      "sentence_zh": "独在异乡为异客，",
+      "sentence_vi": "Một mình nơi đất lạ làm khách lạ,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.35s/chữ)"
+      ],
+      "han_viet": "dị khách",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 4,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 13.805,
+      "end": 15.16,
+      "segment_id": 0,
+      "sentence_zh": "独在异乡为异客，",
+      "sentence_vi": "Một mình nơi đất lạ làm khách lạ,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 5,
+      "hanzi": "每逢佳节倍思亲",
+      "pinyin": "měi féng jiā jié bèi sī qīn",
+      "pinyin_base": "měi féng jiā jié bèi sī qīn",
+      "chars": [
+        {
+          "char": "每",
+          "pinyin": "měi",
+          "pinyin_base": "měi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "逢",
+          "pinyin": "féng",
+          "pinyin_base": "féng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "佳",
+          "pinyin": "jiā",
+          "pinyin_base": "jiā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "节",
+          "pinyin": "jié",
+          "pinyin_base": "jié",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "倍",
+          "pinyin": "bèi",
+          "pinyin_base": "bèi",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "思",
+          "pinyin": "sī",
+          "pinyin_base": "sī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "亲",
+          "pinyin": "qīn",
+          "pinyin_base": "qīn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 15.66,
+      "end": 25.145,
+      "segment_id": 1,
+      "sentence_zh": "每逢佳节倍思亲。",
+      "sentence_vi": "Mỗi dịp lễ tết lại càng nhớ người thân.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.35s/chữ)"
+      ],
+      "han_viet": "mỗi phùng giai tiết bội tư thân",
+      "meaning_vi": "càng thêm nhớ người thân mỗi dịp lễ hội (từ bài thơ của Vương Duy 王維|王维[Wang2 Wei2])",
+      "meaning_en": "doubly homesick for our dear ones at each festive day (from a poem by Wang Wei 王維|王维[Wang2 Wei2])",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 6,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 25.145,
+      "end": 26.5,
+      "segment_id": 1,
+      "sentence_zh": "每逢佳节倍思亲。",
+      "sentence_vi": "Mỗi dịp lễ tết lại càng nhớ người thân.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 7,
+      "hanzi": "遥知",
+      "pinyin": "yáo zhī",
+      "pinyin_base": "yáo zhī",
+      "chars": [
+        {
+          "char": "遥",
+          "pinyin": "yáo",
+          "pinyin_base": "yáo",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "知",
+          "pinyin": "zhī",
+          "pinyin_base": "zhī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 27.0,
+      "end": 29.71,
+      "segment_id": 2,
+      "sentence_zh": "遥知兄弟登高处，",
+      "sentence_vi": "Ở xa vẫn biết anh em đang lên núi cao,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.36s/chữ)"
+      ],
+      "han_viet": "dao tri",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 8,
+      "hanzi": "兄弟",
+      "pinyin": "xiōng dì",
+      "pinyin_base": "xiōng dì",
+      "chars": [
+        {
+          "char": "兄",
+          "pinyin": "xiōng",
+          "pinyin_base": "xiōng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "弟",
+          "pinyin": "dì",
+          "pinyin_base": "dì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 29.71,
+      "end": 32.42,
+      "segment_id": 2,
+      "sentence_zh": "遥知兄弟登高处，",
+      "sentence_vi": "Ở xa vẫn biết anh em đang lên núi cao,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.36s/chữ)"
+      ],
+      "han_viet": "huynh đệ",
+      "meaning_vi": "anh em trai; em trai",
+      "meaning_en": "brothers; younger brother; CL:個|个[ge4]; I, me (humble term used by men in public speech); brotherly; fraternal",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 9,
+      "hanzi": "登高",
+      "pinyin": "dēng gāo",
+      "pinyin_base": "dēng gāo",
+      "chars": [
+        {
+          "char": "登",
+          "pinyin": "dēng",
+          "pinyin_base": "dēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "高",
+          "pinyin": "gāo",
+          "pinyin_base": "gāo",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 32.42,
+      "end": 35.13,
+      "segment_id": 2,
+      "sentence_zh": "遥知兄弟登高处，",
+      "sentence_vi": "Ở xa vẫn biết anh em đang lên núi cao,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.36s/chữ)"
+      ],
+      "han_viet": "đăng cao",
+      "meaning_vi": "",
+      "meaning_en": "to go up to a high place",
+      "hsk_level": null,
+      "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 10,
+      "hanzi": "处",
+      "pinyin": "chù",
+      "pinyin_base": "chù",
+      "chars": [
+        {
+          "char": "处",
+          "pinyin": "chù",
+          "pinyin_base": "chù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 35.13,
+      "end": 36.485,
+      "segment_id": 2,
+      "sentence_zh": "遥知兄弟登高处，",
+      "sentence_vi": "Ở xa vẫn biết anh em đang lên núi cao,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.35s/chữ)"
+      ],
+      "han_viet": "xử",
+      "meaning_vi": "ở, sống chung, cư xử; xử lý, xử phạt; (đọc chù: nơi, chỗ; phòng, ban)",
+      "meaning_en": "to reside; to live; to dwell; to be in; to be situated at; to stay; to get along with; to be in a position of; to deal with; to discipline; to punish",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 11,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 36.485,
+      "end": 37.84,
+      "segment_id": 2,
+      "sentence_zh": "遥知兄弟登高处，",
+      "sentence_vi": "Ở xa vẫn biết anh em đang lên núi cao,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 12,
+      "hanzi": "遍",
+      "pinyin": "biàn",
+      "pinyin_base": "biàn",
+      "chars": [
+        {
+          "char": "遍",
+          "pinyin": "biàn",
+          "pinyin_base": "biàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 38.34,
+      "end": 39.695,
+      "segment_id": 3,
+      "sentence_zh": "遍插茱萸少一人。",
+      "sentence_vi": "Ai cũng cài cành thù du, chỉ thiếu một người.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.35s/chữ)"
+      ],
+      "han_viet": "biến",
+      "meaning_vi": "lượt, lần (từ đầu đến cuối)",
+      "meaning_en": "variant of 遍[bian4]",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 13,
+      "hanzi": "插",
+      "pinyin": "chā",
+      "pinyin_base": "chā",
+      "chars": [
+        {
+          "char": "插",
+          "pinyin": "chā",
+          "pinyin_base": "chā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 39.695,
+      "end": 41.05,
+      "segment_id": 3,
+      "sentence_zh": "遍插茱萸少一人。",
+      "sentence_vi": "Ai cũng cài cành thù du, chỉ thiếu một người.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.35s/chữ)"
+      ],
+      "han_viet": "sáp",
+      "meaning_vi": "cắm, cài vào; chen vào",
+      "meaning_en": "to insert; stick in; pierce; to take part in; to interfere; to interpose",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 14,
+      "hanzi": "茱萸",
+      "pinyin": "zhū yú",
+      "pinyin_base": "zhū yú",
+      "chars": [
+        {
+          "char": "茱",
+          "pinyin": "zhū",
+          "pinyin_base": "zhū",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "萸",
+          "pinyin": "yú",
+          "pinyin_base": "yú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 41.05,
+      "end": 43.76,
+      "segment_id": 3,
+      "sentence_zh": "遍插茱萸少一人。",
+      "sentence_vi": "Ai cũng cài cành thù du, chỉ thiếu một người.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.36s/chữ)"
+      ],
+      "han_viet": "",
+      "meaning_vi": "Cornus officinalis (sơn thù du, một loại thảo dược)",
+      "meaning_en": "cornel (Cornus spp.)",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 15,
+      "hanzi": "少一人",
+      "pinyin": "shǎo yì rén",
+      "pinyin_base": "shǎo yī rén",
+      "chars": [
+        {
+          "char": "少",
+          "pinyin": "shǎo",
+          "pinyin_base": "shǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "一",
+          "pinyin": "yì",
+          "pinyin_base": "yī",
+          "tone": 4,
+          "tone_base": 1,
+          "sandhi_rule": "yi_before_tone123"
+        },
+        {
+          "char": "人",
+          "pinyin": "rén",
+          "pinyin_base": "rén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 43.76,
+      "end": 47.825,
+      "segment_id": 3,
+      "sentence_zh": "遍插茱萸少一人。",
+      "sentence_vi": "Ai cũng cài cành thù du, chỉ thiếu một người.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.36s/chữ)"
+      ],
+      "han_viet": "thiểu nhất nhân",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 16,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 47.825,
+      "end": 49.18,
+      "segment_id": 3,
+      "sentence_zh": "遍插茱萸少一人。",
+      "sentence_vi": "Ai cũng cài cành thù du, chỉ thiếu một người.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    }
+  ]
+}

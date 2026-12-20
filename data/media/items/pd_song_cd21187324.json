@@ -1,0 +1,1136 @@
+{
+  "schema_version": "1.1",
+  "content_id": "pd_song_cd21187324",
+  "title": "夜宿山寺 (Dạ Túc Sơn Tự · Lý Bạch)",
+  "content_type": "song",
+  "topic": "Thơ & Dân ca",
+  "artist": "Lý Bạch (Đường triều · Public Domain)",
+  "status": "published",
+  "source": {
+    "source_type": "official_embed",
+    "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+    "author": "Lý Bạch (Đường triều · Public Domain)",
+    "license": "YouTube Official IFrame Embed · Thơ Lý Bạch (701–762), thuộc phạm vi công cộng",
+    "source_url": "https://www.youtube.com/watch?v=wJXSQN7o_BU",
+    "permission_proof": "",
+    "embed_platform": "youtube",
+    "embed_id": "wJXSQN7o_BU",
+    "thumbnail_url": "https://i.ytimg.com/vi/wJXSQN7o_BU/hqdefault.jpg",
+    "public_thumbnail_url": ""
+  },
+  "media_url": "",
+  "public_media_url": "",
+  "media_filename": "",
+  "image_width": 0,
+  "image_height": 0,
+  "duration": 56.0,
+  "asr_engine": "public_domain_lyrics",
+  "translation_engine": "nihao-authored",
+  "subtitle_mode": "full",
+  "created_at": "2026-12-20T09:18:55+00:00",
+  "updated_at": "2026-12-20T09:18:55+00:00",
+  "stats": {
+    "total_words": 11,
+    "total_segments": 4,
+    "low_confidence_words": 11,
+    "low_confidence_segments": 4,
+    "pinyin_engine": "pypinyin+g2pW",
+    "hsk_estimate": {
+      "estimated_level": 5,
+      "coverage": 0.273,
+      "distribution": {
+        "1": 1,
+        "2": 1,
+        "5": 1
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start": 4.48,
+      "end": 15.74,
+      "zh": "危楼高百尺，",
+      "pinyin": "wéi lóu gāo bái chǐ",
+      "pinyin_base": "wéi lóu gāo bǎi chǐ",
+      "vi": "Lầu cao chót vót trăm thước,",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 0,
+          "hanzi": "危楼",
+          "pinyin": "wéi lóu",
+          "pinyin_base": "wéi lóu",
+          "chars": [
+            {
+              "char": "危",
+              "pinyin": "wéi",
+              "pinyin_base": "wéi",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "楼",
+              "pinyin": "lóu",
+              "pinyin_base": "lóu",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 4.48,
+          "end": 8.233,
+          "segment_id": 0,
+          "sentence_zh": "危楼高百尺，",
+          "sentence_vi": "Lầu cao chót vót trăm thước,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "nguy lâu",
+          "meaning_vi": "nhà nguy hiểm; tòa nhà sắp sập",
+          "meaning_en": "(literary) tall building; dangerous building; one that is at risk of collapse",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 1,
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "pinyin_base": "gāo",
+          "chars": [
+            {
+              "char": "高",
+              "pinyin": "gāo",
+              "pinyin_base": "gāo",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 8.233,
+          "end": 10.11,
+          "segment_id": 0,
+          "sentence_zh": "危楼高百尺，",
+          "sentence_vi": "Lầu cao chót vót trăm thước,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "cao",
+          "meaning_vi": "cao",
+          "meaning_en": "high; tall; above average; loud; your (honorific)",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 2,
+          "hanzi": "百尺",
+          "pinyin": "bái chǐ",
+          "pinyin_base": "bǎi chǐ",
+          "chars": [
+            {
+              "char": "百",
+              "pinyin": "bái",
+              "pinyin_base": "bǎi",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
+            },
+            {
+              "char": "尺",
+              "pinyin": "chǐ",
+              "pinyin_base": "chǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 10.11,
+          "end": 13.863,
+          "segment_id": 0,
+          "sentence_zh": "危楼高百尺，",
+          "sentence_vi": "Lầu cao chót vót trăm thước,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "bách xích",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 3,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 13.863,
+          "end": 15.74,
+          "segment_id": 0,
+          "sentence_zh": "危楼高百尺，",
+          "sentence_vi": "Lầu cao chót vót trăm thước,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 16.24,
+      "end": 27.5,
+      "zh": "手可摘星辰。",
+      "pinyin": "shóu kě zhāi xīng chén",
+      "pinyin_base": "shǒu kě zhāi xīng chén",
+      "vi": "Đưa tay có thể hái được sao trời.",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "2 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 4,
+          "hanzi": "手可摘",
+          "pinyin": "shóu kě zhāi",
+          "pinyin_base": "shǒu kě zhāi",
+          "chars": [
+            {
+              "char": "手",
+              "pinyin": "shóu",
+              "pinyin_base": "shǒu",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
+            },
+            {
+              "char": "可",
+              "pinyin": "kě",
+              "pinyin_base": "kě",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "摘",
+              "pinyin": "zhāi",
+              "pinyin_base": "zhāi",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 16.24,
+          "end": 21.87,
+          "segment_id": 1,
+          "sentence_zh": "手可摘星辰。",
+          "sentence_vi": "Đưa tay có thể hái được sao trời.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "thủ khả trích",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 5,
+          "hanzi": "星辰",
+          "pinyin": "xīng chén",
+          "pinyin_base": "xīng chén",
+          "chars": [
+            {
+              "char": "星",
+              "pinyin": "xīng",
+              "pinyin_base": "xīng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "辰",
+              "pinyin": "chén",
+              "pinyin_base": "chén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 21.87,
+          "end": 25.623,
+          "segment_id": 1,
+          "sentence_zh": "手可摘星辰。",
+          "sentence_vi": "Đưa tay có thể hái được sao trời.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "tinh thần",
+          "meaning_vi": "các vì sao",
+          "meaning_en": "stars",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 6,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 25.623,
+          "end": 27.5,
+          "segment_id": 1,
+          "sentence_zh": "手可摘星辰。",
+          "sentence_vi": "Đưa tay có thể hái được sao trời.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 28.0,
+      "end": 39.26,
+      "zh": "不敢高声语，",
+      "pinyin": "bù gǎn gāo shēng yǔ",
+      "pinyin_base": "bù gǎn gāo shēng yǔ",
+      "vi": "Chẳng dám cất tiếng nói to,",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 7,
+          "hanzi": "不敢",
+          "pinyin": "bù gǎn",
+          "pinyin_base": "bù gǎn",
+          "chars": [
+            {
+              "char": "不",
+              "pinyin": "bù",
+              "pinyin_base": "bù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "敢",
+              "pinyin": "gǎn",
+              "pinyin_base": "gǎn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 28.0,
+          "end": 31.753,
+          "segment_id": 2,
+          "sentence_zh": "不敢高声语，",
+          "sentence_vi": "Chẳng dám cất tiếng nói to,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "bất cảm",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 8,
+          "hanzi": "高声",
+          "pinyin": "gāo shēng",
+          "pinyin_base": "gāo shēng",
+          "chars": [
+            {
+              "char": "高",
+              "pinyin": "gāo",
+              "pinyin_base": "gāo",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "声",
+              "pinyin": "shēng",
+              "pinyin_base": "shēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 31.753,
+          "end": 35.507,
+          "segment_id": 2,
+          "sentence_zh": "不敢高声语，",
+          "sentence_vi": "Chẳng dám cất tiếng nói to,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "cao thanh",
+          "meaning_vi": "nói to; to; lớn tiếng",
+          "meaning_en": "aloud; loud; loudly",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 9,
+          "hanzi": "语",
+          "pinyin": "yǔ",
+          "pinyin_base": "yǔ",
+          "chars": [
+            {
+              "char": "语",
+              "pinyin": "yǔ",
+              "pinyin_base": "yǔ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 35.507,
+          "end": 37.383,
+          "segment_id": 2,
+          "sentence_zh": "不敢高声语，",
+          "sentence_vi": "Chẳng dám cất tiếng nói to,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "ngữ",
+          "meaning_vi": "phương ngữ; ngôn ngữ; lời nói",
+          "meaning_en": "dialect; language; speech",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 10,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 37.383,
+          "end": 39.26,
+          "segment_id": 2,
+          "sentence_zh": "不敢高声语，",
+          "sentence_vi": "Chẳng dám cất tiếng nói to,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 39.76,
+      "end": 51.02,
+      "zh": "恐惊天上人。",
+      "pinyin": "kǒng jīng tiān shàng rén",
+      "pinyin_base": "kǒng jīng tiān shàng rén",
+      "vi": "Sợ làm kinh động người trên trời.",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 11,
+          "hanzi": "恐惊",
+          "pinyin": "kǒng jīng",
+          "pinyin_base": "kǒng jīng",
+          "chars": [
+            {
+              "char": "恐",
+              "pinyin": "kǒng",
+              "pinyin_base": "kǒng",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "惊",
+              "pinyin": "jīng",
+              "pinyin_base": "jīng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 39.76,
+          "end": 43.513,
+          "segment_id": 3,
+          "sentence_zh": "恐惊天上人。",
+          "sentence_vi": "Sợ làm kinh động người trên trời.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "khủng kinh",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 12,
+          "hanzi": "天上",
+          "pinyin": "tiān shàng",
+          "pinyin_base": "tiān shàng",
+          "chars": [
+            {
+              "char": "天",
+              "pinyin": "tiān",
+              "pinyin_base": "tiān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 43.513,
+          "end": 47.267,
+          "segment_id": 3,
+          "sentence_zh": "恐惊天上人。",
+          "sentence_vi": "Sợ làm kinh động người trên trời.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "thiên thượng",
+          "meaning_vi": "trên trời, trên bầu trời",
+          "meaning_en": "the sky; the heavens",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 13,
+          "hanzi": "人",
+          "pinyin": "rén",
+          "pinyin_base": "rén",
+          "chars": [
+            {
+              "char": "人",
+              "pinyin": "rén",
+              "pinyin_base": "rén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 47.267,
+          "end": 49.143,
+          "segment_id": 3,
+          "sentence_zh": "恐惊天上人。",
+          "sentence_vi": "Sợ làm kinh động người trên trời.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "nhân",
+          "meaning_vi": "người",
+          "meaning_en": "person; people; CL:個|个[ge4],位[wei4],名[ming2]",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 14,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 49.143,
+          "end": 51.02,
+          "segment_id": 3,
+          "sentence_zh": "恐惊天上人。",
+          "sentence_vi": "Sợ làm kinh động người trên trời.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "hanzi": "危楼",
+      "pinyin": "wéi lóu",
+      "pinyin_base": "wéi lóu",
+      "chars": [
+        {
+          "char": "危",
+          "pinyin": "wéi",
+          "pinyin_base": "wéi",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "楼",
+          "pinyin": "lóu",
+          "pinyin_base": "lóu",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 4.48,
+      "end": 8.233,
+      "segment_id": 0,
+      "sentence_zh": "危楼高百尺，",
+      "sentence_vi": "Lầu cao chót vót trăm thước,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "nguy lâu",
+      "meaning_vi": "nhà nguy hiểm; tòa nhà sắp sập",
+      "meaning_en": "(literary) tall building; dangerous building; one that is at risk of collapse",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 1,
+      "hanzi": "高",
+      "pinyin": "gāo",
+      "pinyin_base": "gāo",
+      "chars": [
+        {
+          "char": "高",
+          "pinyin": "gāo",
+          "pinyin_base": "gāo",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 8.233,
+      "end": 10.11,
+      "segment_id": 0,
+      "sentence_zh": "危楼高百尺，",
+      "sentence_vi": "Lầu cao chót vót trăm thước,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "cao",
+      "meaning_vi": "cao",
+      "meaning_en": "high; tall; above average; loud; your (honorific)",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 2,
+      "hanzi": "百尺",
+      "pinyin": "bái chǐ",
+      "pinyin_base": "bǎi chǐ",
+      "chars": [
+        {
+          "char": "百",
+          "pinyin": "bái",
+          "pinyin_base": "bǎi",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
+        },
+        {
+          "char": "尺",
+          "pinyin": "chǐ",
+          "pinyin_base": "chǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 10.11,
+      "end": 13.863,
+      "segment_id": 0,
+      "sentence_zh": "危楼高百尺，",
+      "sentence_vi": "Lầu cao chót vót trăm thước,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "bách xích",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 3,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 13.863,
+      "end": 15.74,
+      "segment_id": 0,
+      "sentence_zh": "危楼高百尺，",
+      "sentence_vi": "Lầu cao chót vót trăm thước,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 4,
+      "hanzi": "手可摘",
+      "pinyin": "shóu kě zhāi",
+      "pinyin_base": "shǒu kě zhāi",
+      "chars": [
+        {
+          "char": "手",
+          "pinyin": "shóu",
+          "pinyin_base": "shǒu",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
+        },
+        {
+          "char": "可",
+          "pinyin": "kě",
+          "pinyin_base": "kě",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "摘",
+          "pinyin": "zhāi",
+          "pinyin_base": "zhāi",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 16.24,
+      "end": 21.87,
+      "segment_id": 1,
+      "sentence_zh": "手可摘星辰。",
+      "sentence_vi": "Đưa tay có thể hái được sao trời.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "thủ khả trích",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 5,
+      "hanzi": "星辰",
+      "pinyin": "xīng chén",
+      "pinyin_base": "xīng chén",
+      "chars": [
+        {
+          "char": "星",
+          "pinyin": "xīng",
+          "pinyin_base": "xīng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "辰",
+          "pinyin": "chén",
+          "pinyin_base": "chén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 21.87,
+      "end": 25.623,
+      "segment_id": 1,
+      "sentence_zh": "手可摘星辰。",
+      "sentence_vi": "Đưa tay có thể hái được sao trời.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "tinh thần",
+      "meaning_vi": "các vì sao",
+      "meaning_en": "stars",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 6,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 25.623,
+      "end": 27.5,
+      "segment_id": 1,
+      "sentence_zh": "手可摘星辰。",
+      "sentence_vi": "Đưa tay có thể hái được sao trời.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 7,
+      "hanzi": "不敢",
+      "pinyin": "bù gǎn",
+      "pinyin_base": "bù gǎn",
+      "chars": [
+        {
+          "char": "不",
+          "pinyin": "bù",
+          "pinyin_base": "bù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "敢",
+          "pinyin": "gǎn",
+          "pinyin_base": "gǎn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 28.0,
+      "end": 31.753,
+      "segment_id": 2,
+      "sentence_zh": "不敢高声语，",
+      "sentence_vi": "Chẳng dám cất tiếng nói to,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "bất cảm",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 8,
+      "hanzi": "高声",
+      "pinyin": "gāo shēng",
+      "pinyin_base": "gāo shēng",
+      "chars": [
+        {
+          "char": "高",
+          "pinyin": "gāo",
+          "pinyin_base": "gāo",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "声",
+          "pinyin": "shēng",
+          "pinyin_base": "shēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 31.753,
+      "end": 35.507,
+      "segment_id": 2,
+      "sentence_zh": "不敢高声语，",
+      "sentence_vi": "Chẳng dám cất tiếng nói to,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "cao thanh",
+      "meaning_vi": "nói to; to; lớn tiếng",
+      "meaning_en": "aloud; loud; loudly",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 9,
+      "hanzi": "语",
+      "pinyin": "yǔ",
+      "pinyin_base": "yǔ",
+      "chars": [
+        {
+          "char": "语",
+          "pinyin": "yǔ",
+          "pinyin_base": "yǔ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 35.507,
+      "end": 37.383,
+      "segment_id": 2,
+      "sentence_zh": "不敢高声语，",
+      "sentence_vi": "Chẳng dám cất tiếng nói to,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "ngữ",
+      "meaning_vi": "phương ngữ; ngôn ngữ; lời nói",
+      "meaning_en": "dialect; language; speech",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 10,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 37.383,
+      "end": 39.26,
+      "segment_id": 2,
+      "sentence_zh": "不敢高声语，",
+      "sentence_vi": "Chẳng dám cất tiếng nói to,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 11,
+      "hanzi": "恐惊",
+      "pinyin": "kǒng jīng",
+      "pinyin_base": "kǒng jīng",
+      "chars": [
+        {
+          "char": "恐",
+          "pinyin": "kǒng",
+          "pinyin_base": "kǒng",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "惊",
+          "pinyin": "jīng",
+          "pinyin_base": "jīng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 39.76,
+      "end": 43.513,
+      "segment_id": 3,
+      "sentence_zh": "恐惊天上人。",
+      "sentence_vi": "Sợ làm kinh động người trên trời.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "khủng kinh",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 12,
+      "hanzi": "天上",
+      "pinyin": "tiān shàng",
+      "pinyin_base": "tiān shàng",
+      "chars": [
+        {
+          "char": "天",
+          "pinyin": "tiān",
+          "pinyin_base": "tiān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 43.513,
+      "end": 47.267,
+      "segment_id": 3,
+      "sentence_zh": "恐惊天上人。",
+      "sentence_vi": "Sợ làm kinh động người trên trời.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "thiên thượng",
+      "meaning_vi": "trên trời, trên bầu trời",
+      "meaning_en": "the sky; the heavens",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 13,
+      "hanzi": "人",
+      "pinyin": "rén",
+      "pinyin_base": "rén",
+      "chars": [
+        {
+          "char": "人",
+          "pinyin": "rén",
+          "pinyin_base": "rén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 47.267,
+      "end": 49.143,
+      "segment_id": 3,
+      "sentence_zh": "恐惊天上人。",
+      "sentence_vi": "Sợ làm kinh động người trên trời.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "nhân",
+      "meaning_vi": "người",
+      "meaning_en": "person; people; CL:個|个[ge4],位[wei4],名[ming2]",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 14,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 49.143,
+      "end": 51.02,
+      "segment_id": 3,
+      "sentence_zh": "恐惊天上人。",
+      "sentence_vi": "Sợ làm kinh động người trên trời.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    }
+  ]
+}

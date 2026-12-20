@@ -119,6 +119,19 @@ def test_polyphones_with_g2pw_if_available():
     assert hits >= 8, f"Expected >= 8/10 polyphones right, got {hits}/10"
 
 
+def test_mainland_reading_fixes():
+    eng = PinyinEngine(REPO_ROOT / "server" / "models_cache")
+    if not eng.ensure_g2pw():
+        pytest.skip("g2pW model not initialized in this test run")
+    checks = [
+        ("怒发冲冠", "nù fà chōng guān"), ("悲白发", "bēi bái fà"), ("明白发生", "míng bái fā shēng"),
+        ("寂寞", "jì mò"), ("更上一层楼", "gèng shàng yì céng lóu"), ("在一层", "zài yī céng"),
+        ("一千升", "yì qiān shēng"), ("相框", "xiàng kuàng"), ("接龙吹打发源于", "jiē lóng chuī dǎ fā yuán yú"),
+    ]
+    for text, expected in checks:
+        assert " ".join(w["pinyin"] for w in eng.annotate_sentence(text)) == expected, text
+
+
 def test_unified_dictionary_nihao_cvdict_cedict_unihan():
     d = UnifiedDictionary(REPO_ROOT)
     d.load()

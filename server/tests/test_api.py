@@ -541,3 +541,31 @@ def test_step3_image_upload_end_to_end_and_regressions(tmp_path, monkeypatch):
         srv.store = orig_store
 
 
+
+
+def test_lyrics_transcribe_returns_lines_and_keeps_nothing(tmp_path, monkeypatch):
+    import subprocess
+    from server.pipeline.asr import RawSegment
+
+    seen = {}
+
+    def fake_transcribe(wav, engine=None):
+        seen["wav"] = Path(wav)
+        assert Path(wav).exists()
+        return "faster-whisper-large-v3", [RawSegment(start=1.0, end=3.5, text="你好", confidence=0.9),
+                                           RawSegment(start=4.0, end=6.0, text="  ", confidence=0.9)]
+
+    monkeypatch.setattr(srv.asr_manager, "transcribe", fake_transcribe)
+    monkeypatch.setattr(srv.translator, "translate_sentences", lambda zh, cfg=None: ("test", ["Xin chào"] * len(zh)))
+    mp3 = tmp_path / "a.mp3"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "sine=frequency=440:duration=1", str(mp3)], check=True)
+    monkeypatch.setattr(srv, "store", None)  # endpoint không được đụng tới thư viện
+
+    r = client.post("/api/lyrics/transcribe", files={"file": ("bai.mp3", mp3.read_bytes(), "audio/mpeg")})
+    assert r.status_code == 200, r.text
+    assert r.json()["lines"] == [{"start": 1.0, "end": 3.5, "zh": "你好", "vi": "Xin chào"}]
+    assert not seen["wav"].parent.exists()  # tệp tạm đã xóa
+
+    assert client.post("/api/lyrics/transcribe", files={"file": ("x.exe", b"MZ", "application/octet-stream")}).status_code == 400
+    assert client.post("/api/lyrics/transcribe", files={"file": ("bai.mp3", b"x", "audio/mpeg")},
+                       data={"engine": "gpt"}).status_code == 400

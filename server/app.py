@@ -14,6 +14,7 @@ import hmac
 import logging
 import os
 import shutil
+import tempfile
 import uuid
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -53,6 +54,7 @@ from server.models import (
 )
 from server.pipeline.accuracy import evaluate_accuracy, parse_reference
 from server.pipeline.asr import ASREngineManager
+from server.pipeline.audio import extract_wav_16k
 from server.pipeline.confidence import flag_low_confidence
 from server.pipeline.exporters import export_ass, export_vtt
 from server.pipeline.lrc_parser import build_segments_from_timed_rows, parse_timed_script
@@ -71,6 +73,8 @@ STORE_DIR = REPO_ROOT / "media_store"
 STATIC_MIRROR_DIR = REPO_ROOT / "data" / "media"
 
 ALLOWED_VIDEO_EXTS = {".mp4", ".webm", ".mov", ".mkv", ".m4v", ".avi"}
+LYRICS_AUDIO_EXTS = ALLOWED_VIDEO_EXTS | {".mp3", ".m4a", ".aac", ".wav", ".flac", ".ogg", ".opus"}
+LYRICS_ENGINES = {"faster-whisper-large-v3", "funasr-sensevoice", "funasr-paraformer"}
 ALLOWED_IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 MAX_UPLOAD_BYTES = int(os.environ.get("NIHAO_MAX_UPLOAD_MB", "500")) * 1024 * 1024
 MAX_IMAGE_UPLOAD_BYTES = 25 * 1024 * 1024
@@ -228,6 +232,37 @@ def preview_translate(req: TranslatePreviewRequest):
     )
     eng, out = translator.translate_sentences(req.sentences, cfg=cfg)
     return {"translation_engine": eng, "translations": out}
+
+
+@app.post("/api/lyrics/transcribe", dependencies=[Depends(require_admin)])
+def transcribe_lyrics(file: UploadFile = File(...), engine: str = Form("faster-whisper-large-v3")):
+    """Nghe một tệp nhạc trên máy, trả lời bài kèm mốc thời gian và bản dịch máy.
+
+    Không lưu tệp, không tạo mục trong thư viện: lời bài hát có bản quyền chỉ nằm trong trình duyệt
+    của người học (localStorage), không bao giờ đi qua export_static_catalog.
+    """
+    ext = Path(file.filename or "").suffix.lower()
+    if ext not in LYRICS_AUDIO_EXTS:
+        raise HTTPException(status_code=400, detail=f"Định dạng '{ext}' không hỗ trợ. Nhận: {', '.join(sorted(LYRICS_AUDIO_EXTS))}.")
+    if engine not in LYRICS_ENGINES:
+        raise HTTPException(status_code=400, detail=f"Model không hỗ trợ: {engine}")
+    tmp = Path(tempfile.mkdtemp(prefix="nihao-lyrics-"))
+    try:
+        src = tmp / f"song{ext}"
+        _stream_upload_to_path(file, src, MAX_UPLOAD_BYTES, tmp)
+        wav = extract_wav_16k(src, tmp / "song.wav")
+        used, segs = asr_executor.submit(asr_manager.transcribe, wav, engine).result()
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    lines = [{"start": round(s.start, 2), "end": round(s.end, 2), "zh": s.text.strip()} for s in segs if s.text.strip()]
+    try:
+        trans_engine, vi = translator.translate_sentences([ln["zh"] for ln in lines])
+    except Exception:
+        logger.exception("Dịch lời bài hát thất bại")
+        trans_engine, vi = "", []
+    for ln, v in zip(lines, vi):
+        ln["vi"] = v
+    return {"asr_engine": used, "translation_engine": trans_engine, "lines": lines}
 
 
 @app.get("/api/media")

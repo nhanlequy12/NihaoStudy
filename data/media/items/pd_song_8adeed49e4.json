@@ -1,0 +1,1187 @@
+{
+  "schema_version": "1.1",
+  "content_id": "pd_song_8adeed49e4",
+  "title": "咏鹅 (Vịnh Nga · Lạc Tân Vương)",
+  "content_type": "song",
+  "topic": "Thơ & Dân ca",
+  "artist": "Lạc Tân Vương (Đường triều · Public Domain)",
+  "status": "published",
+  "source": {
+    "source_type": "official_embed",
+    "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+    "author": "Lạc Tân Vương (Đường triều · Public Domain)",
+    "license": "YouTube Official IFrame Embed · Thơ Lạc Tân Vương (khoảng 640–684), thuộc phạm vi công cộng",
+    "source_url": "https://www.youtube.com/watch?v=gCWpgh8Syl4",
+    "permission_proof": "",
+    "embed_platform": "youtube",
+    "embed_id": "gCWpgh8Syl4",
+    "thumbnail_url": "https://i.ytimg.com/vi/gCWpgh8Syl4/hqdefault.jpg",
+    "public_thumbnail_url": ""
+  },
+  "media_url": "",
+  "public_media_url": "",
+  "media_filename": "",
+  "image_width": 0,
+  "image_height": 0,
+  "duration": 56.0,
+  "asr_engine": "public_domain_lyrics",
+  "translation_engine": "nihao-authored",
+  "subtitle_mode": "full",
+  "created_at": "2026-12-20T09:18:46+00:00",
+  "updated_at": "2026-12-20T09:18:46+00:00",
+  "stats": {
+    "total_words": 11,
+    "total_segments": 4,
+    "low_confidence_words": 11,
+    "low_confidence_segments": 4,
+    "pinyin_engine": "pypinyin+g2pW",
+    "hsk_estimate": {
+      "estimated_level": 6,
+      "coverage": 0.455,
+      "distribution": {
+        "6": 1,
+        "7": 4
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start": 4.48,
+      "end": 15.74,
+      "zh": "鹅，鹅，鹅，",
+      "pinyin": "é é é",
+      "pinyin_base": "é é é",
+      "vi": "Ngỗng, ngỗng, ngỗng,",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 0,
+          "hanzi": "鹅",
+          "pinyin": "é",
+          "pinyin_base": "é",
+          "chars": [
+            {
+              "char": "鹅",
+              "pinyin": "é",
+              "pinyin_base": "é",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 4.48,
+          "end": 6.357,
+          "segment_id": 0,
+          "sentence_zh": "鹅，鹅，鹅，",
+          "sentence_vi": "Ngỗng, ngỗng, ngỗng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "nga",
+          "meaning_vi": "ngỗng; lượng từ: 只",
+          "meaning_en": "variant of 鵝|鹅[e2]",
+          "hsk_level": 7,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 1,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 6.357,
+          "end": 8.233,
+          "segment_id": 0,
+          "sentence_zh": "鹅，鹅，鹅，",
+          "sentence_vi": "Ngỗng, ngỗng, ngỗng,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 2,
+          "hanzi": "鹅",
+          "pinyin": "é",
+          "pinyin_base": "é",
+          "chars": [
+            {
+              "char": "鹅",
+              "pinyin": "é",
+              "pinyin_base": "é",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 8.233,
+          "end": 10.11,
+          "segment_id": 0,
+          "sentence_zh": "鹅，鹅，鹅，",
+          "sentence_vi": "Ngỗng, ngỗng, ngỗng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "nga",
+          "meaning_vi": "ngỗng; lượng từ: 只",
+          "meaning_en": "variant of 鵝|鹅[e2]",
+          "hsk_level": 7,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 3,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 10.11,
+          "end": 11.987,
+          "segment_id": 0,
+          "sentence_zh": "鹅，鹅，鹅，",
+          "sentence_vi": "Ngỗng, ngỗng, ngỗng,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 4,
+          "hanzi": "鹅",
+          "pinyin": "é",
+          "pinyin_base": "é",
+          "chars": [
+            {
+              "char": "鹅",
+              "pinyin": "é",
+              "pinyin_base": "é",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 11.987,
+          "end": 13.863,
+          "segment_id": 0,
+          "sentence_zh": "鹅，鹅，鹅，",
+          "sentence_vi": "Ngỗng, ngỗng, ngỗng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "nga",
+          "meaning_vi": "ngỗng; lượng từ: 只",
+          "meaning_en": "variant of 鵝|鹅[e2]",
+          "hsk_level": 7,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 5,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 13.863,
+          "end": 15.74,
+          "segment_id": 0,
+          "sentence_zh": "鹅，鹅，鹅，",
+          "sentence_vi": "Ngỗng, ngỗng, ngỗng,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 16.24,
+      "end": 27.5,
+      "zh": "曲项向天歌。",
+      "pinyin": "qū xiàng xiàng tiān gē",
+      "pinyin_base": "qū xiàng xiàng tiān gē",
+      "vi": "Cong cổ ngửa lên trời mà hát.",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "2 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 6,
+          "hanzi": "曲项",
+          "pinyin": "qū xiàng",
+          "pinyin_base": "qū xiàng",
+          "chars": [
+            {
+              "char": "曲",
+              "pinyin": "qū",
+              "pinyin_base": "qū",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "项",
+              "pinyin": "xiàng",
+              "pinyin_base": "xiàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 16.24,
+          "end": 19.993,
+          "segment_id": 1,
+          "sentence_zh": "曲项向天歌。",
+          "sentence_vi": "Cong cổ ngửa lên trời mà hát.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "khúc hạng",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 7,
+          "hanzi": "向天歌",
+          "pinyin": "xiàng tiān gē",
+          "pinyin_base": "xiàng tiān gē",
+          "chars": [
+            {
+              "char": "向",
+              "pinyin": "xiàng",
+              "pinyin_base": "xiàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "天",
+              "pinyin": "tiān",
+              "pinyin_base": "tiān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "歌",
+              "pinyin": "gē",
+              "pinyin_base": "gē",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 19.993,
+          "end": 25.623,
+          "segment_id": 1,
+          "sentence_zh": "曲项向天歌。",
+          "sentence_vi": "Cong cổ ngửa lên trời mà hát.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "hướng thiên ca",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 8,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 25.623,
+          "end": 27.5,
+          "segment_id": 1,
+          "sentence_zh": "曲项向天歌。",
+          "sentence_vi": "Cong cổ ngửa lên trời mà hát.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 28.0,
+      "end": 39.26,
+      "zh": "白毛浮绿水，",
+      "pinyin": "bái máo fú lǜ shuǐ",
+      "pinyin_base": "bái máo fú lǜ shuǐ",
+      "vi": "Lông trắng nổi trên nước biếc,",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 9,
+          "hanzi": "白毛",
+          "pinyin": "bái máo",
+          "pinyin_base": "bái máo",
+          "chars": [
+            {
+              "char": "白",
+              "pinyin": "bái",
+              "pinyin_base": "bái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "毛",
+              "pinyin": "máo",
+              "pinyin_base": "máo",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 28.0,
+          "end": 31.753,
+          "segment_id": 2,
+          "sentence_zh": "白毛浮绿水，",
+          "sentence_vi": "Lông trắng nổi trên nước biếc,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "bạch mao",
+          "meaning_vi": "lông trắng (của động vật); xem thêm 白髮|白发[bai2 fa4]",
+          "meaning_en": "white hair (of animals); see also 白髮|白发[bai2 fa4]",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 10,
+          "hanzi": "浮",
+          "pinyin": "fú",
+          "pinyin_base": "fú",
+          "chars": [
+            {
+              "char": "浮",
+              "pinyin": "fú",
+              "pinyin_base": "fú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 31.753,
+          "end": 33.63,
+          "segment_id": 2,
+          "sentence_zh": "白毛浮绿水，",
+          "sentence_vi": "Lông trắng nổi trên nước biếc,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "phù",
+          "meaning_vi": "nổi; phù phiếm, nông nổi; tạm thời, không cố định",
+          "meaning_en": "to float; superficial; floating; unstable; movable; provisional; temporary; transient; impetuous; hollow; inflated; to exceed; superfluous; excessive; surplus",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 11,
+          "hanzi": "绿水",
+          "pinyin": "lǜ shuǐ",
+          "pinyin_base": "lǜ shuǐ",
+          "chars": [
+            {
+              "char": "绿",
+              "pinyin": "lǜ",
+              "pinyin_base": "lǜ",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "水",
+              "pinyin": "shuǐ",
+              "pinyin_base": "shuǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 33.63,
+          "end": 37.383,
+          "segment_id": 2,
+          "sentence_zh": "白毛浮绿水，",
+          "sentence_vi": "Lông trắng nổi trên nước biếc,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "lục thủy",
+          "meaning_vi": "nước xanh; nước trong vắt",
+          "meaning_en": "green water; crystal-clear water",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 12,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 37.383,
+          "end": 39.26,
+          "segment_id": 2,
+          "sentence_zh": "白毛浮绿水，",
+          "sentence_vi": "Lông trắng nổi trên nước biếc,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 39.76,
+      "end": 51.02,
+      "zh": "红掌拨清波。",
+      "pinyin": "hóng zhǎng bō qīng bō",
+      "pinyin_base": "hóng zhǎng bō qīng bō",
+      "vi": "Chân hồng khua sóng nước trong.",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 13,
+          "hanzi": "红掌",
+          "pinyin": "hóng zhǎng",
+          "pinyin_base": "hóng zhǎng",
+          "chars": [
+            {
+              "char": "红",
+              "pinyin": "hóng",
+              "pinyin_base": "hóng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "掌",
+              "pinyin": "zhǎng",
+              "pinyin_base": "zhǎng",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 39.76,
+          "end": 43.513,
+          "segment_id": 3,
+          "sentence_zh": "红掌拨清波。",
+          "sentence_vi": "Chân hồng khua sóng nước trong.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "hồng chưởng",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 14,
+          "hanzi": "拨",
+          "pinyin": "bō",
+          "pinyin_base": "bō",
+          "chars": [
+            {
+              "char": "拨",
+              "pinyin": "bō",
+              "pinyin_base": "bō",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 43.513,
+          "end": 45.39,
+          "segment_id": 3,
+          "sentence_zh": "红掌拨清波。",
+          "sentence_vi": "Chân hồng khua sóng nước trong.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "bát",
+          "meaning_vi": "gạt, vén, khêu; quay, bấm (số); cấp (tiền)",
+          "meaning_en": "to push aside with the hand, foot, a stick etc; to dial; to allocate; to set aside (money); to poke (the fire); to pluck (a string instrument); to turn round; classifier: group, batch",
+          "hsk_level": 7,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 15,
+          "hanzi": "清波",
+          "pinyin": "qīng bō",
+          "pinyin_base": "qīng bō",
+          "chars": [
+            {
+              "char": "清",
+              "pinyin": "qīng",
+              "pinyin_base": "qīng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "波",
+              "pinyin": "bō",
+              "pinyin_base": "bō",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 45.39,
+          "end": 49.143,
+          "segment_id": 3,
+          "sentence_zh": "红掌拨清波。",
+          "sentence_vi": "Chân hồng khua sóng nước trong.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "thanh ba",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 16,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 49.143,
+          "end": 51.02,
+          "segment_id": 3,
+          "sentence_zh": "红掌拨清波。",
+          "sentence_vi": "Chân hồng khua sóng nước trong.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "hanzi": "鹅",
+      "pinyin": "é",
+      "pinyin_base": "é",
+      "chars": [
+        {
+          "char": "鹅",
+          "pinyin": "é",
+          "pinyin_base": "é",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 4.48,
+      "end": 6.357,
+      "segment_id": 0,
+      "sentence_zh": "鹅，鹅，鹅，",
+      "sentence_vi": "Ngỗng, ngỗng, ngỗng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "nga",
+      "meaning_vi": "ngỗng; lượng từ: 只",
+      "meaning_en": "variant of 鵝|鹅[e2]",
+      "hsk_level": 7,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 1,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 6.357,
+      "end": 8.233,
+      "segment_id": 0,
+      "sentence_zh": "鹅，鹅，鹅，",
+      "sentence_vi": "Ngỗng, ngỗng, ngỗng,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 2,
+      "hanzi": "鹅",
+      "pinyin": "é",
+      "pinyin_base": "é",
+      "chars": [
+        {
+          "char": "鹅",
+          "pinyin": "é",
+          "pinyin_base": "é",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 8.233,
+      "end": 10.11,
+      "segment_id": 0,
+      "sentence_zh": "鹅，鹅，鹅，",
+      "sentence_vi": "Ngỗng, ngỗng, ngỗng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "nga",
+      "meaning_vi": "ngỗng; lượng từ: 只",
+      "meaning_en": "variant of 鵝|鹅[e2]",
+      "hsk_level": 7,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 3,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 10.11,
+      "end": 11.987,
+      "segment_id": 0,
+      "sentence_zh": "鹅，鹅，鹅，",
+      "sentence_vi": "Ngỗng, ngỗng, ngỗng,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 4,
+      "hanzi": "鹅",
+      "pinyin": "é",
+      "pinyin_base": "é",
+      "chars": [
+        {
+          "char": "鹅",
+          "pinyin": "é",
+          "pinyin_base": "é",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 11.987,
+      "end": 13.863,
+      "segment_id": 0,
+      "sentence_zh": "鹅，鹅，鹅，",
+      "sentence_vi": "Ngỗng, ngỗng, ngỗng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "nga",
+      "meaning_vi": "ngỗng; lượng từ: 只",
+      "meaning_en": "variant of 鵝|鹅[e2]",
+      "hsk_level": 7,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 5,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 13.863,
+      "end": 15.74,
+      "segment_id": 0,
+      "sentence_zh": "鹅，鹅，鹅，",
+      "sentence_vi": "Ngỗng, ngỗng, ngỗng,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 6,
+      "hanzi": "曲项",
+      "pinyin": "qū xiàng",
+      "pinyin_base": "qū xiàng",
+      "chars": [
+        {
+          "char": "曲",
+          "pinyin": "qū",
+          "pinyin_base": "qū",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "项",
+          "pinyin": "xiàng",
+          "pinyin_base": "xiàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 16.24,
+      "end": 19.993,
+      "segment_id": 1,
+      "sentence_zh": "曲项向天歌。",
+      "sentence_vi": "Cong cổ ngửa lên trời mà hát.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "khúc hạng",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 7,
+      "hanzi": "向天歌",
+      "pinyin": "xiàng tiān gē",
+      "pinyin_base": "xiàng tiān gē",
+      "chars": [
+        {
+          "char": "向",
+          "pinyin": "xiàng",
+          "pinyin_base": "xiàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān",
+          "pinyin_base": "tiān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "歌",
+          "pinyin": "gē",
+          "pinyin_base": "gē",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 19.993,
+      "end": 25.623,
+      "segment_id": 1,
+      "sentence_zh": "曲项向天歌。",
+      "sentence_vi": "Cong cổ ngửa lên trời mà hát.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "hướng thiên ca",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 8,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 25.623,
+      "end": 27.5,
+      "segment_id": 1,
+      "sentence_zh": "曲项向天歌。",
+      "sentence_vi": "Cong cổ ngửa lên trời mà hát.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 9,
+      "hanzi": "白毛",
+      "pinyin": "bái máo",
+      "pinyin_base": "bái máo",
+      "chars": [
+        {
+          "char": "白",
+          "pinyin": "bái",
+          "pinyin_base": "bái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "毛",
+          "pinyin": "máo",
+          "pinyin_base": "máo",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 28.0,
+      "end": 31.753,
+      "segment_id": 2,
+      "sentence_zh": "白毛浮绿水，",
+      "sentence_vi": "Lông trắng nổi trên nước biếc,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "bạch mao",
+      "meaning_vi": "lông trắng (của động vật); xem thêm 白髮|白发[bai2 fa4]",
+      "meaning_en": "white hair (of animals); see also 白髮|白发[bai2 fa4]",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 10,
+      "hanzi": "浮",
+      "pinyin": "fú",
+      "pinyin_base": "fú",
+      "chars": [
+        {
+          "char": "浮",
+          "pinyin": "fú",
+          "pinyin_base": "fú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 31.753,
+      "end": 33.63,
+      "segment_id": 2,
+      "sentence_zh": "白毛浮绿水，",
+      "sentence_vi": "Lông trắng nổi trên nước biếc,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "phù",
+      "meaning_vi": "nổi; phù phiếm, nông nổi; tạm thời, không cố định",
+      "meaning_en": "to float; superficial; floating; unstable; movable; provisional; temporary; transient; impetuous; hollow; inflated; to exceed; superfluous; excessive; surplus",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 11,
+      "hanzi": "绿水",
+      "pinyin": "lǜ shuǐ",
+      "pinyin_base": "lǜ shuǐ",
+      "chars": [
+        {
+          "char": "绿",
+          "pinyin": "lǜ",
+          "pinyin_base": "lǜ",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "水",
+          "pinyin": "shuǐ",
+          "pinyin_base": "shuǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 33.63,
+      "end": 37.383,
+      "segment_id": 2,
+      "sentence_zh": "白毛浮绿水，",
+      "sentence_vi": "Lông trắng nổi trên nước biếc,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "lục thủy",
+      "meaning_vi": "nước xanh; nước trong vắt",
+      "meaning_en": "green water; crystal-clear water",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 12,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 37.383,
+      "end": 39.26,
+      "segment_id": 2,
+      "sentence_zh": "白毛浮绿水，",
+      "sentence_vi": "Lông trắng nổi trên nước biếc,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 13,
+      "hanzi": "红掌",
+      "pinyin": "hóng zhǎng",
+      "pinyin_base": "hóng zhǎng",
+      "chars": [
+        {
+          "char": "红",
+          "pinyin": "hóng",
+          "pinyin_base": "hóng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "掌",
+          "pinyin": "zhǎng",
+          "pinyin_base": "zhǎng",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 39.76,
+      "end": 43.513,
+      "segment_id": 3,
+      "sentence_zh": "红掌拨清波。",
+      "sentence_vi": "Chân hồng khua sóng nước trong.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "hồng chưởng",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 14,
+      "hanzi": "拨",
+      "pinyin": "bō",
+      "pinyin_base": "bō",
+      "chars": [
+        {
+          "char": "拨",
+          "pinyin": "bō",
+          "pinyin_base": "bō",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 43.513,
+      "end": 45.39,
+      "segment_id": 3,
+      "sentence_zh": "红掌拨清波。",
+      "sentence_vi": "Chân hồng khua sóng nước trong.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "bát",
+      "meaning_vi": "gạt, vén, khêu; quay, bấm (số); cấp (tiền)",
+      "meaning_en": "to push aside with the hand, foot, a stick etc; to dial; to allocate; to set aside (money); to poke (the fire); to pluck (a string instrument); to turn round; classifier: group, batch",
+      "hsk_level": 7,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 15,
+      "hanzi": "清波",
+      "pinyin": "qīng bō",
+      "pinyin_base": "qīng bō",
+      "chars": [
+        {
+          "char": "清",
+          "pinyin": "qīng",
+          "pinyin_base": "qīng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "波",
+          "pinyin": "bō",
+          "pinyin_base": "bō",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 45.39,
+      "end": 49.143,
+      "segment_id": 3,
+      "sentence_zh": "红掌拨清波。",
+      "sentence_vi": "Chân hồng khua sóng nước trong.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "thanh ba",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 16,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 49.143,
+      "end": 51.02,
+      "segment_id": 3,
+      "sentence_zh": "红掌拨清波。",
+      "sentence_vi": "Chân hồng khua sóng nước trong.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    }
+  ]
+}

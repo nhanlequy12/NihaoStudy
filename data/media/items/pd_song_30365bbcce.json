@@ -1,0 +1,1185 @@
+{
+  "schema_version": "1.1",
+  "content_id": "pd_song_30365bbcce",
+  "title": "相思 (Tương Tư · Vương Duy)",
+  "content_type": "song",
+  "topic": "Thơ & Dân ca",
+  "artist": "Vương Duy (Đường triều · Public Domain)",
+  "status": "published",
+  "source": {
+    "source_type": "official_embed",
+    "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+    "author": "Vương Duy (Đường triều · Public Domain)",
+    "license": "YouTube Official IFrame Embed · Thơ Vương Duy (701–761), thuộc phạm vi công cộng",
+    "source_url": "https://www.youtube.com/watch?v=UhSe4jmLyOo",
+    "permission_proof": "",
+    "embed_platform": "youtube",
+    "embed_id": "UhSe4jmLyOo",
+    "thumbnail_url": "https://i.ytimg.com/vi/UhSe4jmLyOo/hqdefault.jpg",
+    "public_thumbnail_url": ""
+  },
+  "media_url": "",
+  "public_media_url": "",
+  "media_filename": "",
+  "image_width": 0,
+  "image_height": 0,
+  "duration": 56.0,
+  "asr_engine": "public_domain_lyrics",
+  "translation_engine": "nihao-authored",
+  "subtitle_mode": "full",
+  "created_at": "2026-12-20T09:18:48+00:00",
+  "updated_at": "2026-12-20T09:18:48+00:00",
+  "stats": {
+    "total_words": 12,
+    "total_segments": 4,
+    "low_confidence_words": 12,
+    "low_confidence_segments": 4,
+    "pinyin_engine": "pypinyin+g2pW",
+    "hsk_estimate": {
+      "estimated_level": 4,
+      "coverage": 0.333,
+      "distribution": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start": 4.48,
+      "end": 15.74,
+      "zh": "红豆生南国，",
+      "pinyin": "hóng dòu shēng nán guó",
+      "pinyin_base": "hóng dòu shēng nán guó",
+      "vi": "Đậu đỏ mọc ở phương Nam,",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 0,
+          "hanzi": "红豆",
+          "pinyin": "hóng dòu",
+          "pinyin_base": "hóng dòu",
+          "chars": [
+            {
+              "char": "红",
+              "pinyin": "hóng",
+              "pinyin_base": "hóng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "豆",
+              "pinyin": "dòu",
+              "pinyin_base": "dòu",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 4.48,
+          "end": 8.233,
+          "segment_id": 0,
+          "sentence_zh": "红豆生南国，",
+          "sentence_vi": "Đậu đỏ mọc ở phương Nam,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "hồng đậu",
+          "meaning_vi": "đậu azuki; đậu đỏ",
+          "meaning_en": "azuki bean; red bean",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 1,
+          "hanzi": "生",
+          "pinyin": "shēng",
+          "pinyin_base": "shēng",
+          "chars": [
+            {
+              "char": "生",
+              "pinyin": "shēng",
+              "pinyin_base": "shēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 8.233,
+          "end": 10.11,
+          "segment_id": 0,
+          "sentence_zh": "红豆生南国，",
+          "sentence_vi": "Đậu đỏ mọc ở phương Nam,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "sinh",
+          "meaning_vi": "sinh, đẻ; sống; sống, chưa chín; lạ",
+          "meaning_en": "to grow; to give birth; to produce; to be born; to arise; to occur; to light (a fire); to live; to be alive; life; raw; uncooked; unprocessed; unfamiliar; strange; (bound form) student; person engaged in a field; (bound form) male role in traditional opera; (bound form) life; lifetime; (bound form) means of livelihood; (bound form) very; intensely (as in 生疼[sheng1 teng2]); (bound form) in a forced manner (as in 生拉硬拽[sheng1 la1 ying4 zhuai4])",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 2,
+          "hanzi": "南国",
+          "pinyin": "nán guó",
+          "pinyin_base": "nán guó",
+          "chars": [
+            {
+              "char": "南",
+              "pinyin": "nán",
+              "pinyin_base": "nán",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "国",
+              "pinyin": "guó",
+              "pinyin_base": "guó",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 10.11,
+          "end": 13.863,
+          "segment_id": 0,
+          "sentence_zh": "红豆生南国，",
+          "sentence_vi": "Đậu đỏ mọc ở phương Nam,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "nam quốc",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 3,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 13.863,
+          "end": 15.74,
+          "segment_id": 0,
+          "sentence_zh": "红豆生南国，",
+          "sentence_vi": "Đậu đỏ mọc ở phương Nam,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 16.24,
+      "end": 27.5,
+      "zh": "春来发几枝。",
+      "pinyin": "chūn lái fā jǐ zhī",
+      "pinyin_base": "chūn lái fā jǐ zhī",
+      "vi": "Xuân về nảy thêm mấy cành.",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 4,
+          "hanzi": "春来",
+          "pinyin": "chūn lái",
+          "pinyin_base": "chūn lái",
+          "chars": [
+            {
+              "char": "春",
+              "pinyin": "chūn",
+              "pinyin_base": "chūn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "来",
+              "pinyin": "lái",
+              "pinyin_base": "lái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 16.24,
+          "end": 19.993,
+          "segment_id": 1,
+          "sentence_zh": "春来发几枝。",
+          "sentence_vi": "Xuân về nảy thêm mấy cành.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "xuân lai",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 5,
+          "hanzi": "发",
+          "pinyin": "fā",
+          "pinyin_base": "fā",
+          "chars": [
+            {
+              "char": "发",
+              "pinyin": "fā",
+              "pinyin_base": "fā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 19.993,
+          "end": 21.87,
+          "segment_id": 1,
+          "sentence_zh": "春来发几枝。",
+          "sentence_vi": "Xuân về nảy thêm mấy cành.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "phát",
+          "meaning_vi": "gửi (tin, email), phát",
+          "meaning_en": "to send out; to show (one's feeling); to issue; to develop; to make a bundle of money; classifier for gunshots (rounds)",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 6,
+          "hanzi": "几枝",
+          "pinyin": "jǐ zhī",
+          "pinyin_base": "jǐ zhī",
+          "chars": [
+            {
+              "char": "几",
+              "pinyin": "jǐ",
+              "pinyin_base": "jǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "枝",
+              "pinyin": "zhī",
+              "pinyin_base": "zhī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 21.87,
+          "end": 25.623,
+          "segment_id": 1,
+          "sentence_zh": "春来发几枝。",
+          "sentence_vi": "Xuân về nảy thêm mấy cành.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "kỷ chi",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 7,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 25.623,
+          "end": 27.5,
+          "segment_id": 1,
+          "sentence_zh": "春来发几枝。",
+          "sentence_vi": "Xuân về nảy thêm mấy cành.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 28.0,
+      "end": 39.26,
+      "zh": "愿君多采撷，",
+      "pinyin": "yuàn jūn duō cǎi xié",
+      "pinyin_base": "yuàn jūn duō cǎi xié",
+      "vi": "Mong người hãy hái thật nhiều,",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 8,
+          "hanzi": "愿君",
+          "pinyin": "yuàn jūn",
+          "pinyin_base": "yuàn jūn",
+          "chars": [
+            {
+              "char": "愿",
+              "pinyin": "yuàn",
+              "pinyin_base": "yuàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "君",
+              "pinyin": "jūn",
+              "pinyin_base": "jūn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 28.0,
+          "end": 31.753,
+          "segment_id": 2,
+          "sentence_zh": "愿君多采撷，",
+          "sentence_vi": "Mong người hãy hái thật nhiều,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "nguyện quân",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 9,
+          "hanzi": "多",
+          "pinyin": "duō",
+          "pinyin_base": "duō",
+          "chars": [
+            {
+              "char": "多",
+              "pinyin": "duō",
+              "pinyin_base": "duō",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 31.753,
+          "end": 33.63,
+          "segment_id": 2,
+          "sentence_zh": "愿君多采撷，",
+          "sentence_vi": "Mong người hãy hái thật nhiều,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "đa",
+          "meaning_vi": "nhiều",
+          "meaning_en": "many; much; more; a lot of; too many; in excess; (after a numeral) ... odd; how (to what extent) (Taiwan pr. [duo2]); (bound form) multi-; poly-",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 10,
+          "hanzi": "采撷",
+          "pinyin": "cǎi xié",
+          "pinyin_base": "cǎi xié",
+          "chars": [
+            {
+              "char": "采",
+              "pinyin": "cǎi",
+              "pinyin_base": "cǎi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "撷",
+              "pinyin": "xié",
+              "pinyin_base": "xié",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 33.63,
+          "end": 37.383,
+          "segment_id": 2,
+          "sentence_zh": "愿君多采撷，",
+          "sentence_vi": "Mong người hãy hái thật nhiều,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "thái ?",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 11,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 37.383,
+          "end": 39.26,
+          "segment_id": 2,
+          "sentence_zh": "愿君多采撷，",
+          "sentence_vi": "Mong người hãy hái thật nhiều,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 39.76,
+      "end": 51.02,
+      "zh": "此物最相思。",
+      "pinyin": "cǐ wù zuì xiāng sī",
+      "pinyin_base": "cǐ wù zuì xiāng sī",
+      "vi": "Vật này gợi nỗi nhớ nhung nhất.",
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "3 từ cần kiểm tra"
+      ],
+      "bbox": null,
+      "words": [
+        {
+          "index": 12,
+          "hanzi": "此物",
+          "pinyin": "cǐ wù",
+          "pinyin_base": "cǐ wù",
+          "chars": [
+            {
+              "char": "此",
+              "pinyin": "cǐ",
+              "pinyin_base": "cǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "物",
+              "pinyin": "wù",
+              "pinyin_base": "wù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 39.76,
+          "end": 43.513,
+          "segment_id": 3,
+          "sentence_zh": "此物最相思。",
+          "sentence_vi": "Vật này gợi nỗi nhớ nhung nhất.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "thử vật",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 13,
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "pinyin_base": "zuì",
+          "chars": [
+            {
+              "char": "最",
+              "pinyin": "zuì",
+              "pinyin_base": "zuì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 43.513,
+          "end": 45.39,
+          "segment_id": 3,
+          "sentence_zh": "此物最相思。",
+          "sentence_vi": "Vật này gợi nỗi nhớ nhung nhất.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "tối",
+          "meaning_vi": "nhất",
+          "meaning_en": "variant of 最[zui4]",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 14,
+          "hanzi": "相思",
+          "pinyin": "xiāng sī",
+          "pinyin_base": "xiāng sī",
+          "chars": [
+            {
+              "char": "相",
+              "pinyin": "xiāng",
+              "pinyin_base": "xiāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "思",
+              "pinyin": "sī",
+              "pinyin_base": "sī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 45.39,
+          "end": 49.143,
+          "segment_id": 3,
+          "sentence_zh": "此物最相思。",
+          "sentence_vi": "Vật này gợi nỗi nhớ nhung nhất.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": true,
+          "confidence_reasons": [
+            "Thời lượng bất thường (1.88s/chữ)"
+          ],
+          "han_viet": "tương tư",
+          "meaning_vi": "nhớ nhung; tương tư",
+          "meaning_en": "to yearn; to pine",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 15,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 49.143,
+          "end": 51.02,
+          "segment_id": 3,
+          "sentence_zh": "此物最相思。",
+          "sentence_vi": "Vật này gợi nỗi nhớ nhung nhất.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "hanzi": "红豆",
+      "pinyin": "hóng dòu",
+      "pinyin_base": "hóng dòu",
+      "chars": [
+        {
+          "char": "红",
+          "pinyin": "hóng",
+          "pinyin_base": "hóng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "豆",
+          "pinyin": "dòu",
+          "pinyin_base": "dòu",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 4.48,
+      "end": 8.233,
+      "segment_id": 0,
+      "sentence_zh": "红豆生南国，",
+      "sentence_vi": "Đậu đỏ mọc ở phương Nam,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "hồng đậu",
+      "meaning_vi": "đậu azuki; đậu đỏ",
+      "meaning_en": "azuki bean; red bean",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 1,
+      "hanzi": "生",
+      "pinyin": "shēng",
+      "pinyin_base": "shēng",
+      "chars": [
+        {
+          "char": "生",
+          "pinyin": "shēng",
+          "pinyin_base": "shēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 8.233,
+      "end": 10.11,
+      "segment_id": 0,
+      "sentence_zh": "红豆生南国，",
+      "sentence_vi": "Đậu đỏ mọc ở phương Nam,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "sinh",
+      "meaning_vi": "sinh, đẻ; sống; sống, chưa chín; lạ",
+      "meaning_en": "to grow; to give birth; to produce; to be born; to arise; to occur; to light (a fire); to live; to be alive; life; raw; uncooked; unprocessed; unfamiliar; strange; (bound form) student; person engaged in a field; (bound form) male role in traditional opera; (bound form) life; lifetime; (bound form) means of livelihood; (bound form) very; intensely (as in 生疼[sheng1 teng2]); (bound form) in a forced manner (as in 生拉硬拽[sheng1 la1 ying4 zhuai4])",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 2,
+      "hanzi": "南国",
+      "pinyin": "nán guó",
+      "pinyin_base": "nán guó",
+      "chars": [
+        {
+          "char": "南",
+          "pinyin": "nán",
+          "pinyin_base": "nán",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "国",
+          "pinyin": "guó",
+          "pinyin_base": "guó",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 10.11,
+      "end": 13.863,
+      "segment_id": 0,
+      "sentence_zh": "红豆生南国，",
+      "sentence_vi": "Đậu đỏ mọc ở phương Nam,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "nam quốc",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 3,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 13.863,
+      "end": 15.74,
+      "segment_id": 0,
+      "sentence_zh": "红豆生南国，",
+      "sentence_vi": "Đậu đỏ mọc ở phương Nam,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 4,
+      "hanzi": "春来",
+      "pinyin": "chūn lái",
+      "pinyin_base": "chūn lái",
+      "chars": [
+        {
+          "char": "春",
+          "pinyin": "chūn",
+          "pinyin_base": "chūn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "来",
+          "pinyin": "lái",
+          "pinyin_base": "lái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 16.24,
+      "end": 19.993,
+      "segment_id": 1,
+      "sentence_zh": "春来发几枝。",
+      "sentence_vi": "Xuân về nảy thêm mấy cành.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "xuân lai",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 5,
+      "hanzi": "发",
+      "pinyin": "fā",
+      "pinyin_base": "fā",
+      "chars": [
+        {
+          "char": "发",
+          "pinyin": "fā",
+          "pinyin_base": "fā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 19.993,
+      "end": 21.87,
+      "segment_id": 1,
+      "sentence_zh": "春来发几枝。",
+      "sentence_vi": "Xuân về nảy thêm mấy cành.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "phát",
+      "meaning_vi": "gửi (tin, email), phát",
+      "meaning_en": "to send out; to show (one's feeling); to issue; to develop; to make a bundle of money; classifier for gunshots (rounds)",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 6,
+      "hanzi": "几枝",
+      "pinyin": "jǐ zhī",
+      "pinyin_base": "jǐ zhī",
+      "chars": [
+        {
+          "char": "几",
+          "pinyin": "jǐ",
+          "pinyin_base": "jǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "枝",
+          "pinyin": "zhī",
+          "pinyin_base": "zhī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 21.87,
+      "end": 25.623,
+      "segment_id": 1,
+      "sentence_zh": "春来发几枝。",
+      "sentence_vi": "Xuân về nảy thêm mấy cành.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "kỷ chi",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 7,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 25.623,
+      "end": 27.5,
+      "segment_id": 1,
+      "sentence_zh": "春来发几枝。",
+      "sentence_vi": "Xuân về nảy thêm mấy cành.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 8,
+      "hanzi": "愿君",
+      "pinyin": "yuàn jūn",
+      "pinyin_base": "yuàn jūn",
+      "chars": [
+        {
+          "char": "愿",
+          "pinyin": "yuàn",
+          "pinyin_base": "yuàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "君",
+          "pinyin": "jūn",
+          "pinyin_base": "jūn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 28.0,
+      "end": 31.753,
+      "segment_id": 2,
+      "sentence_zh": "愿君多采撷，",
+      "sentence_vi": "Mong người hãy hái thật nhiều,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "nguyện quân",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 9,
+      "hanzi": "多",
+      "pinyin": "duō",
+      "pinyin_base": "duō",
+      "chars": [
+        {
+          "char": "多",
+          "pinyin": "duō",
+          "pinyin_base": "duō",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 31.753,
+      "end": 33.63,
+      "segment_id": 2,
+      "sentence_zh": "愿君多采撷，",
+      "sentence_vi": "Mong người hãy hái thật nhiều,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "đa",
+      "meaning_vi": "nhiều",
+      "meaning_en": "many; much; more; a lot of; too many; in excess; (after a numeral) ... odd; how (to what extent) (Taiwan pr. [duo2]); (bound form) multi-; poly-",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 10,
+      "hanzi": "采撷",
+      "pinyin": "cǎi xié",
+      "pinyin_base": "cǎi xié",
+      "chars": [
+        {
+          "char": "采",
+          "pinyin": "cǎi",
+          "pinyin_base": "cǎi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "撷",
+          "pinyin": "xié",
+          "pinyin_base": "xié",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 33.63,
+      "end": 37.383,
+      "segment_id": 2,
+      "sentence_zh": "愿君多采撷，",
+      "sentence_vi": "Mong người hãy hái thật nhiều,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "thái ?",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 11,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 37.383,
+      "end": 39.26,
+      "segment_id": 2,
+      "sentence_zh": "愿君多采撷，",
+      "sentence_vi": "Mong người hãy hái thật nhiều,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 12,
+      "hanzi": "此物",
+      "pinyin": "cǐ wù",
+      "pinyin_base": "cǐ wù",
+      "chars": [
+        {
+          "char": "此",
+          "pinyin": "cǐ",
+          "pinyin_base": "cǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "物",
+          "pinyin": "wù",
+          "pinyin_base": "wù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 39.76,
+      "end": 43.513,
+      "segment_id": 3,
+      "sentence_zh": "此物最相思。",
+      "sentence_vi": "Vật này gợi nỗi nhớ nhung nhất.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "thử vật",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 13,
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "pinyin_base": "zuì",
+      "chars": [
+        {
+          "char": "最",
+          "pinyin": "zuì",
+          "pinyin_base": "zuì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 43.513,
+      "end": 45.39,
+      "segment_id": 3,
+      "sentence_zh": "此物最相思。",
+      "sentence_vi": "Vật này gợi nỗi nhớ nhung nhất.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "tối",
+      "meaning_vi": "nhất",
+      "meaning_en": "variant of 最[zui4]",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 14,
+      "hanzi": "相思",
+      "pinyin": "xiāng sī",
+      "pinyin_base": "xiāng sī",
+      "chars": [
+        {
+          "char": "相",
+          "pinyin": "xiāng",
+          "pinyin_base": "xiāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "思",
+          "pinyin": "sī",
+          "pinyin_base": "sī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 45.39,
+      "end": 49.143,
+      "segment_id": 3,
+      "sentence_zh": "此物最相思。",
+      "sentence_vi": "Vật này gợi nỗi nhớ nhung nhất.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": true,
+      "confidence_reasons": [
+        "Thời lượng bất thường (1.88s/chữ)"
+      ],
+      "han_viet": "tương tư",
+      "meaning_vi": "nhớ nhung; tương tư",
+      "meaning_en": "to yearn; to pine",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 15,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 49.143,
+      "end": 51.02,
+      "segment_id": 3,
+      "sentence_zh": "此物最相思。",
+      "sentence_vi": "Vật này gợi nỗi nhớ nhung nhất.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    }
+  ]
+}

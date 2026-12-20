@@ -449,6 +449,7 @@ class ASREngineManager:
             beam_size=5,
             word_timestamps=True,
             vad_filter=True,
+            condition_on_previous_text=False,  # tránh vòng lặp lặp lại câu trước, hay gặp ở bài hát
             initial_prompt="以下是普通话的句子，请使用简体中文和标准标点符号。",
         )
         segments: list[RawSegment] = []

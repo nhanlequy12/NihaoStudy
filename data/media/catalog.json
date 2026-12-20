@@ -27,25 +27,25 @@
       "duration": 128.072,
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "manual-claude",
-      "created_at": "2026-12-20T05:14:35+00:00",
-      "updated_at": "2026-12-20T05:14:35+00:00",
+      "created_at": "2026-12-20T09:12:53+00:00",
+      "updated_at": "2026-12-20T09:12:53+00:00",
       "stats": {
-        "total_words": 294,
+        "total_words": 292,
         "total_segments": 25,
         "low_confidence_words": 0,
         "low_confidence_segments": 0,
         "pinyin_engine": "pypinyin+g2pW",
         "hsk_estimate": {
           "estimated_level": 4,
-          "coverage": 0.741,
+          "coverage": 0.74,
           "distribution": {
-            "1": 103,
-            "2": 17,
-            "3": 31,
-            "4": 28,
-            "5": 27,
+            "1": 98,
+            "2": 15,
+            "3": 34,
+            "4": 30,
+            "5": 26,
             "6": 3,
-            "7": 9
+            "7": 10
           }
         }
       }
@@ -77,21 +77,21 @@
       "duration": 220.975,
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "manual-claude",
-      "created_at": "2026-12-20T05:14:48+00:00",
-      "updated_at": "2026-12-20T05:14:48+00:00",
+      "created_at": "2026-12-20T09:13:07+00:00",
+      "updated_at": "2026-12-20T09:13:07+00:00",
       "stats": {
-        "total_words": 488,
-        "total_segments": 39,
+        "total_words": 498,
+        "total_segments": 40,
         "low_confidence_words": 0,
         "low_confidence_segments": 0,
         "pinyin_engine": "pypinyin+g2pW",
         "hsk_estimate": {
           "estimated_level": 3,
-          "coverage": 0.838,
+          "coverage": 0.835,
           "distribution": {
-            "1": 222,
-            "2": 60,
-            "3": 54,
+            "1": 226,
+            "2": 61,
+            "3": 56,
             "4": 38,
             "5": 17,
             "6": 12,
@@ -128,7 +128,7 @@
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
       "created_at": "2026-12-18T06:54:38+00:00",
-      "updated_at": "2026-12-20T05:25:20+00:00",
+      "updated_at": "2026-12-20T09:19:40+00:00",
       "stats": {
         "total_words": 420,
         "total_segments": 32,
@@ -277,23 +277,23 @@
       "duration": 148.831,
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "manual-claude",
-      "created_at": "2026-12-20T05:14:23+00:00",
-      "updated_at": "2026-12-20T05:14:23+00:00",
+      "created_at": "2026-12-20T09:12:42+00:00",
+      "updated_at": "2026-12-20T09:12:42+00:00",
       "stats": {
-        "total_words": 364,
+        "total_words": 367,
         "total_segments": 33,
         "low_confidence_words": 0,
         "low_confidence_segments": 0,
         "pinyin_engine": "pypinyin+g2pW",
         "hsk_estimate": {
           "estimated_level": 5,
-          "coverage": 0.701,
+          "coverage": 0.703,
           "distribution": {
-            "1": 91,
+            "1": 92,
             "2": 13,
-            "3": 27,
+            "3": 28,
             "4": 32,
-            "5": 60,
+            "5": 61,
             "6": 15,
             "7": 17
           }
@@ -327,8 +327,8 @@
       "duration": 238.228,
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "manual-claude",
-      "created_at": "2026-12-20T05:15:04+00:00",
-      "updated_at": "2026-12-20T05:15:04+00:00",
+      "created_at": "2026-12-20T09:13:24+00:00",
+      "updated_at": "2026-12-20T09:13:24+00:00",
       "stats": {
         "total_words": 543,
         "total_segments": 38,
@@ -377,8 +377,8 @@
       "duration": 199.368,
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "manual-claude",
-      "created_at": "2026-12-20T05:15:26+00:00",
-      "updated_at": "2026-12-20T05:15:26+00:00",
+      "created_at": "2026-12-20T09:13:44+00:00",
+      "updated_at": "2026-12-20T09:13:44+00:00",
       "stats": {
         "total_words": 520,
         "total_segments": 36,
@@ -427,8 +427,8 @@
       "duration": 184.775,
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "manual-claude",
-      "created_at": "2026-12-20T05:14:55+00:00",
-      "updated_at": "2026-12-20T05:14:55+00:00",
+      "created_at": "2026-12-20T09:13:14+00:00",
+      "updated_at": "2026-12-20T09:13:14+00:00",
       "stats": {
         "total_words": 424,
         "total_segments": 35,
@@ -439,9 +439,9 @@
           "estimated_level": 4,
           "coverage": 0.807,
           "distribution": {
-            "1": 165,
+            "1": 166,
             "2": 24,
-            "3": 44,
+            "3": 43,
             "4": 46,
             "5": 32,
             "6": 21,
@@ -477,10 +477,10 @@
       "duration": 165.828,
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "manual-claude",
-      "created_at": "2026-12-20T05:15:33+00:00",
-      "updated_at": "2026-12-20T05:15:33+00:00",
+      "created_at": "2026-12-20T09:13:51+00:00",
+      "updated_at": "2026-12-20T09:13:51+00:00",
       "stats": {
-        "total_words": 422,
+        "total_words": 427,
         "total_segments": 30,
         "low_confidence_words": 2,
         "low_confidence_segments": 1,
@@ -489,13 +489,13 @@
           "estimated_level": 4,
           "coverage": 0.768,
           "distribution": {
-            "1": 156,
-            "2": 43,
-            "3": 28,
-            "4": 46,
+            "1": 160,
+            "2": 42,
+            "3": 29,
+            "4": 47,
             "5": 31,
             "6": 5,
-            "7": 15
+            "7": 14
           }
         }
       }
@@ -577,8 +577,8 @@
       "duration": 159.698,
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "manual-claude",
-      "created_at": "2026-12-20T05:14:30+00:00",
-      "updated_at": "2026-12-20T05:14:30+00:00",
+      "created_at": "2026-12-20T09:12:48+00:00",
+      "updated_at": "2026-12-20T09:12:48+00:00",
       "stats": {
         "total_words": 349,
         "total_segments": 26,
@@ -592,8 +592,8 @@
             "1": 95,
             "2": 23,
             "3": 30,
-            "4": 19,
-            "5": 34,
+            "4": 18,
+            "5": 35,
             "6": 16,
             "7": 15
           }
@@ -677,8 +677,8 @@
       "duration": 87.391,
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "manual-claude",
-      "created_at": "2026-12-20T05:15:16+00:00",
-      "updated_at": "2026-12-20T05:15:16+00:00",
+      "created_at": "2026-12-20T09:13:35+00:00",
+      "updated_at": "2026-12-20T09:13:35+00:00",
       "stats": {
         "total_words": 207,
         "total_segments": 15,
@@ -777,8 +777,8 @@
       "duration": 162.461,
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "manual-claude",
-      "created_at": "2026-12-20T05:15:11+00:00",
-      "updated_at": "2026-12-20T05:15:11+00:00",
+      "created_at": "2026-12-20T09:13:32+00:00",
+      "updated_at": "2026-12-20T09:13:32+00:00",
       "stats": {
         "total_words": 367,
         "total_segments": 24,
@@ -827,8 +827,8 @@
       "duration": 145.557,
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "manual-claude",
-      "created_at": "2026-12-20T05:14:40+00:00",
-      "updated_at": "2026-12-20T05:14:40+00:00",
+      "created_at": "2026-12-20T09:12:59+00:00",
+      "updated_at": "2026-12-20T09:12:59+00:00",
       "stats": {
         "total_words": 340,
         "total_segments": 25,
@@ -837,15 +837,15 @@
         "pinyin_engine": "pypinyin+g2pW",
         "hsk_estimate": {
           "estimated_level": 5,
-          "coverage": 0.668,
+          "coverage": 0.674,
           "distribution": {
-            "1": 85,
+            "1": 84,
             "2": 22,
-            "3": 22,
+            "3": 23,
             "4": 48,
-            "5": 33,
+            "5": 34,
             "6": 7,
-            "7": 10
+            "7": 11
           }
         }
       }
@@ -877,8 +877,8 @@
       "duration": 74.666,
       "asr_engine": "funasr-paraformer-zh",
       "translation_engine": "manual-claude",
-      "created_at": "2026-12-20T05:14:18+00:00",
-      "updated_at": "2026-12-20T05:14:18+00:00",
+      "created_at": "2026-12-20T09:12:36+00:00",
+      "updated_at": "2026-12-20T09:12:36+00:00",
       "stats": {
         "total_words": 196,
         "total_segments": 16,
@@ -892,8 +892,8 @@
             "1": 40,
             "2": 18,
             "3": 18,
-            "4": 26,
-            "5": 27,
+            "4": 25,
+            "5": 28,
             "6": 8,
             "7": 8
           }
@@ -1169,7 +1169,7 @@
       "asr_engine": "PaddleOCR-PP-OCRv6 (Apache-2.0)",
       "translation_engine": "Helsinki-NLP/opus-mt-zh-vi (Apache-2.0)",
       "created_at": "2026-12-18T08:56:49+00:00",
-      "updated_at": "2026-12-20T05:26:39+00:00",
+      "updated_at": "2026-12-20T09:21:04+00:00",
       "stats": {
         "total_words": 19,
         "total_segments": 3,
@@ -1185,6 +1185,56 @@
             "2": 1,
             "3": 3,
             "4": 2
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_280bcfd6ab",
+      "title": "松花江上 (Trên sông Tùng Hoa · Trương Hàn Huy)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Trương Hàn Huy (lời & nhạc, 1936) · Tân Thụy Phương hát (1939)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "public_domain",
+        "source_name": "Wikimedia Commons (File:松花江上－辛瑞芳.opus) · Lời và nhạc của Trương Hàn Huy (1902–1946), tác giả mất đã hơn 70 năm nên thuộc phạm vi công cộng; bản thu năm 1939 cũng thuộc phạm vi công cộng (PD-China)",
+        "author": "Gelin Records (歌林唱片)",
+        "license": "Public domain (bản ghi) · Lời thuộc phạm vi công cộng",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%9D%BE%E8%8A%B1%E6%B1%9F%E4%B8%8A%EF%BC%8D%E8%BE%9B%E7%91%9E%E8%8A%B3.opus",
+        "permission_proof": "",
+        "embed_platform": null,
+        "embed_id": "",
+        "thumbnail_url": "",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/56/%E6%9D%BE%E8%8A%B1%E6%B1%9F%E4%B8%8A%EF%BC%8D%E8%BE%9B%E7%91%9E%E8%8A%B3.opus/%E6%9D%BE%E8%8A%B1%E6%B1%9F%E4%B8%8A%EF%BC%8D%E8%BE%9B%E7%91%9E%E8%8A%B3.opus.mp3",
+      "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/56/%E6%9D%BE%E8%8A%B1%E6%B1%9F%E4%B8%8A%EF%BC%8D%E8%BE%9B%E7%91%9E%E8%8A%B3.opus/%E6%9D%BE%E8%8A%B1%E6%B1%9F%E4%B8%8A%EF%BC%8D%E8%BE%9B%E7%91%9E%E8%8A%B3.opus.mp3",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 343.061,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:43+00:00",
+      "updated_at": "2026-12-20T09:18:43+00:00",
+      "stats": {
+        "total_words": 93,
+        "total_segments": 20,
+        "low_confidence_words": 93,
+        "low_confidence_segments": 20,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 5,
+          "coverage": 0.72,
+          "distribution": {
+            "1": 40,
+            "2": 4,
+            "3": 5,
+            "4": 4,
+            "5": 1,
+            "6": 2,
+            "7": 11
           }
         }
       }
@@ -1239,6 +1289,196 @@
       }
     },
     {
+      "content_id": "pd_song_0a8eb83c8d",
+      "title": "教我如何不想她 (Bảo tôi sao không nhớ nàng · Lưu Bán Nông)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Lưu Bán Nông (lời, 1920 · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · 財團法人點燈文化基金會（點燈文化） (Lời: Public Domain)",
+        "author": "Lưu Bán Nông (lời, 1920 · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Lời là bài thơ năm 1920 của Lưu Bán Nông (1891–1934), tác giả mất đã hơn 70 năm nên lời thuộc phạm vi công cộng; nhạc của Triệu Nguyên Nhậm chỉ được nghe qua trình phát YouTube chính thức",
+        "source_url": "https://www.youtube.com/watch?v=3JwIxFlPeuY",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "3JwIxFlPeuY",
+        "thumbnail_url": "https://i.ytimg.com/vi/3JwIxFlPeuY/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 256.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:19:01+00:00",
+      "updated_at": "2026-12-20T09:19:01+00:00",
+      "stats": {
+        "total_words": 69,
+        "total_segments": 12,
+        "low_confidence_words": 69,
+        "low_confidence_segments": 12,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 5,
+          "coverage": 0.565,
+          "distribution": {
+            "1": 15,
+            "2": 9,
+            "3": 1,
+            "4": 5,
+            "5": 5,
+            "6": 3,
+            "7": 1
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_1a296383df",
+      "title": "游子吟 (Du Tử Ngâm · Mạnh Giao)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Mạnh Giao (Đường triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+        "author": "Mạnh Giao (Đường triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Thơ Mạnh Giao (751–814), thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=-4asTHlO1rU",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "-4asTHlO1rU",
+        "thumbnail_url": "https://i.ytimg.com/vi/-4asTHlO1rU/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 56.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:49+00:00",
+      "updated_at": "2026-12-20T09:18:49+00:00",
+      "stats": {
+        "total_words": 16,
+        "total_segments": 6,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 6,
+          "coverage": 0.312,
+          "distribution": {
+            "1": 1,
+            "4": 1,
+            "6": 2,
+            "7": 1
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_1c0b833cec",
+      "title": "九月九日忆山东兄弟 (Ngày 9 tháng 9 nhớ anh em ở Sơn Đông · Vương Duy)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Vương Duy (Đường triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+        "author": "Vương Duy (Đường triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Thơ Vương Duy (701–761), thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=-hCOS4_GL14",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "-hCOS4_GL14",
+        "thumbnail_url": "https://i.ytimg.com/vi/-hCOS4_GL14/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 54.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:52+00:00",
+      "updated_at": "2026-12-20T09:18:52+00:00",
+      "stats": {
+        "total_words": 13,
+        "total_segments": 4,
+        "low_confidence_words": 13,
+        "low_confidence_segments": 4,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 5,
+          "coverage": 0.385,
+          "distribution": {
+            "3": 2,
+            "4": 1,
+            "5": 2
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_30365bbcce",
+      "title": "相思 (Tương Tư · Vương Duy)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Vương Duy (Đường triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+        "author": "Vương Duy (Đường triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Thơ Vương Duy (701–761), thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=UhSe4jmLyOo",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "UhSe4jmLyOo",
+        "thumbnail_url": "https://i.ytimg.com/vi/UhSe4jmLyOo/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 56.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:48+00:00",
+      "updated_at": "2026-12-20T09:18:48+00:00",
+      "stats": {
+        "total_words": 12,
+        "total_segments": 4,
+        "low_confidence_words": 12,
+        "low_confidence_segments": 4,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 4,
+          "coverage": 0.333,
+          "distribution": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          }
+        }
+      }
+    },
+    {
       "content_id": "pd_song_39107f5779",
       "title": "送别 (Tiễn Biệt · Lý Thúc Đồng)",
       "content_type": "song",
@@ -1279,6 +1519,98 @@
             "1": 4,
             "7": 3
           }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_4cd93d09cf",
+      "title": "满江红·写怀 (Mãn Giang Hồng · Nhạc Phi)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Nhạc Phi (Tống triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · 杨洪基 - Topic (Lời: Public Domain)",
+        "author": "Nhạc Phi (Tống triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Từ của Nhạc Phi (1103–1142), thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=1kyLX3G7OHE",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "1kyLX3G7OHE",
+        "thumbnail_url": "https://i.ytimg.com/vi/1kyLX3G7OHE/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 132.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:56+00:00",
+      "updated_at": "2026-12-20T09:18:56+00:00",
+      "stats": {
+        "total_words": 49,
+        "total_segments": 11,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 6,
+          "coverage": 0.388,
+          "distribution": {
+            "1": 2,
+            "2": 3,
+            "3": 1,
+            "4": 8,
+            "5": 1,
+            "6": 3,
+            "7": 1
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_5653e019e2",
+      "title": "悯农 (Mẫn Nông · Lý Thân)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Lý Thân (Đường triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+        "author": "Lý Thân (Đường triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Thơ Lý Thân (772–846), bài thứ hai trong chùm Mẫn nông, thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=fg023pxlIro",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "fg023pxlIro",
+        "thumbnail_url": "https://i.ytimg.com/vi/fg023pxlIro/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 55.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:47+00:00",
+      "updated_at": "2026-12-20T09:18:47+00:00",
+      "stats": {
+        "total_words": 6,
+        "total_segments": 4,
+        "low_confidence_words": 6,
+        "low_confidence_segments": 4,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": null,
+          "coverage": 0.0,
+          "distribution": {}
         }
       }
     },
@@ -1326,6 +1658,284 @@
             "5": 1,
             "6": 1,
             "7": 2
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_8adeed49e4",
+      "title": "咏鹅 (Vịnh Nga · Lạc Tân Vương)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Lạc Tân Vương (Đường triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+        "author": "Lạc Tân Vương (Đường triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Thơ Lạc Tân Vương (khoảng 640–684), thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=gCWpgh8Syl4",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "gCWpgh8Syl4",
+        "thumbnail_url": "https://i.ytimg.com/vi/gCWpgh8Syl4/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 56.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:46+00:00",
+      "updated_at": "2026-12-20T09:18:46+00:00",
+      "stats": {
+        "total_words": 11,
+        "total_segments": 4,
+        "low_confidence_words": 11,
+        "low_confidence_segments": 4,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 6,
+          "coverage": 0.455,
+          "distribution": {
+            "6": 1,
+            "7": 4
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_8f317847a8",
+      "title": "山行 (Sơn Hành · Đỗ Mục)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Đỗ Mục (Đường triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+        "author": "Đỗ Mục (Đường triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Thơ Đỗ Mục (803–852), thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=-QaktZhWT8A",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "-QaktZhWT8A",
+        "thumbnail_url": "https://i.ytimg.com/vi/-QaktZhWT8A/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 91.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:53+00:00",
+      "updated_at": "2026-12-20T09:18:53+00:00",
+      "stats": {
+        "total_words": 15,
+        "total_segments": 4,
+        "low_confidence_words": 15,
+        "low_confidence_segments": 4,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 6,
+          "coverage": 0.267,
+          "distribution": {
+            "1": 1,
+            "2": 1,
+            "4": 1,
+            "6": 1
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_a1d730f0b1",
+      "title": "春晓 (Xuân Hiểu · Mạnh Hạo Nhiên)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Mạnh Hạo Nhiên (Đường triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+        "author": "Mạnh Hạo Nhiên (Đường triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Thơ Mạnh Hạo Nhiên (689–740), thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=usxTT3Z-RHE",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "usxTT3Z-RHE",
+        "thumbnail_url": "https://i.ytimg.com/vi/usxTT3Z-RHE/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 56.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:44+00:00",
+      "updated_at": "2026-12-20T09:18:44+00:00",
+      "stats": {
+        "total_words": 10,
+        "total_segments": 4,
+        "low_confidence_words": 10,
+        "low_confidence_segments": 4,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 6,
+          "coverage": 0.3,
+          "distribution": {
+            "3": 1,
+            "6": 2
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_c95e2c7921",
+      "title": "将进酒 (Thương Tiến Tửu · Lý Bạch)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Lý Bạch (Đường triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · CCTV中国中央电视台 (Lời: Public Domain)",
+        "author": "Lý Bạch (Đường triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Thơ Lý Bạch (701–762), thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=oTtekmZdEd4",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "oTtekmZdEd4",
+        "thumbnail_url": "https://i.ytimg.com/vi/oTtekmZdEd4/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 309.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:58+00:00",
+      "updated_at": "2026-12-20T09:18:58+00:00",
+      "stats": {
+        "total_words": 90,
+        "total_segments": 13,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 6,
+          "coverage": 0.311,
+          "distribution": {
+            "1": 12,
+            "3": 1,
+            "4": 6,
+            "5": 3,
+            "6": 1,
+            "7": 5
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_cd21187324",
+      "title": "夜宿山寺 (Dạ Túc Sơn Tự · Lý Bạch)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Lý Bạch (Đường triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+        "author": "Lý Bạch (Đường triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Thơ Lý Bạch (701–762), thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=wJXSQN7o_BU",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "wJXSQN7o_BU",
+        "thumbnail_url": "https://i.ytimg.com/vi/wJXSQN7o_BU/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 56.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:55+00:00",
+      "updated_at": "2026-12-20T09:18:55+00:00",
+      "stats": {
+        "total_words": 11,
+        "total_segments": 4,
+        "low_confidence_words": 11,
+        "low_confidence_segments": 4,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 5,
+          "coverage": 0.273,
+          "distribution": {
+            "1": 1,
+            "2": 1,
+            "5": 1
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_d6c1a68fc0",
+      "title": "清明 (Thanh Minh · Đỗ Mục)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Đỗ Mục (Đường triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+        "author": "Đỗ Mục (Đường triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Thơ Đỗ Mục (803–852), thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=BT624KrJbRg",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "BT624KrJbRg",
+        "thumbnail_url": "https://i.ytimg.com/vi/BT624KrJbRg/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 57.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:51+00:00",
+      "updated_at": "2026-12-20T09:18:51+00:00",
+      "stats": {
+        "total_words": 14,
+        "total_segments": 4,
+        "low_confidence_words": 14,
+        "low_confidence_segments": 4,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 6,
+          "coverage": 0.286,
+          "distribution": {
+            "1": 2,
+            "5": 1,
+            "7": 1
           }
         }
       }
@@ -1417,6 +2027,95 @@
             "4": 1,
             "5": 2,
             "7": 2
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_f61432c08b",
+      "title": "登鹳雀楼 (Đăng Quán Tước Lâu · Vương Chi Hoán)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Vương Chi Hoán (Đường triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+        "author": "Vương Chi Hoán (Đường triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Thơ Vương Chi Hoán (688–742), thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=8c3H5-qL2MA",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "8c3H5-qL2MA",
+        "thumbnail_url": "https://i.ytimg.com/vi/8c3H5-qL2MA/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 54.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:45+00:00",
+      "updated_at": "2026-12-20T09:18:45+00:00",
+      "stats": {
+        "total_words": 7,
+        "total_segments": 4,
+        "low_confidence_words": 7,
+        "low_confidence_segments": 4,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 6,
+          "coverage": 0.143,
+          "distribution": {
+            "6": 1
+          }
+        }
+      }
+    },
+    {
+      "content_id": "pd_song_fb20080d31",
+      "title": "枫桥夜泊 (Phong Kiều Dạ Bạc · Trương Kế)",
+      "content_type": "song",
+      "topic": "Thơ & Dân ca",
+      "artist": "Trương Kế (Đường triều · Public Domain)",
+      "status": "published",
+      "subtitle_mode": "full",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · momokids親子台 (Lời: Public Domain)",
+        "author": "Trương Kế (Đường triều · Public Domain)",
+        "license": "YouTube Official IFrame Embed · Thơ Trương Kế (thế kỷ 8), thuộc phạm vi công cộng",
+        "source_url": "https://www.youtube.com/watch?v=ETCrUg3LslI",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "ETCrUg3LslI",
+        "thumbnail_url": "https://i.ytimg.com/vi/ETCrUg3LslI/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 58.0,
+      "asr_engine": "public_domain_lyrics",
+      "translation_engine": "nihao-authored",
+      "created_at": "2026-12-20T09:18:50+00:00",
+      "updated_at": "2026-12-20T09:18:50+00:00",
+      "stats": {
+        "total_words": 13,
+        "total_segments": 4,
+        "low_confidence_words": 13,
+        "low_confidence_segments": 4,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 6,
+          "coverage": 0.154,
+          "distribution": {
+            "1": 1,
+            "7": 1
           }
         }
       }
@@ -5081,6 +5780,55 @@
       }
     },
     {
+      "content_id": "song_9c6fb04080",
+      "title": "刚好遇见你 (Gặp Người Đúng Lúc)",
+      "content_type": "song",
+      "topic": "Nhạc Hoa",
+      "artist": "李玉刚",
+      "status": "published",
+      "subtitle_mode": "study_starter",
+      "source": {
+        "source_type": "official_embed",
+        "source_name": "YouTube · Li Yugang - Topic",
+        "author": "李玉刚",
+        "license": "Nhúng trình phát chính thức YouTube",
+        "source_url": "https://www.youtube.com/watch?v=gLIc2xM754E",
+        "permission_proof": "",
+        "embed_platform": "youtube",
+        "embed_id": "gLIc2xM754E",
+        "thumbnail_url": "https://i.ytimg.com/vi/gLIc2xM754E/hqdefault.jpg",
+        "public_thumbnail_url": ""
+      },
+      "media_url": "",
+      "public_media_url": "",
+      "image_width": 0,
+      "image_height": 0,
+      "duration": 203.0,
+      "asr_engine": "embed:youtube",
+      "translation_engine": "nihao-study-starter",
+      "created_at": "2026-12-20T09:19:02+00:00",
+      "updated_at": "2026-12-20T09:19:02+00:00",
+      "stats": {
+        "total_words": 19,
+        "total_segments": 2,
+        "low_confidence_words": 0,
+        "low_confidence_segments": 0,
+        "pinyin_engine": "pypinyin+g2pW",
+        "hsk_estimate": {
+          "estimated_level": 6,
+          "coverage": 0.947,
+          "distribution": {
+            "1": 4,
+            "3": 2,
+            "4": 4,
+            "5": 4,
+            "6": 1,
+            "7": 3
+          }
+        }
+      }
+    },
+    {
       "content_id": "song_a35952fd50",
       "title": "泡沫 (Bong Bóng Xà Phòng)",
       "content_type": "song",
@@ -6737,5 +7485,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-20T05:26:43+00:00"
+  "updated_at": "2026-12-20T09:21:14+00:00"
 }
