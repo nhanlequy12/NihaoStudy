@@ -28,7 +28,7 @@
   "translation_engine": "manual-claude",
   "subtitle_mode": "full",
   "created_at": "2026-12-20T09:12:36+00:00",
-  "updated_at": "2026-12-20T09:12:36+00:00",
+  "updated_at": "2026-12-22T03:26:26+00:00",
   "stats": {
     "total_words": 196,
     "total_segments": 16,
@@ -2417,8 +2417,8 @@
       "start": 19.75,
       "end": 25.03,
       "zh": "上海迪士尼乐园何时重新回归，一直颇受关注，话题数次登上微博热搜。",
-      "pinyin": "shàng hǎi dí shì ní lè yuán hé shí chóng xīn huí guī yì zhí pǒ shòu guān zhù huà tí shù cì dēng shàng wēi bó rè sōu",
-      "pinyin_base": "shàng hǎi dí shì ní lè yuán hé shí chóng xīn huí guī yī zhí pǒ shòu guān zhù huà tí shù cì dēng shàng wēi bó rè sōu",
+      "pinyin": "shàng hǎi dí shì ní lè yuán hé shí chóng xīn huí guī yì zhí pō shòu guān zhù huà tí shù cì dēng shàng wēi bó rè sōu",
+      "pinyin_base": "shàng hǎi dí shì ní lè yuán hé shí chóng xīn huí guī yī zhí pō shòu guān zhù huà tí shù cì dēng shàng wēi bó rè sōu",
       "vi": "Khi nào Disneyland Thượng Hải mở lại luôn được quan tâm, chủ đề này nhiều lần lên top tìm kiếm Weibo.",
       "confidence": 0.932,
       "low_confidence": false,
@@ -2723,15 +2723,15 @@
         {
           "index": 75,
           "hanzi": "颇受",
-          "pinyin": "pǒ shòu",
-          "pinyin_base": "pǒ shòu",
+          "pinyin": "pō shòu",
+          "pinyin_base": "pō shòu",
           "chars": [
             {
               "char": "颇",
-              "pinyin": "pǒ",
-              "pinyin_base": "pǒ",
-              "tone": 3,
-              "tone_base": 3,
+              "pinyin": "pō",
+              "pinyin_base": "pō",
+              "tone": 1,
+              "tone_base": 1,
               "sandhi_rule": null
             },
             {
@@ -4080,8 +4080,8 @@
       "start": 34.23,
       "end": 40.27,
       "zh": "早上六时，已有少量游客前来排队，不少游客笑着对记者说，自己的快乐又回来了。",
-      "pinyin": "zǎo shàng liù shí yí yóu shǎo liàng yóu kè qián lái pái duì bù shǎo yóu kè xiào zhe duì jì zhě shuō zì jǐ de kuài lè yòu huí lái le",
-      "pinyin_base": "zǎo shàng liù shí yǐ yǒu shǎo liàng yóu kè qián lái pái duì bù shǎo yóu kè xiào zhe duì jì zhě shuō zì jǐ de kuài lè yòu huí lái le",
+      "pinyin": "zǎo shang liù shí yí yóu shǎo liàng yóu kè qián lái pái duì bù shǎo yóu kè xiào zhe duì jì zhě shuō zì jǐ de kuài lè yòu huí lái le",
+      "pinyin_base": "zǎo shang liù shí yǐ yǒu shǎo liàng yóu kè qián lái pái duì bù shǎo yóu kè xiào zhe duì jì zhě shuō zì jǐ de kuài lè yòu huí lái le",
       "vi": "6 giờ sáng đã có một ít du khách đến xếp hàng, nhiều người cười nói với phóng viên rằng niềm vui của họ đã trở lại.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -4091,8 +4091,8 @@
         {
           "index": 114,
           "hanzi": "早上",
-          "pinyin": "zǎo shàng",
-          "pinyin_base": "zǎo shàng",
+          "pinyin": "zǎo shang",
+          "pinyin_base": "zǎo shang",
           "chars": [
             {
               "char": "早",
@@ -4104,10 +4104,10 @@
             },
             {
               "char": "上",
-              "pinyin": "shàng",
-              "pinyin_base": "shàng",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "shang",
+              "pinyin_base": "shang",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -5153,8 +5153,8 @@
       "start": 42.81,
       "end": 48.59,
       "zh": "然后当自己预约上的时候，然后就感觉快乐又回来了，就非常开心啊。",
-      "pinyin": "rán hòu dāng zì jǐ yù yuē shàng de shí hòu rán hòu jiù gǎn jué kuài lè yòu huí lái le jiù fēi cháng kāi xīn a",
-      "pinyin_base": "rán hòu dāng zì jǐ yù yuē shàng de shí hòu rán hòu jiù gǎn jué kuài lè yòu huí lái le jiù fēi cháng kāi xīn a",
+      "pinyin": "rán hòu dāng zì jǐ yù yuē shàng de shí hou rán hòu jiù gǎn jué kuài lè yòu huí lái le jiù fēi cháng kāi xīn a",
+      "pinyin_base": "rán hòu dāng zì jǐ yù yuē shàng de shí hou rán hòu jiù gǎn jué kuài lè yòu huí lái le jiù fēi cháng kāi xīn a",
       "vi": "Lúc đặt được vé là thấy niềm vui quay lại rồi, vui lắm.",
       "confidence": 0.932,
       "low_confidence": false,
@@ -5368,8 +5368,8 @@
         {
           "index": 152,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -5381,10 +5381,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -10830,15 +10830,15 @@
     {
       "index": 75,
       "hanzi": "颇受",
-      "pinyin": "pǒ shòu",
-      "pinyin_base": "pǒ shòu",
+      "pinyin": "pō shòu",
+      "pinyin_base": "pō shòu",
       "chars": [
         {
           "char": "颇",
-          "pinyin": "pǒ",
-          "pinyin_base": "pǒ",
-          "tone": 3,
-          "tone_base": 3,
+          "pinyin": "pō",
+          "pinyin_base": "pō",
+          "tone": 1,
+          "tone_base": 1,
           "sandhi_rule": null
         },
         {
@@ -12153,8 +12153,8 @@
     {
       "index": 114,
       "hanzi": "早上",
-      "pinyin": "zǎo shàng",
-      "pinyin_base": "zǎo shàng",
+      "pinyin": "zǎo shang",
+      "pinyin_base": "zǎo shang",
       "chars": [
         {
           "char": "早",
@@ -12166,10 +12166,10 @@
         },
         {
           "char": "上",
-          "pinyin": "shàng",
-          "pinyin_base": "shàng",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "shang",
+          "pinyin_base": "shang",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -13400,8 +13400,8 @@
     {
       "index": 152,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -13413,10 +13413,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],

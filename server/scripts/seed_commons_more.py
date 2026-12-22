@@ -11,7 +11,6 @@ merged, split or dropped sentences keep the real timestamps of the characters th
 """
 from __future__ import annotations
 
-import difflib
 import json
 import logging
 import re
@@ -29,7 +28,7 @@ from server.scripts.seed_legal_library import (
 )
 from server.dictionary import UnifiedDictionary
 from server.models import Segment, SourceInfo, SubtitleDoc, utc_now
-from server.pipeline.asr import ASREngineManager, CharStamp, _HAN_OR_ALNUM_RE
+from server.pipeline.asr import ASREngineManager, _HAN_OR_ALNUM_RE, align_reviewed
 from server.pipeline.audio import extract_wav_16k, probe_media
 from server.pipeline.pinyin_sandhi import PinyinEngine
 from server.pipeline.processor import SubtitleProcessor, _align_words_to_char_stamps
@@ -88,41 +87,6 @@ def run_asr(store: MediaStore, file_titles: list[str]) -> None:
         }
         (cdir / "asr_raw.json").write_text(json.dumps(raw, ensure_ascii=False), encoding="utf-8")
         logger.info("ASR %s: %d segments", cid, len(segs))
-
-
-def align_reviewed(asr_stamps: list[list], reviewed_texts: list[str]) -> list[list[CharStamp]]:
-    """Give every non-space char of each reviewed sentence a timestamp taken from the ASR char it aligns to."""
-    src = [s for s in asr_stamps if _HAN_OR_ALNUM_RE.match(s[0])]
-    tgt = [(si, ch) for si, t in enumerate(reviewed_texts) for ch in t if not ch.isspace()]
-    tgt_content = [i for i, (_, ch) in enumerate(tgt) if _HAN_OR_ALNUM_RE.match(ch)]
-    times: dict[int, tuple[float, float, float]] = {}
-    sm = difflib.SequenceMatcher(None, [s[0] for s in src], [tgt[i][1] for i in tgt_content], autojunk=False)
-    for op, a0, a1, b0, b1 in sm.get_opcodes():
-        if op == "equal" or (op == "replace" and a1 - a0 == b1 - b0):
-            for k in range(b1 - b0):
-                s = src[a0 + k]
-                times[tgt_content[b0 + k]] = (s[1], s[2], s[3] if op == "equal" else 1.0)
-        elif op == "replace":  # different length: spread the edited chars over the replaced span
-            st, en = src[a0][1], src[a1 - 1][2]
-            step = (en - st) / (b1 - b0)
-            for k in range(b1 - b0):
-                times[tgt_content[b0 + k]] = (st + k * step, st + (k + 1) * step, 1.0)
-    # Inserted chars (no ASR counterpart) and punctuation take the time of the nearest timed char before them.
-    out: list[list[CharStamp]] = [[] for _ in reviewed_texts]
-    last = (src[0][1] if src else 0.0)
-    for i, (si, ch) in enumerate(tgt):
-        if i in times:
-            st, en, conf = times[i]
-        else:
-            nxt = next((times[j][0] for j in range(i + 1, len(tgt)) if j in times), last + 0.15)
-            is_content = _HAN_OR_ALNUM_RE.match(ch) is not None
-            st, en, conf = last, (min(nxt, last + 0.15) if is_content else last), 1.0
-        out[si].append(CharStamp(char=ch, start=round(st, 3), end=round(max(en, st), 3), confidence=conf))
-        last = max(last, en)
-    return out
-
-
-
 
 
 def build(store: MediaStore) -> list[str]:

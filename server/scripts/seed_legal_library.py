@@ -2,7 +2,7 @@
   1. Official YouTube Embeds (Nhạc Hoa C-Pop + Phim ngắn tiếng Trung + Hội thoại)
      - NEVER downloads third-party video/audio files to the server.
      - Verifies every single YouTube video ID live via official youtube.com/oembed (HTTP 200).
-     - Public Domain folk songs / Tang & Song poetry include full 3-line subtitles;
+     - Public Domain folk songs / Tang & Song poetry live in seed_pd_songs.py;
        copyrighted MVs/short films ship with original Nǐ hǎo study-starter vocab/notes + 1-click LRC/SRT editor.
   2. Verified Wikimedia Commons Open-Licensed Videos (CC BY 3.0 / CC BY-SA 4.0, ZERO ND/NC)
      - Downloaded directly from upload.wikimedia.org with full author + license + Commons URL attribution,
@@ -97,81 +97,6 @@ def _find_first_verified_yt(query: str, used_ids: set[str], max_try: int = 6) ->
         if meta:
             return meta
     return None
-
-
-# ---------- 1. PUBLIC DOMAIN CHINESE FOLK SONGS & TANG/SONG POETRY (100% legal full 3-line subtitles!) ----------
-PUBLIC_DOMAIN_SONGS: list[dict[str, Any]] = [
-    {
-        "title": "茉莉花 (Hoa Nhài · Dân ca Giang Tô)",
-        "artist": "Dân ca cổ truyền Trung Quốc (Public Domain)",
-        "topic": "Thơ & Dân ca",
-        "query": "茉莉花 中国民歌 合唱 歌词",
-        "lines": [
-            (6.0, 12.0, "好一朵美丽的茉莉花，", "Ôi một đóa hoa nhài thật xinh đẹp,"),
-            (12.2, 18.0, "好一朵美丽的茉莉花。", "Ôi một đóa hoa nhài thật xinh đẹp."),
-            (18.2, 24.5, "芬芳美丽满枝桠，", "Hương thơm ngào ngạt, xinh tươi đầy cành,"),
-            (24.7, 30.5, "又香又白人人夸。", "Vừa thơm vừa trắng, ai ai cũng khen."),
-            (31.0, 37.0, "让我来将你摘下，", "Hãy để ta hái lấy đóa hoa này,"),
-            (37.2, 43.0, "送给别人家。", "Đem tặng cho nhà người khác."),
-            (43.5, 49.5, "茉莉花呀茉莉花。", "Hoa nhài ơi, hoa nhài ơi."),
-        ],
-    },
-    {
-        "title": "水调歌头·明月几时有 (Tô Thức · Thơ Tống phổ nhạc)",
-        "artist": "Tô Thức (Tống triều · Public Domain)",
-        "topic": "Thơ & Dân ca",
-        "query": "但愿人长久 邓丽君 王菲 明月几时有",
-        "lines": [
-            (14.0, 21.0, "明月几时有，把酒问青天。", "Trăng sáng có từ bao giờ, nâng chén rượu hỏi trời xanh."),
-            (21.5, 29.0, "不知天上宫阙，今夕是何年。", "Chẳng hay cung điện trên trời, đêm nay là năm nào."),
-            (29.5, 37.0, "我欲乘风归去，又恐琼楼玉宇，高处不胜寒。", "Ta muốn cưỡi gió bay về, lại e lầu quỳnh gác ngọc, chốn cao chẳng chịu nổi giá lạnh."),
-            (37.5, 45.0, "起舞弄清影，何似在人间。", "Đứng dậy múa cùng bóng trong, nào đâu bằng ở chốn nhân gian."),
-            (46.0, 54.0, "转朱阁，低绮户，照无眠。", "Ánh trăng vòng qua gác son, rọi xuống khung cửa lụa, chiếu người thao thức."),
-            (54.5, 62.0, "不应有恨，何事长向别时圆。", "Trăng chẳng nên có oán hận, cớ sao cứ tròn mãi lúc chia ly."),
-            (62.5, 70.0, "人有悲欢离合，月有阴晴圆缺，此事古难全。", "Người có buồn vui tan hợp, trăng có mờ tỏ tròn khuyết, chuyện này xưa nay khó trọn vẹn."),
-            (70.5, 79.0, "但愿人长久，千里共婵娟。", "Chỉ mong người bền lâu, cách ngàn dặm cùng ngắm ánh trăng chung."),
-        ],
-    },
-    {
-        "title": "送别 (Tiễn Biệt · Lý Thúc Đồng 1915)",
-        "artist": "Lý Thúc Đồng · John P. Ordway (Public Domain)",
-        "topic": "Thơ & Dân ca",
-        "query": "送别 长亭外古道边 朴树 李叔同",
-        "lines": [
-            (10.0, 17.0, "长亭外，古道边，芳草碧连天。", "Ngoài trường đình, bên đường xưa, cỏ thơm xanh ngút tận chân trời."),
-            (17.5, 25.0, "晚风拂柳笛声残，夕阳山外山。", "Gió chiều lướt liễu tiếng sáo tàn, hoàng hôn khuất sau núi non trùng điệp."),
-            (25.5, 33.0, "天之涯，地之角，知交半零落。", "Chân trời góc bể, bạn tri kỷ nay đã tan tác nửa phần."),
-            (33.5, 41.5, "一壶浊酒尽余欢，今宵别梦寒。", "Một bầu rượu đục cạn nốt niềm vui, đêm nay giấc mộng chia ly lạnh giá."),
-            (42.0, 50.0, "问君此去几时来，来时莫徘徊。", "Hỏi anh chuyến này đi bao giờ trở lại, lúc về chớ nên ngập ngừng."),
-        ],
-    },
-    {
-        "title": "康定情歌 (Tình Ca Khang Định · Dân ca Tứ Xuyên)",
-        "artist": "Dân ca Khang Định (Public Domain)",
-        "topic": "Thơ & Dân ca",
-        "query": "康定情歌 跑马溜溜的山上",
-        "lines": [
-            (8.0, 15.0, "跑马溜溜的山上，一朵溜溜的云哟。", "Trên ngọn núi Bào Mã uốn lượn, có một áng mây lững lờ trôi."),
-            (15.5, 22.5, "端端溜溜的照在，康定溜溜的城哟。", "Ánh trăng dịu dàng chiếu rọi xuống thành Khang Định."),
-            (23.0, 29.0, "月亮弯弯，康定溜溜的城哟。", "Vầng trăng cong cong trên thành Khang Định."),
-            (30.0, 37.0, "李家溜溜的大姐，人才溜溜的好哟。", "Cô chị lớn nhà họ Lý, người vừa xinh đẹp lại nết na."),
-            (37.5, 44.5, "张家溜溜的大哥，看上溜溜的她哟。", "Anh cả nhà họ Trương đã đem lòng thương mến nàng."),
-            (45.0, 52.0, "世间溜溜的女子，任我溜溜的爱哟。", "Con gái trên thế gian này, lòng ta chỉ một mực yêu thương."),
-        ],
-    },
-    {
-        "title": "静夜思 (Tĩnh Dạ Tứ · Thơ Lý Bạch phổ nhạc)",
-        "artist": "Lý Bạch (Đường triều · Public Domain)",
-        "topic": "Thơ & Dân ca",
-        "query": "静夜思 床前明月光 歌曲 古诗",
-        "lines": [
-            (5.0, 11.0, "床前明月光，", "Trước giường ánh trăng sáng,"),
-            (11.5, 17.5, "疑是地上霜。", "Ngỡ là sương phủ mặt đất."),
-            (18.0, 24.0, "举头望明月，", "Ngẩng đầu ngắm vầng trăng sáng,"),
-            (24.5, 31.0, "低头思故乡。", "Cúi đầu nhớ cố hương."),
-        ],
-    },
-]
 
 
 # ---------- 2. 65 POPULAR CHINESE SONGS (Official YouTube Embed + Original Educational Study Starter) ----------
@@ -612,53 +537,8 @@ def seed_all(*, process_commons: bool = True, target_short_films: int = 40) -> d
         if eid:
             used_yt_ids.add(eid)
 
-    counts = {"pd_songs": 0, "cpop_songs": 0, "short_films": 0, "commons_cc": 0}
+    counts = {"cpop_songs": 0, "short_films": 0, "commons_cc": 0}
     now = utc_now()
-
-    # 1. Seed Public Domain Chinese Folk Songs & Tang/Song Poetry (full legal 3-line subtitles!)
-    logger.info("=== 1. Seeding %d Public Domain songs/poems ===", len(PUBLIC_DOMAIN_SONGS))
-    for item in PUBLIC_DOMAIN_SONGS:
-        cid = _slug_id("pd_song", item["title"])
-        if store.load_doc(cid):
-            counts["pd_songs"] += 1
-            continue
-        meta = _find_first_verified_yt(item["query"], used_yt_ids)
-        if not meta:
-            logger.warning("No verified YouTube embed found for PD song: %s", item["title"])
-            continue
-        used_yt_ids.add(meta["embed_id"])
-        rows = [{"start": s, "end": e, "zh": z, "vi": v} for (s, e, z, v) in item["lines"]]
-        segs, flat, _ = build_segments_from_timed_rows(rows, pinyin_engine=pinyin_engine, dictionary=dictionary)
-        src = SourceInfo(
-            source_type="official_embed",
-            source_name=f"YouTube · {meta['author_name']} (Lời: Public Domain)",
-            author=item["artist"],
-            license="YouTube Official IFrame Embed · Lời bài hát/thơ thuộc Public Domain",
-            source_url=meta["watch_url"],
-            embed_platform="youtube",
-            embed_id=meta["embed_id"],
-            thumbnail_url=meta["thumbnail_url"],
-        )
-        doc = SubtitleDoc(
-            content_id=cid,
-            title=item["title"],
-            content_type="song",
-            topic=item["topic"],
-            artist=item["artist"],
-            status="published",
-            source=src,
-            media_url="",
-            duration=segs[-1].end if segs else 0.0,
-            asr_engine="public_domain_lyrics",
-            translation_engine="nihao-authored",
-            subtitle_mode="full",
-            created_at=now,
-            updated_at=now,
-            segments=segs,
-            words=flat,
-        )
-        _finalize_doc(store, pinyin_engine, doc)
-        counts["pd_songs"] += 1
 
     # 2. Seed 65+ C-Pop Songs in parallel discovery + sequential enrichment
     logger.info("=== 2. Discovering & verifying %d C-Pop official YouTube embeds ===", len(CPOP_SONGS))

@@ -28,7 +28,7 @@
   "translation_engine": "manual-claude",
   "subtitle_mode": "full",
   "created_at": "2026-12-20T09:13:07+00:00",
-  "updated_at": "2026-12-20T09:13:07+00:00",
+  "updated_at": "2026-12-22T03:26:20+00:00",
   "stats": {
     "total_words": 498,
     "total_segments": 40,
@@ -1910,8 +1910,8 @@
       "start": 23.64,
       "end": 29.38,
       "zh": "起不来，想一直睡。我觉得很难再从这个休息的这个氛围里恢复过来，",
-      "pinyin": "qǐ bù lái xiǎng yì zhí shuì wǒ jué de hěn nán zài cóng zhè ge xiū xī de zhè ge fēn wéi lǐ huī fù guò lái",
-      "pinyin_base": "qǐ bù lái xiǎng yī zhí shuì wǒ jué de hěn nán zài cóng zhè ge xiū xī de zhè ge fēn wéi lǐ huī fù guò lái",
+      "pinyin": "qǐ bù lái xiǎng yì zhí shuì wǒ jué de hěn nán zài cóng zhè ge xiū xi de zhè ge fēn wéi lǐ huī fù guò lái",
+      "pinyin_base": "qǐ bù lái xiǎng yī zhí shuì wǒ jué de hěn nán zài cóng zhè ge xiū xi de zhè ge fēn wéi lǐ huī fù guò lái",
       "vi": "Không dậy nổi, chỉ muốn ngủ mãi. Tôi thấy rất khó thoát khỏi không khí nghỉ ngơi,",
       "confidence": 0.934,
       "low_confidence": false,
@@ -2311,8 +2311,8 @@
         {
           "index": 66,
           "hanzi": "休息",
-          "pinyin": "xiū xī",
-          "pinyin_base": "xiū xī",
+          "pinyin": "xiū xi",
+          "pinyin_base": "xiū xi",
           "chars": [
             {
               "char": "休",
@@ -2324,10 +2324,10 @@
             },
             {
               "char": "息",
-              "pinyin": "xī",
-              "pinyin_base": "xī",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "xi",
+              "pinyin_base": "xi",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -5500,8 +5500,8 @@
       "start": 60.52,
       "end": 65.7,
       "zh": "那么节后我们可能会睡个懒觉啊，或者和朋友聚会啊，可能玩得比较晚啊，",
-      "pinyin": "nà me jié hòu wǒ men kě néng huì shuì ge lǎn jiào a huò zhě hé péng yǒu jù huì a kě néng wán de bǐ jiào wǎn a",
-      "pinyin_base": "nà me jié hòu wǒ men kě néng huì shuì ge lǎn jiào a huò zhě hé péng yǒu jù huì a kě néng wán de bǐ jiào wǎn a",
+      "pinyin": "nà me jié hòu wǒ men kě néng huì shuì ge lǎn jiào a huò zhě hé péng you jù huì a kě néng wán de bǐ jiào wǎn a",
+      "pinyin_base": "nà me jié hòu wǒ men kě néng huì shuì ge lǎn jiào a huò zhě hé péng you jù huì a kě néng wán de bǐ jiào wǎn a",
       "vi": "Rồi đến kỳ nghỉ thì có thể ngủ nướng, tụ tập bạn bè, chơi đến khuya,",
       "confidence": 0.932,
       "low_confidence": false,
@@ -5888,8 +5888,8 @@
         {
           "index": 167,
           "hanzi": "朋友",
-          "pinyin": "péng yǒu",
-          "pinyin_base": "péng yǒu",
+          "pinyin": "péng you",
+          "pinyin_base": "péng you",
           "chars": [
             {
               "char": "朋",
@@ -5901,10 +5901,10 @@
             },
             {
               "char": "友",
-              "pinyin": "yǒu",
-              "pinyin_base": "yǒu",
-              "tone": 3,
-              "tone_base": 3,
+              "pinyin": "you",
+              "pinyin_base": "you",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -11549,8 +11549,8 @@
       "start": 115.19,
       "end": 119.955,
       "zh": "那这时候我建议还是要从节日期间提前做准备。",
-      "pinyin": "nà zhè shí hòu wǒ jiàn yì hái shì yào cóng jié rì qī jiān tí qián zuò zhǔn bèi",
-      "pinyin_base": "nà zhè shí hòu wǒ jiàn yì hái shì yào cóng jié rì qī jiān tí qián zuò zhǔn bèi",
+      "pinyin": "nà zhè shí hou wǒ jiàn yì hái shì yào cóng jié rì qī jiān tí qián zuò zhǔn bèi",
+      "pinyin_base": "nà zhè shí hou wǒ jiàn yì hái shì yào cóng jié rì qī jiān tí qián zuò zhǔn bèi",
       "vi": "Lúc đó tôi khuyên nên chuẩn bị trước ngay từ trong kỳ nghỉ.",
       "confidence": 0.936,
       "low_confidence": false,
@@ -11590,8 +11590,8 @@
         {
           "index": 335,
           "hanzi": "这时候",
-          "pinyin": "zhè shí hòu",
-          "pinyin_base": "zhè shí hòu",
+          "pinyin": "zhè shí hou",
+          "pinyin_base": "zhè shí hou",
           "chars": [
             {
               "char": "这",
@@ -11611,10 +11611,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -13462,8 +13462,8 @@
       "start": 138.34,
       "end": 141.985,
       "zh": "海鲜大餐这种，孩子特别喜欢吃这种，然后就吃了好几顿。",
-      "pinyin": "hǎi xiān dà cān zhè zhǒng hái zi tè bié xǐ huān chī zhè zhǒng rán hòu jiù chī le háo jǐ dùn",
-      "pinyin_base": "hǎi xiān dà cān zhè zhǒng hái zi tè bié xǐ huān chī zhè zhǒng rán hòu jiù chī le hǎo jǐ dùn",
+      "pinyin": "hǎi xiān dà cān zhè zhǒng hái zi tè bié xǐ huan chī zhè zhǒng rán hòu jiù chī le háo jǐ dùn",
+      "pinyin_base": "hǎi xiān dà cān zhè zhǒng hái zi tè bié xǐ huan chī zhè zhǒng rán hòu jiù chī le hǎo jǐ dùn",
       "vi": "Kiểu tiệc hải sản ấy, con tôi rất thích, nên ăn mấy bữa liền.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -13662,8 +13662,8 @@
         {
           "index": 396,
           "hanzi": "喜欢",
-          "pinyin": "xǐ huān",
-          "pinyin_base": "xǐ huān",
+          "pinyin": "xǐ huan",
+          "pinyin_base": "xǐ huan",
           "chars": [
             {
               "char": "喜",
@@ -13675,10 +13675,10 @@
             },
             {
               "char": "欢",
-              "pinyin": "huān",
-              "pinyin_base": "huān",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "huan",
+              "pinyin_base": "huan",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -15553,8 +15553,8 @@
       "start": 162.4,
       "end": 168.28,
       "zh": "但是到时候看吧，晚饭可能会少吃一些，开学就少吃点吧。",
-      "pinyin": "dàn shì dào shí hòu kàn ba wǎn fàn kě néng huì shǎo chī yì xiē kāi xué jiù shǎo chī diǎn ba",
-      "pinyin_base": "dàn shì dào shí hòu kàn ba wǎn fàn kě néng huì shǎo chī yī xiē kāi xué jiù shǎo chī diǎn ba",
+      "pinyin": "dàn shì dào shí hou kàn ba wǎn fàn kě néng huì shǎo chī yì xiē kāi xué jiù shǎo chī diǎn ba",
+      "pinyin_base": "dàn shì dào shí hou kàn ba wǎn fàn kě néng huì shǎo chī yī xiē kāi xué jiù shǎo chī diǎn ba",
       "vi": "Nhưng đến lúc đó tính sau, có thể bữa tối ăn ít lại, đi học lại thì ăn ít đi.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -15602,8 +15602,8 @@
         {
           "index": 453,
           "hanzi": "到时候",
-          "pinyin": "dào shí hòu",
-          "pinyin_base": "dào shí hòu",
+          "pinyin": "dào shí hou",
+          "pinyin_base": "dào shí hou",
           "chars": [
             {
               "char": "到",
@@ -15623,10 +15623,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -16385,8 +16385,8 @@
       "start": 170.92,
       "end": 175.365,
       "zh": "现在也都到了贴秋膘的时候了，贴点膘抗寒。",
-      "pinyin": "xiàn zài yě dōu dào le tiē qiū biāo de shí hòu le tiē diǎn biāo kàng hán",
-      "pinyin_base": "xiàn zài yě dōu dào le tiē qiū biāo de shí hòu le tiē diǎn biāo kàng hán",
+      "pinyin": "xiàn zài yě dōu dào le tiē qiū biāo de shí hou le tiē diǎn biāo kàng hán",
+      "pinyin_base": "xiàn zài yě dōu dào le tiē qiū biāo de shí hou le tiē diǎn biāo kàng hán",
       "vi": "Giờ cũng đến mùa “tích mỡ mùa thu” rồi, thêm chút mỡ để chống rét.",
       "confidence": 0.945,
       "low_confidence": false,
@@ -16674,8 +16674,8 @@
         {
           "index": 486,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -16687,10 +16687,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -22420,8 +22420,8 @@
     {
       "index": 66,
       "hanzi": "休息",
-      "pinyin": "xiū xī",
-      "pinyin_base": "xiū xī",
+      "pinyin": "xiū xi",
+      "pinyin_base": "xiū xi",
       "chars": [
         {
           "char": "休",
@@ -22433,10 +22433,10 @@
         },
         {
           "char": "息",
-          "pinyin": "xī",
-          "pinyin_base": "xī",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "xi",
+          "pinyin_base": "xi",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -25892,8 +25892,8 @@
     {
       "index": 167,
       "hanzi": "朋友",
-      "pinyin": "péng yǒu",
-      "pinyin_base": "péng yǒu",
+      "pinyin": "péng you",
+      "pinyin_base": "péng you",
       "chars": [
         {
           "char": "朋",
@@ -25905,10 +25905,10 @@
         },
         {
           "char": "友",
-          "pinyin": "yǒu",
-          "pinyin_base": "yǒu",
-          "tone": 3,
-          "tone_base": 3,
+          "pinyin": "you",
+          "pinyin_base": "you",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -31444,8 +31444,8 @@
     {
       "index": 335,
       "hanzi": "这时候",
-      "pinyin": "zhè shí hòu",
-      "pinyin_base": "zhè shí hòu",
+      "pinyin": "zhè shí hou",
+      "pinyin_base": "zhè shí hou",
       "chars": [
         {
           "char": "这",
@@ -31465,10 +31465,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -33456,8 +33456,8 @@
     {
       "index": 396,
       "hanzi": "喜欢",
-      "pinyin": "xǐ huān",
-      "pinyin_base": "xǐ huān",
+      "pinyin": "xǐ huan",
+      "pinyin_base": "xǐ huan",
       "chars": [
         {
           "char": "喜",
@@ -33469,10 +33469,10 @@
         },
         {
           "char": "欢",
-          "pinyin": "huān",
-          "pinyin_base": "huān",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "huan",
+          "pinyin_base": "huan",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -35306,8 +35306,8 @@
     {
       "index": 453,
       "hanzi": "到时候",
-      "pinyin": "dào shí hòu",
-      "pinyin_base": "dào shí hòu",
+      "pinyin": "dào shí hou",
+      "pinyin_base": "dào shí hou",
       "chars": [
         {
           "char": "到",
@@ -35327,10 +35327,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -36348,8 +36348,8 @@
     {
       "index": 486,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -36361,10 +36361,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],

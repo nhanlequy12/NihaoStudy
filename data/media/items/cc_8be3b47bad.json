@@ -28,7 +28,7 @@
   "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
   "subtitle_mode": "full",
   "created_at": "2026-12-18T06:55:27+00:00",
-  "updated_at": "2026-12-20T05:26:08+00:00",
+  "updated_at": "2026-12-22T03:26:24+00:00",
   "stats": {
     "total_words": 422,
     "total_segments": 40,
@@ -56,7 +56,7 @@
       "end": 6.17,
       "zh": "今年六十岁的纳仁齐西格是国家级非物质文化遗产肃北蒙古族服饰的传承人，",
       "pinyin": "jīn nián liù shí suì de nà rén qí xī gé shì guó jiā jí fēi wù zhì wén huà yí chǎn sù běi méng gǔ zú fú shì de chuán chéng rén",
-      "pinyin_base": "jīn nián liù shí suì de nà rén qí xī gé shì guó jiā jí fēi wù zhì wén huà yí chǎn sù běi méng gǔ zú fú shì de chuán chéng rén",
+      "pinyin_base": "jīn nián liù shí suì de nà rén qí xī gé shì guó jiā jí fēi wù zhì wén huà yí chǎn sù běi měng gǔ zú fú shì de chuán chéng rén",
       "vi": "Bà Na Nhân Tề Tề Cách năm nay 60 tuổi là nghệ nhân kế thừa Di sản Văn hóa Phi vật thể cấp quốc gia về trang phục dân tộc Mông Cổ Túc Bắc.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -501,15 +501,15 @@
           "index": 11,
           "hanzi": "蒙古族",
           "pinyin": "méng gǔ zú",
-          "pinyin_base": "méng gǔ zú",
+          "pinyin_base": "měng gǔ zú",
           "chars": [
             {
               "char": "蒙",
               "pinyin": "méng",
-              "pinyin_base": "méng",
+              "pinyin_base": "měng",
               "tone": 2,
-              "tone_base": 2,
-              "sandhi_rule": null
+              "tone_base": 3,
+              "sandhi_rule": "tone3_triple_1_2"
             },
             {
               "char": "古",
@@ -708,7 +708,7 @@
       "end": 11.07,
       "zh": "自小跟随奶奶做传统蒙古族服饰的他已经是第四代传承人了。",
       "pinyin": "zì xiǎo gēn suí nǎi nai zuò chuán tǒng méng gǔ zú fú shì de tā yǐ jīng shì dì sì dài chuán chéng rén le",
-      "pinyin_base": "zì xiǎo gēn suí nǎi nai zuò chuán tǒng méng gǔ zú fú shì de tā yǐ jīng shì dì sì dài chuán chéng rén le",
+      "pinyin_base": "zì xiǎo gēn suí nǎi nai zuò chuán tǒng měng gǔ zú fú shì de tā yǐ jīng shì dì sì dài chuán chéng rén le",
       "vi": "Từ nhỏ theo bà nội học may trang phục Mông Cổ truyền thống, bà đã là truyền nhân đời thứ tư.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -901,15 +901,15 @@
           "index": 22,
           "hanzi": "蒙古族",
           "pinyin": "méng gǔ zú",
-          "pinyin_base": "méng gǔ zú",
+          "pinyin_base": "měng gǔ zú",
           "chars": [
             {
               "char": "蒙",
               "pinyin": "méng",
-              "pinyin_base": "méng",
+              "pinyin_base": "měng",
               "tone": 2,
-              "tone_base": 2,
-              "sandhi_rule": null
+              "tone_base": 3,
+              "sandhi_rule": "tone3_triple_1_2"
             },
             {
               "char": "古",
@@ -1811,7 +1811,7 @@
       "end": 21.85,
       "zh": "也是唯一以蒙古族为聚集区的少数民族自治县，肃北蒙古族服饰，",
       "pinyin": "yě shì wéi yī yǐ méng gǔ zú wéi jù jí qū de shǎo shù mín zú zì zhì xiàn sù běi méng gǔ zú fú shì",
-      "pinyin_base": "yě shì wéi yī yǐ méng gǔ zú wéi jù jí qū de shǎo shù mín zú zì zhì xiàn sù běi méng gǔ zú fú shì",
+      "pinyin_base": "yě shì wéi yī yǐ měng gǔ zú wéi jù jí qū de shǎo shù mín zú zì zhì xiàn sù běi měng gǔ zú fú shì",
       "vi": "đồng thời là huyện tự trị dân tộc thiểu số duy nhất tập trung người Mông Cổ. Trang phục Mông Cổ Túc Bắc",
       "confidence": 0.93,
       "low_confidence": false,
@@ -1950,15 +1950,15 @@
           "index": 51,
           "hanzi": "蒙古族",
           "pinyin": "méng gǔ zú",
-          "pinyin_base": "méng gǔ zú",
+          "pinyin_base": "měng gǔ zú",
           "chars": [
             {
               "char": "蒙",
               "pinyin": "méng",
-              "pinyin_base": "méng",
+              "pinyin_base": "měng",
               "tone": 2,
-              "tone_base": 2,
-              "sandhi_rule": null
+              "tone_base": 3,
+              "sandhi_rule": "tone3_triple_1_2"
             },
             {
               "char": "古",
@@ -2261,15 +2261,15 @@
           "index": 59,
           "hanzi": "蒙古族",
           "pinyin": "méng gǔ zú",
-          "pinyin_base": "méng gǔ zú",
+          "pinyin_base": "měng gǔ zú",
           "chars": [
             {
               "char": "蒙",
               "pinyin": "méng",
-              "pinyin_base": "méng",
+              "pinyin_base": "měng",
               "tone": 2,
-              "tone_base": 2,
-              "sandhi_rule": null
+              "tone_base": 3,
+              "sandhi_rule": "tone3_triple_1_2"
             },
             {
               "char": "古",
@@ -2370,7 +2370,7 @@
       "end": 23.83,
       "zh": "又被称为雪山蒙古族服饰。",
       "pinyin": "yòu bèi chēng wéi xuě shān méng gǔ zú fú shì",
-      "pinyin_base": "yòu bèi chēng wéi xuě shān méng gǔ zú fú shì",
+      "pinyin_base": "yòu bèi chēng wéi xuě shān měng gǔ zú fú shì",
       "vi": "còn được gọi là trang phục Mông Cổ Tuyết Sơn.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -2517,15 +2517,15 @@
           "index": 66,
           "hanzi": "蒙古族",
           "pinyin": "méng gǔ zú",
-          "pinyin_base": "méng gǔ zú",
+          "pinyin_base": "měng gǔ zú",
           "chars": [
             {
               "char": "蒙",
               "pinyin": "méng",
-              "pinyin_base": "méng",
+              "pinyin_base": "měng",
               "tone": 2,
-              "tone_base": 2,
-              "sandhi_rule": null
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
             },
             {
               "char": "古",
@@ -3892,8 +3892,8 @@
       "start": 35.57,
       "end": 41.77,
       "zh": "越来越多的人喜欢传统服饰，有了一种返璞归真的感觉，尤其是年轻人。",
-      "pinyin": "yuè lái yuè duō de rén xǐ huān chuán tǒng fú shì yǒu le yì zhóng fǎn pú guī zhēn de gǎn jué yóu qí shì nián qīng rén",
-      "pinyin_base": "yuè lái yuè duō de rén xǐ huān chuán tǒng fú shì yǒu le yī zhǒng fǎn pú guī zhēn de gǎn jué yóu qí shì nián qīng rén",
+      "pinyin": "yuè lái yuè duō de rén xǐ huan chuán tǒng fú shì yǒu le yì zhóng fǎn pú guī zhēn de gǎn jué yóu qí shì nián qīng rén",
+      "pinyin_base": "yuè lái yuè duō de rén xǐ huan chuán tǒng fú shì yǒu le yī zhǒng fǎn pú guī zhēn de gǎn jué yóu qí shì nián qīng rén",
       "vi": "ngày càng nhiều người yêu thích trang phục truyền thống, có cảm giác tìm về nét mộc mạc nguyên sơ, nhất là các bạn trẻ.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -4039,8 +4039,8 @@
         {
           "index": 108,
           "hanzi": "喜欢",
-          "pinyin": "xǐ huān",
-          "pinyin_base": "xǐ huān",
+          "pinyin": "xǐ huan",
+          "pinyin_base": "xǐ huan",
           "chars": [
             {
               "char": "喜",
@@ -4052,10 +4052,10 @@
             },
             {
               "char": "欢",
-              "pinyin": "huān",
-              "pinyin_base": "huān",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "huan",
+              "pinyin_base": "huan",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -8493,8 +8493,8 @@
       "start": 81.15,
       "end": 84.13,
       "zh": "呃，干活的时候，反正就是歌传的多一些。",
-      "pinyin": "è gān huó de shí hòu fǎn zhèng jiù shì gē chuán de duō yì xiē",
-      "pinyin_base": "è gān huó de shí hòu fǎn zhèng jiù shì gē chuán de duō yī xiē",
+      "pinyin": "è gàn huó de shí hou fǎn zhèng jiù shì gē chuán de duō yì xiē",
+      "pinyin_base": "è gàn huó de shí hou fǎn zhèng jiù shì gē chuán de duō yī xiē",
       "vi": "lúc làm việc cũng tiện nên mặc thường xuyên hơn.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -8555,15 +8555,15 @@
         {
           "index": 238,
           "hanzi": "干活",
-          "pinyin": "gān huó",
-          "pinyin_base": "gān huó",
+          "pinyin": "gàn huó",
+          "pinyin_base": "gàn huó",
           "chars": [
             {
               "char": "干",
-              "pinyin": "gān",
-              "pinyin_base": "gān",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "gàn",
+              "pinyin_base": "gàn",
+              "tone": 4,
+              "tone_base": 4,
               "sandhi_rule": null
             },
             {
@@ -8623,8 +8623,8 @@
         {
           "index": 240,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -8636,10 +8636,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -8897,8 +8897,8 @@
       "start": 84.49,
       "end": 91.07,
       "zh": "这个哥结婚呀，节日上他们歌现在的年轻人很喜欢我们的这个最传统，",
-      "pinyin": "zhè ge gē jié hūn ya jié rì shàng tā men gē xiàn zài de nián qīng rén hén xǐ huān wǒ men de zhè ge zuì chuán tǒng",
-      "pinyin_base": "zhè ge gē jié hūn ya jié rì shàng tā men gē xiàn zài de nián qīng rén hěn xǐ huān wǒ men de zhè ge zuì chuán tǒng",
+      "pinyin": "zhè ge gē jié hūn ya jié rì shàng tā men gē xiàn zài de nián qīng rén hén xǐ huan wǒ men de zhè ge zuì chuán tǒng",
+      "pinyin_base": "zhè ge gē jié hūn ya jié rì shàng tā men gē xiàn zài de nián qīng rén hěn xǐ huan wǒ men de zhè ge zuì chuán tǒng",
       "vi": "Còn dịp cưới hỏi hay lễ hội thì giới trẻ bây giờ lại rất thích kiểu truyền thống nhất,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -9345,8 +9345,8 @@
         {
           "index": 261,
           "hanzi": "喜欢",
-          "pinyin": "xǐ huān",
-          "pinyin_base": "xǐ huān",
+          "pinyin": "xǐ huan",
+          "pinyin_base": "xǐ huan",
           "chars": [
             {
               "char": "喜",
@@ -9358,10 +9358,10 @@
             },
             {
               "char": "欢",
-              "pinyin": "huān",
-              "pinyin_base": "huān",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "huan",
+              "pinyin_base": "huan",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -9792,7 +9792,7 @@
       "end": 102.18,
       "zh": "齐齐格说，雪山蒙古族服饰是苏北蒙古族民众在长期游牧生活和实践生产中不断传承和发展而成的、",
       "pinyin": "qí qí gé shuō xuě shān méng gǔ zú fú shì shì sū běi méng gǔ zú mín zhòng zài cháng qī yóu mù shēng huó hé shí jiàn shēng chǎn zhōng bú duàn chuán chéng hé fā zhǎn ér chéng de",
-      "pinyin_base": "qí qí gé shuō xuě shān méng gǔ zú fú shì shì sū běi méng gǔ zú mín zhòng zài cháng qī yóu mù shēng huó hé shí jiàn shēng chǎn zhōng bù duàn chuán chéng hé fā zhǎn ér chéng de",
+      "pinyin_base": "qí qí gé shuō xuě shān měng gǔ zú fú shì shì sū běi měng gǔ zú mín zhòng zài cháng qī yóu mù shēng huó hé shí jiàn shēng chǎn zhōng bù duàn chuán chéng hé fā zhǎn ér chéng de",
       "vi": "Tề Tề Cách cho biết trang phục Mông Cổ Tuyết Sơn hình thành và phát triển qua quá trình du mục và lao động lâu dài của người Mông Cổ Túc Bắc,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -9938,15 +9938,15 @@
           "index": 278,
           "hanzi": "蒙古族",
           "pinyin": "méng gǔ zú",
-          "pinyin_base": "méng gǔ zú",
+          "pinyin_base": "měng gǔ zú",
           "chars": [
             {
               "char": "蒙",
               "pinyin": "méng",
-              "pinyin_base": "méng",
+              "pinyin_base": "měng",
               "tone": 2,
-              "tone_base": 2,
-              "sandhi_rule": null
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
             },
             {
               "char": "古",
@@ -10090,15 +10090,15 @@
           "index": 282,
           "hanzi": "蒙古族",
           "pinyin": "méng gǔ zú",
-          "pinyin_base": "méng gǔ zú",
+          "pinyin_base": "měng gǔ zú",
           "chars": [
             {
               "char": "蒙",
               "pinyin": "méng",
-              "pinyin_base": "méng",
+              "pinyin_base": "měng",
               "tone": 2,
-              "tone_base": 2,
-              "sandhi_rule": null
+              "tone_base": 3,
+              "sandhi_rule": "tone3_triple_1_2"
             },
             {
               "char": "古",
@@ -11075,8 +11075,8 @@
       "start": 106.12,
       "end": 110.76,
       "zh": "定做衣服的人越来越多了，但是会做衣服的人却越来越少。",
-      "pinyin": "dìng zuò yī fú de rén yuè lái yuè duō le dàn shì huì zuò yī fú de rén què yuè lái yuè shǎo",
-      "pinyin_base": "dìng zuò yī fú de rén yuè lái yuè duō le dàn shì huì zuò yī fú de rén què yuè lái yuè shǎo",
+      "pinyin": "dìng zuò yī fu de rén yuè lái yuè duō le dàn shì huì zuò yī fu de rén què yuè lái yuè shǎo",
+      "pinyin_base": "dìng zuò yī fu de rén yuè lái yuè duō le dàn shì huì zuò yī fu de rén què yuè lái yuè shǎo",
       "vi": "Người đặt may ngày càng đông, nhưng người biết may lại ngày càng ít.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -11124,8 +11124,8 @@
         {
           "index": 310,
           "hanzi": "衣服",
-          "pinyin": "yī fú",
-          "pinyin_base": "yī fú",
+          "pinyin": "yī fu",
+          "pinyin_base": "yī fu",
           "chars": [
             {
               "char": "衣",
@@ -11137,10 +11137,10 @@
             },
             {
               "char": "服",
-              "pinyin": "fú",
-              "pinyin_base": "fú",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "fu",
+              "pinyin_base": "fu",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -11447,8 +11447,8 @@
         {
           "index": 320,
           "hanzi": "衣服",
-          "pinyin": "yī fú",
-          "pinyin_base": "yī fú",
+          "pinyin": "yī fu",
+          "pinyin_base": "yī fu",
           "chars": [
             {
               "char": "衣",
@@ -11460,10 +11460,10 @@
             },
             {
               "char": "服",
-              "pinyin": "fú",
-              "pinyin_base": "fú",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "fu",
+              "pinyin_base": "fu",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -11654,8 +11654,8 @@
       "start": 110.76,
       "end": 116.16,
       "zh": "最忙的时候，他和妹妹每天只睡几个小时，几乎一整天都待在房子里。",
-      "pinyin": "zuì máng de shí hòu tā hé mèi mei měi tiān zhǐ shuì jǐ ge xiǎo shí jī hū yì zhěng tiān dōu dāi zài fáng zi lǐ",
-      "pinyin_base": "zuì máng de shí hòu tā hé mèi mei měi tiān zhǐ shuì jǐ ge xiǎo shí jī hū yī zhěng tiān dōu dāi zài fáng zi lǐ",
+      "pinyin": "zuì máng de shí hou tā hé mèi mei měi tiān zhǐ shuì jǐ ge xiǎo shí jī hū yì zhěng tiān dōu dāi zài fáng zi lǐ",
+      "pinyin_base": "zuì máng de shí hou tā hé mèi mei měi tiān zhǐ shuì jǐ ge xiǎo shí jī hū yī zhěng tiān dōu dāi zài fáng zi lǐ",
       "vi": "Lúc bận nhất, bà và em gái mỗi ngày chỉ ngủ vài tiếng, hầu như cả ngày ở trong xưởng may.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -11733,8 +11733,8 @@
         {
           "index": 328,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -11746,10 +11746,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -12352,8 +12352,8 @@
       "start": 116.4,
       "end": 118.86,
       "zh": "绣衣服一件衣服最快需要半年。",
-      "pinyin": "xiù yī fú yí jiàn yī fú zuì kuài xū yào bàn nián",
-      "pinyin_base": "xiù yī fú yī jiàn yī fú zuì kuài xū yào bàn nián",
+      "pinyin": "xiù yī fu yí jiàn yī fu zuì kuài xū yào bàn nián",
+      "pinyin_base": "xiù yī fu yī jiàn yī fu zuì kuài xū yào bàn nián",
       "vi": "Thêu một bộ trang phục nhanh nhất cũng mất nửa năm.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -12393,8 +12393,8 @@
         {
           "index": 348,
           "hanzi": "衣服",
-          "pinyin": "yī fú",
-          "pinyin_base": "yī fú",
+          "pinyin": "yī fu",
+          "pinyin_base": "yī fu",
           "chars": [
             {
               "char": "衣",
@@ -12406,10 +12406,10 @@
             },
             {
               "char": "服",
-              "pinyin": "fú",
-              "pinyin_base": "fú",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "fu",
+              "pinyin_base": "fu",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -12469,8 +12469,8 @@
         {
           "index": 350,
           "hanzi": "衣服",
-          "pinyin": "yī fú",
-          "pinyin_base": "yī fú",
+          "pinyin": "yī fu",
+          "pinyin_base": "yī fu",
           "chars": [
             {
               "char": "衣",
@@ -12482,10 +12482,10 @@
             },
             {
               "char": "服",
-              "pinyin": "fú",
-              "pinyin_base": "fú",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "fu",
+              "pinyin_base": "fu",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -13432,8 +13432,8 @@
       "start": 128.47,
       "end": 134.855,
       "zh": "貂皮辫儿呀，还有这个这个夏天衣服，冬天的衣服都有这个貂皮垫。",
-      "pinyin": "diāo pí biàn er ya hái yǒu zhè ge zhè ge xià tiān yī fú dōng tiān de yī fú dōu yǒu zhè ge diāo pí diàn",
-      "pinyin_base": "diāo pí biàn er ya hái yǒu zhè ge zhè ge xià tiān yī fú dōng tiān de yī fú dōu yǒu zhè ge diāo pí diàn",
+      "pinyin": "diāo pí biàn er ya hái yǒu zhè ge zhè ge xià tiān yī fu dōng tiān de yī fu dōu yǒu zhè ge diāo pí diàn",
+      "pinyin_base": "diāo pí biàn er ya hái yǒu zhè ge zhè ge xià tiān yī fu dōng tiān de yī fu dōu yǒu zhè ge diāo pí diàn",
       "vi": "viền lông chồn; cả trang phục mùa hè lẫn mùa đông đều có phần viền lông này.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -13722,8 +13722,8 @@
         {
           "index": 384,
           "hanzi": "衣服",
-          "pinyin": "yī fú",
-          "pinyin_base": "yī fú",
+          "pinyin": "yī fu",
+          "pinyin_base": "yī fu",
           "chars": [
             {
               "char": "衣",
@@ -13735,10 +13735,10 @@
             },
             {
               "char": "服",
-              "pinyin": "fú",
-              "pinyin_base": "fú",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "fu",
+              "pinyin_base": "fu",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -13849,8 +13849,8 @@
         {
           "index": 388,
           "hanzi": "衣服",
-          "pinyin": "yī fú",
-          "pinyin_base": "yī fú",
+          "pinyin": "yī fu",
+          "pinyin_base": "yī fu",
           "chars": [
             {
               "char": "衣",
@@ -13862,10 +13862,10 @@
             },
             {
               "char": "服",
-              "pinyin": "fú",
-              "pinyin_base": "fú",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "fu",
+              "pinyin_base": "fu",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -16727,7 +16727,7 @@
       "end": 168.235,
       "zh": "当地民众每逢周三，穿着民族服饰，上班上学，让穿着蒙古袍成为新时尚。",
       "pinyin": "dāng dì mín zhòng měi féng zhōu sān chuān zhe mín zú fú shì shàng bān shàng xué ràng chuān zhe méng gǔ páo chéng wéi xīn shí shàng",
-      "pinyin_base": "dāng dì mín zhòng měi féng zhōu sān chuān zhe mín zú fú shì shàng bān shàng xué ràng chuān zhe méng gǔ páo chéng wéi xīn shí shàng",
+      "pinyin_base": "dāng dì mín zhòng měi féng zhōu sān chuān zhe mín zú fú shì shàng bān shàng xué ràng chuān zhe měng gǔ páo chéng wéi xīn shí shàng",
       "vi": "Mỗi thứ Tư hằng tuần, người dân địa phương mặc trang phục dân tộc đi làm, đi học, biến áo bào Mông Cổ thành nét đẹp thời trang mới.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -17189,15 +17189,15 @@
           "index": 483,
           "hanzi": "蒙古",
           "pinyin": "méng gǔ",
-          "pinyin_base": "méng gǔ",
+          "pinyin_base": "měng gǔ",
           "chars": [
             {
               "char": "蒙",
               "pinyin": "méng",
-              "pinyin_base": "méng",
+              "pinyin_base": "měng",
               "tone": 2,
-              "tone_base": 2,
-              "sandhi_rule": null
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
             },
             {
               "char": "古",
@@ -17669,8 +17669,8 @@
     {
       "index": 8,
       "hanzi": "物质",
-      "pinyin": "wù zhí",
-      "pinyin_base": "wù zhí",
+      "pinyin": "wù zhì",
+      "pinyin_base": "wù zhì",
       "chars": [
         {
           "char": "物",
@@ -17682,10 +17682,10 @@
         },
         {
           "char": "质",
-          "pinyin": "zhí",
-          "pinyin_base": "zhí",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "zhì",
+          "pinyin_base": "zhì",
+          "tone": 4,
+          "tone_base": 4,
           "sandhi_rule": null
         }
       ],
@@ -17800,15 +17800,15 @@
       "index": 11,
       "hanzi": "蒙古族",
       "pinyin": "méng gǔ zú",
-      "pinyin_base": "méng gǔ zú",
+      "pinyin_base": "měng gǔ zú",
       "chars": [
         {
           "char": "蒙",
           "pinyin": "méng",
-          "pinyin_base": "méng",
+          "pinyin_base": "měng",
           "tone": 2,
-          "tone_base": 2,
-          "sandhi_rule": null
+          "tone_base": 3,
+          "sandhi_rule": "tone3_triple_1_2"
         },
         {
           "char": "古",
@@ -18185,15 +18185,15 @@
       "index": 22,
       "hanzi": "蒙古族",
       "pinyin": "méng gǔ zú",
-      "pinyin_base": "méng gǔ zú",
+      "pinyin_base": "měng gǔ zú",
       "chars": [
         {
           "char": "蒙",
           "pinyin": "méng",
-          "pinyin_base": "méng",
+          "pinyin_base": "měng",
           "tone": 2,
-          "tone_base": 2,
-          "sandhi_rule": null
+          "tone_base": 3,
+          "sandhi_rule": "tone3_triple_1_2"
         },
         {
           "char": "古",
@@ -19204,15 +19204,15 @@
       "index": 51,
       "hanzi": "蒙古族",
       "pinyin": "méng gǔ zú",
-      "pinyin_base": "méng gǔ zú",
+      "pinyin_base": "měng gǔ zú",
       "chars": [
         {
           "char": "蒙",
           "pinyin": "méng",
-          "pinyin_base": "méng",
+          "pinyin_base": "měng",
           "tone": 2,
-          "tone_base": 2,
-          "sandhi_rule": null
+          "tone_base": 3,
+          "sandhi_rule": "tone3_triple_1_2"
         },
         {
           "char": "古",
@@ -19515,15 +19515,15 @@
       "index": 59,
       "hanzi": "蒙古族",
       "pinyin": "méng gǔ zú",
-      "pinyin_base": "méng gǔ zú",
+      "pinyin_base": "měng gǔ zú",
       "chars": [
         {
           "char": "蒙",
           "pinyin": "méng",
-          "pinyin_base": "méng",
+          "pinyin_base": "měng",
           "tone": 2,
-          "tone_base": 2,
-          "sandhi_rule": null
+          "tone_base": 3,
+          "sandhi_rule": "tone3_triple_1_2"
         },
         {
           "char": "古",
@@ -19756,15 +19756,15 @@
       "index": 66,
       "hanzi": "蒙古族",
       "pinyin": "méng gǔ zú",
-      "pinyin_base": "méng gǔ zú",
+      "pinyin_base": "měng gǔ zú",
       "chars": [
         {
           "char": "蒙",
           "pinyin": "méng",
-          "pinyin_base": "méng",
+          "pinyin_base": "měng",
           "tone": 2,
-          "tone_base": 2,
-          "sandhi_rule": null
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
         },
         {
           "char": "古",
@@ -20066,8 +20066,8 @@
     {
       "index": 74,
       "hanzi": "物质",
-      "pinyin": "wù zhí",
-      "pinyin_base": "wù zhí",
+      "pinyin": "wù zhì",
+      "pinyin_base": "wù zhì",
       "chars": [
         {
           "char": "物",
@@ -20079,10 +20079,10 @@
         },
         {
           "char": "质",
-          "pinyin": "zhí",
-          "pinyin_base": "zhí",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "zhì",
+          "pinyin_base": "zhì",
+          "tone": 4,
+          "tone_base": 4,
           "sandhi_rule": null
         }
       ],
@@ -21008,15 +21008,15 @@
     {
       "index": 101,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -21233,8 +21233,8 @@
     {
       "index": 108,
       "hanzi": "喜欢",
-      "pinyin": "xǐ huān",
-      "pinyin_base": "xǐ huān",
+      "pinyin": "xǐ huan",
+      "pinyin_base": "xǐ huan",
       "chars": [
         {
           "char": "喜",
@@ -21246,10 +21246,10 @@
         },
         {
           "char": "欢",
-          "pinyin": "huān",
-          "pinyin_base": "huān",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "huan",
+          "pinyin_base": "huan",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -24427,8 +24427,8 @@
     {
       "index": 203,
       "hanzi": "稍微",
-      "pinyin": "shāo wéi",
-      "pinyin_base": "shāo wéi",
+      "pinyin": "shāo wēi",
+      "pinyin_base": "shāo wēi",
       "chars": [
         {
           "char": "稍",
@@ -24440,10 +24440,10 @@
         },
         {
           "char": "微",
-          "pinyin": "wéi",
-          "pinyin_base": "wéi",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "wēi",
+          "pinyin_base": "wēi",
+          "tone": 1,
+          "tone_base": 1,
           "sandhi_rule": null
         }
       ],
@@ -25599,15 +25599,15 @@
     {
       "index": 238,
       "hanzi": "干活",
-      "pinyin": "gān huó",
-      "pinyin_base": "gān huó",
+      "pinyin": "gàn huó",
+      "pinyin_base": "gàn huó",
       "chars": [
         {
           "char": "干",
-          "pinyin": "gān",
-          "pinyin_base": "gān",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "gàn",
+          "pinyin_base": "gàn",
+          "tone": 4,
+          "tone_base": 4,
           "sandhi_rule": null
         },
         {
@@ -25667,8 +25667,8 @@
     {
       "index": 240,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -25680,10 +25680,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -26374,8 +26374,8 @@
     {
       "index": 261,
       "hanzi": "喜欢",
-      "pinyin": "xǐ huān",
-      "pinyin_base": "xǐ huān",
+      "pinyin": "xǐ huan",
+      "pinyin_base": "xǐ huan",
       "chars": [
         {
           "char": "喜",
@@ -26387,10 +26387,10 @@
         },
         {
           "char": "欢",
-          "pinyin": "huān",
-          "pinyin_base": "huān",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "huan",
+          "pinyin_base": "huan",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -26922,15 +26922,15 @@
       "index": 278,
       "hanzi": "蒙古族",
       "pinyin": "méng gǔ zú",
-      "pinyin_base": "méng gǔ zú",
+      "pinyin_base": "měng gǔ zú",
       "chars": [
         {
           "char": "蒙",
           "pinyin": "méng",
-          "pinyin_base": "méng",
+          "pinyin_base": "měng",
           "tone": 2,
-          "tone_base": 2,
-          "sandhi_rule": null
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
         },
         {
           "char": "古",
@@ -27074,15 +27074,15 @@
       "index": 282,
       "hanzi": "蒙古族",
       "pinyin": "méng gǔ zú",
-      "pinyin_base": "méng gǔ zú",
+      "pinyin_base": "měng gǔ zú",
       "chars": [
         {
           "char": "蒙",
           "pinyin": "méng",
-          "pinyin_base": "méng",
+          "pinyin_base": "měng",
           "tone": 2,
-          "tone_base": 2,
-          "sandhi_rule": null
+          "tone_base": 3,
+          "sandhi_rule": "tone3_triple_1_2"
         },
         {
           "char": "古",
@@ -27187,8 +27187,8 @@
     {
       "index": 285,
       "hanzi": "长期",
-      "pinyin": "cháng qí",
-      "pinyin_base": "cháng qí",
+      "pinyin": "cháng qī",
+      "pinyin_base": "cháng qī",
       "chars": [
         {
           "char": "长",
@@ -27200,10 +27200,10 @@
         },
         {
           "char": "期",
-          "pinyin": "qí",
-          "pinyin_base": "qí",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "qī",
+          "pinyin_base": "qī",
+          "tone": 1,
+          "tone_base": 1,
           "sandhi_rule": null
         }
       ],
@@ -27301,15 +27301,15 @@
     {
       "index": 288,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -27513,15 +27513,15 @@
     {
       "index": 294,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -27830,15 +27830,15 @@
     {
       "index": 303,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -28063,8 +28063,8 @@
     {
       "index": 310,
       "hanzi": "衣服",
-      "pinyin": "yī fú",
-      "pinyin_base": "yī fú",
+      "pinyin": "yī fu",
+      "pinyin_base": "yī fu",
       "chars": [
         {
           "char": "衣",
@@ -28076,10 +28076,10 @@
         },
         {
           "char": "服",
-          "pinyin": "fú",
-          "pinyin_base": "fú",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "fu",
+          "pinyin_base": "fu",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -28386,8 +28386,8 @@
     {
       "index": 320,
       "hanzi": "衣服",
-      "pinyin": "yī fú",
-      "pinyin_base": "yī fú",
+      "pinyin": "yī fu",
+      "pinyin_base": "yī fu",
       "chars": [
         {
           "char": "衣",
@@ -28399,10 +28399,10 @@
         },
         {
           "char": "服",
-          "pinyin": "fú",
-          "pinyin_base": "fú",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "fu",
+          "pinyin_base": "fu",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -28657,8 +28657,8 @@
     {
       "index": 328,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -28670,10 +28670,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -28746,15 +28746,15 @@
     {
       "index": 331,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -29302,8 +29302,8 @@
     {
       "index": 348,
       "hanzi": "衣服",
-      "pinyin": "yī fú",
-      "pinyin_base": "yī fú",
+      "pinyin": "yī fu",
+      "pinyin_base": "yī fu",
       "chars": [
         {
           "char": "衣",
@@ -29315,10 +29315,10 @@
         },
         {
           "char": "服",
-          "pinyin": "fú",
-          "pinyin_base": "fú",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "fu",
+          "pinyin_base": "fu",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -29378,8 +29378,8 @@
     {
       "index": 350,
       "hanzi": "衣服",
-      "pinyin": "yī fú",
-      "pinyin_base": "yī fú",
+      "pinyin": "yī fu",
+      "pinyin_base": "yī fu",
       "chars": [
         {
           "char": "衣",
@@ -29391,10 +29391,10 @@
         },
         {
           "char": "服",
-          "pinyin": "fú",
-          "pinyin_base": "fú",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "fu",
+          "pinyin_base": "fu",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -30330,8 +30330,8 @@
     {
       "index": 377,
       "hanzi": "辫儿",
-      "pinyin": "biàn ēr",
-      "pinyin_base": "biàn ēr",
+      "pinyin": "biàn er",
+      "pinyin_base": "biàn er",
       "chars": [
         {
           "char": "辫",
@@ -30343,10 +30343,10 @@
         },
         {
           "char": "儿",
-          "pinyin": "ēr",
-          "pinyin_base": "ēr",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "er",
+          "pinyin_base": "er",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -30571,8 +30571,8 @@
     {
       "index": 384,
       "hanzi": "衣服",
-      "pinyin": "yī fú",
-      "pinyin_base": "yī fú",
+      "pinyin": "yī fu",
+      "pinyin_base": "yī fu",
       "chars": [
         {
           "char": "衣",
@@ -30584,10 +30584,10 @@
         },
         {
           "char": "服",
-          "pinyin": "fú",
-          "pinyin_base": "fú",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "fu",
+          "pinyin_base": "fu",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -30698,8 +30698,8 @@
     {
       "index": 388,
       "hanzi": "衣服",
-      "pinyin": "yī fú",
-      "pinyin_base": "yī fú",
+      "pinyin": "yī fu",
+      "pinyin_base": "yī fu",
       "chars": [
         {
           "char": "衣",
@@ -30711,10 +30711,10 @@
         },
         {
           "char": "服",
-          "pinyin": "fú",
-          "pinyin_base": "fú",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "fu",
+          "pinyin_base": "fu",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -32864,15 +32864,15 @@
     {
       "index": 453,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -33903,15 +33903,15 @@
       "index": 483,
       "hanzi": "蒙古",
       "pinyin": "méng gǔ",
-      "pinyin_base": "méng gǔ",
+      "pinyin_base": "měng gǔ",
       "chars": [
         {
           "char": "蒙",
           "pinyin": "méng",
-          "pinyin_base": "méng",
+          "pinyin_base": "měng",
           "tone": 2,
-          "tone_base": 2,
-          "sandhi_rule": null
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
         },
         {
           "char": "古",

@@ -24,40 +24,38 @@
   "image_width": 0,
   "image_height": 0,
   "duration": 58.0,
-  "asr_engine": "public_domain_lyrics",
+  "asr_engine": "video-captions",
   "translation_engine": "nihao-authored",
   "subtitle_mode": "full",
-  "created_at": "2026-12-20T09:18:50+00:00",
-  "updated_at": "2026-12-20T09:18:50+00:00",
+  "created_at": "2026-12-22T03:15:55+00:00",
+  "updated_at": "2026-12-22T03:27:29+00:00",
   "stats": {
-    "total_words": 13,
-    "total_segments": 4,
-    "low_confidence_words": 13,
-    "low_confidence_segments": 4,
+    "total_words": 39,
+    "total_segments": 12,
+    "low_confidence_words": 0,
+    "low_confidence_segments": 0,
     "pinyin_engine": "pypinyin+g2pW",
     "hsk_estimate": {
       "estimated_level": 6,
       "coverage": 0.154,
       "distribution": {
-        "1": 1,
-        "7": 1
+        "1": 3,
+        "7": 3
       }
     }
   },
   "segments": [
     {
       "id": 0,
-      "start": 4.64,
-      "end": 16.32,
+      "start": 6.7,
+      "end": 11.3,
       "zh": "月落乌啼霜满天，",
       "pinyin": "yuè luò wū tí shuāng mǎn tiān",
       "pinyin_base": "yuè luò wū tí shuāng mǎn tiān",
       "vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "3 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -99,17 +97,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 4.64,
-          "end": 10.48,
+          "start": 6.7,
+          "end": 9.0,
           "segment_id": 0,
           "sentence_zh": "月落乌啼霜满天，",
           "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "nguyệt lạc ô ?",
           "meaning_vi": "",
           "meaning_en": "",
@@ -131,17 +127,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 10.48,
-          "end": 11.94,
+          "start": 9.0,
+          "end": 9.575,
           "segment_id": 0,
           "sentence_zh": "月落乌啼霜满天，",
           "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "sương",
           "meaning_vi": "sương giá; bột trắng hoặc kem phủ trên bề mặt; lớp phủ kem; kem (dưỡng da)",
           "meaning_en": "frost; white powder or cream spread over a surface; frosting; (skin) cream",
@@ -171,17 +165,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 11.94,
-          "end": 14.86,
+          "start": 9.575,
+          "end": 10.725,
           "segment_id": 0,
           "sentence_zh": "月落乌啼霜满天，",
           "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "mãn thiên",
           "meaning_vi": "cả bầu trời",
           "meaning_en": "whole sky",
@@ -194,8 +186,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 14.86,
-          "end": 16.32,
+          "start": 10.725,
+          "end": 11.3,
           "segment_id": 0,
           "sentence_zh": "月落乌啼霜满天，",
           "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
@@ -213,17 +205,15 @@
     },
     {
       "id": 1,
-      "start": 16.82,
-      "end": 28.5,
+      "start": 11.7,
+      "end": 16.6,
       "zh": "江枫渔火对愁眠。",
       "pinyin": "jiāng fēng yú huǒ duì chóu mián",
       "pinyin_base": "jiāng fēng yú huǒ duì chóu mián",
       "vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "4 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -249,17 +239,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 16.82,
-          "end": 19.74,
+          "start": 11.7,
+          "end": 12.925,
           "segment_id": 1,
           "sentence_zh": "江枫渔火对愁眠。",
           "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "giang ?",
           "meaning_vi": "",
           "meaning_en": "",
@@ -289,17 +277,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 19.74,
-          "end": 22.66,
+          "start": 12.925,
+          "end": 14.15,
           "segment_id": 1,
           "sentence_zh": "江枫渔火对愁眠。",
           "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "ngư hỏa",
           "meaning_vi": "",
           "meaning_en": "",
@@ -329,17 +315,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 22.66,
-          "end": 25.58,
+          "start": 14.15,
+          "end": 15.375,
           "segment_id": 1,
           "sentence_zh": "江枫渔火对愁眠。",
           "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đối sầu",
           "meaning_vi": "",
           "meaning_en": "",
@@ -361,17 +345,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 25.58,
-          "end": 27.04,
+          "start": 15.375,
+          "end": 15.988,
           "segment_id": 1,
           "sentence_zh": "江枫渔火对愁眠。",
           "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "miên",
           "meaning_vi": "ngủ; ngủ đông",
           "meaning_en": "to sleep; to hibernate",
@@ -384,8 +366,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 27.04,
-          "end": 28.5,
+          "start": 15.988,
+          "end": 16.6,
           "segment_id": 1,
           "sentence_zh": "江枫渔火对愁眠。",
           "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
@@ -403,17 +385,15 @@
     },
     {
       "id": 2,
-      "start": 29.0,
-      "end": 40.68,
+      "start": 17.0,
+      "end": 21.8,
       "zh": "姑苏城外寒山寺，",
       "pinyin": "gū sū chéng wài hán shān sì",
       "pinyin_base": "gū sū chéng wài hán shān sì",
       "vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "3 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -439,17 +419,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 29.0,
-          "end": 31.92,
+          "start": 17.0,
+          "end": 18.2,
           "segment_id": 2,
           "sentence_zh": "姑苏城外寒山寺，",
           "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "cô tô",
           "meaning_vi": "",
           "meaning_en": "see 姑蘇區|姑苏区[Gu1 su1 Qu1]",
@@ -479,17 +457,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 31.92,
-          "end": 34.84,
+          "start": 18.2,
+          "end": 19.4,
           "segment_id": 2,
           "sentence_zh": "姑苏城外寒山寺，",
           "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "thành ngoại",
           "meaning_vi": "bên ngoài thành phố",
           "meaning_en": "outside of a city",
@@ -527,17 +503,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 34.84,
-          "end": 39.22,
+          "start": 19.4,
+          "end": 21.2,
           "segment_id": 2,
           "sentence_zh": "姑苏城外寒山寺，",
           "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hàn sơn tự",
           "meaning_vi": "",
           "meaning_en": "",
@@ -550,8 +524,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 39.22,
-          "end": 40.68,
+          "start": 21.2,
+          "end": 21.8,
           "segment_id": 2,
           "sentence_zh": "姑苏城外寒山寺，",
           "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
@@ -569,17 +543,15 @@
     },
     {
       "id": 3,
-      "start": 41.18,
-      "end": 52.86,
+      "start": 22.2,
+      "end": 26.2,
       "zh": "夜半钟声到客船。",
       "pinyin": "yè bàn zhōng shēng dào kè chuán",
       "pinyin_base": "yè bàn zhōng shēng dào kè chuán",
       "vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "3 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -621,17 +593,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 41.18,
-          "end": 47.02,
+          "start": 22.2,
+          "end": 24.2,
           "segment_id": 3,
           "sentence_zh": "夜半钟声到客船。",
           "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "dạ bán chung thanh",
           "meaning_vi": "",
           "meaning_en": "",
@@ -653,17 +623,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 47.02,
-          "end": 48.48,
+          "start": 24.2,
+          "end": 24.7,
           "segment_id": 3,
           "sentence_zh": "夜半钟声到客船。",
           "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đáo",
           "meaning_vi": "đến, tới",
           "meaning_en": "to reach; to arrive; to leave for; to go to; to (a place); until (a time); up to (a point); (verb complement indicating arriving at a place or reaching a point); considerate; thoughtful; thorough",
@@ -693,17 +661,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 48.48,
-          "end": 51.4,
+          "start": 24.7,
+          "end": 25.7,
           "segment_id": 3,
           "sentence_zh": "夜半钟声到客船。",
           "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.46s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "khách thuyền",
           "meaning_vi": "tàu chở khách",
           "meaning_en": "passenger ship",
@@ -716,9 +682,1317 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 51.4,
-          "end": 52.86,
+          "start": 25.7,
+          "end": 26.2,
           "segment_id": 3,
+          "sentence_zh": "夜半钟声到客船。",
+          "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 27.1,
+      "end": 29.8,
+      "zh": "月落乌啼霜满天，",
+      "pinyin": "yuè luò wū tí shuāng mǎn tiān",
+      "pinyin_base": "yuè luò wū tí shuāng mǎn tiān",
+      "vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 17,
+          "hanzi": "月落乌啼",
+          "pinyin": "yuè luò wū tí",
+          "pinyin_base": "yuè luò wū tí",
+          "chars": [
+            {
+              "char": "月",
+              "pinyin": "yuè",
+              "pinyin_base": "yuè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "落",
+              "pinyin": "luò",
+              "pinyin_base": "luò",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "乌",
+              "pinyin": "wū",
+              "pinyin_base": "wū",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "啼",
+              "pinyin": "tí",
+              "pinyin_base": "tí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 27.1,
+          "end": 28.45,
+          "segment_id": 4,
+          "sentence_zh": "月落乌啼霜满天，",
+          "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nguyệt lạc ô ?",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 18,
+          "hanzi": "霜",
+          "pinyin": "shuāng",
+          "pinyin_base": "shuāng",
+          "chars": [
+            {
+              "char": "霜",
+              "pinyin": "shuāng",
+              "pinyin_base": "shuāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 28.45,
+          "end": 28.788,
+          "segment_id": 4,
+          "sentence_zh": "月落乌啼霜满天，",
+          "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "sương",
+          "meaning_vi": "sương giá; bột trắng hoặc kem phủ trên bề mặt; lớp phủ kem; kem (dưỡng da)",
+          "meaning_en": "frost; white powder or cream spread over a surface; frosting; (skin) cream",
+          "hsk_level": 7,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 19,
+          "hanzi": "满天",
+          "pinyin": "mǎn tiān",
+          "pinyin_base": "mǎn tiān",
+          "chars": [
+            {
+              "char": "满",
+              "pinyin": "mǎn",
+              "pinyin_base": "mǎn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "天",
+              "pinyin": "tiān",
+              "pinyin_base": "tiān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 28.788,
+          "end": 29.463,
+          "segment_id": 4,
+          "sentence_zh": "月落乌啼霜满天，",
+          "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mãn thiên",
+          "meaning_vi": "cả bầu trời",
+          "meaning_en": "whole sky",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 20,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 29.463,
+          "end": 29.8,
+          "segment_id": 4,
+          "sentence_zh": "月落乌啼霜满天，",
+          "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 30.1,
+      "end": 32.2,
+      "zh": "江枫渔火对愁眠。",
+      "pinyin": "jiāng fēng yú huǒ duì chóu mián",
+      "pinyin_base": "jiāng fēng yú huǒ duì chóu mián",
+      "vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 21,
+          "hanzi": "江枫",
+          "pinyin": "jiāng fēng",
+          "pinyin_base": "jiāng fēng",
+          "chars": [
+            {
+              "char": "江",
+              "pinyin": "jiāng",
+              "pinyin_base": "jiāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "枫",
+              "pinyin": "fēng",
+              "pinyin_base": "fēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 30.1,
+          "end": 30.625,
+          "segment_id": 5,
+          "sentence_zh": "江枫渔火对愁眠。",
+          "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "giang ?",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 22,
+          "hanzi": "渔火",
+          "pinyin": "yú huǒ",
+          "pinyin_base": "yú huǒ",
+          "chars": [
+            {
+              "char": "渔",
+              "pinyin": "yú",
+              "pinyin_base": "yú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "火",
+              "pinyin": "huǒ",
+              "pinyin_base": "huǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 30.625,
+          "end": 31.15,
+          "segment_id": 5,
+          "sentence_zh": "江枫渔火对愁眠。",
+          "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ngư hỏa",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 23,
+          "hanzi": "对愁",
+          "pinyin": "duì chóu",
+          "pinyin_base": "duì chóu",
+          "chars": [
+            {
+              "char": "对",
+              "pinyin": "duì",
+              "pinyin_base": "duì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "愁",
+              "pinyin": "chóu",
+              "pinyin_base": "chóu",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 31.15,
+          "end": 31.675,
+          "segment_id": 5,
+          "sentence_zh": "江枫渔火对愁眠。",
+          "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đối sầu",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 24,
+          "hanzi": "眠",
+          "pinyin": "mián",
+          "pinyin_base": "mián",
+          "chars": [
+            {
+              "char": "眠",
+              "pinyin": "mián",
+              "pinyin_base": "mián",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 31.675,
+          "end": 31.937,
+          "segment_id": 5,
+          "sentence_zh": "江枫渔火对愁眠。",
+          "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "miên",
+          "meaning_vi": "ngủ; ngủ đông",
+          "meaning_en": "to sleep; to hibernate",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 25,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 31.937,
+          "end": 32.2,
+          "segment_id": 5,
+          "sentence_zh": "江枫渔火对愁眠。",
+          "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 32.5,
+      "end": 35.3,
+      "zh": "姑苏城外寒山寺，",
+      "pinyin": "gū sū chéng wài hán shān sì",
+      "pinyin_base": "gū sū chéng wài hán shān sì",
+      "vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 26,
+          "hanzi": "姑苏",
+          "pinyin": "gū sū",
+          "pinyin_base": "gū sū",
+          "chars": [
+            {
+              "char": "姑",
+              "pinyin": "gū",
+              "pinyin_base": "gū",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "苏",
+              "pinyin": "sū",
+              "pinyin_base": "sū",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 32.5,
+          "end": 33.2,
+          "segment_id": 6,
+          "sentence_zh": "姑苏城外寒山寺，",
+          "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "cô tô",
+          "meaning_vi": "",
+          "meaning_en": "see 姑蘇區|姑苏区[Gu1 su1 Qu1]",
+          "hsk_level": null,
+          "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 27,
+          "hanzi": "城外",
+          "pinyin": "chéng wài",
+          "pinyin_base": "chéng wài",
+          "chars": [
+            {
+              "char": "城",
+              "pinyin": "chéng",
+              "pinyin_base": "chéng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "外",
+              "pinyin": "wài",
+              "pinyin_base": "wài",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 33.2,
+          "end": 33.9,
+          "segment_id": 6,
+          "sentence_zh": "姑苏城外寒山寺，",
+          "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thành ngoại",
+          "meaning_vi": "bên ngoài thành phố",
+          "meaning_en": "outside of a city",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 28,
+          "hanzi": "寒山寺",
+          "pinyin": "hán shān sì",
+          "pinyin_base": "hán shān sì",
+          "chars": [
+            {
+              "char": "寒",
+              "pinyin": "hán",
+              "pinyin_base": "hán",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "山",
+              "pinyin": "shān",
+              "pinyin_base": "shān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "寺",
+              "pinyin": "sì",
+              "pinyin_base": "sì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 33.9,
+          "end": 34.95,
+          "segment_id": 6,
+          "sentence_zh": "姑苏城外寒山寺，",
+          "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hàn sơn tự",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 29,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 34.95,
+          "end": 35.3,
+          "segment_id": 6,
+          "sentence_zh": "姑苏城外寒山寺，",
+          "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 35.5,
+      "end": 37.6,
+      "zh": "夜半钟声到客船。",
+      "pinyin": "yè bàn zhōng shēng dào kè chuán",
+      "pinyin_base": "yè bàn zhōng shēng dào kè chuán",
+      "vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 30,
+          "hanzi": "夜半钟声",
+          "pinyin": "yè bàn zhōng shēng",
+          "pinyin_base": "yè bàn zhōng shēng",
+          "chars": [
+            {
+              "char": "夜",
+              "pinyin": "yè",
+              "pinyin_base": "yè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "半",
+              "pinyin": "bàn",
+              "pinyin_base": "bàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "钟",
+              "pinyin": "zhōng",
+              "pinyin_base": "zhōng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "声",
+              "pinyin": "shēng",
+              "pinyin_base": "shēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 35.5,
+          "end": 36.55,
+          "segment_id": 7,
+          "sentence_zh": "夜半钟声到客船。",
+          "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "dạ bán chung thanh",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 31,
+          "hanzi": "到",
+          "pinyin": "dào",
+          "pinyin_base": "dào",
+          "chars": [
+            {
+              "char": "到",
+              "pinyin": "dào",
+              "pinyin_base": "dào",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 36.55,
+          "end": 36.812,
+          "segment_id": 7,
+          "sentence_zh": "夜半钟声到客船。",
+          "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đáo",
+          "meaning_vi": "đến, tới",
+          "meaning_en": "to reach; to arrive; to leave for; to go to; to (a place); until (a time); up to (a point); (verb complement indicating arriving at a place or reaching a point); considerate; thoughtful; thorough",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 32,
+          "hanzi": "客船",
+          "pinyin": "kè chuán",
+          "pinyin_base": "kè chuán",
+          "chars": [
+            {
+              "char": "客",
+              "pinyin": "kè",
+              "pinyin_base": "kè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "船",
+              "pinyin": "chuán",
+              "pinyin_base": "chuán",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 36.812,
+          "end": 37.337,
+          "segment_id": 7,
+          "sentence_zh": "夜半钟声到客船。",
+          "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "khách thuyền",
+          "meaning_vi": "tàu chở khách",
+          "meaning_en": "passenger ship",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 33,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 37.337,
+          "end": 37.6,
+          "segment_id": 7,
+          "sentence_zh": "夜半钟声到客船。",
+          "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 37.9,
+      "end": 42.6,
+      "zh": "月落乌啼霜满天，",
+      "pinyin": "yuè luò wū tí shuāng mǎn tiān",
+      "pinyin_base": "yuè luò wū tí shuāng mǎn tiān",
+      "vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 34,
+          "hanzi": "月落乌啼",
+          "pinyin": "yuè luò wū tí",
+          "pinyin_base": "yuè luò wū tí",
+          "chars": [
+            {
+              "char": "月",
+              "pinyin": "yuè",
+              "pinyin_base": "yuè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "落",
+              "pinyin": "luò",
+              "pinyin_base": "luò",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "乌",
+              "pinyin": "wū",
+              "pinyin_base": "wū",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "啼",
+              "pinyin": "tí",
+              "pinyin_base": "tí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 37.9,
+          "end": 40.25,
+          "segment_id": 8,
+          "sentence_zh": "月落乌啼霜满天，",
+          "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nguyệt lạc ô ?",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 35,
+          "hanzi": "霜",
+          "pinyin": "shuāng",
+          "pinyin_base": "shuāng",
+          "chars": [
+            {
+              "char": "霜",
+              "pinyin": "shuāng",
+              "pinyin_base": "shuāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 40.25,
+          "end": 40.837,
+          "segment_id": 8,
+          "sentence_zh": "月落乌啼霜满天，",
+          "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "sương",
+          "meaning_vi": "sương giá; bột trắng hoặc kem phủ trên bề mặt; lớp phủ kem; kem (dưỡng da)",
+          "meaning_en": "frost; white powder or cream spread over a surface; frosting; (skin) cream",
+          "hsk_level": 7,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 36,
+          "hanzi": "满天",
+          "pinyin": "mǎn tiān",
+          "pinyin_base": "mǎn tiān",
+          "chars": [
+            {
+              "char": "满",
+              "pinyin": "mǎn",
+              "pinyin_base": "mǎn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "天",
+              "pinyin": "tiān",
+              "pinyin_base": "tiān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 40.837,
+          "end": 42.013,
+          "segment_id": 8,
+          "sentence_zh": "月落乌啼霜满天，",
+          "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mãn thiên",
+          "meaning_vi": "cả bầu trời",
+          "meaning_en": "whole sky",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 37,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 42.013,
+          "end": 42.6,
+          "segment_id": 8,
+          "sentence_zh": "月落乌啼霜满天，",
+          "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 42.9,
+      "end": 48.0,
+      "zh": "江枫渔火对愁眠。",
+      "pinyin": "jiāng fēng yú huǒ duì chóu mián",
+      "pinyin_base": "jiāng fēng yú huǒ duì chóu mián",
+      "vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 38,
+          "hanzi": "江枫",
+          "pinyin": "jiāng fēng",
+          "pinyin_base": "jiāng fēng",
+          "chars": [
+            {
+              "char": "江",
+              "pinyin": "jiāng",
+              "pinyin_base": "jiāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "枫",
+              "pinyin": "fēng",
+              "pinyin_base": "fēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 42.9,
+          "end": 44.175,
+          "segment_id": 9,
+          "sentence_zh": "江枫渔火对愁眠。",
+          "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "giang ?",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 39,
+          "hanzi": "渔火",
+          "pinyin": "yú huǒ",
+          "pinyin_base": "yú huǒ",
+          "chars": [
+            {
+              "char": "渔",
+              "pinyin": "yú",
+              "pinyin_base": "yú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "火",
+              "pinyin": "huǒ",
+              "pinyin_base": "huǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 44.175,
+          "end": 45.45,
+          "segment_id": 9,
+          "sentence_zh": "江枫渔火对愁眠。",
+          "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ngư hỏa",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 40,
+          "hanzi": "对愁",
+          "pinyin": "duì chóu",
+          "pinyin_base": "duì chóu",
+          "chars": [
+            {
+              "char": "对",
+              "pinyin": "duì",
+              "pinyin_base": "duì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "愁",
+              "pinyin": "chóu",
+              "pinyin_base": "chóu",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 45.45,
+          "end": 46.725,
+          "segment_id": 9,
+          "sentence_zh": "江枫渔火对愁眠。",
+          "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đối sầu",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 41,
+          "hanzi": "眠",
+          "pinyin": "mián",
+          "pinyin_base": "mián",
+          "chars": [
+            {
+              "char": "眠",
+              "pinyin": "mián",
+              "pinyin_base": "mián",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 46.725,
+          "end": 47.362,
+          "segment_id": 9,
+          "sentence_zh": "江枫渔火对愁眠。",
+          "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "miên",
+          "meaning_vi": "ngủ; ngủ đông",
+          "meaning_en": "to sleep; to hibernate",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 42,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 47.362,
+          "end": 48.0,
+          "segment_id": 9,
+          "sentence_zh": "江枫渔火对愁眠。",
+          "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 48.3,
+      "end": 53.0,
+      "zh": "姑苏城外寒山寺，",
+      "pinyin": "gū sū chéng wài hán shān sì",
+      "pinyin_base": "gū sū chéng wài hán shān sì",
+      "vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 43,
+          "hanzi": "姑苏",
+          "pinyin": "gū sū",
+          "pinyin_base": "gū sū",
+          "chars": [
+            {
+              "char": "姑",
+              "pinyin": "gū",
+              "pinyin_base": "gū",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "苏",
+              "pinyin": "sū",
+              "pinyin_base": "sū",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 48.3,
+          "end": 49.475,
+          "segment_id": 10,
+          "sentence_zh": "姑苏城外寒山寺，",
+          "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "cô tô",
+          "meaning_vi": "",
+          "meaning_en": "see 姑蘇區|姑苏区[Gu1 su1 Qu1]",
+          "hsk_level": null,
+          "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 44,
+          "hanzi": "城外",
+          "pinyin": "chéng wài",
+          "pinyin_base": "chéng wài",
+          "chars": [
+            {
+              "char": "城",
+              "pinyin": "chéng",
+              "pinyin_base": "chéng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "外",
+              "pinyin": "wài",
+              "pinyin_base": "wài",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 49.475,
+          "end": 50.65,
+          "segment_id": 10,
+          "sentence_zh": "姑苏城外寒山寺，",
+          "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thành ngoại",
+          "meaning_vi": "bên ngoài thành phố",
+          "meaning_en": "outside of a city",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 45,
+          "hanzi": "寒山寺",
+          "pinyin": "hán shān sì",
+          "pinyin_base": "hán shān sì",
+          "chars": [
+            {
+              "char": "寒",
+              "pinyin": "hán",
+              "pinyin_base": "hán",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "山",
+              "pinyin": "shān",
+              "pinyin_base": "shān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "寺",
+              "pinyin": "sì",
+              "pinyin_base": "sì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 50.65,
+          "end": 52.412,
+          "segment_id": 10,
+          "sentence_zh": "姑苏城外寒山寺，",
+          "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hàn sơn tự",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 46,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 52.412,
+          "end": 53.0,
+          "segment_id": 10,
+          "sentence_zh": "姑苏城外寒山寺，",
+          "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 53.4,
+      "end": 57.8,
+      "zh": "夜半钟声到客船。",
+      "pinyin": "yè bàn zhōng shēng dào kè chuán",
+      "pinyin_base": "yè bàn zhōng shēng dào kè chuán",
+      "vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 47,
+          "hanzi": "夜半钟声",
+          "pinyin": "yè bàn zhōng shēng",
+          "pinyin_base": "yè bàn zhōng shēng",
+          "chars": [
+            {
+              "char": "夜",
+              "pinyin": "yè",
+              "pinyin_base": "yè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "半",
+              "pinyin": "bàn",
+              "pinyin_base": "bàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "钟",
+              "pinyin": "zhōng",
+              "pinyin_base": "zhōng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "声",
+              "pinyin": "shēng",
+              "pinyin_base": "shēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 53.4,
+          "end": 55.6,
+          "segment_id": 11,
+          "sentence_zh": "夜半钟声到客船。",
+          "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "dạ bán chung thanh",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 48,
+          "hanzi": "到",
+          "pinyin": "dào",
+          "pinyin_base": "dào",
+          "chars": [
+            {
+              "char": "到",
+              "pinyin": "dào",
+              "pinyin_base": "dào",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 55.6,
+          "end": 56.15,
+          "segment_id": 11,
+          "sentence_zh": "夜半钟声到客船。",
+          "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đáo",
+          "meaning_vi": "đến, tới",
+          "meaning_en": "to reach; to arrive; to leave for; to go to; to (a place); until (a time); up to (a point); (verb complement indicating arriving at a place or reaching a point); considerate; thoughtful; thorough",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 49,
+          "hanzi": "客船",
+          "pinyin": "kè chuán",
+          "pinyin_base": "kè chuán",
+          "chars": [
+            {
+              "char": "客",
+              "pinyin": "kè",
+              "pinyin_base": "kè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "船",
+              "pinyin": "chuán",
+              "pinyin_base": "chuán",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 56.15,
+          "end": 57.25,
+          "segment_id": 11,
+          "sentence_zh": "夜半钟声到客船。",
+          "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "khách thuyền",
+          "meaning_vi": "tàu chở khách",
+          "meaning_en": "passenger ship",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 50,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 57.25,
+          "end": 57.8,
+          "segment_id": 11,
           "sentence_zh": "夜半钟声到客船。",
           "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
           "is_punct": true,
@@ -774,17 +2048,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 4.64,
-      "end": 10.48,
+      "start": 6.7,
+      "end": 9.0,
       "segment_id": 0,
       "sentence_zh": "月落乌啼霜满天，",
       "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "nguyệt lạc ô ?",
       "meaning_vi": "",
       "meaning_en": "",
@@ -806,17 +2078,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 10.48,
-      "end": 11.94,
+      "start": 9.0,
+      "end": 9.575,
       "segment_id": 0,
       "sentence_zh": "月落乌啼霜满天，",
       "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "sương",
       "meaning_vi": "sương giá; bột trắng hoặc kem phủ trên bề mặt; lớp phủ kem; kem (dưỡng da)",
       "meaning_en": "frost; white powder or cream spread over a surface; frosting; (skin) cream",
@@ -846,17 +2116,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 11.94,
-      "end": 14.86,
+      "start": 9.575,
+      "end": 10.725,
       "segment_id": 0,
       "sentence_zh": "月落乌啼霜满天，",
       "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "mãn thiên",
       "meaning_vi": "cả bầu trời",
       "meaning_en": "whole sky",
@@ -869,8 +2137,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 14.86,
-      "end": 16.32,
+      "start": 10.725,
+      "end": 11.3,
       "segment_id": 0,
       "sentence_zh": "月落乌啼霜满天，",
       "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
@@ -907,17 +2175,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 16.82,
-      "end": 19.74,
+      "start": 11.7,
+      "end": 12.925,
       "segment_id": 1,
       "sentence_zh": "江枫渔火对愁眠。",
       "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "giang ?",
       "meaning_vi": "",
       "meaning_en": "",
@@ -947,17 +2213,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 19.74,
-      "end": 22.66,
+      "start": 12.925,
+      "end": 14.15,
       "segment_id": 1,
       "sentence_zh": "江枫渔火对愁眠。",
       "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "ngư hỏa",
       "meaning_vi": "",
       "meaning_en": "",
@@ -987,17 +2251,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 22.66,
-      "end": 25.58,
+      "start": 14.15,
+      "end": 15.375,
       "segment_id": 1,
       "sentence_zh": "江枫渔火对愁眠。",
       "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đối sầu",
       "meaning_vi": "",
       "meaning_en": "",
@@ -1019,17 +2281,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 25.58,
-      "end": 27.04,
+      "start": 15.375,
+      "end": 15.988,
       "segment_id": 1,
       "sentence_zh": "江枫渔火对愁眠。",
       "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "miên",
       "meaning_vi": "ngủ; ngủ đông",
       "meaning_en": "to sleep; to hibernate",
@@ -1042,8 +2302,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 27.04,
-      "end": 28.5,
+      "start": 15.988,
+      "end": 16.6,
       "segment_id": 1,
       "sentence_zh": "江枫渔火对愁眠。",
       "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
@@ -1080,17 +2340,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 29.0,
-      "end": 31.92,
+      "start": 17.0,
+      "end": 18.2,
       "segment_id": 2,
       "sentence_zh": "姑苏城外寒山寺，",
       "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "cô tô",
       "meaning_vi": "",
       "meaning_en": "see 姑蘇區|姑苏区[Gu1 su1 Qu1]",
@@ -1120,17 +2378,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 31.92,
-      "end": 34.84,
+      "start": 18.2,
+      "end": 19.4,
       "segment_id": 2,
       "sentence_zh": "姑苏城外寒山寺，",
       "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "thành ngoại",
       "meaning_vi": "bên ngoài thành phố",
       "meaning_en": "outside of a city",
@@ -1168,17 +2424,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 34.84,
-      "end": 39.22,
+      "start": 19.4,
+      "end": 21.2,
       "segment_id": 2,
       "sentence_zh": "姑苏城外寒山寺，",
       "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hàn sơn tự",
       "meaning_vi": "",
       "meaning_en": "",
@@ -1191,8 +2445,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 39.22,
-      "end": 40.68,
+      "start": 21.2,
+      "end": 21.8,
       "segment_id": 2,
       "sentence_zh": "姑苏城外寒山寺，",
       "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
@@ -1245,17 +2499,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 41.18,
-      "end": 47.02,
+      "start": 22.2,
+      "end": 24.2,
       "segment_id": 3,
       "sentence_zh": "夜半钟声到客船。",
       "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "dạ bán chung thanh",
       "meaning_vi": "",
       "meaning_en": "",
@@ -1277,17 +2529,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 47.02,
-      "end": 48.48,
+      "start": 24.2,
+      "end": 24.7,
       "segment_id": 3,
       "sentence_zh": "夜半钟声到客船。",
       "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đáo",
       "meaning_vi": "đến, tới",
       "meaning_en": "to reach; to arrive; to leave for; to go to; to (a place); until (a time); up to (a point); (verb complement indicating arriving at a place or reaching a point); considerate; thoughtful; thorough",
@@ -1317,17 +2567,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 48.48,
-      "end": 51.4,
+      "start": 24.7,
+      "end": 25.7,
       "segment_id": 3,
       "sentence_zh": "夜半钟声到客船。",
       "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.46s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "khách thuyền",
       "meaning_vi": "tàu chở khách",
       "meaning_en": "passenger ship",
@@ -1340,9 +2588,1197 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 51.4,
-      "end": 52.86,
+      "start": 25.7,
+      "end": 26.2,
       "segment_id": 3,
+      "sentence_zh": "夜半钟声到客船。",
+      "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 17,
+      "hanzi": "月落乌啼",
+      "pinyin": "yuè luò wū tí",
+      "pinyin_base": "yuè luò wū tí",
+      "chars": [
+        {
+          "char": "月",
+          "pinyin": "yuè",
+          "pinyin_base": "yuè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "落",
+          "pinyin": "luò",
+          "pinyin_base": "luò",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "乌",
+          "pinyin": "wū",
+          "pinyin_base": "wū",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "啼",
+          "pinyin": "tí",
+          "pinyin_base": "tí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 27.1,
+      "end": 28.45,
+      "segment_id": 4,
+      "sentence_zh": "月落乌啼霜满天，",
+      "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nguyệt lạc ô ?",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 18,
+      "hanzi": "霜",
+      "pinyin": "shuāng",
+      "pinyin_base": "shuāng",
+      "chars": [
+        {
+          "char": "霜",
+          "pinyin": "shuāng",
+          "pinyin_base": "shuāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 28.45,
+      "end": 28.788,
+      "segment_id": 4,
+      "sentence_zh": "月落乌啼霜满天，",
+      "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "sương",
+      "meaning_vi": "sương giá; bột trắng hoặc kem phủ trên bề mặt; lớp phủ kem; kem (dưỡng da)",
+      "meaning_en": "frost; white powder or cream spread over a surface; frosting; (skin) cream",
+      "hsk_level": 7,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 19,
+      "hanzi": "满天",
+      "pinyin": "mǎn tiān",
+      "pinyin_base": "mǎn tiān",
+      "chars": [
+        {
+          "char": "满",
+          "pinyin": "mǎn",
+          "pinyin_base": "mǎn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān",
+          "pinyin_base": "tiān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 28.788,
+      "end": 29.463,
+      "segment_id": 4,
+      "sentence_zh": "月落乌啼霜满天，",
+      "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mãn thiên",
+      "meaning_vi": "cả bầu trời",
+      "meaning_en": "whole sky",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 20,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 29.463,
+      "end": 29.8,
+      "segment_id": 4,
+      "sentence_zh": "月落乌啼霜满天，",
+      "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 21,
+      "hanzi": "江枫",
+      "pinyin": "jiāng fēng",
+      "pinyin_base": "jiāng fēng",
+      "chars": [
+        {
+          "char": "江",
+          "pinyin": "jiāng",
+          "pinyin_base": "jiāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "枫",
+          "pinyin": "fēng",
+          "pinyin_base": "fēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 30.1,
+      "end": 30.625,
+      "segment_id": 5,
+      "sentence_zh": "江枫渔火对愁眠。",
+      "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "giang ?",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 22,
+      "hanzi": "渔火",
+      "pinyin": "yú huǒ",
+      "pinyin_base": "yú huǒ",
+      "chars": [
+        {
+          "char": "渔",
+          "pinyin": "yú",
+          "pinyin_base": "yú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "火",
+          "pinyin": "huǒ",
+          "pinyin_base": "huǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 30.625,
+      "end": 31.15,
+      "segment_id": 5,
+      "sentence_zh": "江枫渔火对愁眠。",
+      "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ngư hỏa",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 23,
+      "hanzi": "对愁",
+      "pinyin": "duì chóu",
+      "pinyin_base": "duì chóu",
+      "chars": [
+        {
+          "char": "对",
+          "pinyin": "duì",
+          "pinyin_base": "duì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "愁",
+          "pinyin": "chóu",
+          "pinyin_base": "chóu",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 31.15,
+      "end": 31.675,
+      "segment_id": 5,
+      "sentence_zh": "江枫渔火对愁眠。",
+      "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đối sầu",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 24,
+      "hanzi": "眠",
+      "pinyin": "mián",
+      "pinyin_base": "mián",
+      "chars": [
+        {
+          "char": "眠",
+          "pinyin": "mián",
+          "pinyin_base": "mián",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 31.675,
+      "end": 31.937,
+      "segment_id": 5,
+      "sentence_zh": "江枫渔火对愁眠。",
+      "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "miên",
+      "meaning_vi": "ngủ; ngủ đông",
+      "meaning_en": "to sleep; to hibernate",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 25,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 31.937,
+      "end": 32.2,
+      "segment_id": 5,
+      "sentence_zh": "江枫渔火对愁眠。",
+      "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 26,
+      "hanzi": "姑苏",
+      "pinyin": "gū sū",
+      "pinyin_base": "gū sū",
+      "chars": [
+        {
+          "char": "姑",
+          "pinyin": "gū",
+          "pinyin_base": "gū",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "苏",
+          "pinyin": "sū",
+          "pinyin_base": "sū",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 32.5,
+      "end": 33.2,
+      "segment_id": 6,
+      "sentence_zh": "姑苏城外寒山寺，",
+      "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "cô tô",
+      "meaning_vi": "",
+      "meaning_en": "see 姑蘇區|姑苏区[Gu1 su1 Qu1]",
+      "hsk_level": null,
+      "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 27,
+      "hanzi": "城外",
+      "pinyin": "chéng wài",
+      "pinyin_base": "chéng wài",
+      "chars": [
+        {
+          "char": "城",
+          "pinyin": "chéng",
+          "pinyin_base": "chéng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "外",
+          "pinyin": "wài",
+          "pinyin_base": "wài",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 33.2,
+      "end": 33.9,
+      "segment_id": 6,
+      "sentence_zh": "姑苏城外寒山寺，",
+      "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thành ngoại",
+      "meaning_vi": "bên ngoài thành phố",
+      "meaning_en": "outside of a city",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 28,
+      "hanzi": "寒山寺",
+      "pinyin": "hán shān sì",
+      "pinyin_base": "hán shān sì",
+      "chars": [
+        {
+          "char": "寒",
+          "pinyin": "hán",
+          "pinyin_base": "hán",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "山",
+          "pinyin": "shān",
+          "pinyin_base": "shān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "寺",
+          "pinyin": "sì",
+          "pinyin_base": "sì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 33.9,
+      "end": 34.95,
+      "segment_id": 6,
+      "sentence_zh": "姑苏城外寒山寺，",
+      "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hàn sơn tự",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 29,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 34.95,
+      "end": 35.3,
+      "segment_id": 6,
+      "sentence_zh": "姑苏城外寒山寺，",
+      "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 30,
+      "hanzi": "夜半钟声",
+      "pinyin": "yè bàn zhōng shēng",
+      "pinyin_base": "yè bàn zhōng shēng",
+      "chars": [
+        {
+          "char": "夜",
+          "pinyin": "yè",
+          "pinyin_base": "yè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "半",
+          "pinyin": "bàn",
+          "pinyin_base": "bàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "钟",
+          "pinyin": "zhōng",
+          "pinyin_base": "zhōng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "声",
+          "pinyin": "shēng",
+          "pinyin_base": "shēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 35.5,
+      "end": 36.55,
+      "segment_id": 7,
+      "sentence_zh": "夜半钟声到客船。",
+      "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "dạ bán chung thanh",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 31,
+      "hanzi": "到",
+      "pinyin": "dào",
+      "pinyin_base": "dào",
+      "chars": [
+        {
+          "char": "到",
+          "pinyin": "dào",
+          "pinyin_base": "dào",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 36.55,
+      "end": 36.812,
+      "segment_id": 7,
+      "sentence_zh": "夜半钟声到客船。",
+      "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đáo",
+      "meaning_vi": "đến, tới",
+      "meaning_en": "to reach; to arrive; to leave for; to go to; to (a place); until (a time); up to (a point); (verb complement indicating arriving at a place or reaching a point); considerate; thoughtful; thorough",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 32,
+      "hanzi": "客船",
+      "pinyin": "kè chuán",
+      "pinyin_base": "kè chuán",
+      "chars": [
+        {
+          "char": "客",
+          "pinyin": "kè",
+          "pinyin_base": "kè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "船",
+          "pinyin": "chuán",
+          "pinyin_base": "chuán",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 36.812,
+      "end": 37.337,
+      "segment_id": 7,
+      "sentence_zh": "夜半钟声到客船。",
+      "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "khách thuyền",
+      "meaning_vi": "tàu chở khách",
+      "meaning_en": "passenger ship",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 33,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 37.337,
+      "end": 37.6,
+      "segment_id": 7,
+      "sentence_zh": "夜半钟声到客船。",
+      "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 34,
+      "hanzi": "月落乌啼",
+      "pinyin": "yuè luò wū tí",
+      "pinyin_base": "yuè luò wū tí",
+      "chars": [
+        {
+          "char": "月",
+          "pinyin": "yuè",
+          "pinyin_base": "yuè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "落",
+          "pinyin": "luò",
+          "pinyin_base": "luò",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "乌",
+          "pinyin": "wū",
+          "pinyin_base": "wū",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "啼",
+          "pinyin": "tí",
+          "pinyin_base": "tí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 37.9,
+      "end": 40.25,
+      "segment_id": 8,
+      "sentence_zh": "月落乌啼霜满天，",
+      "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nguyệt lạc ô ?",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 35,
+      "hanzi": "霜",
+      "pinyin": "shuāng",
+      "pinyin_base": "shuāng",
+      "chars": [
+        {
+          "char": "霜",
+          "pinyin": "shuāng",
+          "pinyin_base": "shuāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 40.25,
+      "end": 40.837,
+      "segment_id": 8,
+      "sentence_zh": "月落乌啼霜满天，",
+      "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "sương",
+      "meaning_vi": "sương giá; bột trắng hoặc kem phủ trên bề mặt; lớp phủ kem; kem (dưỡng da)",
+      "meaning_en": "frost; white powder or cream spread over a surface; frosting; (skin) cream",
+      "hsk_level": 7,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 36,
+      "hanzi": "满天",
+      "pinyin": "mǎn tiān",
+      "pinyin_base": "mǎn tiān",
+      "chars": [
+        {
+          "char": "满",
+          "pinyin": "mǎn",
+          "pinyin_base": "mǎn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān",
+          "pinyin_base": "tiān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 40.837,
+      "end": 42.013,
+      "segment_id": 8,
+      "sentence_zh": "月落乌啼霜满天，",
+      "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mãn thiên",
+      "meaning_vi": "cả bầu trời",
+      "meaning_en": "whole sky",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 37,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 42.013,
+      "end": 42.6,
+      "segment_id": 8,
+      "sentence_zh": "月落乌啼霜满天，",
+      "sentence_vi": "Trăng lặn, quạ kêu, sương giăng đầy trời,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 38,
+      "hanzi": "江枫",
+      "pinyin": "jiāng fēng",
+      "pinyin_base": "jiāng fēng",
+      "chars": [
+        {
+          "char": "江",
+          "pinyin": "jiāng",
+          "pinyin_base": "jiāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "枫",
+          "pinyin": "fēng",
+          "pinyin_base": "fēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 42.9,
+      "end": 44.175,
+      "segment_id": 9,
+      "sentence_zh": "江枫渔火对愁眠。",
+      "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "giang ?",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 39,
+      "hanzi": "渔火",
+      "pinyin": "yú huǒ",
+      "pinyin_base": "yú huǒ",
+      "chars": [
+        {
+          "char": "渔",
+          "pinyin": "yú",
+          "pinyin_base": "yú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "火",
+          "pinyin": "huǒ",
+          "pinyin_base": "huǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 44.175,
+      "end": 45.45,
+      "segment_id": 9,
+      "sentence_zh": "江枫渔火对愁眠。",
+      "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ngư hỏa",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 40,
+      "hanzi": "对愁",
+      "pinyin": "duì chóu",
+      "pinyin_base": "duì chóu",
+      "chars": [
+        {
+          "char": "对",
+          "pinyin": "duì",
+          "pinyin_base": "duì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "愁",
+          "pinyin": "chóu",
+          "pinyin_base": "chóu",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 45.45,
+      "end": 46.725,
+      "segment_id": 9,
+      "sentence_zh": "江枫渔火对愁眠。",
+      "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đối sầu",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 41,
+      "hanzi": "眠",
+      "pinyin": "mián",
+      "pinyin_base": "mián",
+      "chars": [
+        {
+          "char": "眠",
+          "pinyin": "mián",
+          "pinyin_base": "mián",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 46.725,
+      "end": 47.362,
+      "segment_id": 9,
+      "sentence_zh": "江枫渔火对愁眠。",
+      "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "miên",
+      "meaning_vi": "ngủ; ngủ đông",
+      "meaning_en": "to sleep; to hibernate",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 42,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 47.362,
+      "end": 48.0,
+      "segment_id": 9,
+      "sentence_zh": "江枫渔火对愁眠。",
+      "sentence_vi": "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 43,
+      "hanzi": "姑苏",
+      "pinyin": "gū sū",
+      "pinyin_base": "gū sū",
+      "chars": [
+        {
+          "char": "姑",
+          "pinyin": "gū",
+          "pinyin_base": "gū",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "苏",
+          "pinyin": "sū",
+          "pinyin_base": "sū",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 48.3,
+      "end": 49.475,
+      "segment_id": 10,
+      "sentence_zh": "姑苏城外寒山寺，",
+      "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "cô tô",
+      "meaning_vi": "",
+      "meaning_en": "see 姑蘇區|姑苏区[Gu1 su1 Qu1]",
+      "hsk_level": null,
+      "dict_source": "CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 44,
+      "hanzi": "城外",
+      "pinyin": "chéng wài",
+      "pinyin_base": "chéng wài",
+      "chars": [
+        {
+          "char": "城",
+          "pinyin": "chéng",
+          "pinyin_base": "chéng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "外",
+          "pinyin": "wài",
+          "pinyin_base": "wài",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 49.475,
+      "end": 50.65,
+      "segment_id": 10,
+      "sentence_zh": "姑苏城外寒山寺，",
+      "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thành ngoại",
+      "meaning_vi": "bên ngoài thành phố",
+      "meaning_en": "outside of a city",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 45,
+      "hanzi": "寒山寺",
+      "pinyin": "hán shān sì",
+      "pinyin_base": "hán shān sì",
+      "chars": [
+        {
+          "char": "寒",
+          "pinyin": "hán",
+          "pinyin_base": "hán",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "山",
+          "pinyin": "shān",
+          "pinyin_base": "shān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "寺",
+          "pinyin": "sì",
+          "pinyin_base": "sì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 50.65,
+      "end": 52.412,
+      "segment_id": 10,
+      "sentence_zh": "姑苏城外寒山寺，",
+      "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hàn sơn tự",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 46,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 52.412,
+      "end": 53.0,
+      "segment_id": 10,
+      "sentence_zh": "姑苏城外寒山寺，",
+      "sentence_vi": "Chùa Hàn Sơn ngoài thành Cô Tô,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 47,
+      "hanzi": "夜半钟声",
+      "pinyin": "yè bàn zhōng shēng",
+      "pinyin_base": "yè bàn zhōng shēng",
+      "chars": [
+        {
+          "char": "夜",
+          "pinyin": "yè",
+          "pinyin_base": "yè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "半",
+          "pinyin": "bàn",
+          "pinyin_base": "bàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "钟",
+          "pinyin": "zhōng",
+          "pinyin_base": "zhōng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "声",
+          "pinyin": "shēng",
+          "pinyin_base": "shēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 53.4,
+      "end": 55.6,
+      "segment_id": 11,
+      "sentence_zh": "夜半钟声到客船。",
+      "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "dạ bán chung thanh",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 48,
+      "hanzi": "到",
+      "pinyin": "dào",
+      "pinyin_base": "dào",
+      "chars": [
+        {
+          "char": "到",
+          "pinyin": "dào",
+          "pinyin_base": "dào",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 55.6,
+      "end": 56.15,
+      "segment_id": 11,
+      "sentence_zh": "夜半钟声到客船。",
+      "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đáo",
+      "meaning_vi": "đến, tới",
+      "meaning_en": "to reach; to arrive; to leave for; to go to; to (a place); until (a time); up to (a point); (verb complement indicating arriving at a place or reaching a point); considerate; thoughtful; thorough",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 49,
+      "hanzi": "客船",
+      "pinyin": "kè chuán",
+      "pinyin_base": "kè chuán",
+      "chars": [
+        {
+          "char": "客",
+          "pinyin": "kè",
+          "pinyin_base": "kè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "船",
+          "pinyin": "chuán",
+          "pinyin_base": "chuán",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 56.15,
+      "end": 57.25,
+      "segment_id": 11,
+      "sentence_zh": "夜半钟声到客船。",
+      "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "khách thuyền",
+      "meaning_vi": "tàu chở khách",
+      "meaning_en": "passenger ship",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 50,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 57.25,
+      "end": 57.8,
+      "segment_id": 11,
       "sentence_zh": "夜半钟声到客船。",
       "sentence_vi": "Nửa đêm tiếng chuông vọng tới thuyền khách.",
       "is_punct": true,

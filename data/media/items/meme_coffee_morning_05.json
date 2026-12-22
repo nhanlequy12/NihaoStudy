@@ -28,7 +28,7 @@
   "translation_engine": "Helsinki-NLP/opus-mt-zh-vi (Apache-2.0)",
   "subtitle_mode": "full",
   "created_at": "2026-12-18T08:57:23+00:00",
-  "updated_at": "2026-12-18T08:57:23+00:00",
+  "updated_at": "2026-12-22T03:26:27+00:00",
   "stats": {
     "total_words": 18,
     "total_segments": 4,
@@ -53,8 +53,8 @@
       "start": 0.0,
       "end": 0.0,
       "zh": "每天早上起床的我",
-      "pinyin": "měi tiān zǎo shàng qǐ chuáng de wǒ",
-      "pinyin_base": "měi tiān zǎo shàng qǐ chuáng de wǒ",
+      "pinyin": "měi tiān zǎo shang qǐ chuáng de wǒ",
+      "pinyin_base": "měi tiān zǎo shang qǐ chuáng de wǒ",
       "vi": "Tôi mỗi buổi sáng thức dậy",
       "confidence": 1.0,
       "low_confidence": false,
@@ -125,8 +125,8 @@
         {
           "index": 1,
           "hanzi": "早上",
-          "pinyin": "zǎo shàng",
-          "pinyin_base": "zǎo shàng",
+          "pinyin": "zǎo shang",
+          "pinyin_base": "zǎo shang",
           "chars": [
             {
               "char": "早",
@@ -138,10 +138,10 @@
             },
             {
               "char": "上",
-              "pinyin": "shàng",
-              "pinyin_base": "shàng",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "shang",
+              "pinyin_base": "shang",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -903,8 +903,8 @@
     {
       "index": 1,
       "hanzi": "早上",
-      "pinyin": "zǎo shàng",
-      "pinyin_base": "zǎo shàng",
+      "pinyin": "zǎo shang",
+      "pinyin_base": "zǎo shang",
       "chars": [
         {
           "char": "早",
@@ -916,10 +916,10 @@
         },
         {
           "char": "上",
-          "pinyin": "shàng",
-          "pinyin_base": "shàng",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "shang",
+          "pinyin_base": "shang",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],

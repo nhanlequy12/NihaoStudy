@@ -24,42 +24,40 @@
   "image_width": 0,
   "image_height": 0,
   "duration": 91.0,
-  "asr_engine": "public_domain_lyrics",
+  "asr_engine": "video-captions",
   "translation_engine": "nihao-authored",
   "subtitle_mode": "full",
-  "created_at": "2026-12-20T09:18:53+00:00",
-  "updated_at": "2026-12-20T09:18:53+00:00",
+  "created_at": "2026-12-22T03:15:58+00:00",
+  "updated_at": "2026-12-22T03:27:26+00:00",
   "stats": {
-    "total_words": 15,
-    "total_segments": 4,
-    "low_confidence_words": 15,
-    "low_confidence_segments": 4,
+    "total_words": 45,
+    "total_segments": 12,
+    "low_confidence_words": 0,
+    "low_confidence_segments": 0,
     "pinyin_engine": "pypinyin+g2pW",
     "hsk_estimate": {
       "estimated_level": 6,
       "coverage": 0.267,
       "distribution": {
-        "1": 1,
-        "2": 1,
-        "4": 1,
-        "6": 1
+        "1": 3,
+        "2": 3,
+        "4": 3,
+        "6": 3
       }
     }
   },
   "segments": [
     {
       "id": 0,
-      "start": 7.28,
-      "end": 25.89,
+      "start": 29.5,
+      "end": 33.6,
       "zh": "远上寒山石径斜，",
       "pinyin": "yuǎn shàng hán shān shí jìng xié",
       "pinyin_base": "yuǎn shàng hán shān shí jìng xié",
       "vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "4 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -85,17 +83,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 7.28,
-          "end": 11.933,
+          "start": 29.5,
+          "end": 30.525,
           "segment_id": 0,
           "sentence_zh": "远上寒山石径斜，",
           "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "viễn thượng",
           "meaning_vi": "",
           "meaning_en": "",
@@ -117,17 +113,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 11.933,
-          "end": 14.259,
+          "start": 30.525,
+          "end": 31.037,
           "segment_id": 0,
           "sentence_zh": "远上寒山石径斜，",
           "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hàn",
           "meaning_vi": "lạnh; nghèo; rùng mình",
           "meaning_en": "cold; poor; to tremble",
@@ -157,17 +151,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 14.259,
-          "end": 18.911,
+          "start": 31.037,
+          "end": 32.062,
           "segment_id": 0,
           "sentence_zh": "远上寒山石径斜，",
           "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "sơn thạch",
           "meaning_vi": "",
           "meaning_en": "",
@@ -197,17 +189,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 18.911,
-          "end": 23.564,
+          "start": 32.062,
+          "end": 33.087,
           "segment_id": 0,
           "sentence_zh": "远上寒山石径斜，",
           "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "kính tà",
           "meaning_vi": "",
           "meaning_en": "",
@@ -220,8 +210,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 23.564,
-          "end": 25.89,
+          "start": 33.087,
+          "end": 33.6,
           "segment_id": 0,
           "sentence_zh": "远上寒山石径斜，",
           "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
@@ -239,17 +229,15 @@
     },
     {
       "id": 1,
-      "start": 26.39,
-      "end": 45.0,
+      "start": 34.0,
+      "end": 37.4,
       "zh": "白云深处有人家。",
       "pinyin": "bái yún shēn chù yǒu rén jiā",
       "pinyin_base": "bái yún shēn chù yǒu rén jiā",
       "vi": "Nơi sâu trong mây trắng có nhà người ở.",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "4 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -275,17 +263,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 26.39,
-          "end": 31.043,
+          "start": 34.0,
+          "end": 34.85,
           "segment_id": 1,
           "sentence_zh": "白云深处有人家。",
           "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "bạch vân",
           "meaning_vi": "mây trắng",
           "meaning_en": "white cloud",
@@ -315,17 +301,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 31.043,
-          "end": 35.695,
+          "start": 34.85,
+          "end": 35.7,
           "segment_id": 1,
           "sentence_zh": "白云深处有人家。",
           "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "thâm xứ",
           "meaning_vi": "chỗ sâu, nơi sâu thẳm",
           "meaning_en": "abyss; depths; deepest or most distant part",
@@ -347,17 +331,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 35.695,
-          "end": 38.021,
+          "start": 35.7,
+          "end": 36.125,
           "segment_id": 1,
           "sentence_zh": "白云深处有人家。",
           "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hữu",
           "meaning_vi": "có",
           "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
@@ -387,17 +369,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 38.021,
-          "end": 42.674,
+          "start": 36.125,
+          "end": 36.975,
           "segment_id": 1,
           "sentence_zh": "白云深处有人家。",
           "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "nhân gia",
           "meaning_vi": "người ta, người khác; (tự xưng, nũng nịu) người ta, tôi",
           "meaning_en": "household; dwelling; family; sb else's house; household business; house of woman's husband-to-be; CL:戶|户[hu4],家[jia1]",
@@ -410,8 +390,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 42.674,
-          "end": 45.0,
+          "start": 36.975,
+          "end": 37.4,
           "segment_id": 1,
           "sentence_zh": "白云深处有人家。",
           "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
@@ -429,17 +409,15 @@
     },
     {
       "id": 2,
-      "start": 45.5,
-      "end": 64.11,
+      "start": 38.0,
+      "end": 41.4,
       "zh": "停车坐爱枫林晚，",
       "pinyin": "tíng chē zuò ài fēng lín wǎn",
       "pinyin_base": "tíng chē zuò ài fēng lín wǎn",
       "vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "3 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -465,17 +443,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 45.5,
-          "end": 50.153,
+          "start": 38.0,
+          "end": 38.85,
           "segment_id": 2,
           "sentence_zh": "停车坐爱枫林晚，",
           "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đình xa",
           "meaning_vi": "dừng xe, đỗ xe",
           "meaning_en": "to pull up (stop one's vehicle); to park; (of a machine) to stop working; to stall",
@@ -505,17 +481,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 50.153,
-          "end": 54.805,
+          "start": 38.85,
+          "end": 39.7,
           "segment_id": 2,
           "sentence_zh": "停车坐爱枫林晚，",
           "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tọa ái",
           "meaning_vi": "",
           "meaning_en": "",
@@ -553,17 +527,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 54.805,
-          "end": 61.784,
+          "start": 39.7,
+          "end": 40.975,
           "segment_id": 2,
           "sentence_zh": "停车坐爱枫林晚，",
           "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "? lâm vãn",
           "meaning_vi": "",
           "meaning_en": "",
@@ -576,8 +548,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 61.784,
-          "end": 64.11,
+          "start": 40.975,
+          "end": 41.4,
           "segment_id": 2,
           "sentence_zh": "停车坐爱枫林晚，",
           "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
@@ -595,17 +567,15 @@
     },
     {
       "id": 3,
-      "start": 64.61,
-      "end": 83.22,
+      "start": 41.7,
+      "end": 45.2,
       "zh": "霜叶红于二月花。",
       "pinyin": "shuāng yè hóng yú èr yuè huā",
       "pinyin_base": "shuāng yè hóng yú èr yuè huā",
       "vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "4 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -631,17 +601,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 64.61,
-          "end": 69.263,
+          "start": 41.7,
+          "end": 42.575,
           "segment_id": 3,
           "sentence_zh": "霜叶红于二月花。",
           "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "sương diệp",
           "meaning_vi": "",
           "meaning_en": "",
@@ -671,17 +639,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 69.263,
-          "end": 73.915,
+          "start": 42.575,
+          "end": 43.45,
           "segment_id": 3,
           "sentence_zh": "霜叶红于二月花。",
           "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hồng vu",
           "meaning_vi": "",
           "meaning_en": "",
@@ -711,17 +677,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 73.915,
-          "end": 78.568,
+          "start": 43.45,
+          "end": 44.325,
           "segment_id": 3,
           "sentence_zh": "霜叶红于二月花。",
           "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "nhị nguyệt",
           "meaning_vi": "tháng Hai; tháng hai (của năm âm lịch)",
           "meaning_en": "February; second month (of the lunar year)",
@@ -743,17 +707,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 78.568,
-          "end": 80.894,
+          "start": 44.325,
+          "end": 44.763,
           "segment_id": 3,
           "sentence_zh": "霜叶红于二月花。",
           "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (2.33s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hoa",
           "meaning_vi": "hoa, tiêu (tiền)",
           "meaning_en": "flower; blossom; CL:朵[duo3],支[zhi1],束[shu4],把[ba3],盆[pen2],簇[cu4]; fancy pattern; florid; to spend (money, time); (coll.) lecherous; lustful",
@@ -766,9 +728,1405 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 80.894,
-          "end": 83.22,
+          "start": 44.763,
+          "end": 45.2,
           "segment_id": 3,
+          "sentence_zh": "霜叶红于二月花。",
+          "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 45.9,
+      "end": 48.7,
+      "zh": "远上寒山石径斜，",
+      "pinyin": "yuǎn shàng hán shān shí jìng xié",
+      "pinyin_base": "yuǎn shàng hán shān shí jìng xié",
+      "vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 19,
+          "hanzi": "远上",
+          "pinyin": "yuǎn shàng",
+          "pinyin_base": "yuǎn shàng",
+          "chars": [
+            {
+              "char": "远",
+              "pinyin": "yuǎn",
+              "pinyin_base": "yuǎn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 45.9,
+          "end": 46.6,
+          "segment_id": 4,
+          "sentence_zh": "远上寒山石径斜，",
+          "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "viễn thượng",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 20,
+          "hanzi": "寒",
+          "pinyin": "hán",
+          "pinyin_base": "hán",
+          "chars": [
+            {
+              "char": "寒",
+              "pinyin": "hán",
+              "pinyin_base": "hán",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 46.6,
+          "end": 46.95,
+          "segment_id": 4,
+          "sentence_zh": "远上寒山石径斜，",
+          "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hàn",
+          "meaning_vi": "lạnh; nghèo; rùng mình",
+          "meaning_en": "cold; poor; to tremble",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 21,
+          "hanzi": "山石",
+          "pinyin": "shān shí",
+          "pinyin_base": "shān shí",
+          "chars": [
+            {
+              "char": "山",
+              "pinyin": "shān",
+              "pinyin_base": "shān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "石",
+              "pinyin": "shí",
+              "pinyin_base": "shí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 46.95,
+          "end": 47.65,
+          "segment_id": 4,
+          "sentence_zh": "远上寒山石径斜，",
+          "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "sơn thạch",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 22,
+          "hanzi": "径斜",
+          "pinyin": "jìng xié",
+          "pinyin_base": "jìng xié",
+          "chars": [
+            {
+              "char": "径",
+              "pinyin": "jìng",
+              "pinyin_base": "jìng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "斜",
+              "pinyin": "xié",
+              "pinyin_base": "xié",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 47.65,
+          "end": 48.35,
+          "segment_id": 4,
+          "sentence_zh": "远上寒山石径斜，",
+          "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "kính tà",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 23,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 48.35,
+          "end": 48.7,
+          "segment_id": 4,
+          "sentence_zh": "远上寒山石径斜，",
+          "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 49.0,
+      "end": 53.0,
+      "zh": "白云深处有人家。",
+      "pinyin": "bái yún shēn chù yǒu rén jiā",
+      "pinyin_base": "bái yún shēn chù yǒu rén jiā",
+      "vi": "Nơi sâu trong mây trắng có nhà người ở.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 24,
+          "hanzi": "白云",
+          "pinyin": "bái yún",
+          "pinyin_base": "bái yún",
+          "chars": [
+            {
+              "char": "白",
+              "pinyin": "bái",
+              "pinyin_base": "bái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "云",
+              "pinyin": "yún",
+              "pinyin_base": "yún",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 49.0,
+          "end": 50.0,
+          "segment_id": 5,
+          "sentence_zh": "白云深处有人家。",
+          "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "bạch vân",
+          "meaning_vi": "mây trắng",
+          "meaning_en": "white cloud",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 25,
+          "hanzi": "深处",
+          "pinyin": "shēn chù",
+          "pinyin_base": "shēn chù",
+          "chars": [
+            {
+              "char": "深",
+              "pinyin": "shēn",
+              "pinyin_base": "shēn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "处",
+              "pinyin": "chù",
+              "pinyin_base": "chù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 50.0,
+          "end": 51.0,
+          "segment_id": 5,
+          "sentence_zh": "白云深处有人家。",
+          "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thâm xứ",
+          "meaning_vi": "chỗ sâu, nơi sâu thẳm",
+          "meaning_en": "abyss; depths; deepest or most distant part",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 26,
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "pinyin_base": "yǒu",
+          "chars": [
+            {
+              "char": "有",
+              "pinyin": "yǒu",
+              "pinyin_base": "yǒu",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 51.0,
+          "end": 51.5,
+          "segment_id": 5,
+          "sentence_zh": "白云深处有人家。",
+          "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hữu",
+          "meaning_vi": "có",
+          "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 27,
+          "hanzi": "人家",
+          "pinyin": "rén jiā",
+          "pinyin_base": "rén jiā",
+          "chars": [
+            {
+              "char": "人",
+              "pinyin": "rén",
+              "pinyin_base": "rén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "家",
+              "pinyin": "jiā",
+              "pinyin_base": "jiā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 51.5,
+          "end": 52.5,
+          "segment_id": 5,
+          "sentence_zh": "白云深处有人家。",
+          "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhân gia",
+          "meaning_vi": "người ta, người khác; (tự xưng, nũng nịu) người ta, tôi",
+          "meaning_en": "household; dwelling; family; sb else's house; household business; house of woman's husband-to-be; CL:戶|户[hu4],家[jia1]",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 28,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 52.5,
+          "end": 53.0,
+          "segment_id": 5,
+          "sentence_zh": "白云深处有人家。",
+          "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 54.0,
+      "end": 56.7,
+      "zh": "停车坐爱枫林晚，",
+      "pinyin": "tíng chē zuò ài fēng lín wǎn",
+      "pinyin_base": "tíng chē zuò ài fēng lín wǎn",
+      "vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 29,
+          "hanzi": "停车",
+          "pinyin": "tíng chē",
+          "pinyin_base": "tíng chē",
+          "chars": [
+            {
+              "char": "停",
+              "pinyin": "tíng",
+              "pinyin_base": "tíng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "车",
+              "pinyin": "chē",
+              "pinyin_base": "chē",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 54.0,
+          "end": 54.675,
+          "segment_id": 6,
+          "sentence_zh": "停车坐爱枫林晚，",
+          "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đình xa",
+          "meaning_vi": "dừng xe, đỗ xe",
+          "meaning_en": "to pull up (stop one's vehicle); to park; (of a machine) to stop working; to stall",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 30,
+          "hanzi": "坐爱",
+          "pinyin": "zuò ài",
+          "pinyin_base": "zuò ài",
+          "chars": [
+            {
+              "char": "坐",
+              "pinyin": "zuò",
+              "pinyin_base": "zuò",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "爱",
+              "pinyin": "ài",
+              "pinyin_base": "ài",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 54.675,
+          "end": 55.35,
+          "segment_id": 6,
+          "sentence_zh": "停车坐爱枫林晚，",
+          "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tọa ái",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 31,
+          "hanzi": "枫林晚",
+          "pinyin": "fēng lín wǎn",
+          "pinyin_base": "fēng lín wǎn",
+          "chars": [
+            {
+              "char": "枫",
+              "pinyin": "fēng",
+              "pinyin_base": "fēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "林",
+              "pinyin": "lín",
+              "pinyin_base": "lín",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "晚",
+              "pinyin": "wǎn",
+              "pinyin_base": "wǎn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 55.35,
+          "end": 56.362,
+          "segment_id": 6,
+          "sentence_zh": "停车坐爱枫林晚，",
+          "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "? lâm vãn",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 32,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 56.362,
+          "end": 56.7,
+          "segment_id": 6,
+          "sentence_zh": "停车坐爱枫林晚，",
+          "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 57.0,
+      "end": 60.3,
+      "zh": "霜叶红于二月花。",
+      "pinyin": "shuāng yè hóng yú èr yuè huā",
+      "pinyin_base": "shuāng yè hóng yú èr yuè huā",
+      "vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 33,
+          "hanzi": "霜叶",
+          "pinyin": "shuāng yè",
+          "pinyin_base": "shuāng yè",
+          "chars": [
+            {
+              "char": "霜",
+              "pinyin": "shuāng",
+              "pinyin_base": "shuāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "叶",
+              "pinyin": "yè",
+              "pinyin_base": "yè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 57.0,
+          "end": 57.825,
+          "segment_id": 7,
+          "sentence_zh": "霜叶红于二月花。",
+          "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "sương diệp",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 34,
+          "hanzi": "红于",
+          "pinyin": "hóng yú",
+          "pinyin_base": "hóng yú",
+          "chars": [
+            {
+              "char": "红",
+              "pinyin": "hóng",
+              "pinyin_base": "hóng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "于",
+              "pinyin": "yú",
+              "pinyin_base": "yú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 57.825,
+          "end": 58.65,
+          "segment_id": 7,
+          "sentence_zh": "霜叶红于二月花。",
+          "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hồng vu",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 35,
+          "hanzi": "二月",
+          "pinyin": "èr yuè",
+          "pinyin_base": "èr yuè",
+          "chars": [
+            {
+              "char": "二",
+              "pinyin": "èr",
+              "pinyin_base": "èr",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "月",
+              "pinyin": "yuè",
+              "pinyin_base": "yuè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 58.65,
+          "end": 59.475,
+          "segment_id": 7,
+          "sentence_zh": "霜叶红于二月花。",
+          "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhị nguyệt",
+          "meaning_vi": "tháng Hai; tháng hai (của năm âm lịch)",
+          "meaning_en": "February; second month (of the lunar year)",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 36,
+          "hanzi": "花",
+          "pinyin": "huā",
+          "pinyin_base": "huā",
+          "chars": [
+            {
+              "char": "花",
+              "pinyin": "huā",
+              "pinyin_base": "huā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 59.475,
+          "end": 59.888,
+          "segment_id": 7,
+          "sentence_zh": "霜叶红于二月花。",
+          "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hoa",
+          "meaning_vi": "hoa, tiêu (tiền)",
+          "meaning_en": "flower; blossom; CL:朵[duo3],支[zhi1],束[shu4],把[ba3],盆[pen2],簇[cu4]; fancy pattern; florid; to spend (money, time); (coll.) lecherous; lustful",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 37,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 59.888,
+          "end": 60.3,
+          "segment_id": 7,
+          "sentence_zh": "霜叶红于二月花。",
+          "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 60.8,
+      "end": 64.3,
+      "zh": "远上寒山石径斜，",
+      "pinyin": "yuǎn shàng hán shān shí jìng xié",
+      "pinyin_base": "yuǎn shàng hán shān shí jìng xié",
+      "vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 38,
+          "hanzi": "远上",
+          "pinyin": "yuǎn shàng",
+          "pinyin_base": "yuǎn shàng",
+          "chars": [
+            {
+              "char": "远",
+              "pinyin": "yuǎn",
+              "pinyin_base": "yuǎn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 60.8,
+          "end": 61.675,
+          "segment_id": 8,
+          "sentence_zh": "远上寒山石径斜，",
+          "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "viễn thượng",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 39,
+          "hanzi": "寒",
+          "pinyin": "hán",
+          "pinyin_base": "hán",
+          "chars": [
+            {
+              "char": "寒",
+              "pinyin": "hán",
+              "pinyin_base": "hán",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 61.675,
+          "end": 62.112,
+          "segment_id": 8,
+          "sentence_zh": "远上寒山石径斜，",
+          "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hàn",
+          "meaning_vi": "lạnh; nghèo; rùng mình",
+          "meaning_en": "cold; poor; to tremble",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 40,
+          "hanzi": "山石",
+          "pinyin": "shān shí",
+          "pinyin_base": "shān shí",
+          "chars": [
+            {
+              "char": "山",
+              "pinyin": "shān",
+              "pinyin_base": "shān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "石",
+              "pinyin": "shí",
+              "pinyin_base": "shí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 62.112,
+          "end": 62.987,
+          "segment_id": 8,
+          "sentence_zh": "远上寒山石径斜，",
+          "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "sơn thạch",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 41,
+          "hanzi": "径斜",
+          "pinyin": "jìng xié",
+          "pinyin_base": "jìng xié",
+          "chars": [
+            {
+              "char": "径",
+              "pinyin": "jìng",
+              "pinyin_base": "jìng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "斜",
+              "pinyin": "xié",
+              "pinyin_base": "xié",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 62.987,
+          "end": 63.862,
+          "segment_id": 8,
+          "sentence_zh": "远上寒山石径斜，",
+          "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "kính tà",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 42,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 63.862,
+          "end": 64.3,
+          "segment_id": 8,
+          "sentence_zh": "远上寒山石径斜，",
+          "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 64.9,
+      "end": 67.9,
+      "zh": "白云深处有人家。",
+      "pinyin": "bái yún shēn chù yǒu rén jiā",
+      "pinyin_base": "bái yún shēn chù yǒu rén jiā",
+      "vi": "Nơi sâu trong mây trắng có nhà người ở.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 43,
+          "hanzi": "白云",
+          "pinyin": "bái yún",
+          "pinyin_base": "bái yún",
+          "chars": [
+            {
+              "char": "白",
+              "pinyin": "bái",
+              "pinyin_base": "bái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "云",
+              "pinyin": "yún",
+              "pinyin_base": "yún",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 64.9,
+          "end": 65.65,
+          "segment_id": 9,
+          "sentence_zh": "白云深处有人家。",
+          "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "bạch vân",
+          "meaning_vi": "mây trắng",
+          "meaning_en": "white cloud",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 44,
+          "hanzi": "深处",
+          "pinyin": "shēn chù",
+          "pinyin_base": "shēn chù",
+          "chars": [
+            {
+              "char": "深",
+              "pinyin": "shēn",
+              "pinyin_base": "shēn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "处",
+              "pinyin": "chù",
+              "pinyin_base": "chù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 65.65,
+          "end": 66.4,
+          "segment_id": 9,
+          "sentence_zh": "白云深处有人家。",
+          "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thâm xứ",
+          "meaning_vi": "chỗ sâu, nơi sâu thẳm",
+          "meaning_en": "abyss; depths; deepest or most distant part",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 45,
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "pinyin_base": "yǒu",
+          "chars": [
+            {
+              "char": "有",
+              "pinyin": "yǒu",
+              "pinyin_base": "yǒu",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 66.4,
+          "end": 66.775,
+          "segment_id": 9,
+          "sentence_zh": "白云深处有人家。",
+          "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hữu",
+          "meaning_vi": "có",
+          "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 46,
+          "hanzi": "人家",
+          "pinyin": "rén jiā",
+          "pinyin_base": "rén jiā",
+          "chars": [
+            {
+              "char": "人",
+              "pinyin": "rén",
+              "pinyin_base": "rén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "家",
+              "pinyin": "jiā",
+              "pinyin_base": "jiā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 66.775,
+          "end": 67.525,
+          "segment_id": 9,
+          "sentence_zh": "白云深处有人家。",
+          "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhân gia",
+          "meaning_vi": "người ta, người khác; (tự xưng, nũng nịu) người ta, tôi",
+          "meaning_en": "household; dwelling; family; sb else's house; household business; house of woman's husband-to-be; CL:戶|户[hu4],家[jia1]",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 47,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 67.525,
+          "end": 67.9,
+          "segment_id": 9,
+          "sentence_zh": "白云深处有人家。",
+          "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 68.2,
+      "end": 71.9,
+      "zh": "停车坐爱枫林晚，",
+      "pinyin": "tíng chē zuò ài fēng lín wǎn",
+      "pinyin_base": "tíng chē zuò ài fēng lín wǎn",
+      "vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 48,
+          "hanzi": "停车",
+          "pinyin": "tíng chē",
+          "pinyin_base": "tíng chē",
+          "chars": [
+            {
+              "char": "停",
+              "pinyin": "tíng",
+              "pinyin_base": "tíng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "车",
+              "pinyin": "chē",
+              "pinyin_base": "chē",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 68.2,
+          "end": 69.125,
+          "segment_id": 10,
+          "sentence_zh": "停车坐爱枫林晚，",
+          "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đình xa",
+          "meaning_vi": "dừng xe, đỗ xe",
+          "meaning_en": "to pull up (stop one's vehicle); to park; (of a machine) to stop working; to stall",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 49,
+          "hanzi": "坐爱",
+          "pinyin": "zuò ài",
+          "pinyin_base": "zuò ài",
+          "chars": [
+            {
+              "char": "坐",
+              "pinyin": "zuò",
+              "pinyin_base": "zuò",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "爱",
+              "pinyin": "ài",
+              "pinyin_base": "ài",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 69.125,
+          "end": 70.05,
+          "segment_id": 10,
+          "sentence_zh": "停车坐爱枫林晚，",
+          "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tọa ái",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 50,
+          "hanzi": "枫林晚",
+          "pinyin": "fēng lín wǎn",
+          "pinyin_base": "fēng lín wǎn",
+          "chars": [
+            {
+              "char": "枫",
+              "pinyin": "fēng",
+              "pinyin_base": "fēng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "林",
+              "pinyin": "lín",
+              "pinyin_base": "lín",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "晚",
+              "pinyin": "wǎn",
+              "pinyin_base": "wǎn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 70.05,
+          "end": 71.438,
+          "segment_id": 10,
+          "sentence_zh": "停车坐爱枫林晚，",
+          "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "? lâm vãn",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 51,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 71.438,
+          "end": 71.9,
+          "segment_id": 10,
+          "sentence_zh": "停车坐爱枫林晚，",
+          "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 72.2,
+      "end": 76.2,
+      "zh": "霜叶红于二月花。",
+      "pinyin": "shuāng yè hóng yú èr yuè huā",
+      "pinyin_base": "shuāng yè hóng yú èr yuè huā",
+      "vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 52,
+          "hanzi": "霜叶",
+          "pinyin": "shuāng yè",
+          "pinyin_base": "shuāng yè",
+          "chars": [
+            {
+              "char": "霜",
+              "pinyin": "shuāng",
+              "pinyin_base": "shuāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "叶",
+              "pinyin": "yè",
+              "pinyin_base": "yè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 72.2,
+          "end": 73.2,
+          "segment_id": 11,
+          "sentence_zh": "霜叶红于二月花。",
+          "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "sương diệp",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 53,
+          "hanzi": "红于",
+          "pinyin": "hóng yú",
+          "pinyin_base": "hóng yú",
+          "chars": [
+            {
+              "char": "红",
+              "pinyin": "hóng",
+              "pinyin_base": "hóng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "于",
+              "pinyin": "yú",
+              "pinyin_base": "yú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 73.2,
+          "end": 74.2,
+          "segment_id": 11,
+          "sentence_zh": "霜叶红于二月花。",
+          "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hồng vu",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 54,
+          "hanzi": "二月",
+          "pinyin": "èr yuè",
+          "pinyin_base": "èr yuè",
+          "chars": [
+            {
+              "char": "二",
+              "pinyin": "èr",
+              "pinyin_base": "èr",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "月",
+              "pinyin": "yuè",
+              "pinyin_base": "yuè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 74.2,
+          "end": 75.2,
+          "segment_id": 11,
+          "sentence_zh": "霜叶红于二月花。",
+          "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhị nguyệt",
+          "meaning_vi": "tháng Hai; tháng hai (của năm âm lịch)",
+          "meaning_en": "February; second month (of the lunar year)",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 55,
+          "hanzi": "花",
+          "pinyin": "huā",
+          "pinyin_base": "huā",
+          "chars": [
+            {
+              "char": "花",
+              "pinyin": "huā",
+              "pinyin_base": "huā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 75.2,
+          "end": 75.7,
+          "segment_id": 11,
+          "sentence_zh": "霜叶红于二月花。",
+          "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hoa",
+          "meaning_vi": "hoa, tiêu (tiền)",
+          "meaning_en": "flower; blossom; CL:朵[duo3],支[zhi1],束[shu4],把[ba3],盆[pen2],簇[cu4]; fancy pattern; florid; to spend (money, time); (coll.) lecherous; lustful",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 56,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 75.7,
+          "end": 76.2,
+          "segment_id": 11,
           "sentence_zh": "霜叶红于二月花。",
           "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
           "is_punct": true,
@@ -808,17 +2166,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 7.28,
-      "end": 11.933,
+      "start": 29.5,
+      "end": 30.525,
       "segment_id": 0,
       "sentence_zh": "远上寒山石径斜，",
       "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "viễn thượng",
       "meaning_vi": "",
       "meaning_en": "",
@@ -840,17 +2196,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 11.933,
-      "end": 14.259,
+      "start": 30.525,
+      "end": 31.037,
       "segment_id": 0,
       "sentence_zh": "远上寒山石径斜，",
       "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hàn",
       "meaning_vi": "lạnh; nghèo; rùng mình",
       "meaning_en": "cold; poor; to tremble",
@@ -880,17 +2234,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 14.259,
-      "end": 18.911,
+      "start": 31.037,
+      "end": 32.062,
       "segment_id": 0,
       "sentence_zh": "远上寒山石径斜，",
       "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "sơn thạch",
       "meaning_vi": "",
       "meaning_en": "",
@@ -920,17 +2272,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 18.911,
-      "end": 23.564,
+      "start": 32.062,
+      "end": 33.087,
       "segment_id": 0,
       "sentence_zh": "远上寒山石径斜，",
       "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "kính tà",
       "meaning_vi": "",
       "meaning_en": "",
@@ -943,8 +2293,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 23.564,
-      "end": 25.89,
+      "start": 33.087,
+      "end": 33.6,
       "segment_id": 0,
       "sentence_zh": "远上寒山石径斜，",
       "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
@@ -981,17 +2331,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 26.39,
-      "end": 31.043,
+      "start": 34.0,
+      "end": 34.85,
       "segment_id": 1,
       "sentence_zh": "白云深处有人家。",
       "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "bạch vân",
       "meaning_vi": "mây trắng",
       "meaning_en": "white cloud",
@@ -1021,17 +2369,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 31.043,
-      "end": 35.695,
+      "start": 34.85,
+      "end": 35.7,
       "segment_id": 1,
       "sentence_zh": "白云深处有人家。",
       "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "thâm xứ",
       "meaning_vi": "chỗ sâu, nơi sâu thẳm",
       "meaning_en": "abyss; depths; deepest or most distant part",
@@ -1053,17 +2399,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 35.695,
-      "end": 38.021,
+      "start": 35.7,
+      "end": 36.125,
       "segment_id": 1,
       "sentence_zh": "白云深处有人家。",
       "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hữu",
       "meaning_vi": "có",
       "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
@@ -1093,17 +2437,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 38.021,
-      "end": 42.674,
+      "start": 36.125,
+      "end": 36.975,
       "segment_id": 1,
       "sentence_zh": "白云深处有人家。",
       "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "nhân gia",
       "meaning_vi": "người ta, người khác; (tự xưng, nũng nịu) người ta, tôi",
       "meaning_en": "household; dwelling; family; sb else's house; household business; house of woman's husband-to-be; CL:戶|户[hu4],家[jia1]",
@@ -1116,8 +2458,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 42.674,
-      "end": 45.0,
+      "start": 36.975,
+      "end": 37.4,
       "segment_id": 1,
       "sentence_zh": "白云深处有人家。",
       "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
@@ -1154,17 +2496,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 45.5,
-      "end": 50.153,
+      "start": 38.0,
+      "end": 38.85,
       "segment_id": 2,
       "sentence_zh": "停车坐爱枫林晚，",
       "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đình xa",
       "meaning_vi": "dừng xe, đỗ xe",
       "meaning_en": "to pull up (stop one's vehicle); to park; (of a machine) to stop working; to stall",
@@ -1194,17 +2534,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 50.153,
-      "end": 54.805,
+      "start": 38.85,
+      "end": 39.7,
       "segment_id": 2,
       "sentence_zh": "停车坐爱枫林晚，",
       "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tọa ái",
       "meaning_vi": "",
       "meaning_en": "",
@@ -1242,17 +2580,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 54.805,
-      "end": 61.784,
+      "start": 39.7,
+      "end": 40.975,
       "segment_id": 2,
       "sentence_zh": "停车坐爱枫林晚，",
       "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "? lâm vãn",
       "meaning_vi": "",
       "meaning_en": "",
@@ -1265,8 +2601,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 61.784,
-      "end": 64.11,
+      "start": 40.975,
+      "end": 41.4,
       "segment_id": 2,
       "sentence_zh": "停车坐爱枫林晚，",
       "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
@@ -1303,17 +2639,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 64.61,
-      "end": 69.263,
+      "start": 41.7,
+      "end": 42.575,
       "segment_id": 3,
       "sentence_zh": "霜叶红于二月花。",
       "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "sương diệp",
       "meaning_vi": "",
       "meaning_en": "",
@@ -1343,17 +2677,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 69.263,
-      "end": 73.915,
+      "start": 42.575,
+      "end": 43.45,
       "segment_id": 3,
       "sentence_zh": "霜叶红于二月花。",
       "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hồng vu",
       "meaning_vi": "",
       "meaning_en": "",
@@ -1383,17 +2715,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 73.915,
-      "end": 78.568,
+      "start": 43.45,
+      "end": 44.325,
       "segment_id": 3,
       "sentence_zh": "霜叶红于二月花。",
       "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "nhị nguyệt",
       "meaning_vi": "tháng Hai; tháng hai (của năm âm lịch)",
       "meaning_en": "February; second month (of the lunar year)",
@@ -1415,17 +2745,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 78.568,
-      "end": 80.894,
+      "start": 44.325,
+      "end": 44.763,
       "segment_id": 3,
       "sentence_zh": "霜叶红于二月花。",
       "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (2.33s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hoa",
       "meaning_vi": "hoa, tiêu (tiền)",
       "meaning_en": "flower; blossom; CL:朵[duo3],支[zhi1],束[shu4],把[ba3],盆[pen2],簇[cu4]; fancy pattern; florid; to spend (money, time); (coll.) lecherous; lustful",
@@ -1438,9 +2766,1285 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 80.894,
-      "end": 83.22,
+      "start": 44.763,
+      "end": 45.2,
       "segment_id": 3,
+      "sentence_zh": "霜叶红于二月花。",
+      "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 19,
+      "hanzi": "远上",
+      "pinyin": "yuǎn shàng",
+      "pinyin_base": "yuǎn shàng",
+      "chars": [
+        {
+          "char": "远",
+          "pinyin": "yuǎn",
+          "pinyin_base": "yuǎn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 45.9,
+      "end": 46.6,
+      "segment_id": 4,
+      "sentence_zh": "远上寒山石径斜，",
+      "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "viễn thượng",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 20,
+      "hanzi": "寒",
+      "pinyin": "hán",
+      "pinyin_base": "hán",
+      "chars": [
+        {
+          "char": "寒",
+          "pinyin": "hán",
+          "pinyin_base": "hán",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 46.6,
+      "end": 46.95,
+      "segment_id": 4,
+      "sentence_zh": "远上寒山石径斜，",
+      "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hàn",
+      "meaning_vi": "lạnh; nghèo; rùng mình",
+      "meaning_en": "cold; poor; to tremble",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 21,
+      "hanzi": "山石",
+      "pinyin": "shān shí",
+      "pinyin_base": "shān shí",
+      "chars": [
+        {
+          "char": "山",
+          "pinyin": "shān",
+          "pinyin_base": "shān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "石",
+          "pinyin": "shí",
+          "pinyin_base": "shí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 46.95,
+      "end": 47.65,
+      "segment_id": 4,
+      "sentence_zh": "远上寒山石径斜，",
+      "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "sơn thạch",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 22,
+      "hanzi": "径斜",
+      "pinyin": "jìng xié",
+      "pinyin_base": "jìng xié",
+      "chars": [
+        {
+          "char": "径",
+          "pinyin": "jìng",
+          "pinyin_base": "jìng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "斜",
+          "pinyin": "xié",
+          "pinyin_base": "xié",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 47.65,
+      "end": 48.35,
+      "segment_id": 4,
+      "sentence_zh": "远上寒山石径斜，",
+      "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "kính tà",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 23,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 48.35,
+      "end": 48.7,
+      "segment_id": 4,
+      "sentence_zh": "远上寒山石径斜，",
+      "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 24,
+      "hanzi": "白云",
+      "pinyin": "bái yún",
+      "pinyin_base": "bái yún",
+      "chars": [
+        {
+          "char": "白",
+          "pinyin": "bái",
+          "pinyin_base": "bái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "云",
+          "pinyin": "yún",
+          "pinyin_base": "yún",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 49.0,
+      "end": 50.0,
+      "segment_id": 5,
+      "sentence_zh": "白云深处有人家。",
+      "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "bạch vân",
+      "meaning_vi": "mây trắng",
+      "meaning_en": "white cloud",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 25,
+      "hanzi": "深处",
+      "pinyin": "shēn chù",
+      "pinyin_base": "shēn chù",
+      "chars": [
+        {
+          "char": "深",
+          "pinyin": "shēn",
+          "pinyin_base": "shēn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "处",
+          "pinyin": "chù",
+          "pinyin_base": "chù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 50.0,
+      "end": 51.0,
+      "segment_id": 5,
+      "sentence_zh": "白云深处有人家。",
+      "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thâm xứ",
+      "meaning_vi": "chỗ sâu, nơi sâu thẳm",
+      "meaning_en": "abyss; depths; deepest or most distant part",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 26,
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "pinyin_base": "yǒu",
+      "chars": [
+        {
+          "char": "有",
+          "pinyin": "yǒu",
+          "pinyin_base": "yǒu",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 51.0,
+      "end": 51.5,
+      "segment_id": 5,
+      "sentence_zh": "白云深处有人家。",
+      "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hữu",
+      "meaning_vi": "có",
+      "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 27,
+      "hanzi": "人家",
+      "pinyin": "rén jiā",
+      "pinyin_base": "rén jiā",
+      "chars": [
+        {
+          "char": "人",
+          "pinyin": "rén",
+          "pinyin_base": "rén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "家",
+          "pinyin": "jiā",
+          "pinyin_base": "jiā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 51.5,
+      "end": 52.5,
+      "segment_id": 5,
+      "sentence_zh": "白云深处有人家。",
+      "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhân gia",
+      "meaning_vi": "người ta, người khác; (tự xưng, nũng nịu) người ta, tôi",
+      "meaning_en": "household; dwelling; family; sb else's house; household business; house of woman's husband-to-be; CL:戶|户[hu4],家[jia1]",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 28,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 52.5,
+      "end": 53.0,
+      "segment_id": 5,
+      "sentence_zh": "白云深处有人家。",
+      "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 29,
+      "hanzi": "停车",
+      "pinyin": "tíng chē",
+      "pinyin_base": "tíng chē",
+      "chars": [
+        {
+          "char": "停",
+          "pinyin": "tíng",
+          "pinyin_base": "tíng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "车",
+          "pinyin": "chē",
+          "pinyin_base": "chē",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 54.0,
+      "end": 54.675,
+      "segment_id": 6,
+      "sentence_zh": "停车坐爱枫林晚，",
+      "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đình xa",
+      "meaning_vi": "dừng xe, đỗ xe",
+      "meaning_en": "to pull up (stop one's vehicle); to park; (of a machine) to stop working; to stall",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 30,
+      "hanzi": "坐爱",
+      "pinyin": "zuò ài",
+      "pinyin_base": "zuò ài",
+      "chars": [
+        {
+          "char": "坐",
+          "pinyin": "zuò",
+          "pinyin_base": "zuò",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "爱",
+          "pinyin": "ài",
+          "pinyin_base": "ài",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 54.675,
+      "end": 55.35,
+      "segment_id": 6,
+      "sentence_zh": "停车坐爱枫林晚，",
+      "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tọa ái",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 31,
+      "hanzi": "枫林晚",
+      "pinyin": "fēng lín wǎn",
+      "pinyin_base": "fēng lín wǎn",
+      "chars": [
+        {
+          "char": "枫",
+          "pinyin": "fēng",
+          "pinyin_base": "fēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "林",
+          "pinyin": "lín",
+          "pinyin_base": "lín",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "晚",
+          "pinyin": "wǎn",
+          "pinyin_base": "wǎn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 55.35,
+      "end": 56.362,
+      "segment_id": 6,
+      "sentence_zh": "停车坐爱枫林晚，",
+      "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "? lâm vãn",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 32,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 56.362,
+      "end": 56.7,
+      "segment_id": 6,
+      "sentence_zh": "停车坐爱枫林晚，",
+      "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 33,
+      "hanzi": "霜叶",
+      "pinyin": "shuāng yè",
+      "pinyin_base": "shuāng yè",
+      "chars": [
+        {
+          "char": "霜",
+          "pinyin": "shuāng",
+          "pinyin_base": "shuāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "叶",
+          "pinyin": "yè",
+          "pinyin_base": "yè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 57.0,
+      "end": 57.825,
+      "segment_id": 7,
+      "sentence_zh": "霜叶红于二月花。",
+      "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "sương diệp",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 34,
+      "hanzi": "红于",
+      "pinyin": "hóng yú",
+      "pinyin_base": "hóng yú",
+      "chars": [
+        {
+          "char": "红",
+          "pinyin": "hóng",
+          "pinyin_base": "hóng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "于",
+          "pinyin": "yú",
+          "pinyin_base": "yú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 57.825,
+      "end": 58.65,
+      "segment_id": 7,
+      "sentence_zh": "霜叶红于二月花。",
+      "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hồng vu",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 35,
+      "hanzi": "二月",
+      "pinyin": "èr yuè",
+      "pinyin_base": "èr yuè",
+      "chars": [
+        {
+          "char": "二",
+          "pinyin": "èr",
+          "pinyin_base": "èr",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "月",
+          "pinyin": "yuè",
+          "pinyin_base": "yuè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 58.65,
+      "end": 59.475,
+      "segment_id": 7,
+      "sentence_zh": "霜叶红于二月花。",
+      "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhị nguyệt",
+      "meaning_vi": "tháng Hai; tháng hai (của năm âm lịch)",
+      "meaning_en": "February; second month (of the lunar year)",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 36,
+      "hanzi": "花",
+      "pinyin": "huā",
+      "pinyin_base": "huā",
+      "chars": [
+        {
+          "char": "花",
+          "pinyin": "huā",
+          "pinyin_base": "huā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 59.475,
+      "end": 59.888,
+      "segment_id": 7,
+      "sentence_zh": "霜叶红于二月花。",
+      "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hoa",
+      "meaning_vi": "hoa, tiêu (tiền)",
+      "meaning_en": "flower; blossom; CL:朵[duo3],支[zhi1],束[shu4],把[ba3],盆[pen2],簇[cu4]; fancy pattern; florid; to spend (money, time); (coll.) lecherous; lustful",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 37,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 59.888,
+      "end": 60.3,
+      "segment_id": 7,
+      "sentence_zh": "霜叶红于二月花。",
+      "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 38,
+      "hanzi": "远上",
+      "pinyin": "yuǎn shàng",
+      "pinyin_base": "yuǎn shàng",
+      "chars": [
+        {
+          "char": "远",
+          "pinyin": "yuǎn",
+          "pinyin_base": "yuǎn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 60.8,
+      "end": 61.675,
+      "segment_id": 8,
+      "sentence_zh": "远上寒山石径斜，",
+      "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "viễn thượng",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 39,
+      "hanzi": "寒",
+      "pinyin": "hán",
+      "pinyin_base": "hán",
+      "chars": [
+        {
+          "char": "寒",
+          "pinyin": "hán",
+          "pinyin_base": "hán",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 61.675,
+      "end": 62.112,
+      "segment_id": 8,
+      "sentence_zh": "远上寒山石径斜，",
+      "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hàn",
+      "meaning_vi": "lạnh; nghèo; rùng mình",
+      "meaning_en": "cold; poor; to tremble",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 40,
+      "hanzi": "山石",
+      "pinyin": "shān shí",
+      "pinyin_base": "shān shí",
+      "chars": [
+        {
+          "char": "山",
+          "pinyin": "shān",
+          "pinyin_base": "shān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "石",
+          "pinyin": "shí",
+          "pinyin_base": "shí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 62.112,
+      "end": 62.987,
+      "segment_id": 8,
+      "sentence_zh": "远上寒山石径斜，",
+      "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "sơn thạch",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 41,
+      "hanzi": "径斜",
+      "pinyin": "jìng xié",
+      "pinyin_base": "jìng xié",
+      "chars": [
+        {
+          "char": "径",
+          "pinyin": "jìng",
+          "pinyin_base": "jìng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "斜",
+          "pinyin": "xié",
+          "pinyin_base": "xié",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 62.987,
+      "end": 63.862,
+      "segment_id": 8,
+      "sentence_zh": "远上寒山石径斜，",
+      "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "kính tà",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 42,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 63.862,
+      "end": 64.3,
+      "segment_id": 8,
+      "sentence_zh": "远上寒山石径斜，",
+      "sentence_vi": "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 43,
+      "hanzi": "白云",
+      "pinyin": "bái yún",
+      "pinyin_base": "bái yún",
+      "chars": [
+        {
+          "char": "白",
+          "pinyin": "bái",
+          "pinyin_base": "bái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "云",
+          "pinyin": "yún",
+          "pinyin_base": "yún",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 64.9,
+      "end": 65.65,
+      "segment_id": 9,
+      "sentence_zh": "白云深处有人家。",
+      "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "bạch vân",
+      "meaning_vi": "mây trắng",
+      "meaning_en": "white cloud",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 44,
+      "hanzi": "深处",
+      "pinyin": "shēn chù",
+      "pinyin_base": "shēn chù",
+      "chars": [
+        {
+          "char": "深",
+          "pinyin": "shēn",
+          "pinyin_base": "shēn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "处",
+          "pinyin": "chù",
+          "pinyin_base": "chù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 65.65,
+      "end": 66.4,
+      "segment_id": 9,
+      "sentence_zh": "白云深处有人家。",
+      "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thâm xứ",
+      "meaning_vi": "chỗ sâu, nơi sâu thẳm",
+      "meaning_en": "abyss; depths; deepest or most distant part",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 45,
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "pinyin_base": "yǒu",
+      "chars": [
+        {
+          "char": "有",
+          "pinyin": "yǒu",
+          "pinyin_base": "yǒu",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 66.4,
+      "end": 66.775,
+      "segment_id": 9,
+      "sentence_zh": "白云深处有人家。",
+      "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hữu",
+      "meaning_vi": "có",
+      "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 46,
+      "hanzi": "人家",
+      "pinyin": "rén jiā",
+      "pinyin_base": "rén jiā",
+      "chars": [
+        {
+          "char": "人",
+          "pinyin": "rén",
+          "pinyin_base": "rén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "家",
+          "pinyin": "jiā",
+          "pinyin_base": "jiā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 66.775,
+      "end": 67.525,
+      "segment_id": 9,
+      "sentence_zh": "白云深处有人家。",
+      "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhân gia",
+      "meaning_vi": "người ta, người khác; (tự xưng, nũng nịu) người ta, tôi",
+      "meaning_en": "household; dwelling; family; sb else's house; household business; house of woman's husband-to-be; CL:戶|户[hu4],家[jia1]",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 47,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 67.525,
+      "end": 67.9,
+      "segment_id": 9,
+      "sentence_zh": "白云深处有人家。",
+      "sentence_vi": "Nơi sâu trong mây trắng có nhà người ở.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 48,
+      "hanzi": "停车",
+      "pinyin": "tíng chē",
+      "pinyin_base": "tíng chē",
+      "chars": [
+        {
+          "char": "停",
+          "pinyin": "tíng",
+          "pinyin_base": "tíng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "车",
+          "pinyin": "chē",
+          "pinyin_base": "chē",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 68.2,
+      "end": 69.125,
+      "segment_id": 10,
+      "sentence_zh": "停车坐爱枫林晚，",
+      "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đình xa",
+      "meaning_vi": "dừng xe, đỗ xe",
+      "meaning_en": "to pull up (stop one's vehicle); to park; (of a machine) to stop working; to stall",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 49,
+      "hanzi": "坐爱",
+      "pinyin": "zuò ài",
+      "pinyin_base": "zuò ài",
+      "chars": [
+        {
+          "char": "坐",
+          "pinyin": "zuò",
+          "pinyin_base": "zuò",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "爱",
+          "pinyin": "ài",
+          "pinyin_base": "ài",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 69.125,
+      "end": 70.05,
+      "segment_id": 10,
+      "sentence_zh": "停车坐爱枫林晚，",
+      "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tọa ái",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 50,
+      "hanzi": "枫林晚",
+      "pinyin": "fēng lín wǎn",
+      "pinyin_base": "fēng lín wǎn",
+      "chars": [
+        {
+          "char": "枫",
+          "pinyin": "fēng",
+          "pinyin_base": "fēng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "林",
+          "pinyin": "lín",
+          "pinyin_base": "lín",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "晚",
+          "pinyin": "wǎn",
+          "pinyin_base": "wǎn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 70.05,
+      "end": 71.438,
+      "segment_id": 10,
+      "sentence_zh": "停车坐爱枫林晚，",
+      "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "? lâm vãn",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 51,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 71.438,
+      "end": 71.9,
+      "segment_id": 10,
+      "sentence_zh": "停车坐爱枫林晚，",
+      "sentence_vi": "Dừng xe vì yêu rừng phong lúc chiều tà,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 52,
+      "hanzi": "霜叶",
+      "pinyin": "shuāng yè",
+      "pinyin_base": "shuāng yè",
+      "chars": [
+        {
+          "char": "霜",
+          "pinyin": "shuāng",
+          "pinyin_base": "shuāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "叶",
+          "pinyin": "yè",
+          "pinyin_base": "yè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 72.2,
+      "end": 73.2,
+      "segment_id": 11,
+      "sentence_zh": "霜叶红于二月花。",
+      "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "sương diệp",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 53,
+      "hanzi": "红于",
+      "pinyin": "hóng yú",
+      "pinyin_base": "hóng yú",
+      "chars": [
+        {
+          "char": "红",
+          "pinyin": "hóng",
+          "pinyin_base": "hóng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "于",
+          "pinyin": "yú",
+          "pinyin_base": "yú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 73.2,
+      "end": 74.2,
+      "segment_id": 11,
+      "sentence_zh": "霜叶红于二月花。",
+      "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hồng vu",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 54,
+      "hanzi": "二月",
+      "pinyin": "èr yuè",
+      "pinyin_base": "èr yuè",
+      "chars": [
+        {
+          "char": "二",
+          "pinyin": "èr",
+          "pinyin_base": "èr",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "月",
+          "pinyin": "yuè",
+          "pinyin_base": "yuè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 74.2,
+      "end": 75.2,
+      "segment_id": 11,
+      "sentence_zh": "霜叶红于二月花。",
+      "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhị nguyệt",
+      "meaning_vi": "tháng Hai; tháng hai (của năm âm lịch)",
+      "meaning_en": "February; second month (of the lunar year)",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 55,
+      "hanzi": "花",
+      "pinyin": "huā",
+      "pinyin_base": "huā",
+      "chars": [
+        {
+          "char": "花",
+          "pinyin": "huā",
+          "pinyin_base": "huā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 75.2,
+      "end": 75.7,
+      "segment_id": 11,
+      "sentence_zh": "霜叶红于二月花。",
+      "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hoa",
+      "meaning_vi": "hoa, tiêu (tiền)",
+      "meaning_en": "flower; blossom; CL:朵[duo3],支[zhi1],束[shu4],把[ba3],盆[pen2],簇[cu4]; fancy pattern; florid; to spend (money, time); (coll.) lecherous; lustful",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 56,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 75.7,
+      "end": 76.2,
+      "segment_id": 11,
       "sentence_zh": "霜叶红于二月花。",
       "sentence_vi": "Lá nhuốm sương còn đỏ hơn hoa tháng hai.",
       "is_punct": true,

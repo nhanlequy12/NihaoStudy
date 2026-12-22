@@ -28,7 +28,7 @@
   "translation_engine": "Helsinki-NLP/opus-mt-zh-vi (Apache-2.0)",
   "subtitle_mode": "full",
   "created_at": "2026-12-18T08:57:52+00:00",
-  "updated_at": "2026-12-18T08:57:52+00:00",
+  "updated_at": "2026-12-22T03:26:27+00:00",
   "stats": {
     "total_words": 21,
     "total_segments": 4,
@@ -274,8 +274,8 @@
       "start": 0.0,
       "end": 0.0,
       "zh": "今天晚上才开始复习",
-      "pinyin": "jīn tiān wǎn shàng cái kāi shǐ fù xí",
-      "pinyin_base": "jīn tiān wǎn shàng cái kāi shǐ fù xí",
+      "pinyin": "jīn tiān wǎn shang cái kāi shǐ fù xí",
+      "pinyin_base": "jīn tiān wǎn shang cái kāi shǐ fù xí",
       "vi": "Tối hôm nay mới bắt đầu ôn bài",
       "confidence": 1.0,
       "low_confidence": false,
@@ -346,8 +346,8 @@
         {
           "index": 6,
           "hanzi": "晚上",
-          "pinyin": "wǎn shàng",
-          "pinyin_base": "wǎn shàng",
+          "pinyin": "wǎn shang",
+          "pinyin_base": "wǎn shang",
           "chars": [
             {
               "char": "晚",
@@ -359,10 +359,10 @@
             },
             {
               "char": "上",
-              "pinyin": "shàng",
-              "pinyin_base": "shàng",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "shang",
+              "pinyin_base": "shang",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -1197,8 +1197,8 @@
     {
       "index": 6,
       "hanzi": "晚上",
-      "pinyin": "wǎn shàng",
-      "pinyin_base": "wǎn shàng",
+      "pinyin": "wǎn shang",
+      "pinyin_base": "wǎn shang",
       "chars": [
         {
           "char": "晚",
@@ -1210,10 +1210,10 @@
         },
         {
           "char": "上",
-          "pinyin": "shàng",
-          "pinyin_base": "shàng",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "shang",
+          "pinyin_base": "shang",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],

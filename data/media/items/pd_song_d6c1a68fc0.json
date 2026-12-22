@@ -23,42 +23,40 @@
   "media_filename": "",
   "image_width": 0,
   "image_height": 0,
-  "duration": 57.0,
-  "asr_engine": "public_domain_lyrics",
+  "duration": 57.1,
+  "asr_engine": "video-captions",
   "translation_engine": "nihao-authored",
   "subtitle_mode": "full",
-  "created_at": "2026-12-20T09:18:51+00:00",
-  "updated_at": "2026-12-20T09:18:51+00:00",
+  "created_at": "2026-12-22T03:15:56+00:00",
+  "updated_at": "2026-12-22T03:27:28+00:00",
   "stats": {
-    "total_words": 14,
-    "total_segments": 4,
-    "low_confidence_words": 14,
-    "low_confidence_segments": 4,
+    "total_words": 42,
+    "total_segments": 12,
+    "low_confidence_words": 0,
+    "low_confidence_segments": 0,
     "pinyin_engine": "pypinyin+g2pW",
     "hsk_estimate": {
       "estimated_level": 6,
       "coverage": 0.286,
       "distribution": {
-        "1": 2,
-        "5": 1,
-        "7": 1
+        "1": 6,
+        "5": 3,
+        "7": 3
       }
     }
   },
   "segments": [
     {
       "id": 0,
-      "start": 4.56,
-      "end": 16.03,
+      "start": 7.0,
+      "end": 11.0,
       "zh": "清明时节雨纷纷，",
       "pinyin": "qīng míng shí jié yǔ fēn fēn",
       "pinyin_base": "qīng míng shí jié yǔ fēn fēn",
       "vi": "Tiết Thanh minh mưa rơi lất phất,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "4 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -84,17 +82,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 4.56,
-          "end": 7.428,
+          "start": 7.0,
+          "end": 8.0,
           "segment_id": 0,
           "sentence_zh": "清明时节雨纷纷，",
           "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "thanh minh",
           "meaning_vi": "Thanh Minh, tiết thứ 5 trong 24 tiết khí 二十四节气, 5-19 tháng Tư; Lễ Hội Thanh Minh hoặc Tết Thanh Minh (đầu tháng Tư); trong sáng và sáng suốt; tỉnh táo và điềm tĩnh; (về chính phủ hoặc quản lý) có trật tự tốt",
           "meaning_en": "clear and bright; sober and calm; (of a government or administration) well ordered",
@@ -124,17 +120,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 7.428,
-          "end": 10.295,
+          "start": 8.0,
+          "end": 9.0,
           "segment_id": 0,
           "sentence_zh": "清明时节雨纷纷，",
           "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "thời tiết",
           "meaning_vi": "mùa, tiết; lúc, thời điểm",
           "meaning_en": "season; time",
@@ -156,17 +150,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 10.295,
-          "end": 11.729,
+          "start": 9.0,
+          "end": 9.5,
           "segment_id": 0,
           "sentence_zh": "清明时节雨纷纷，",
           "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "vũ",
           "meaning_vi": "mưa",
           "meaning_en": "rain; CL:陣|阵[zhen4],場|场[chang2]",
@@ -196,17 +188,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 11.729,
-          "end": 14.596,
+          "start": 9.5,
+          "end": 10.5,
           "segment_id": 0,
           "sentence_zh": "清明时节雨纷纷，",
           "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "phân phân",
           "meaning_vi": "đua nhau, nối tiếp nhau (nhiều người)",
           "meaning_en": "one after another; in succession; one by one; continuously; diverse; in profusion; numerous and confused; pell-mell",
@@ -219,8 +209,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 14.596,
-          "end": 16.03,
+          "start": 10.5,
+          "end": 11.0,
           "segment_id": 0,
           "sentence_zh": "清明时节雨纷纷，",
           "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
@@ -238,17 +228,15 @@
     },
     {
       "id": 1,
-      "start": 16.53,
-      "end": 28.0,
+      "start": 11.4,
+      "end": 15.4,
       "zh": "路上行人欲断魂。",
       "pinyin": "lù shàng xíng rén yù duàn hún",
       "pinyin_base": "lù shàng xíng rén yù duàn hún",
       "vi": "Người đi đường buồn như mất hồn.",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "3 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -290,17 +278,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 16.53,
-          "end": 22.265,
+          "start": 11.4,
+          "end": 13.4,
           "segment_id": 1,
           "sentence_zh": "路上行人欲断魂。",
           "sentence_vi": "Người đi đường buồn như mất hồn.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "lộ thượng hành nhân",
           "meaning_vi": "",
           "meaning_en": "",
@@ -322,17 +308,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 22.265,
-          "end": 23.699,
+          "start": 13.4,
+          "end": 13.9,
           "segment_id": 1,
           "sentence_zh": "路上行人欲断魂。",
           "sentence_vi": "Người đi đường buồn như mất hồn.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "dục",
           "meaning_vi": "khao khát; thèm muốn; đam mê; dục vọng; tham lam",
           "meaning_en": "desire; appetite; passion; lust; greed",
@@ -362,17 +346,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 23.699,
-          "end": 26.566,
+          "start": 13.9,
+          "end": 14.9,
           "segment_id": 1,
           "sentence_zh": "路上行人欲断魂。",
           "sentence_vi": "Người đi đường buồn như mất hồn.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đoạn hồn",
           "meaning_vi": "",
           "meaning_en": "",
@@ -385,8 +367,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 26.566,
-          "end": 28.0,
+          "start": 14.9,
+          "end": 15.4,
           "segment_id": 1,
           "sentence_zh": "路上行人欲断魂。",
           "sentence_vi": "Người đi đường buồn như mất hồn.",
@@ -404,17 +386,15 @@
     },
     {
       "id": 2,
-      "start": 28.5,
-      "end": 39.97,
+      "start": 15.7,
+      "end": 19.5,
       "zh": "借问酒家何处有，",
       "pinyin": "jiè wèn jiǔ jiā hé chù yǒu",
       "pinyin_base": "jiè wèn jiǔ jiā hé chù yǒu",
       "vi": "Thử hỏi quán rượu ở nơi đâu,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "4 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -440,17 +420,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 28.5,
-          "end": 31.367,
+          "start": 15.7,
+          "end": 16.65,
           "segment_id": 2,
           "sentence_zh": "借问酒家何处有，",
           "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tá vấn",
           "meaning_vi": "(kính ngữ) Cho tôi hỏi?",
           "meaning_en": "(honorific) May I ask?",
@@ -480,17 +458,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 31.367,
-          "end": 34.235,
+          "start": 16.65,
+          "end": 17.6,
           "segment_id": 2,
           "sentence_zh": "借问酒家何处有，",
           "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tửu gia",
           "meaning_vi": "nhà hàng; người phục vụ rượu; (cũ) quán rượu; tửu quán",
           "meaning_en": "restaurant; bartender; (old) wineshop; tavern",
@@ -520,17 +496,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 34.235,
-          "end": 37.102,
+          "start": 17.6,
+          "end": 18.55,
           "segment_id": 2,
           "sentence_zh": "借问酒家何处有，",
           "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hà xứ",
           "meaning_vi": "từ đâu; ở đâu",
           "meaning_en": "whence; where",
@@ -552,17 +526,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 37.102,
-          "end": 38.536,
+          "start": 18.55,
+          "end": 19.025,
           "segment_id": 2,
           "sentence_zh": "借问酒家何处有，",
           "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hữu",
           "meaning_vi": "có",
           "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
@@ -575,8 +547,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 38.536,
-          "end": 39.97,
+          "start": 19.025,
+          "end": 19.5,
           "segment_id": 2,
           "sentence_zh": "借问酒家何处有，",
           "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
@@ -594,17 +566,15 @@
     },
     {
       "id": 3,
-      "start": 40.47,
-      "end": 51.94,
+      "start": 19.8,
+      "end": 23.5,
       "zh": "牧童遥指杏花村。",
       "pinyin": "mù tóng yáo zhǐ xìng huā cūn",
       "pinyin_base": "mù tóng yáo zhǐ xìng huā cūn",
       "vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "3 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -630,17 +600,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 40.47,
-          "end": 43.337,
+          "start": 19.8,
+          "end": 20.725,
           "segment_id": 3,
           "sentence_zh": "牧童遥指杏花村。",
           "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "mục đồng",
           "meaning_vi": "cậu bé chăn cừu",
           "meaning_en": "shepherd boy",
@@ -670,17 +638,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 43.337,
-          "end": 46.205,
+          "start": 20.725,
+          "end": 21.65,
           "segment_id": 3,
           "sentence_zh": "牧童遥指杏花村。",
           "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "dao chỉ",
           "meaning_vi": "",
           "meaning_en": "",
@@ -718,17 +684,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 46.205,
-          "end": 50.506,
+          "start": 21.65,
+          "end": 23.038,
           "segment_id": 3,
           "sentence_zh": "牧童遥指杏花村。",
           "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.43s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "? hoa thôn",
           "meaning_vi": "làng có cây mơ nở hoa, nơi có thể tìm thấy quán rượu (nói về bài thơ Thanh Minh 清明 của Đỗ Mục 杜牧[Du4 Mu4])",
           "meaning_en": "village of blossoming apricot trees where one can find a wineshop (reference to the famous poem 清明 by 杜牧[Du4 Mu4])",
@@ -741,9 +705,1361 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 50.506,
-          "end": 51.94,
+          "start": 23.038,
+          "end": 23.5,
           "segment_id": 3,
+          "sentence_zh": "牧童遥指杏花村。",
+          "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 24.1,
+      "end": 27.7,
+      "zh": "清明时节雨纷纷，",
+      "pinyin": "qīng míng shí jié yǔ fēn fēn",
+      "pinyin_base": "qīng míng shí jié yǔ fēn fēn",
+      "vi": "Tiết Thanh minh mưa rơi lất phất,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 18,
+          "hanzi": "清明",
+          "pinyin": "qīng míng",
+          "pinyin_base": "qīng míng",
+          "chars": [
+            {
+              "char": "清",
+              "pinyin": "qīng",
+              "pinyin_base": "qīng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "明",
+              "pinyin": "míng",
+              "pinyin_base": "míng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 24.1,
+          "end": 25.0,
+          "segment_id": 4,
+          "sentence_zh": "清明时节雨纷纷，",
+          "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thanh minh",
+          "meaning_vi": "Thanh Minh, tiết thứ 5 trong 24 tiết khí 二十四节气, 5-19 tháng Tư; Lễ Hội Thanh Minh hoặc Tết Thanh Minh (đầu tháng Tư); trong sáng và sáng suốt; tỉnh táo và điềm tĩnh; (về chính phủ hoặc quản lý) có trật tự tốt",
+          "meaning_en": "clear and bright; sober and calm; (of a government or administration) well ordered",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 19,
+          "hanzi": "时节",
+          "pinyin": "shí jié",
+          "pinyin_base": "shí jié",
+          "chars": [
+            {
+              "char": "时",
+              "pinyin": "shí",
+              "pinyin_base": "shí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "节",
+              "pinyin": "jié",
+              "pinyin_base": "jié",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 25.0,
+          "end": 25.9,
+          "segment_id": 4,
+          "sentence_zh": "清明时节雨纷纷，",
+          "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thời tiết",
+          "meaning_vi": "mùa, tiết; lúc, thời điểm",
+          "meaning_en": "season; time",
+          "hsk_level": 7,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 20,
+          "hanzi": "雨",
+          "pinyin": "yǔ",
+          "pinyin_base": "yǔ",
+          "chars": [
+            {
+              "char": "雨",
+              "pinyin": "yǔ",
+              "pinyin_base": "yǔ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 25.9,
+          "end": 26.35,
+          "segment_id": 4,
+          "sentence_zh": "清明时节雨纷纷，",
+          "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "vũ",
+          "meaning_vi": "mưa",
+          "meaning_en": "rain; CL:陣|阵[zhen4],場|场[chang2]",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 21,
+          "hanzi": "纷纷",
+          "pinyin": "fēn fēn",
+          "pinyin_base": "fēn fēn",
+          "chars": [
+            {
+              "char": "纷",
+              "pinyin": "fēn",
+              "pinyin_base": "fēn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "纷",
+              "pinyin": "fēn",
+              "pinyin_base": "fēn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 26.35,
+          "end": 27.25,
+          "segment_id": 4,
+          "sentence_zh": "清明时节雨纷纷，",
+          "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "phân phân",
+          "meaning_vi": "đua nhau, nối tiếp nhau (nhiều người)",
+          "meaning_en": "one after another; in succession; one by one; continuously; diverse; in profusion; numerous and confused; pell-mell",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 22,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 27.25,
+          "end": 27.7,
+          "segment_id": 4,
+          "sentence_zh": "清明时节雨纷纷，",
+          "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 28.3,
+      "end": 32.0,
+      "zh": "路上行人欲断魂。",
+      "pinyin": "lù shàng xíng rén yù duàn hún",
+      "pinyin_base": "lù shàng xíng rén yù duàn hún",
+      "vi": "Người đi đường buồn như mất hồn.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 23,
+          "hanzi": "路上行人",
+          "pinyin": "lù shàng xíng rén",
+          "pinyin_base": "lù shàng xíng rén",
+          "chars": [
+            {
+              "char": "路",
+              "pinyin": "lù",
+              "pinyin_base": "lù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "行",
+              "pinyin": "xíng",
+              "pinyin_base": "xíng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "人",
+              "pinyin": "rén",
+              "pinyin_base": "rén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 28.3,
+          "end": 30.15,
+          "segment_id": 5,
+          "sentence_zh": "路上行人欲断魂。",
+          "sentence_vi": "Người đi đường buồn như mất hồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "lộ thượng hành nhân",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 24,
+          "hanzi": "欲",
+          "pinyin": "yù",
+          "pinyin_base": "yù",
+          "chars": [
+            {
+              "char": "欲",
+              "pinyin": "yù",
+              "pinyin_base": "yù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 30.15,
+          "end": 30.612,
+          "segment_id": 5,
+          "sentence_zh": "路上行人欲断魂。",
+          "sentence_vi": "Người đi đường buồn như mất hồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "dục",
+          "meaning_vi": "khao khát; thèm muốn; đam mê; dục vọng; tham lam",
+          "meaning_en": "desire; appetite; passion; lust; greed",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 25,
+          "hanzi": "断魂",
+          "pinyin": "duàn hún",
+          "pinyin_base": "duàn hún",
+          "chars": [
+            {
+              "char": "断",
+              "pinyin": "duàn",
+              "pinyin_base": "duàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "魂",
+              "pinyin": "hún",
+              "pinyin_base": "hún",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 30.612,
+          "end": 31.537,
+          "segment_id": 5,
+          "sentence_zh": "路上行人欲断魂。",
+          "sentence_vi": "Người đi đường buồn như mất hồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đoạn hồn",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 26,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 31.537,
+          "end": 32.0,
+          "segment_id": 5,
+          "sentence_zh": "路上行人欲断魂。",
+          "sentence_vi": "Người đi đường buồn như mất hồn.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 32.5,
+      "end": 36.2,
+      "zh": "借问酒家何处有，",
+      "pinyin": "jiè wèn jiǔ jiā hé chù yǒu",
+      "pinyin_base": "jiè wèn jiǔ jiā hé chù yǒu",
+      "vi": "Thử hỏi quán rượu ở nơi đâu,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 27,
+          "hanzi": "借问",
+          "pinyin": "jiè wèn",
+          "pinyin_base": "jiè wèn",
+          "chars": [
+            {
+              "char": "借",
+              "pinyin": "jiè",
+              "pinyin_base": "jiè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "问",
+              "pinyin": "wèn",
+              "pinyin_base": "wèn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 32.5,
+          "end": 33.425,
+          "segment_id": 6,
+          "sentence_zh": "借问酒家何处有，",
+          "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tá vấn",
+          "meaning_vi": "(kính ngữ) Cho tôi hỏi?",
+          "meaning_en": "(honorific) May I ask?",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 28,
+          "hanzi": "酒家",
+          "pinyin": "jiǔ jiā",
+          "pinyin_base": "jiǔ jiā",
+          "chars": [
+            {
+              "char": "酒",
+              "pinyin": "jiǔ",
+              "pinyin_base": "jiǔ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "家",
+              "pinyin": "jiā",
+              "pinyin_base": "jiā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 33.425,
+          "end": 34.35,
+          "segment_id": 6,
+          "sentence_zh": "借问酒家何处有，",
+          "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tửu gia",
+          "meaning_vi": "nhà hàng; người phục vụ rượu; (cũ) quán rượu; tửu quán",
+          "meaning_en": "restaurant; bartender; (old) wineshop; tavern",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 29,
+          "hanzi": "何处",
+          "pinyin": "hé chù",
+          "pinyin_base": "hé chù",
+          "chars": [
+            {
+              "char": "何",
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "处",
+              "pinyin": "chù",
+              "pinyin_base": "chù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 34.35,
+          "end": 35.275,
+          "segment_id": 6,
+          "sentence_zh": "借问酒家何处有，",
+          "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hà xứ",
+          "meaning_vi": "từ đâu; ở đâu",
+          "meaning_en": "whence; where",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 30,
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "pinyin_base": "yǒu",
+          "chars": [
+            {
+              "char": "有",
+              "pinyin": "yǒu",
+              "pinyin_base": "yǒu",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 35.275,
+          "end": 35.737,
+          "segment_id": 6,
+          "sentence_zh": "借问酒家何处有，",
+          "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hữu",
+          "meaning_vi": "có",
+          "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 31,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 35.737,
+          "end": 36.2,
+          "segment_id": 6,
+          "sentence_zh": "借问酒家何处有，",
+          "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 36.5,
+      "end": 39.6,
+      "zh": "牧童遥指杏花村。",
+      "pinyin": "mù tóng yáo zhǐ xìng huā cūn",
+      "pinyin_base": "mù tóng yáo zhǐ xìng huā cūn",
+      "vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 32,
+          "hanzi": "牧童",
+          "pinyin": "mù tóng",
+          "pinyin_base": "mù tóng",
+          "chars": [
+            {
+              "char": "牧",
+              "pinyin": "mù",
+              "pinyin_base": "mù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "童",
+              "pinyin": "tóng",
+              "pinyin_base": "tóng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 36.5,
+          "end": 37.275,
+          "segment_id": 7,
+          "sentence_zh": "牧童遥指杏花村。",
+          "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mục đồng",
+          "meaning_vi": "cậu bé chăn cừu",
+          "meaning_en": "shepherd boy",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 33,
+          "hanzi": "遥指",
+          "pinyin": "yáo zhǐ",
+          "pinyin_base": "yáo zhǐ",
+          "chars": [
+            {
+              "char": "遥",
+              "pinyin": "yáo",
+              "pinyin_base": "yáo",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "指",
+              "pinyin": "zhǐ",
+              "pinyin_base": "zhǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 37.275,
+          "end": 38.05,
+          "segment_id": 7,
+          "sentence_zh": "牧童遥指杏花村。",
+          "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "dao chỉ",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 34,
+          "hanzi": "杏花村",
+          "pinyin": "xìng huā cūn",
+          "pinyin_base": "xìng huā cūn",
+          "chars": [
+            {
+              "char": "杏",
+              "pinyin": "xìng",
+              "pinyin_base": "xìng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "花",
+              "pinyin": "huā",
+              "pinyin_base": "huā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "村",
+              "pinyin": "cūn",
+              "pinyin_base": "cūn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 38.05,
+          "end": 39.212,
+          "segment_id": 7,
+          "sentence_zh": "牧童遥指杏花村。",
+          "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "? hoa thôn",
+          "meaning_vi": "làng có cây mơ nở hoa, nơi có thể tìm thấy quán rượu (nói về bài thơ Thanh Minh 清明 của Đỗ Mục 杜牧[Du4 Mu4])",
+          "meaning_en": "village of blossoming apricot trees where one can find a wineshop (reference to the famous poem 清明 by 杜牧[Du4 Mu4])",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 35,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 39.212,
+          "end": 39.6,
+          "segment_id": 7,
+          "sentence_zh": "牧童遥指杏花村。",
+          "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 39.9,
+      "end": 44.5,
+      "zh": "清明时节雨纷纷，",
+      "pinyin": "qīng míng shí jié yǔ fēn fēn",
+      "pinyin_base": "qīng míng shí jié yǔ fēn fēn",
+      "vi": "Tiết Thanh minh mưa rơi lất phất,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 36,
+          "hanzi": "清明",
+          "pinyin": "qīng míng",
+          "pinyin_base": "qīng míng",
+          "chars": [
+            {
+              "char": "清",
+              "pinyin": "qīng",
+              "pinyin_base": "qīng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "明",
+              "pinyin": "míng",
+              "pinyin_base": "míng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 39.9,
+          "end": 41.05,
+          "segment_id": 8,
+          "sentence_zh": "清明时节雨纷纷，",
+          "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thanh minh",
+          "meaning_vi": "Thanh Minh, tiết thứ 5 trong 24 tiết khí 二十四节气, 5-19 tháng Tư; Lễ Hội Thanh Minh hoặc Tết Thanh Minh (đầu tháng Tư); trong sáng và sáng suốt; tỉnh táo và điềm tĩnh; (về chính phủ hoặc quản lý) có trật tự tốt",
+          "meaning_en": "clear and bright; sober and calm; (of a government or administration) well ordered",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 37,
+          "hanzi": "时节",
+          "pinyin": "shí jié",
+          "pinyin_base": "shí jié",
+          "chars": [
+            {
+              "char": "时",
+              "pinyin": "shí",
+              "pinyin_base": "shí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "节",
+              "pinyin": "jié",
+              "pinyin_base": "jié",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 41.05,
+          "end": 42.2,
+          "segment_id": 8,
+          "sentence_zh": "清明时节雨纷纷，",
+          "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thời tiết",
+          "meaning_vi": "mùa, tiết; lúc, thời điểm",
+          "meaning_en": "season; time",
+          "hsk_level": 7,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 38,
+          "hanzi": "雨",
+          "pinyin": "yǔ",
+          "pinyin_base": "yǔ",
+          "chars": [
+            {
+              "char": "雨",
+              "pinyin": "yǔ",
+              "pinyin_base": "yǔ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 42.2,
+          "end": 42.775,
+          "segment_id": 8,
+          "sentence_zh": "清明时节雨纷纷，",
+          "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "vũ",
+          "meaning_vi": "mưa",
+          "meaning_en": "rain; CL:陣|阵[zhen4],場|场[chang2]",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 39,
+          "hanzi": "纷纷",
+          "pinyin": "fēn fēn",
+          "pinyin_base": "fēn fēn",
+          "chars": [
+            {
+              "char": "纷",
+              "pinyin": "fēn",
+              "pinyin_base": "fēn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "纷",
+              "pinyin": "fēn",
+              "pinyin_base": "fēn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 42.775,
+          "end": 43.925,
+          "segment_id": 8,
+          "sentence_zh": "清明时节雨纷纷，",
+          "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "phân phân",
+          "meaning_vi": "đua nhau, nối tiếp nhau (nhiều người)",
+          "meaning_en": "one after another; in succession; one by one; continuously; diverse; in profusion; numerous and confused; pell-mell",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 40,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 43.925,
+          "end": 44.5,
+          "segment_id": 8,
+          "sentence_zh": "清明时节雨纷纷，",
+          "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 44.8,
+      "end": 48.5,
+      "zh": "路上行人欲断魂。",
+      "pinyin": "lù shàng xíng rén yù duàn hún",
+      "pinyin_base": "lù shàng xíng rén yù duàn hún",
+      "vi": "Người đi đường buồn như mất hồn.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 41,
+          "hanzi": "路上行人",
+          "pinyin": "lù shàng xíng rén",
+          "pinyin_base": "lù shàng xíng rén",
+          "chars": [
+            {
+              "char": "路",
+              "pinyin": "lù",
+              "pinyin_base": "lù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "行",
+              "pinyin": "xíng",
+              "pinyin_base": "xíng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "人",
+              "pinyin": "rén",
+              "pinyin_base": "rén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 44.8,
+          "end": 46.65,
+          "segment_id": 9,
+          "sentence_zh": "路上行人欲断魂。",
+          "sentence_vi": "Người đi đường buồn như mất hồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "lộ thượng hành nhân",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 42,
+          "hanzi": "欲",
+          "pinyin": "yù",
+          "pinyin_base": "yù",
+          "chars": [
+            {
+              "char": "欲",
+              "pinyin": "yù",
+              "pinyin_base": "yù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 46.65,
+          "end": 47.112,
+          "segment_id": 9,
+          "sentence_zh": "路上行人欲断魂。",
+          "sentence_vi": "Người đi đường buồn như mất hồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "dục",
+          "meaning_vi": "khao khát; thèm muốn; đam mê; dục vọng; tham lam",
+          "meaning_en": "desire; appetite; passion; lust; greed",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 43,
+          "hanzi": "断魂",
+          "pinyin": "duàn hún",
+          "pinyin_base": "duàn hún",
+          "chars": [
+            {
+              "char": "断",
+              "pinyin": "duàn",
+              "pinyin_base": "duàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "魂",
+              "pinyin": "hún",
+              "pinyin_base": "hún",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 47.112,
+          "end": 48.037,
+          "segment_id": 9,
+          "sentence_zh": "路上行人欲断魂。",
+          "sentence_vi": "Người đi đường buồn như mất hồn.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đoạn hồn",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 44,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 48.037,
+          "end": 48.5,
+          "segment_id": 9,
+          "sentence_zh": "路上行人欲断魂。",
+          "sentence_vi": "Người đi đường buồn như mất hồn.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 48.9,
+      "end": 52.9,
+      "zh": "借问酒家何处有，",
+      "pinyin": "jiè wèn jiǔ jiā hé chù yǒu",
+      "pinyin_base": "jiè wèn jiǔ jiā hé chù yǒu",
+      "vi": "Thử hỏi quán rượu ở nơi đâu,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 45,
+          "hanzi": "借问",
+          "pinyin": "jiè wèn",
+          "pinyin_base": "jiè wèn",
+          "chars": [
+            {
+              "char": "借",
+              "pinyin": "jiè",
+              "pinyin_base": "jiè",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "问",
+              "pinyin": "wèn",
+              "pinyin_base": "wèn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 48.9,
+          "end": 49.9,
+          "segment_id": 10,
+          "sentence_zh": "借问酒家何处有，",
+          "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tá vấn",
+          "meaning_vi": "(kính ngữ) Cho tôi hỏi?",
+          "meaning_en": "(honorific) May I ask?",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 46,
+          "hanzi": "酒家",
+          "pinyin": "jiǔ jiā",
+          "pinyin_base": "jiǔ jiā",
+          "chars": [
+            {
+              "char": "酒",
+              "pinyin": "jiǔ",
+              "pinyin_base": "jiǔ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "家",
+              "pinyin": "jiā",
+              "pinyin_base": "jiā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 49.9,
+          "end": 50.9,
+          "segment_id": 10,
+          "sentence_zh": "借问酒家何处有，",
+          "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tửu gia",
+          "meaning_vi": "nhà hàng; người phục vụ rượu; (cũ) quán rượu; tửu quán",
+          "meaning_en": "restaurant; bartender; (old) wineshop; tavern",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 47,
+          "hanzi": "何处",
+          "pinyin": "hé chù",
+          "pinyin_base": "hé chù",
+          "chars": [
+            {
+              "char": "何",
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "处",
+              "pinyin": "chù",
+              "pinyin_base": "chù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 50.9,
+          "end": 51.9,
+          "segment_id": 10,
+          "sentence_zh": "借问酒家何处有，",
+          "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hà xứ",
+          "meaning_vi": "từ đâu; ở đâu",
+          "meaning_en": "whence; where",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 48,
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "pinyin_base": "yǒu",
+          "chars": [
+            {
+              "char": "有",
+              "pinyin": "yǒu",
+              "pinyin_base": "yǒu",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 51.9,
+          "end": 52.4,
+          "segment_id": 10,
+          "sentence_zh": "借问酒家何处有，",
+          "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hữu",
+          "meaning_vi": "có",
+          "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 49,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 52.4,
+          "end": 52.9,
+          "segment_id": 10,
+          "sentence_zh": "借问酒家何处有，",
+          "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 53.2,
+      "end": 57.1,
+      "zh": "牧童遥指杏花村。",
+      "pinyin": "mù tóng yáo zhǐ xìng huā cūn",
+      "pinyin_base": "mù tóng yáo zhǐ xìng huā cūn",
+      "vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 50,
+          "hanzi": "牧童",
+          "pinyin": "mù tóng",
+          "pinyin_base": "mù tóng",
+          "chars": [
+            {
+              "char": "牧",
+              "pinyin": "mù",
+              "pinyin_base": "mù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "童",
+              "pinyin": "tóng",
+              "pinyin_base": "tóng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 53.2,
+          "end": 54.175,
+          "segment_id": 11,
+          "sentence_zh": "牧童遥指杏花村。",
+          "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mục đồng",
+          "meaning_vi": "cậu bé chăn cừu",
+          "meaning_en": "shepherd boy",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 51,
+          "hanzi": "遥指",
+          "pinyin": "yáo zhǐ",
+          "pinyin_base": "yáo zhǐ",
+          "chars": [
+            {
+              "char": "遥",
+              "pinyin": "yáo",
+              "pinyin_base": "yáo",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "指",
+              "pinyin": "zhǐ",
+              "pinyin_base": "zhǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 54.175,
+          "end": 55.15,
+          "segment_id": 11,
+          "sentence_zh": "牧童遥指杏花村。",
+          "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "dao chỉ",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 52,
+          "hanzi": "杏花村",
+          "pinyin": "xìng huā cūn",
+          "pinyin_base": "xìng huā cūn",
+          "chars": [
+            {
+              "char": "杏",
+              "pinyin": "xìng",
+              "pinyin_base": "xìng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "花",
+              "pinyin": "huā",
+              "pinyin_base": "huā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "村",
+              "pinyin": "cūn",
+              "pinyin_base": "cūn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 55.15,
+          "end": 56.613,
+          "segment_id": 11,
+          "sentence_zh": "牧童遥指杏花村。",
+          "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "? hoa thôn",
+          "meaning_vi": "làng có cây mơ nở hoa, nơi có thể tìm thấy quán rượu (nói về bài thơ Thanh Minh 清明 của Đỗ Mục 杜牧[Du4 Mu4])",
+          "meaning_en": "village of blossoming apricot trees where one can find a wineshop (reference to the famous poem 清明 by 杜牧[Du4 Mu4])",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 53,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 56.613,
+          "end": 57.1,
+          "segment_id": 11,
           "sentence_zh": "牧童遥指杏花村。",
           "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
           "is_punct": true,
@@ -783,17 +2099,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 4.56,
-      "end": 7.428,
+      "start": 7.0,
+      "end": 8.0,
       "segment_id": 0,
       "sentence_zh": "清明时节雨纷纷，",
       "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "thanh minh",
       "meaning_vi": "Thanh Minh, tiết thứ 5 trong 24 tiết khí 二十四节气, 5-19 tháng Tư; Lễ Hội Thanh Minh hoặc Tết Thanh Minh (đầu tháng Tư); trong sáng và sáng suốt; tỉnh táo và điềm tĩnh; (về chính phủ hoặc quản lý) có trật tự tốt",
       "meaning_en": "clear and bright; sober and calm; (of a government or administration) well ordered",
@@ -823,17 +2137,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 7.428,
-      "end": 10.295,
+      "start": 8.0,
+      "end": 9.0,
       "segment_id": 0,
       "sentence_zh": "清明时节雨纷纷，",
       "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "thời tiết",
       "meaning_vi": "mùa, tiết; lúc, thời điểm",
       "meaning_en": "season; time",
@@ -855,17 +2167,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 10.295,
-      "end": 11.729,
+      "start": 9.0,
+      "end": 9.5,
       "segment_id": 0,
       "sentence_zh": "清明时节雨纷纷，",
       "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "vũ",
       "meaning_vi": "mưa",
       "meaning_en": "rain; CL:陣|阵[zhen4],場|场[chang2]",
@@ -895,17 +2205,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 11.729,
-      "end": 14.596,
+      "start": 9.5,
+      "end": 10.5,
       "segment_id": 0,
       "sentence_zh": "清明时节雨纷纷，",
       "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "phân phân",
       "meaning_vi": "đua nhau, nối tiếp nhau (nhiều người)",
       "meaning_en": "one after another; in succession; one by one; continuously; diverse; in profusion; numerous and confused; pell-mell",
@@ -918,8 +2226,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 14.596,
-      "end": 16.03,
+      "start": 10.5,
+      "end": 11.0,
       "segment_id": 0,
       "sentence_zh": "清明时节雨纷纷，",
       "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
@@ -972,17 +2280,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 16.53,
-      "end": 22.265,
+      "start": 11.4,
+      "end": 13.4,
       "segment_id": 1,
       "sentence_zh": "路上行人欲断魂。",
       "sentence_vi": "Người đi đường buồn như mất hồn.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "lộ thượng hành nhân",
       "meaning_vi": "",
       "meaning_en": "",
@@ -1004,17 +2310,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 22.265,
-      "end": 23.699,
+      "start": 13.4,
+      "end": 13.9,
       "segment_id": 1,
       "sentence_zh": "路上行人欲断魂。",
       "sentence_vi": "Người đi đường buồn như mất hồn.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "dục",
       "meaning_vi": "khao khát; thèm muốn; đam mê; dục vọng; tham lam",
       "meaning_en": "desire; appetite; passion; lust; greed",
@@ -1044,17 +2348,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 23.699,
-      "end": 26.566,
+      "start": 13.9,
+      "end": 14.9,
       "segment_id": 1,
       "sentence_zh": "路上行人欲断魂。",
       "sentence_vi": "Người đi đường buồn như mất hồn.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đoạn hồn",
       "meaning_vi": "",
       "meaning_en": "",
@@ -1067,8 +2369,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 26.566,
-      "end": 28.0,
+      "start": 14.9,
+      "end": 15.4,
       "segment_id": 1,
       "sentence_zh": "路上行人欲断魂。",
       "sentence_vi": "Người đi đường buồn như mất hồn.",
@@ -1105,17 +2407,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 28.5,
-      "end": 31.367,
+      "start": 15.7,
+      "end": 16.65,
       "segment_id": 2,
       "sentence_zh": "借问酒家何处有，",
       "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tá vấn",
       "meaning_vi": "(kính ngữ) Cho tôi hỏi?",
       "meaning_en": "(honorific) May I ask?",
@@ -1145,17 +2445,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 31.367,
-      "end": 34.235,
+      "start": 16.65,
+      "end": 17.6,
       "segment_id": 2,
       "sentence_zh": "借问酒家何处有，",
       "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tửu gia",
       "meaning_vi": "nhà hàng; người phục vụ rượu; (cũ) quán rượu; tửu quán",
       "meaning_en": "restaurant; bartender; (old) wineshop; tavern",
@@ -1185,17 +2483,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 34.235,
-      "end": 37.102,
+      "start": 17.6,
+      "end": 18.55,
       "segment_id": 2,
       "sentence_zh": "借问酒家何处有，",
       "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hà xứ",
       "meaning_vi": "từ đâu; ở đâu",
       "meaning_en": "whence; where",
@@ -1217,17 +2513,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 37.102,
-      "end": 38.536,
+      "start": 18.55,
+      "end": 19.025,
       "segment_id": 2,
       "sentence_zh": "借问酒家何处有，",
       "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hữu",
       "meaning_vi": "có",
       "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
@@ -1240,8 +2534,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 38.536,
-      "end": 39.97,
+      "start": 19.025,
+      "end": 19.5,
       "segment_id": 2,
       "sentence_zh": "借问酒家何处有，",
       "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
@@ -1278,17 +2572,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 40.47,
-      "end": 43.337,
+      "start": 19.8,
+      "end": 20.725,
       "segment_id": 3,
       "sentence_zh": "牧童遥指杏花村。",
       "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "mục đồng",
       "meaning_vi": "cậu bé chăn cừu",
       "meaning_en": "shepherd boy",
@@ -1318,17 +2610,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 43.337,
-      "end": 46.205,
+      "start": 20.725,
+      "end": 21.65,
       "segment_id": 3,
       "sentence_zh": "牧童遥指杏花村。",
       "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "dao chỉ",
       "meaning_vi": "",
       "meaning_en": "",
@@ -1366,17 +2656,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 46.205,
-      "end": 50.506,
+      "start": 21.65,
+      "end": 23.038,
       "segment_id": 3,
       "sentence_zh": "牧童遥指杏花村。",
       "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.43s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "? hoa thôn",
       "meaning_vi": "làng có cây mơ nở hoa, nơi có thể tìm thấy quán rượu (nói về bài thơ Thanh Minh 清明 của Đỗ Mục 杜牧[Du4 Mu4])",
       "meaning_en": "village of blossoming apricot trees where one can find a wineshop (reference to the famous poem 清明 by 杜牧[Du4 Mu4])",
@@ -1389,9 +2677,1241 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 50.506,
-      "end": 51.94,
+      "start": 23.038,
+      "end": 23.5,
       "segment_id": 3,
+      "sentence_zh": "牧童遥指杏花村。",
+      "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 18,
+      "hanzi": "清明",
+      "pinyin": "qīng míng",
+      "pinyin_base": "qīng míng",
+      "chars": [
+        {
+          "char": "清",
+          "pinyin": "qīng",
+          "pinyin_base": "qīng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "明",
+          "pinyin": "míng",
+          "pinyin_base": "míng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 24.1,
+      "end": 25.0,
+      "segment_id": 4,
+      "sentence_zh": "清明时节雨纷纷，",
+      "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thanh minh",
+      "meaning_vi": "Thanh Minh, tiết thứ 5 trong 24 tiết khí 二十四节气, 5-19 tháng Tư; Lễ Hội Thanh Minh hoặc Tết Thanh Minh (đầu tháng Tư); trong sáng và sáng suốt; tỉnh táo và điềm tĩnh; (về chính phủ hoặc quản lý) có trật tự tốt",
+      "meaning_en": "clear and bright; sober and calm; (of a government or administration) well ordered",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 19,
+      "hanzi": "时节",
+      "pinyin": "shí jié",
+      "pinyin_base": "shí jié",
+      "chars": [
+        {
+          "char": "时",
+          "pinyin": "shí",
+          "pinyin_base": "shí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "节",
+          "pinyin": "jié",
+          "pinyin_base": "jié",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 25.0,
+      "end": 25.9,
+      "segment_id": 4,
+      "sentence_zh": "清明时节雨纷纷，",
+      "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thời tiết",
+      "meaning_vi": "mùa, tiết; lúc, thời điểm",
+      "meaning_en": "season; time",
+      "hsk_level": 7,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 20,
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "pinyin_base": "yǔ",
+      "chars": [
+        {
+          "char": "雨",
+          "pinyin": "yǔ",
+          "pinyin_base": "yǔ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 25.9,
+      "end": 26.35,
+      "segment_id": 4,
+      "sentence_zh": "清明时节雨纷纷，",
+      "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "vũ",
+      "meaning_vi": "mưa",
+      "meaning_en": "rain; CL:陣|阵[zhen4],場|场[chang2]",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 21,
+      "hanzi": "纷纷",
+      "pinyin": "fēn fēn",
+      "pinyin_base": "fēn fēn",
+      "chars": [
+        {
+          "char": "纷",
+          "pinyin": "fēn",
+          "pinyin_base": "fēn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "纷",
+          "pinyin": "fēn",
+          "pinyin_base": "fēn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 26.35,
+      "end": 27.25,
+      "segment_id": 4,
+      "sentence_zh": "清明时节雨纷纷，",
+      "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "phân phân",
+      "meaning_vi": "đua nhau, nối tiếp nhau (nhiều người)",
+      "meaning_en": "one after another; in succession; one by one; continuously; diverse; in profusion; numerous and confused; pell-mell",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 22,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 27.25,
+      "end": 27.7,
+      "segment_id": 4,
+      "sentence_zh": "清明时节雨纷纷，",
+      "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 23,
+      "hanzi": "路上行人",
+      "pinyin": "lù shàng xíng rén",
+      "pinyin_base": "lù shàng xíng rén",
+      "chars": [
+        {
+          "char": "路",
+          "pinyin": "lù",
+          "pinyin_base": "lù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "行",
+          "pinyin": "xíng",
+          "pinyin_base": "xíng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "人",
+          "pinyin": "rén",
+          "pinyin_base": "rén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 28.3,
+      "end": 30.15,
+      "segment_id": 5,
+      "sentence_zh": "路上行人欲断魂。",
+      "sentence_vi": "Người đi đường buồn như mất hồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "lộ thượng hành nhân",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 24,
+      "hanzi": "欲",
+      "pinyin": "yù",
+      "pinyin_base": "yù",
+      "chars": [
+        {
+          "char": "欲",
+          "pinyin": "yù",
+          "pinyin_base": "yù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 30.15,
+      "end": 30.612,
+      "segment_id": 5,
+      "sentence_zh": "路上行人欲断魂。",
+      "sentence_vi": "Người đi đường buồn như mất hồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "dục",
+      "meaning_vi": "khao khát; thèm muốn; đam mê; dục vọng; tham lam",
+      "meaning_en": "desire; appetite; passion; lust; greed",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 25,
+      "hanzi": "断魂",
+      "pinyin": "duàn hún",
+      "pinyin_base": "duàn hún",
+      "chars": [
+        {
+          "char": "断",
+          "pinyin": "duàn",
+          "pinyin_base": "duàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "魂",
+          "pinyin": "hún",
+          "pinyin_base": "hún",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 30.612,
+      "end": 31.537,
+      "segment_id": 5,
+      "sentence_zh": "路上行人欲断魂。",
+      "sentence_vi": "Người đi đường buồn như mất hồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đoạn hồn",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 26,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 31.537,
+      "end": 32.0,
+      "segment_id": 5,
+      "sentence_zh": "路上行人欲断魂。",
+      "sentence_vi": "Người đi đường buồn như mất hồn.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 27,
+      "hanzi": "借问",
+      "pinyin": "jiè wèn",
+      "pinyin_base": "jiè wèn",
+      "chars": [
+        {
+          "char": "借",
+          "pinyin": "jiè",
+          "pinyin_base": "jiè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "问",
+          "pinyin": "wèn",
+          "pinyin_base": "wèn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 32.5,
+      "end": 33.425,
+      "segment_id": 6,
+      "sentence_zh": "借问酒家何处有，",
+      "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tá vấn",
+      "meaning_vi": "(kính ngữ) Cho tôi hỏi?",
+      "meaning_en": "(honorific) May I ask?",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 28,
+      "hanzi": "酒家",
+      "pinyin": "jiǔ jiā",
+      "pinyin_base": "jiǔ jiā",
+      "chars": [
+        {
+          "char": "酒",
+          "pinyin": "jiǔ",
+          "pinyin_base": "jiǔ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "家",
+          "pinyin": "jiā",
+          "pinyin_base": "jiā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 33.425,
+      "end": 34.35,
+      "segment_id": 6,
+      "sentence_zh": "借问酒家何处有，",
+      "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tửu gia",
+      "meaning_vi": "nhà hàng; người phục vụ rượu; (cũ) quán rượu; tửu quán",
+      "meaning_en": "restaurant; bartender; (old) wineshop; tavern",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 29,
+      "hanzi": "何处",
+      "pinyin": "hé chù",
+      "pinyin_base": "hé chù",
+      "chars": [
+        {
+          "char": "何",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "处",
+          "pinyin": "chù",
+          "pinyin_base": "chù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 34.35,
+      "end": 35.275,
+      "segment_id": 6,
+      "sentence_zh": "借问酒家何处有，",
+      "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hà xứ",
+      "meaning_vi": "từ đâu; ở đâu",
+      "meaning_en": "whence; where",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 30,
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "pinyin_base": "yǒu",
+      "chars": [
+        {
+          "char": "有",
+          "pinyin": "yǒu",
+          "pinyin_base": "yǒu",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 35.275,
+      "end": 35.737,
+      "segment_id": 6,
+      "sentence_zh": "借问酒家何处有，",
+      "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hữu",
+      "meaning_vi": "có",
+      "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 31,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 35.737,
+      "end": 36.2,
+      "segment_id": 6,
+      "sentence_zh": "借问酒家何处有，",
+      "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 32,
+      "hanzi": "牧童",
+      "pinyin": "mù tóng",
+      "pinyin_base": "mù tóng",
+      "chars": [
+        {
+          "char": "牧",
+          "pinyin": "mù",
+          "pinyin_base": "mù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "童",
+          "pinyin": "tóng",
+          "pinyin_base": "tóng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 36.5,
+      "end": 37.275,
+      "segment_id": 7,
+      "sentence_zh": "牧童遥指杏花村。",
+      "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mục đồng",
+      "meaning_vi": "cậu bé chăn cừu",
+      "meaning_en": "shepherd boy",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 33,
+      "hanzi": "遥指",
+      "pinyin": "yáo zhǐ",
+      "pinyin_base": "yáo zhǐ",
+      "chars": [
+        {
+          "char": "遥",
+          "pinyin": "yáo",
+          "pinyin_base": "yáo",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "指",
+          "pinyin": "zhǐ",
+          "pinyin_base": "zhǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 37.275,
+      "end": 38.05,
+      "segment_id": 7,
+      "sentence_zh": "牧童遥指杏花村。",
+      "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "dao chỉ",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 34,
+      "hanzi": "杏花村",
+      "pinyin": "xìng huā cūn",
+      "pinyin_base": "xìng huā cūn",
+      "chars": [
+        {
+          "char": "杏",
+          "pinyin": "xìng",
+          "pinyin_base": "xìng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "花",
+          "pinyin": "huā",
+          "pinyin_base": "huā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "村",
+          "pinyin": "cūn",
+          "pinyin_base": "cūn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 38.05,
+      "end": 39.212,
+      "segment_id": 7,
+      "sentence_zh": "牧童遥指杏花村。",
+      "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "? hoa thôn",
+      "meaning_vi": "làng có cây mơ nở hoa, nơi có thể tìm thấy quán rượu (nói về bài thơ Thanh Minh 清明 của Đỗ Mục 杜牧[Du4 Mu4])",
+      "meaning_en": "village of blossoming apricot trees where one can find a wineshop (reference to the famous poem 清明 by 杜牧[Du4 Mu4])",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 35,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 39.212,
+      "end": 39.6,
+      "segment_id": 7,
+      "sentence_zh": "牧童遥指杏花村。",
+      "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 36,
+      "hanzi": "清明",
+      "pinyin": "qīng míng",
+      "pinyin_base": "qīng míng",
+      "chars": [
+        {
+          "char": "清",
+          "pinyin": "qīng",
+          "pinyin_base": "qīng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "明",
+          "pinyin": "míng",
+          "pinyin_base": "míng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 39.9,
+      "end": 41.05,
+      "segment_id": 8,
+      "sentence_zh": "清明时节雨纷纷，",
+      "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thanh minh",
+      "meaning_vi": "Thanh Minh, tiết thứ 5 trong 24 tiết khí 二十四节气, 5-19 tháng Tư; Lễ Hội Thanh Minh hoặc Tết Thanh Minh (đầu tháng Tư); trong sáng và sáng suốt; tỉnh táo và điềm tĩnh; (về chính phủ hoặc quản lý) có trật tự tốt",
+      "meaning_en": "clear and bright; sober and calm; (of a government or administration) well ordered",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 37,
+      "hanzi": "时节",
+      "pinyin": "shí jié",
+      "pinyin_base": "shí jié",
+      "chars": [
+        {
+          "char": "时",
+          "pinyin": "shí",
+          "pinyin_base": "shí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "节",
+          "pinyin": "jié",
+          "pinyin_base": "jié",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 41.05,
+      "end": 42.2,
+      "segment_id": 8,
+      "sentence_zh": "清明时节雨纷纷，",
+      "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thời tiết",
+      "meaning_vi": "mùa, tiết; lúc, thời điểm",
+      "meaning_en": "season; time",
+      "hsk_level": 7,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 38,
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "pinyin_base": "yǔ",
+      "chars": [
+        {
+          "char": "雨",
+          "pinyin": "yǔ",
+          "pinyin_base": "yǔ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 42.2,
+      "end": 42.775,
+      "segment_id": 8,
+      "sentence_zh": "清明时节雨纷纷，",
+      "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "vũ",
+      "meaning_vi": "mưa",
+      "meaning_en": "rain; CL:陣|阵[zhen4],場|场[chang2]",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 39,
+      "hanzi": "纷纷",
+      "pinyin": "fēn fēn",
+      "pinyin_base": "fēn fēn",
+      "chars": [
+        {
+          "char": "纷",
+          "pinyin": "fēn",
+          "pinyin_base": "fēn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "纷",
+          "pinyin": "fēn",
+          "pinyin_base": "fēn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 42.775,
+      "end": 43.925,
+      "segment_id": 8,
+      "sentence_zh": "清明时节雨纷纷，",
+      "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "phân phân",
+      "meaning_vi": "đua nhau, nối tiếp nhau (nhiều người)",
+      "meaning_en": "one after another; in succession; one by one; continuously; diverse; in profusion; numerous and confused; pell-mell",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 40,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 43.925,
+      "end": 44.5,
+      "segment_id": 8,
+      "sentence_zh": "清明时节雨纷纷，",
+      "sentence_vi": "Tiết Thanh minh mưa rơi lất phất,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 41,
+      "hanzi": "路上行人",
+      "pinyin": "lù shàng xíng rén",
+      "pinyin_base": "lù shàng xíng rén",
+      "chars": [
+        {
+          "char": "路",
+          "pinyin": "lù",
+          "pinyin_base": "lù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "行",
+          "pinyin": "xíng",
+          "pinyin_base": "xíng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "人",
+          "pinyin": "rén",
+          "pinyin_base": "rén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 44.8,
+      "end": 46.65,
+      "segment_id": 9,
+      "sentence_zh": "路上行人欲断魂。",
+      "sentence_vi": "Người đi đường buồn như mất hồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "lộ thượng hành nhân",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 42,
+      "hanzi": "欲",
+      "pinyin": "yù",
+      "pinyin_base": "yù",
+      "chars": [
+        {
+          "char": "欲",
+          "pinyin": "yù",
+          "pinyin_base": "yù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 46.65,
+      "end": 47.112,
+      "segment_id": 9,
+      "sentence_zh": "路上行人欲断魂。",
+      "sentence_vi": "Người đi đường buồn như mất hồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "dục",
+      "meaning_vi": "khao khát; thèm muốn; đam mê; dục vọng; tham lam",
+      "meaning_en": "desire; appetite; passion; lust; greed",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 43,
+      "hanzi": "断魂",
+      "pinyin": "duàn hún",
+      "pinyin_base": "duàn hún",
+      "chars": [
+        {
+          "char": "断",
+          "pinyin": "duàn",
+          "pinyin_base": "duàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "魂",
+          "pinyin": "hún",
+          "pinyin_base": "hún",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 47.112,
+      "end": 48.037,
+      "segment_id": 9,
+      "sentence_zh": "路上行人欲断魂。",
+      "sentence_vi": "Người đi đường buồn như mất hồn.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đoạn hồn",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 44,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 48.037,
+      "end": 48.5,
+      "segment_id": 9,
+      "sentence_zh": "路上行人欲断魂。",
+      "sentence_vi": "Người đi đường buồn như mất hồn.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 45,
+      "hanzi": "借问",
+      "pinyin": "jiè wèn",
+      "pinyin_base": "jiè wèn",
+      "chars": [
+        {
+          "char": "借",
+          "pinyin": "jiè",
+          "pinyin_base": "jiè",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "问",
+          "pinyin": "wèn",
+          "pinyin_base": "wèn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 48.9,
+      "end": 49.9,
+      "segment_id": 10,
+      "sentence_zh": "借问酒家何处有，",
+      "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tá vấn",
+      "meaning_vi": "(kính ngữ) Cho tôi hỏi?",
+      "meaning_en": "(honorific) May I ask?",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 46,
+      "hanzi": "酒家",
+      "pinyin": "jiǔ jiā",
+      "pinyin_base": "jiǔ jiā",
+      "chars": [
+        {
+          "char": "酒",
+          "pinyin": "jiǔ",
+          "pinyin_base": "jiǔ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "家",
+          "pinyin": "jiā",
+          "pinyin_base": "jiā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 49.9,
+      "end": 50.9,
+      "segment_id": 10,
+      "sentence_zh": "借问酒家何处有，",
+      "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tửu gia",
+      "meaning_vi": "nhà hàng; người phục vụ rượu; (cũ) quán rượu; tửu quán",
+      "meaning_en": "restaurant; bartender; (old) wineshop; tavern",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 47,
+      "hanzi": "何处",
+      "pinyin": "hé chù",
+      "pinyin_base": "hé chù",
+      "chars": [
+        {
+          "char": "何",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "处",
+          "pinyin": "chù",
+          "pinyin_base": "chù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 50.9,
+      "end": 51.9,
+      "segment_id": 10,
+      "sentence_zh": "借问酒家何处有，",
+      "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hà xứ",
+      "meaning_vi": "từ đâu; ở đâu",
+      "meaning_en": "whence; where",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 48,
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "pinyin_base": "yǒu",
+      "chars": [
+        {
+          "char": "有",
+          "pinyin": "yǒu",
+          "pinyin_base": "yǒu",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 51.9,
+      "end": 52.4,
+      "segment_id": 10,
+      "sentence_zh": "借问酒家何处有，",
+      "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hữu",
+      "meaning_vi": "có",
+      "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 49,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 52.4,
+      "end": 52.9,
+      "segment_id": 10,
+      "sentence_zh": "借问酒家何处有，",
+      "sentence_vi": "Thử hỏi quán rượu ở nơi đâu,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 50,
+      "hanzi": "牧童",
+      "pinyin": "mù tóng",
+      "pinyin_base": "mù tóng",
+      "chars": [
+        {
+          "char": "牧",
+          "pinyin": "mù",
+          "pinyin_base": "mù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "童",
+          "pinyin": "tóng",
+          "pinyin_base": "tóng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 53.2,
+      "end": 54.175,
+      "segment_id": 11,
+      "sentence_zh": "牧童遥指杏花村。",
+      "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mục đồng",
+      "meaning_vi": "cậu bé chăn cừu",
+      "meaning_en": "shepherd boy",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 51,
+      "hanzi": "遥指",
+      "pinyin": "yáo zhǐ",
+      "pinyin_base": "yáo zhǐ",
+      "chars": [
+        {
+          "char": "遥",
+          "pinyin": "yáo",
+          "pinyin_base": "yáo",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "指",
+          "pinyin": "zhǐ",
+          "pinyin_base": "zhǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 54.175,
+      "end": 55.15,
+      "segment_id": 11,
+      "sentence_zh": "牧童遥指杏花村。",
+      "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "dao chỉ",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 52,
+      "hanzi": "杏花村",
+      "pinyin": "xìng huā cūn",
+      "pinyin_base": "xìng huā cūn",
+      "chars": [
+        {
+          "char": "杏",
+          "pinyin": "xìng",
+          "pinyin_base": "xìng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "花",
+          "pinyin": "huā",
+          "pinyin_base": "huā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "村",
+          "pinyin": "cūn",
+          "pinyin_base": "cūn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 55.15,
+      "end": 56.613,
+      "segment_id": 11,
+      "sentence_zh": "牧童遥指杏花村。",
+      "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "? hoa thôn",
+      "meaning_vi": "làng có cây mơ nở hoa, nơi có thể tìm thấy quán rượu (nói về bài thơ Thanh Minh 清明 của Đỗ Mục 杜牧[Du4 Mu4])",
+      "meaning_en": "village of blossoming apricot trees where one can find a wineshop (reference to the famous poem 清明 by 杜牧[Du4 Mu4])",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 53,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 56.613,
+      "end": 57.1,
+      "segment_id": 11,
       "sentence_zh": "牧童遥指杏花村。",
       "sentence_vi": "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa.",
       "is_punct": true,

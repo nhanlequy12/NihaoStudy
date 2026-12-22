@@ -569,3 +569,18 @@ def test_lyrics_transcribe_returns_lines_and_keeps_nothing(tmp_path, monkeypatch
     assert client.post("/api/lyrics/transcribe", files={"file": ("x.exe", b"MZ", "application/octet-stream")}).status_code == 400
     assert client.post("/api/lyrics/transcribe", files={"file": ("bai.mp3", b"x", "audio/mpeg")},
                        data={"engine": "gpt"}).status_code == 400
+
+
+def test_lyrics_known_text_keeps_words_and_takes_model_times():
+    from server.pipeline.asr import RawSegment, _interpolate_char_stamps, align_lyrics
+
+    def seg(text, a, b):
+        return RawSegment(start=a, end=b, text=text, char_stamps=_interpolate_char_stamps(text, a, b))
+
+    heard = [seg("长亭外古到边", 10, 16), seg("晚风拂柳笛声残", 40, 47)]
+    rows = align_lyrics(heard, ["長亭外，古道邊", "芳草碧连天", "晚风拂柳笛声残"])
+    assert [r["zh"] for r in rows] == ["長亭外，古道邊", "芳草碧连天", "晚风拂柳笛声残"]  # giữ nguyên chữ người học dán
+    assert (rows[0]["start"], rows[0]["end"]) == (10.0, 16.0) and (rows[2]["start"], rows[2]["end"]) == (40.0, 47.0)
+    assert [r["guessed"] for r in rows] == [False, True, False]
+    assert (rows[1]["start"], rows[1]["end"]) == (16.0, 40.0)  # câu model không nghe ra nằm giữa hai câu nghe được
+    assert align_lyrics([], ["你好"]) == []

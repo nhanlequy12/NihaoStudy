@@ -40,7 +40,7 @@ def flag_low_confidence(
             if not is_image:
                 if dur <= 0.02:
                     reasons.append("Mốc thời gian quá ngắn (<= 20ms)")
-                elif per_char_dur > 1.35:
+                elif per_char_dur > 1.35 and w.confidence < 1.0:  # 1.0 = lời và mốc nhập tay: câu hát ngân dài là bình thường
                     reasons.append(f"Thời lượng bất thường ({per_char_dur:.2f}s/chữ)")
 
             has_poly = any(c in WATCH_POLYPHONES for c in w.hanzi)

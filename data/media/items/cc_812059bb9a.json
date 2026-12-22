@@ -28,7 +28,7 @@
   "translation_engine": "manual-claude",
   "subtitle_mode": "full",
   "created_at": "2026-12-20T09:13:51+00:00",
-  "updated_at": "2026-12-20T09:13:51+00:00",
+  "updated_at": "2026-12-22T03:26:23+00:00",
   "stats": {
     "total_words": 427,
     "total_segments": 30,
@@ -490,8 +490,8 @@
       "start": 4.73,
       "end": 9.63,
       "zh": "五月十一号，北京各中学初三年级八万余名学生正式返校复课。",
-      "pinyin": "wǔ yuè shí yī hào běi jīng gè zhōng xué chū sān nián jí bā wàn yú míng xué shēng zhèng shì fǎn xiào fù kè",
-      "pinyin_base": "wǔ yuè shí yī hào běi jīng gè zhōng xué chū sān nián jí bā wàn yú míng xué shēng zhèng shì fǎn xiào fù kè",
+      "pinyin": "wǔ yuè shí yī hào běi jīng gè zhōng xué chū sān nián jí bā wàn yú míng xué sheng zhèng shì fǎn xiào fù kè",
+      "pinyin_base": "wǔ yuè shí yī hào běi jīng gè zhōng xué chū sān nián jí bā wàn yú míng xué sheng zhèng shì fǎn xiào fù kè",
       "vi": "Ngày 11/5, hơn 80.000 học sinh lớp 9 ở các trường trung học Bắc Kinh chính thức đi học trở lại.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -864,8 +864,8 @@
         {
           "index": 23,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -877,10 +877,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -1041,8 +1041,8 @@
       "start": 10.01,
       "end": 14.03,
       "zh": "上午八点三十分，丰台第二中学的初三学生陆续到校，",
-      "pinyin": "shàng wǔ bā diǎn sān shí fēn fēng tái dì èr zhōng xué de chū sān xué shēng lù xù dào xiào",
-      "pinyin_base": "shàng wǔ bā diǎn sān shí fēn fēng tái dì èr zhōng xué de chū sān xué shēng lù xù dào xiào",
+      "pinyin": "shàng wǔ bā diǎn sān shí fēn fēng tái dì èr zhōng xué de chū sān xué sheng lù xù dào xiào",
+      "pinyin_base": "shàng wǔ bā diǎn sān shí fēn fēng tái dì èr zhōng xué de chū sān xué sheng lù xù dào xiào",
       "vi": "8 giờ 30 sáng, học sinh lớp 9 trường Trung học số 2 Phong Đài lần lượt đến trường,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -1377,8 +1377,8 @@
         {
           "index": 37,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -1390,10 +1390,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -3327,8 +3327,8 @@
       "start": 28.91,
       "end": 35.29,
       "zh": "为避免返校学生聚集，学校要求初三、高三年级错峰上学，并使用不同教学楼。",
-      "pinyin": "wèi bì mián fǎn xiào xué shēng jù jí xué xiào yāo qiú chū sān gāo sān nián jí cuò fēng shàng xué bìng shǐ yòng bù tóng jiào xué lóu",
-      "pinyin_base": "wèi bì miǎn fǎn xiào xué shēng jù jí xué xiào yāo qiú chū sān gāo sān nián jí cuò fēng shàng xué bìng shǐ yòng bù tóng jiào xué lóu",
+      "pinyin": "wèi bì mián fǎn xiào xué sheng jù jí xué xiào yāo qiú chū sān gāo sān nián jí cuò fēng shàng xué bìng shǐ yòng bù tóng jiào xué lóu",
+      "pinyin_base": "wèi bì miǎn fǎn xiào xué sheng jù jí xué xiào yāo qiú chū sān gāo sān nián jí cuò fēng shàng xué bìng shǐ yòng bù tóng jiào xué lóu",
       "vi": "Để tránh học sinh tụ tập, trường yêu cầu khối 9 và khối 12 đến trường lệch giờ và dùng các tòa nhà học khác nhau.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -3444,8 +3444,8 @@
         {
           "index": 97,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -3457,10 +3457,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -6823,8 +6823,8 @@
       "start": 60.69,
       "end": 66.45,
       "zh": "教室内桌椅左右间隔约扩大至一米左右，每间教室可容纳二十余名学生。",
-      "pinyin": "jiào shì nèi zhuō yí zuǒ yòu jiàn gé yuē kuò dà zhì yì mí zuǒ yòu měi jiān jiào shì kě róng nà èr shí yú míng xué shēng",
-      "pinyin_base": "jiào shì nèi zhuō yǐ zuǒ yòu jiàn gé yuē kuò dà zhì yī mǐ zuǒ yòu měi jiān jiào shì kě róng nà èr shí yú míng xué shēng",
+      "pinyin": "jiào shì nèi zhuō yí zuǒ yòu jiàn gé yuē kuò dà zhì yì mí zuǒ yòu měi jiān jiào shì kě róng nà èr shí yú míng xué sheng",
+      "pinyin_base": "jiào shì nèi zhuō yǐ zuǒ yòu jiàn gé yuē kuò dà zhì yī mǐ zuǒ yòu měi jiān jiào shì kě róng nà èr shí yú míng xué sheng",
       "vi": "Bàn ghế trong lớp được giãn cách khoảng một mét, mỗi phòng chứa hơn 20 học sinh.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -7409,8 +7409,8 @@
         {
           "index": 210,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -7422,10 +7422,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -8814,8 +8814,8 @@
       "start": 79.31,
       "end": 84.02,
       "zh": "老师在这边上课的时候，孩子们在那间屋里面就跟网上一样。",
-      "pinyin": "lǎo shī zài zhè biān shàng kè de shí hòu hái zi men zài nà jiān wū lǐ miàn jiù gēn wǎng shàng yí yàng",
-      "pinyin_base": "lǎo shī zài zhè biān shàng kè de shí hòu hái zi men zài nà jiān wū lǐ miàn jiù gēn wǎng shàng yī yàng",
+      "pinyin": "lǎo shī zài zhè biān shàng kè de shí hou hái zi men zài nà jiān wū lǐ miàn jiù gēn wǎng shàng yí yàng",
+      "pinyin_base": "lǎo shī zài zhè biān shàng kè de shí hou hái zi men zài nà jiān wū lǐ miàn jiù gēn wǎng shàng yī yàng",
       "vi": "Khi giáo viên dạy ở bên này, các em ở phòng kia giống như học trực tuyến.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -8999,8 +8999,8 @@
         {
           "index": 257,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -9012,10 +9012,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -18338,8 +18338,8 @@
     {
       "index": 23,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -18351,10 +18351,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -18836,8 +18836,8 @@
     {
       "index": 37,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -18849,10 +18849,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -20843,8 +20843,8 @@
     {
       "index": 97,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -20856,10 +20856,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -24703,8 +24703,8 @@
     {
       "index": 210,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -24716,10 +24716,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -26248,8 +26248,8 @@
     {
       "index": 257,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -26261,10 +26261,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],

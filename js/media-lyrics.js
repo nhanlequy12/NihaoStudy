@@ -74,30 +74,39 @@
     });
   }
 
-  // Lời đã lưu trên máy thay cho phụ đề của mục; _unsynced: lời chưa khớp thời gian với nhạc
+  // Lời đã lưu trên máy thay cho phụ đề của mục; _unsynced: lời tự thêm chưa khớp thời gian với nhạc
   function apply(doc) {
     const e = doc && get(doc.content_id);
-    if (!e) return Object.assign({}, doc, { _unsynced: doc.subtitle_mode === "full" && doc.asr_engine === "public_domain_lyrics" });
+    if (!e) return doc;
     return Object.assign({}, doc, { segments: buildSegments(e.lines), subtitle_mode: "full", _local: true, _unsynced: !e.synced });
+  }
+
+  // Dòng có mốc → .lrc; dòng chỉ có mốc, không có chữ = câu trước hát hết (trước đoạn nhạc dạo)
+  function toLrc(lines) {
+    const ts = (t) => { const cs = Math.round(t * 100), p = (n) => String(n).padStart(2, "0"); return `[${p(Math.floor(cs / 6000))}:${p(Math.floor(cs / 100) % 60)}.${p(cs % 100)}]`; };
+    return lines.flatMap((l, i) => {
+      const nx = lines[i + 1];
+      return nx && nx.start - l.end <= 1 ? [ts(l.start) + l.zh] : [ts(l.start) + l.zh, ts(l.end)];
+    }).join("\n");
   }
 
   // Văn bản dán vào → [{ zh, vi, start?, end? }]; nhận cả tệp .lrc
   function parse(zhText, viText) {
-    const rows = [];
-    let timed = false;
+    let rows = [], timed = false;
     String(zhText || "").split(/\r?\n/).forEach((raw) => {
       const m = raw.match(LRC_LINE);
       const text = (m ? m[2] : raw).trim();
-      if (!HAN.test(text)) return;   // bỏ dòng trống, dòng [ar:…], dòng không có chữ Hán
+      if (!HAN.test(text) && !(m && !text)) return;   // bỏ dòng trống, dòng [ar:…], dòng không có chữ Hán
       if (m) {
-        timed = true;
+        timed = timed || !!text;
         for (const t of m[1].matchAll(LRC_TIME)) rows.push({ zh: text, start: +t[1] * 60 + +t[2] + (t[3] ? +("0." + t[3]) : 0) });
       } else rows.push({ zh: text });
     });
     if (timed) {
       rows.sort((a, b) => (a.start ?? 0) - (b.start ?? 0));
-      rows.forEach((r, i) => { const nx = rows[i + 1]; r.end = nx ? Math.max(r.start + 0.3, nx.start - 0.05) : r.start + 5; });
+      rows.forEach((r, i) => { const nx = rows[i + 1]; r.end = nx ? Math.max(r.start + 0.3, nx.start - (nx.zh ? 0.05 : 0)) : r.start + 5; });
     }
+    rows = rows.filter((r) => r.zh);
     const vis = String(viText || "").split(/\r?\n/).map((s) => s.replace(LRC_LINE, "$2").trim()).filter(Boolean);
     rows.forEach((r, i) => { r.vi = vis[i] || ""; });
     return { lines: rows, timed: timed && rows.every((r) => r.start != null) };
@@ -107,7 +116,8 @@
   function mount(root, doc) {
     const { esc } = Views.util;
     const id = doc.content_id, saved = get(id);
-    const start = saved ? saved.lines : (doc.subtitle_mode === "full" ? (doc.segments || []).map((s) => ({ zh: s.zh, vi: s.vi })) : []);
+    let start = saved ? saved.lines : (doc.subtitle_mode === "full" ? (doc.segments || []).map(({ zh, vi, start, end }) => ({ zh, vi, start, end })) : []);
+    let timed = saved ? saved.synced : start.length > 0;
     const isSong = doc.content_type === "song";
     let ctrl = null;
 
@@ -120,7 +130,7 @@
           <p class="small muted">Chỉ lưu trên trình duyệt này, không gửi lên mạng. Pinyin lấy từ từ điển của app; chữ chưa có trong từ điển được tô vàng để kiểm tra.</p>
           <div class="ly-grid">
             <label class="ly-field"><span>Tiếng Trung, mỗi dòng một câu (dán tệp .lrc thì giữ luôn mốc thời gian)</span>
-              <textarea id="ly-zh" rows="12" lang="zh-CN" spellcheck="false">${esc(start.map((l) => l.zh).join("\n"))}</textarea></label>
+              <textarea id="ly-zh" rows="12" lang="zh-CN" spellcheck="false">${esc(timed ? toLrc(start) : start.map((l) => l.zh).join("\n"))}</textarea></label>
             <label class="ly-field"><span>Tiếng Việt, không bắt buộc, dòng thứ mấy ứng với câu thứ mấy</span>
               <textarea id="ly-vi" rows="12" spellcheck="false">${esc(start.map((l) => l.vi || "").join("\n"))}</textarea></label>
           </div>
@@ -130,11 +140,11 @@
               <option value="faster-whisper-large-v3">Whisper large-v3: nghe lời hát tốt hơn, 5–10 phút một bài</option>
               <option value="funasr-sensevoice">SenseVoice: dưới 1 phút, hay sai khi nhạc to</option>
             </select>
-            <span class="small muted">Model chạy trên máy này, tự điền lời kèm mốc thời gian và bản dịch máy. Tệp không được lưu lại.</span>
+            <span class="small muted">Đã dán lời: giữ nguyên lời, model chỉ gắn mốc thời gian. Ô lời để trống: model tự chép lời và dịch máy. Tệp không được lưu lại.</span>
           </div>
           <p class="small muted" id="ly-info" aria-live="polite"></p>
           <label class="ly-shift small" id="ly-shift-row" hidden>Dời mọi mốc thời gian
-            <input type="number" id="ly-shift" value="0" step="0.5" inputmode="decimal"> giây <span class="muted">(số âm là sớm hơn, dùng khi tệp nhạc và video lệch nhau)</span></label>
+            <input type="number" id="ly-shift" value="0" step="0.5" inputmode="decimal"> giây <span class="muted">(số âm là sớm hơn, dùng khi tệp nhạc và video lệch nhau). Dòng chỉ có mốc là lúc câu trước hát hết.</span></label>
           <div class="row" style="flex-wrap:wrap">
             <button type="button" class="btn btn-primary" id="ly-sync">Khớp theo nhạc</button>
             <button type="button" class="btn" id="ly-save">Lưu</button>
@@ -161,7 +171,7 @@
         const f = e.target.files[0];
         e.target.value = "";
         if (!f) return;
-        if ((zh.value.trim() || vi.value.trim()) && !(await uiConfirm("Lời đang có trong hai ô sẽ được thay bằng lời model nghe được.", { title: "Thay lời hiện tại?", okText: "Thay" }))) return;
+        const known = parse(zh.value, "").lines.map((l) => l.zh);
         const box = root.querySelector("#ly-auto");
         box.classList.add("busy");
         box.querySelector("label").setAttribute("aria-disabled", "true");
@@ -172,16 +182,19 @@
           const fd = new FormData();
           fd.append("file", f);
           fd.append("engine", engine);
+          fd.append("text", known.join("\n"));
           const r = await fetch("/api/lyrics/transcribe", { method: "POST", body: fd });
           const j = await r.json().catch(() => ({}));
           if (!r.ok) throw new Error(j.detail || `Lỗi ${r.status}`);
           if (!j.lines || !j.lines.length) throw new Error("Không nghe ra câu hát nào");
-          const ts = (t) => { const m = Math.floor(t / 60), x = (t - m * 60).toFixed(2).padStart(5, "0"); return `[${String(m).padStart(2, "0")}:${x}]`; };
-          zh.value = j.lines.map((l) => ts(l.start) + l.zh).join("\n");
-          vi.value = j.lines.map((l) => l.vi || "").join("\n");
+          zh.value = toLrc(j.lines);
+          if (!vi.value.trim()) vi.value = j.lines.map((l) => l.vi || "").join("\n");
           shiftEl.value = "0";
           show();
-          toast(`Đã nghe xong ${j.lines.length} câu. Đọc lại lời và bản dịch máy rồi bấm Lưu.`);
+          const guessed = j.lines.filter((l) => l.guessed).length;
+          toast(!known.length ? `Đã nghe xong ${j.lines.length} câu. Đọc lại lời và bản dịch máy rồi bấm Lưu.`
+            : guessed ? `Đã gắn mốc cho ${j.lines.length} câu, trong đó ${guessed} câu model không nghe ra nên mốc chỉ là ước lượng.`
+            : `Đã gắn mốc cho ${j.lines.length} câu. Bấm Lưu để xem thử.`);
         } catch (err) {
           info.textContent = "";
           toast("Không nghe được tệp này: " + err.message, { type: "error" });
@@ -204,7 +217,8 @@
       root.querySelector("#ly-sync").onclick = () => {
         const p = read();
         if (!p.lines.length) return toast("Chưa có câu nào có chữ Hán", { type: "error" });
-        step2(p.lines);
+        start = p.lines; timed = p.timed;   // bấm "Sửa lời" quay lại thì vẫn còn lời vừa dán
+        step2(p.lines.map((l) => Object.assign({}, l)));
       };
       const del = root.querySelector("#ly-del");
       if (del) del.onclick = async () => {
@@ -268,6 +282,6 @@
     step1();
   }
 
-  window.MediaLocal = { get, set, remove, apply, parse, buildSegments, syllables };
+  window.MediaLocal = { get, set, remove, apply, parse, toLrc, buildSegments, syllables };
   window.MediaLyrics = { mount };
 })();

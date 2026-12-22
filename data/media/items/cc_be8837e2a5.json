@@ -28,7 +28,7 @@
   "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
   "subtitle_mode": "full",
   "created_at": "2026-12-18T06:55:56+00:00",
-  "updated_at": "2026-12-20T05:26:22+00:00",
+  "updated_at": "2026-12-22T03:26:25+00:00",
   "stats": {
     "total_words": 295,
     "total_segments": 25,
@@ -1921,8 +1921,8 @@
       "start": 24.15,
       "end": 32.35,
       "zh": "还有呃清迈那边呢，从小呢我们家就呃我我住到八岁，那时候就是跟我爸，",
-      "pinyin": "hái yǒu è qīng mài nà biān ne cóng xiǎo ne wǒ men jiā jiù è wó wǒ zhù dào bā suì nà shí hòu jiù shì gēn wǒ bà",
-      "pinyin_base": "hái yǒu è qīng mài nà biān ne cóng xiǎo ne wǒ men jiā jiù è wǒ wǒ zhù dào bā suì nà shí hòu jiù shì gēn wǒ bà",
+      "pinyin": "hái yǒu è qīng mài nà biān ne cóng xiǎo ne wǒ men jiā jiù è wó wǒ zhù dào bā suì nà shí hou jiù shì gēn wǒ bà",
+      "pinyin_base": "hái yǒu è qīng mài nà biān ne cóng xiǎo ne wǒ men jiā jiù è wǒ wǒ zhù dào bā suì nà shí hou jiù shì gēn wǒ bà",
       "vi": "Từ nhỏ mình sống ở Chiang Mai đến năm 8 tuổi, sau đó theo bố",
       "confidence": 0.93,
       "low_confidence": false,
@@ -2532,8 +2532,8 @@
         {
           "index": 76,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -2545,10 +2545,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -4436,8 +4436,8 @@
       "start": 51.74,
       "end": 56.72,
       "zh": "那我哥们现在是在晚上夜宵在在读在读着中文。",
-      "pinyin": "nà wǒ gē men xiàn zài shì zài wǎn shàng yè xiāo zài zài dú zài dú zhe zhōng wén",
-      "pinyin_base": "nà wǒ gē men xiàn zài shì zài wǎn shàng yè xiāo zài zài dú zài dú zhe zhōng wén",
+      "pinyin": "nà wǒ gē men xiàn zài shì zài wǎn shang yè xiāo zài zài dú zài dú zhe zhōng wén",
+      "pinyin_base": "nà wǒ gē men xiàn zài shì zài wǎn shang yè xiāo zài zài dú zài dú zhe zhōng wén",
       "vi": "Còn anh trai mình hiện đang học thêm tiếng Trung vào buổi tối.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -4643,8 +4643,8 @@
         {
           "index": 139,
           "hanzi": "晚上",
-          "pinyin": "wǎn shàng",
-          "pinyin_base": "wǎn shàng",
+          "pinyin": "wǎn shang",
+          "pinyin_base": "wǎn shang",
           "chars": [
             {
               "char": "晚",
@@ -4656,10 +4656,10 @@
             },
             {
               "char": "上",
-              "pinyin": "shàng",
-              "pinyin_base": "shàng",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "shang",
+              "pinyin_base": "shang",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -4918,8 +4918,8 @@
       "start": 56.8,
       "end": 63.42,
       "zh": "那他跟我讲说，他现在还有女朋友呢，还单身着呢，如果说那个有有意思吗？",
-      "pinyin": "nà tā gēn wó jiǎng shuō tā xiàn zài hái yóu nǚ péng yǒu ne hái dān shēn zhuó ne rú guǒ shuō nà ge yóu yǒu yì si ma",
-      "pinyin_base": "nà tā gēn wǒ jiǎng shuō tā xiàn zài hái yǒu nǚ péng yǒu ne hái dān shēn zhuó ne rú guǒ shuō nà ge yǒu yǒu yì si ma",
+      "pinyin": "nà tā gēn wó jiǎng shuō tā xiàn zài hái yóu nǚ péng you ne hái dān shēn zhuó ne rú guǒ shuō nà ge yóu yǒu yì si ma",
+      "pinyin_base": "nà tā gēn wǒ jiǎng shuō tā xiàn zài hái yǒu nǚ péng you ne hái dān shēn zhuó ne rú guǒ shuō nà ge yǒu yǒu yì si ma",
       "vi": "Anh ấy bảo mình hiện vẫn chưa có bạn gái, vẫn đang độc thân; nếu ai có hứng thú",
       "confidence": 0.93,
       "low_confidence": false,
@@ -5236,8 +5236,8 @@
         {
           "index": 157,
           "hanzi": "女朋友",
-          "pinyin": "nǚ péng yǒu",
-          "pinyin_base": "nǚ péng yǒu",
+          "pinyin": "nǚ péng you",
+          "pinyin_base": "nǚ péng you",
           "chars": [
             {
               "char": "女",
@@ -5257,10 +5257,10 @@
             },
             {
               "char": "友",
-              "pinyin": "yǒu",
-              "pinyin_base": "yǒu",
-              "tone": 3,
-              "tone_base": 3,
+              "pinyin": "you",
+              "pinyin_base": "you",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -6936,8 +6936,8 @@
       "start": 77.76,
       "end": 81.96,
       "zh": "那我有在这个礼拜六晚上呢教呃越南人啊",
-      "pinyin": "nà wó yǒu zài zhè ge lǐ bài liù wǎn shàng ne jiāo è yuè nán rén a",
-      "pinyin_base": "nà wǒ yǒu zài zhè ge lǐ bài liù wǎn shàng ne jiāo è yuè nán rén a",
+      "pinyin": "nà wó yǒu zài zhè ge lǐ bài liù wǎn shang ne jiāo è yuè nán rén a",
+      "pinyin_base": "nà wǒ yǒu zài zhè ge lǐ bài liù wǎn shang ne jiāo è yuè nán rén a",
       "vi": "Vào tối thứ Bảy, mình có dạy các bạn người Việt Nam",
       "confidence": 0.93,
       "low_confidence": false,
@@ -7151,8 +7151,8 @@
         {
           "index": 213,
           "hanzi": "晚上",
-          "pinyin": "wǎn shàng",
-          "pinyin_base": "wǎn shàng",
+          "pinyin": "wǎn shang",
+          "pinyin_base": "wǎn shang",
           "chars": [
             {
               "char": "晚",
@@ -7164,10 +7164,10 @@
             },
             {
               "char": "上",
-              "pinyin": "shàng",
-              "pinyin_base": "shàng",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "shang",
+              "pinyin_base": "shang",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -8261,8 +8261,8 @@
       "start": 93.6,
       "end": 101.86,
       "zh": "那有时候也是会办有一些活动，像是会做泰国的一些食物，越南的食物隐营的食物了，",
-      "pinyin": "nà yǒu shí hòu yě shì huì bàn yǒu yì xiē huó dòng xiàng shì huì zuò tài guó de yì xiē shí wù yuè nán de shí wù yǐn yíng de shí wù le",
-      "pinyin_base": "nà yǒu shí hòu yě shì huì bàn yǒu yī xiē huó dòng xiàng shì huì zuò tài guó de yī xiē shí wù yuè nán de shí wù yǐn yíng de shí wù le",
+      "pinyin": "nà yǒu shí hou yě shì huì bàn yǒu yì xiē huó dòng xiàng shì huì zuò tài guó de yì xiē shí wù yuè nán de shí wù yǐn yíng de shí wù le",
+      "pinyin_base": "nà yǒu shí hou yě shì huì bàn yǒu yī xiē huó dòng xiàng shì huì zuò tài guó de yī xiē shí wù yuè nán de shí wù yǐn yíng de shí wù le",
       "vi": "Thỉnh thoảng tiệm cũng tổ chức giao lưu, như nấu các món ăn Thái Lan, Việt Nam, Indonesia",
       "confidence": 0.93,
       "low_confidence": false,
@@ -8302,8 +8302,8 @@
         {
           "index": 246,
           "hanzi": "有时候",
-          "pinyin": "yǒu shí hòu",
-          "pinyin_base": "yǒu shí hòu",
+          "pinyin": "yǒu shí hou",
+          "pinyin_base": "yǒu shí hou",
           "chars": [
             {
               "char": "有",
@@ -8323,10 +8323,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -10134,8 +10134,8 @@
       "start": 113.96,
       "end": 121.98,
       "zh": "那今天嘛很谢谢大家来就是看这个他们啊我朋友帮我们拍的这个影片啊，",
-      "pinyin": "nà jīn tiān ma hěn xiè xie dà jiā lái jiù shì kàn zhè ge tā men a wǒ péng yǒu bāng wǒ men pāi de zhè ge yǐng piàn a",
-      "pinyin_base": "nà jīn tiān ma hěn xiè xie dà jiā lái jiù shì kàn zhè ge tā men a wǒ péng yǒu bāng wǒ men pāi de zhè ge yǐng piàn a",
+      "pinyin": "nà jīn tiān ma hěn xiè xie dà jiā lái jiù shì kàn zhè ge tā men a wǒ péng you bāng wǒ men pāi de zhè ge yǐng piàn a",
+      "pinyin_base": "nà jīn tiān ma hěn xiè xie dà jiā lái jiù shì kàn zhè ge tā men a wǒ péng you bāng wǒ men pāi de zhè ge yǐng piàn a",
       "vi": "Hôm nay rất cảm ơn mọi người đã xem đoạn video bạn mình quay giúp,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -10583,8 +10583,8 @@
         {
           "index": 312,
           "hanzi": "朋友",
-          "pinyin": "péng yǒu",
-          "pinyin_base": "péng yǒu",
+          "pinyin": "péng you",
+          "pinyin_base": "péng you",
           "chars": [
             {
               "char": "朋",
@@ -10596,10 +10596,10 @@
             },
             {
               "char": "友",
-              "pinyin": "yǒu",
-              "pinyin_base": "yǒu",
-              "tone": 3,
-              "tone_base": 3,
+              "pinyin": "you",
+              "pinyin_base": "you",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -13721,8 +13721,8 @@
     {
       "index": 76,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -13734,10 +13734,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -15757,8 +15757,8 @@
     {
       "index": 139,
       "hanzi": "晚上",
-      "pinyin": "wǎn shàng",
-      "pinyin_base": "wǎn shàng",
+      "pinyin": "wǎn shang",
+      "pinyin_base": "wǎn shang",
       "chars": [
         {
           "char": "晚",
@@ -15770,10 +15770,10 @@
         },
         {
           "char": "上",
-          "pinyin": "shàng",
-          "pinyin_base": "shàng",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "shang",
+          "pinyin_base": "shang",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -16335,8 +16335,8 @@
     {
       "index": 157,
       "hanzi": "女朋友",
-      "pinyin": "nǚ péng yǒu",
-      "pinyin_base": "nǚ péng yǒu",
+      "pinyin": "nǚ péng you",
+      "pinyin_base": "nǚ péng you",
       "chars": [
         {
           "char": "女",
@@ -16356,10 +16356,10 @@
         },
         {
           "char": "友",
-          "pinyin": "yǒu",
-          "pinyin_base": "yǒu",
-          "tone": 3,
-          "tone_base": 3,
+          "pinyin": "you",
+          "pinyin_base": "you",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -18175,8 +18175,8 @@
     {
       "index": 213,
       "hanzi": "晚上",
-      "pinyin": "wǎn shàng",
-      "pinyin_base": "wǎn shàng",
+      "pinyin": "wǎn shang",
+      "pinyin_base": "wǎn shang",
       "chars": [
         {
           "char": "晚",
@@ -18188,10 +18188,10 @@
         },
         {
           "char": "上",
-          "pinyin": "shàng",
-          "pinyin_base": "shàng",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "shang",
+          "pinyin_base": "shang",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -19266,8 +19266,8 @@
     {
       "index": 246,
       "hanzi": "有时候",
-      "pinyin": "yǒu shí hòu",
-      "pinyin_base": "yǒu shí hòu",
+      "pinyin": "yǒu shí hou",
+      "pinyin_base": "yǒu shí hou",
       "chars": [
         {
           "char": "有",
@@ -19287,10 +19287,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -20914,15 +20914,15 @@
     {
       "index": 295,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -21487,8 +21487,8 @@
     {
       "index": 312,
       "hanzi": "朋友",
-      "pinyin": "péng yǒu",
-      "pinyin_base": "péng yǒu",
+      "pinyin": "péng you",
+      "pinyin_base": "péng you",
       "chars": [
         {
           "char": "朋",
@@ -21500,10 +21500,10 @@
         },
         {
           "char": "友",
-          "pinyin": "yǒu",
-          "pinyin_base": "yǒu",
-          "tone": 3,
-          "tone_base": 3,
+          "pinyin": "you",
+          "pinyin_base": "you",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],

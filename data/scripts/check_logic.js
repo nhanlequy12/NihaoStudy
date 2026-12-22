@@ -102,9 +102,23 @@ ok("lời tự thêm: đọc .lrc, tách pinyin theo chữ, chữ lạ được 
   assert.equal(new Set(L.buildSegments([{ zh: "你好" }, { zh: "再见" }]).flatMap((s) => s.words.map((x) => x.index))).size, 2);
   assert(L.buildSegments([{ zh: "龘" }])[0].words[0].low_confidence);
 });
-ok("thư viện video: thơ có lời nhưng chưa khớp nhạc thì không chạy theo thời gian", () => {
-  assert(w.MediaLocal.apply({ content_id: "x", subtitle_mode: "full", asr_engine: "public_domain_lyrics" })._unsynced);
-  assert(!w.MediaLocal.apply({ content_id: "y", subtitle_mode: "full", asr_engine: "funasr-paraformer-zh" })._unsynced);
+ok("lời đã khớp mở ra sửa vẫn giữ mốc, kể cả đoạn nhạc dạo", () => {
+  const L = w.MediaLocal;
+  const lines = [{ zh: "长亭外", start: 59.996, end: 62 }, { zh: "古道边", start: 62.3, end: 66 }, { zh: "天之涯", start: 80, end: 83.5 }];
+  const lrc = L.toLrc(lines), p = L.parse(lrc, "a\nb\nc");
+  assert.equal(lrc, "[01:00.00]长亭外\n[01:02.30]古道边\n[01:06.00]\n[01:20.00]天之涯\n[01:23.50]");
+  assert(p.timed); assert.equal(JSON.stringify(p.lines.map((l) => [l.zh, l.start, l.end, l.vi])), '[["长亭外",60,62.25,"a"],["古道边",62.3,66,"b"],["天之涯",80,83.5,"c"]]');
+});
+ok("thư viện: bài hát và thơ có mốc thật, câu nối tiếp nhau, không vượt quá video", () => {
+  const items = JSON.parse(fs.readFileSync(path.join(ROOT, "data/media/catalog.json"), "utf8")).items.filter((it) => it.content_id.startsWith("pd_song_"));
+  assert(items.length >= 20);
+  for (const it of items) {
+    const doc = JSON.parse(fs.readFileSync(path.join(ROOT, `data/media/items/${it.content_id}.json`), "utf8")), S = doc.segments;
+    assert.equal(doc.asr_engine, "video-captions", doc.title);
+    S.forEach((s, i) => assert(s.start < s.end && s.end <= doc.duration + 0.5 && (!i || S[i - 1].end <= s.start), `${doc.title} #${i + 1}`));
+    const q = w.MediaPractice.build(doc, "listen", 99).map((x) => x.zh);
+    assert.equal(new Set(q).size, q.length, doc.title);   // câu hát lặp chỉ hỏi một lần
+  }
 });
 ok("luyện tập từ video: câu hỏi cố định, đáp án nằm trong phương án", () => {
   const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "data/media/items/cc_19a4163107.json"), "utf8"));

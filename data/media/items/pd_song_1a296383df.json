@@ -24,14 +24,14 @@
   "image_width": 0,
   "image_height": 0,
   "duration": 56.0,
-  "asr_engine": "public_domain_lyrics",
+  "asr_engine": "video-captions",
   "translation_engine": "nihao-authored",
   "subtitle_mode": "full",
-  "created_at": "2026-12-20T09:18:49+00:00",
-  "updated_at": "2026-12-20T09:18:49+00:00",
+  "created_at": "2026-12-22T03:15:54+00:00",
+  "updated_at": "2026-12-22T03:27:21+00:00",
   "stats": {
-    "total_words": 16,
-    "total_segments": 6,
+    "total_words": 32,
+    "total_segments": 12,
     "low_confidence_words": 0,
     "low_confidence_segments": 0,
     "pinyin_engine": "pypinyin+g2pW",
@@ -39,18 +39,18 @@
       "estimated_level": 6,
       "coverage": 0.312,
       "distribution": {
-        "1": 1,
-        "4": 1,
-        "6": 2,
-        "7": 1
+        "1": 2,
+        "4": 2,
+        "6": 4,
+        "7": 2
       }
     }
   },
   "segments": [
     {
       "id": 0,
-      "start": 4.48,
-      "end": 11.82,
+      "start": 7.1,
+      "end": 10.9,
       "zh": "慈母手中线，",
       "pinyin": "cí mú shǒu zhōng xiàn",
       "pinyin_base": "cí mǔ shǒu zhōng xiàn",
@@ -83,8 +83,8 @@
               "sandhi_rule": "tone3_pair"
             }
           ],
-          "start": 4.48,
-          "end": 6.927,
+          "start": 7.1,
+          "end": 8.367,
           "segment_id": 0,
           "sentence_zh": "慈母手中线，",
           "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
@@ -121,8 +121,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 6.927,
-          "end": 9.373,
+          "start": 8.367,
+          "end": 9.633,
           "segment_id": 0,
           "sentence_zh": "慈母手中线，",
           "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
@@ -151,8 +151,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 9.373,
-          "end": 10.597,
+          "start": 9.633,
+          "end": 10.267,
           "segment_id": 0,
           "sentence_zh": "慈母手中线，",
           "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
@@ -172,8 +172,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 10.597,
-          "end": 11.82,
+          "start": 10.267,
+          "end": 10.9,
           "segment_id": 0,
           "sentence_zh": "慈母手中线，",
           "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
@@ -191,8 +191,8 @@
     },
     {
       "id": 1,
-      "start": 12.32,
-      "end": 19.66,
+      "start": 11.2,
+      "end": 14.6,
       "zh": "游子身上衣。",
       "pinyin": "yóu zǐ shēn shàng yī",
       "pinyin_base": "yóu zǐ shēn shàng yī",
@@ -225,8 +225,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 12.32,
-          "end": 14.767,
+          "start": 11.2,
+          "end": 12.333,
           "segment_id": 1,
           "sentence_zh": "游子身上衣。",
           "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
@@ -263,8 +263,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 14.767,
-          "end": 17.213,
+          "start": 12.333,
+          "end": 13.467,
           "segment_id": 1,
           "sentence_zh": "游子身上衣。",
           "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
@@ -293,8 +293,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 17.213,
-          "end": 18.437,
+          "start": 13.467,
+          "end": 14.033,
           "segment_id": 1,
           "sentence_zh": "游子身上衣。",
           "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
@@ -314,8 +314,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 18.437,
-          "end": 19.66,
+          "start": 14.033,
+          "end": 14.6,
           "segment_id": 1,
           "sentence_zh": "游子身上衣。",
           "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
@@ -333,8 +333,8 @@
     },
     {
       "id": 2,
-      "start": 20.16,
-      "end": 27.5,
+      "start": 14.8,
+      "end": 19.0,
       "zh": "临行密密缝，",
       "pinyin": "lín xíng mì mì féng",
       "pinyin_base": "lín xíng mì mì féng",
@@ -367,8 +367,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 20.16,
-          "end": 22.607,
+          "start": 14.8,
+          "end": 16.2,
           "segment_id": 2,
           "sentence_zh": "临行密密缝，",
           "sentence_vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
@@ -413,8 +413,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 22.607,
-          "end": 26.277,
+          "start": 16.2,
+          "end": 18.3,
           "segment_id": 2,
           "sentence_zh": "临行密密缝，",
           "sentence_vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
@@ -434,8 +434,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 26.277,
-          "end": 27.5,
+          "start": 18.3,
+          "end": 19.0,
           "segment_id": 2,
           "sentence_zh": "临行密密缝，",
           "sentence_vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
@@ -453,8 +453,8 @@
     },
     {
       "id": 3,
-      "start": 28.0,
-      "end": 35.34,
+      "start": 19.2,
+      "end": 22.6,
       "zh": "意恐迟迟归。",
       "pinyin": "yì kǒng chí chí guī",
       "pinyin_base": "yì kǒng chí chí guī",
@@ -487,8 +487,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 28.0,
-          "end": 30.447,
+          "start": 19.2,
+          "end": 20.333,
           "segment_id": 3,
           "sentence_zh": "意恐迟迟归。",
           "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
@@ -525,8 +525,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 30.447,
-          "end": 32.893,
+          "start": 20.333,
+          "end": 21.467,
           "segment_id": 3,
           "sentence_zh": "意恐迟迟归。",
           "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
@@ -555,8 +555,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 32.893,
-          "end": 34.117,
+          "start": 21.467,
+          "end": 22.033,
           "segment_id": 3,
           "sentence_zh": "意恐迟迟归。",
           "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
@@ -576,8 +576,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 34.117,
-          "end": 35.34,
+          "start": 22.033,
+          "end": 22.6,
           "segment_id": 3,
           "sentence_zh": "意恐迟迟归。",
           "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
@@ -595,8 +595,8 @@
     },
     {
       "id": 4,
-      "start": 35.84,
-      "end": 43.18,
+      "start": 22.9,
+      "end": 26.7,
       "zh": "谁言寸草心，",
       "pinyin": "shéi yán cùn cǎo xīn",
       "pinyin_base": "shéi yán cùn cǎo xīn",
@@ -645,8 +645,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 35.84,
-          "end": 40.733,
+          "start": 22.9,
+          "end": 25.433,
           "segment_id": 4,
           "sentence_zh": "谁言寸草心，",
           "sentence_vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
@@ -675,8 +675,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 40.733,
-          "end": 41.957,
+          "start": 25.433,
+          "end": 26.067,
           "segment_id": 4,
           "sentence_zh": "谁言寸草心，",
           "sentence_vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
@@ -696,8 +696,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 41.957,
-          "end": 43.18,
+          "start": 26.067,
+          "end": 26.7,
           "segment_id": 4,
           "sentence_zh": "谁言寸草心，",
           "sentence_vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
@@ -715,8 +715,8 @@
     },
     {
       "id": 5,
-      "start": 43.68,
-      "end": 51.02,
+      "start": 27.1,
+      "end": 30.9,
       "zh": "报得三春晖。",
       "pinyin": "bào dé sān chūn huī",
       "pinyin_base": "bào dé sān chūn huī",
@@ -749,8 +749,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 43.68,
-          "end": 46.127,
+          "start": 27.1,
+          "end": 28.367,
           "segment_id": 5,
           "sentence_zh": "报得三春晖。",
           "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
@@ -779,8 +779,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 46.127,
-          "end": 47.35,
+          "start": 28.367,
+          "end": 29.0,
           "segment_id": 5,
           "sentence_zh": "报得三春晖。",
           "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
@@ -817,8 +817,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 47.35,
-          "end": 49.797,
+          "start": 29.0,
+          "end": 30.267,
           "segment_id": 5,
           "sentence_zh": "报得三春晖。",
           "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
@@ -838,9 +838,817 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 49.797,
-          "end": 51.02,
+          "start": 30.267,
+          "end": 30.9,
           "segment_id": 5,
+          "sentence_zh": "报得三春晖。",
+          "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 31.4,
+      "end": 34.6,
+      "zh": "慈母手中线，",
+      "pinyin": "cí mú shǒu zhōng xiàn",
+      "pinyin_base": "cí mǔ shǒu zhōng xiàn",
+      "vi": "Sợi chỉ trong tay mẹ hiền,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 22,
+          "hanzi": "慈母",
+          "pinyin": "cí mú",
+          "pinyin_base": "cí mǔ",
+          "chars": [
+            {
+              "char": "慈",
+              "pinyin": "cí",
+              "pinyin_base": "cí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "母",
+              "pinyin": "mú",
+              "pinyin_base": "mǔ",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
+            }
+          ],
+          "start": 31.4,
+          "end": 32.467,
+          "segment_id": 6,
+          "sentence_zh": "慈母手中线，",
+          "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "từ mẫu",
+          "meaning_vi": "người mẹ ấm áp, quan tâm",
+          "meaning_en": "warm, caring mother",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 23,
+          "hanzi": "手中",
+          "pinyin": "shǒu zhōng",
+          "pinyin_base": "shǒu zhōng",
+          "chars": [
+            {
+              "char": "手",
+              "pinyin": "shǒu",
+              "pinyin_base": "shǒu",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "中",
+              "pinyin": "zhōng",
+              "pinyin_base": "zhōng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 32.467,
+          "end": 33.533,
+          "segment_id": 6,
+          "sentence_zh": "慈母手中线，",
+          "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thủ trung",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 24,
+          "hanzi": "线",
+          "pinyin": "xiàn",
+          "pinyin_base": "xiàn",
+          "chars": [
+            {
+              "char": "线",
+              "pinyin": "xiàn",
+              "pinyin_base": "xiàn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 33.533,
+          "end": 34.067,
+          "segment_id": 6,
+          "sentence_zh": "慈母手中线，",
+          "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tuyến",
+          "meaning_vi": "sợi, chỉ, dây; đường, tuyến",
+          "meaning_en": "variant of 線|线[xian4]",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 25,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 34.067,
+          "end": 34.6,
+          "segment_id": 6,
+          "sentence_zh": "慈母手中线，",
+          "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 35.3,
+      "end": 38.8,
+      "zh": "游子身上衣。",
+      "pinyin": "yóu zǐ shēn shàng yī",
+      "pinyin_base": "yóu zǐ shēn shàng yī",
+      "vi": "Thành tấm áo trên mình đứa con đi xa.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 26,
+          "hanzi": "游子",
+          "pinyin": "yóu zǐ",
+          "pinyin_base": "yóu zǐ",
+          "chars": [
+            {
+              "char": "游",
+              "pinyin": "yóu",
+              "pinyin_base": "yóu",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "子",
+              "pinyin": "zǐ",
+              "pinyin_base": "zǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 35.3,
+          "end": 36.467,
+          "segment_id": 7,
+          "sentence_zh": "游子身上衣。",
+          "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "du tử",
+          "meaning_vi": "người sống hoặc du lịch xa nhà",
+          "meaning_en": "person living or traveling far from home",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 27,
+          "hanzi": "身上",
+          "pinyin": "shēn shàng",
+          "pinyin_base": "shēn shàng",
+          "chars": [
+            {
+              "char": "身",
+              "pinyin": "shēn",
+              "pinyin_base": "shēn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 36.467,
+          "end": 37.633,
+          "segment_id": 7,
+          "sentence_zh": "游子身上衣。",
+          "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thân thượng",
+          "meaning_vi": "trên người; trong người (mang theo)",
+          "meaning_en": "on the body; at hand; among",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 28,
+          "hanzi": "衣",
+          "pinyin": "yī",
+          "pinyin_base": "yī",
+          "chars": [
+            {
+              "char": "衣",
+              "pinyin": "yī",
+              "pinyin_base": "yī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 37.633,
+          "end": 38.217,
+          "segment_id": 7,
+          "sentence_zh": "游子身上衣。",
+          "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "y",
+          "meaning_vi": "quần áo; Lượng từ: 件[jian4]; Bộ Khang Hy số 145",
+          "meaning_en": "clothes; CL:件[jian4]; Kangxi radical 145",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 29,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 38.217,
+          "end": 38.8,
+          "segment_id": 7,
+          "sentence_zh": "游子身上衣。",
+          "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 39.4,
+      "end": 42.8,
+      "zh": "临行密密缝，",
+      "pinyin": "lín xíng mì mì féng",
+      "pinyin_base": "lín xíng mì mì féng",
+      "vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 30,
+          "hanzi": "临行",
+          "pinyin": "lín xíng",
+          "pinyin_base": "lín xíng",
+          "chars": [
+            {
+              "char": "临",
+              "pinyin": "lín",
+              "pinyin_base": "lín",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "行",
+              "pinyin": "xíng",
+              "pinyin_base": "xíng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 39.4,
+          "end": 40.533,
+          "segment_id": 8,
+          "sentence_zh": "临行密密缝，",
+          "sentence_vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "lâm hành",
+          "meaning_vi": "khi rời đi; sắp khởi hành",
+          "meaning_en": "on leaving; on the point of departure",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 31,
+          "hanzi": "密密缝",
+          "pinyin": "mì mì féng",
+          "pinyin_base": "mì mì féng",
+          "chars": [
+            {
+              "char": "密",
+              "pinyin": "mì",
+              "pinyin_base": "mì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "密",
+              "pinyin": "mì",
+              "pinyin_base": "mì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "缝",
+              "pinyin": "féng",
+              "pinyin_base": "féng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 40.533,
+          "end": 42.233,
+          "segment_id": 8,
+          "sentence_zh": "临行密密缝，",
+          "sentence_vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mật mật phùng",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 32,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 42.233,
+          "end": 42.8,
+          "segment_id": 8,
+          "sentence_zh": "临行密密缝，",
+          "sentence_vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 43.4,
+      "end": 46.8,
+      "zh": "意恐迟迟归。",
+      "pinyin": "yì kǒng chí chí guī",
+      "pinyin_base": "yì kǒng chí chí guī",
+      "vi": "Chỉ sợ con chậm ngày trở về.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 33,
+          "hanzi": "意恐",
+          "pinyin": "yì kǒng",
+          "pinyin_base": "yì kǒng",
+          "chars": [
+            {
+              "char": "意",
+              "pinyin": "yì",
+              "pinyin_base": "yì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "恐",
+              "pinyin": "kǒng",
+              "pinyin_base": "kǒng",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 43.4,
+          "end": 44.533,
+          "segment_id": 9,
+          "sentence_zh": "意恐迟迟归。",
+          "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ý khủng",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 34,
+          "hanzi": "迟迟",
+          "pinyin": "chí chí",
+          "pinyin_base": "chí chí",
+          "chars": [
+            {
+              "char": "迟",
+              "pinyin": "chí",
+              "pinyin_base": "chí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "迟",
+              "pinyin": "chí",
+              "pinyin_base": "chí",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 44.533,
+          "end": 45.667,
+          "segment_id": 9,
+          "sentence_zh": "意恐迟迟归。",
+          "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "trì trì",
+          "meaning_vi": "muộn (với một nhiệm vụ, v.v.); chậm",
+          "meaning_en": "late (with a task etc); slow",
+          "hsk_level": 7,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 35,
+          "hanzi": "归",
+          "pinyin": "guī",
+          "pinyin_base": "guī",
+          "chars": [
+            {
+              "char": "归",
+              "pinyin": "guī",
+              "pinyin_base": "guī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 45.667,
+          "end": 46.233,
+          "segment_id": 9,
+          "sentence_zh": "意恐迟迟归。",
+          "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "quy",
+          "meaning_vi": "về, trở về; trả lại; thuộc về; họ Quy",
+          "meaning_en": "to return; to go back to; to give back to; (of a responsibility) to be taken care of by; to belong to; to gather together; (used between two identical verbs) despite; to marry (of a woman) (old); division on the abacus with a one-digit divisor",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 36,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 46.233,
+          "end": 46.8,
+          "segment_id": 9,
+          "sentence_zh": "意恐迟迟归。",
+          "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 47.3,
+      "end": 50.8,
+      "zh": "谁言寸草心，",
+      "pinyin": "shéi yán cùn cǎo xīn",
+      "pinyin_base": "shéi yán cùn cǎo xīn",
+      "vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 37,
+          "hanzi": "谁言寸草",
+          "pinyin": "shéi yán cùn cǎo",
+          "pinyin_base": "shéi yán cùn cǎo",
+          "chars": [
+            {
+              "char": "谁",
+              "pinyin": "shéi",
+              "pinyin_base": "shéi",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "言",
+              "pinyin": "yán",
+              "pinyin_base": "yán",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "寸",
+              "pinyin": "cùn",
+              "pinyin_base": "cùn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "草",
+              "pinyin": "cǎo",
+              "pinyin_base": "cǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 47.3,
+          "end": 49.633,
+          "segment_id": 10,
+          "sentence_zh": "谁言寸草心，",
+          "sentence_vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "thùy ngôn thốn thảo",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 38,
+          "hanzi": "心",
+          "pinyin": "xīn",
+          "pinyin_base": "xīn",
+          "chars": [
+            {
+              "char": "心",
+              "pinyin": "xīn",
+              "pinyin_base": "xīn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 49.633,
+          "end": 50.217,
+          "segment_id": 10,
+          "sentence_zh": "谁言寸草心，",
+          "sentence_vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tâm",
+          "meaning_vi": "tim; lòng, tâm; giữa, trung tâm",
+          "meaning_en": "heart; mind; intention; center; core; CL:顆|颗[ke1],個|个[ge4]",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 39,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 50.217,
+          "end": 50.8,
+          "segment_id": 10,
+          "sentence_zh": "谁言寸草心，",
+          "sentence_vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 51.4,
+      "end": 55.0,
+      "zh": "报得三春晖。",
+      "pinyin": "bào dé sān chūn huī",
+      "pinyin_base": "bào dé sān chūn huī",
+      "vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 40,
+          "hanzi": "报得",
+          "pinyin": "bào dé",
+          "pinyin_base": "bào dé",
+          "chars": [
+            {
+              "char": "报",
+              "pinyin": "bào",
+              "pinyin_base": "bào",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "得",
+              "pinyin": "dé",
+              "pinyin_base": "dé",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 51.4,
+          "end": 52.6,
+          "segment_id": 11,
+          "sentence_zh": "报得三春晖。",
+          "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "báo đắc",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 41,
+          "hanzi": "三",
+          "pinyin": "sān",
+          "pinyin_base": "sān",
+          "chars": [
+            {
+              "char": "三",
+              "pinyin": "sān",
+              "pinyin_base": "sān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 52.6,
+          "end": 53.2,
+          "segment_id": 11,
+          "sentence_zh": "报得三春晖。",
+          "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tam",
+          "meaning_vi": "ba",
+          "meaning_en": "three; 3",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 42,
+          "hanzi": "春晖",
+          "pinyin": "chūn huī",
+          "pinyin_base": "chūn huī",
+          "chars": [
+            {
+              "char": "春",
+              "pinyin": "chūn",
+              "pinyin_base": "chūn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "晖",
+              "pinyin": "huī",
+              "pinyin_base": "huī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 53.2,
+          "end": 54.4,
+          "segment_id": 11,
+          "sentence_zh": "报得三春晖。",
+          "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "xuân ?",
+          "meaning_vi": "nghĩa đen: ánh nắng mùa xuân; nghĩa bóng: tình yêu của cha mẹ (thường là tình mẹ)",
+          "meaning_en": "lit. spring sunshine; fig. parental (often maternal) love",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 43,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 54.4,
+          "end": 55.0,
+          "segment_id": 11,
           "sentence_zh": "报得三春晖。",
           "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
           "is_punct": true,
@@ -880,8 +1688,8 @@
           "sandhi_rule": "tone3_pair"
         }
       ],
-      "start": 4.48,
-      "end": 6.927,
+      "start": 7.1,
+      "end": 8.367,
       "segment_id": 0,
       "sentence_zh": "慈母手中线，",
       "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
@@ -918,8 +1726,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 6.927,
-      "end": 9.373,
+      "start": 8.367,
+      "end": 9.633,
       "segment_id": 0,
       "sentence_zh": "慈母手中线，",
       "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
@@ -948,8 +1756,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 9.373,
-      "end": 10.597,
+      "start": 9.633,
+      "end": 10.267,
       "segment_id": 0,
       "sentence_zh": "慈母手中线，",
       "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
@@ -969,8 +1777,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 10.597,
-      "end": 11.82,
+      "start": 10.267,
+      "end": 10.9,
       "segment_id": 0,
       "sentence_zh": "慈母手中线，",
       "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
@@ -1007,8 +1815,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 12.32,
-      "end": 14.767,
+      "start": 11.2,
+      "end": 12.333,
       "segment_id": 1,
       "sentence_zh": "游子身上衣。",
       "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
@@ -1045,8 +1853,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 14.767,
-      "end": 17.213,
+      "start": 12.333,
+      "end": 13.467,
       "segment_id": 1,
       "sentence_zh": "游子身上衣。",
       "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
@@ -1075,8 +1883,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 17.213,
-      "end": 18.437,
+      "start": 13.467,
+      "end": 14.033,
       "segment_id": 1,
       "sentence_zh": "游子身上衣。",
       "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
@@ -1096,8 +1904,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 18.437,
-      "end": 19.66,
+      "start": 14.033,
+      "end": 14.6,
       "segment_id": 1,
       "sentence_zh": "游子身上衣。",
       "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
@@ -1134,8 +1942,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 20.16,
-      "end": 22.607,
+      "start": 14.8,
+      "end": 16.2,
       "segment_id": 2,
       "sentence_zh": "临行密密缝，",
       "sentence_vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
@@ -1180,8 +1988,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 22.607,
-      "end": 26.277,
+      "start": 16.2,
+      "end": 18.3,
       "segment_id": 2,
       "sentence_zh": "临行密密缝，",
       "sentence_vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
@@ -1201,8 +2009,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 26.277,
-      "end": 27.5,
+      "start": 18.3,
+      "end": 19.0,
       "segment_id": 2,
       "sentence_zh": "临行密密缝，",
       "sentence_vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
@@ -1239,8 +2047,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 28.0,
-      "end": 30.447,
+      "start": 19.2,
+      "end": 20.333,
       "segment_id": 3,
       "sentence_zh": "意恐迟迟归。",
       "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
@@ -1277,8 +2085,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 30.447,
-      "end": 32.893,
+      "start": 20.333,
+      "end": 21.467,
       "segment_id": 3,
       "sentence_zh": "意恐迟迟归。",
       "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
@@ -1307,8 +2115,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 32.893,
-      "end": 34.117,
+      "start": 21.467,
+      "end": 22.033,
       "segment_id": 3,
       "sentence_zh": "意恐迟迟归。",
       "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
@@ -1328,8 +2136,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 34.117,
-      "end": 35.34,
+      "start": 22.033,
+      "end": 22.6,
       "segment_id": 3,
       "sentence_zh": "意恐迟迟归。",
       "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
@@ -1382,8 +2190,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 35.84,
-      "end": 40.733,
+      "start": 22.9,
+      "end": 25.433,
       "segment_id": 4,
       "sentence_zh": "谁言寸草心，",
       "sentence_vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
@@ -1412,8 +2220,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 40.733,
-      "end": 41.957,
+      "start": 25.433,
+      "end": 26.067,
       "segment_id": 4,
       "sentence_zh": "谁言寸草心，",
       "sentence_vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
@@ -1433,8 +2241,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 41.957,
-      "end": 43.18,
+      "start": 26.067,
+      "end": 26.7,
       "segment_id": 4,
       "sentence_zh": "谁言寸草心，",
       "sentence_vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
@@ -1471,8 +2279,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 43.68,
-      "end": 46.127,
+      "start": 27.1,
+      "end": 28.367,
       "segment_id": 5,
       "sentence_zh": "报得三春晖。",
       "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
@@ -1501,8 +2309,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 46.127,
-      "end": 47.35,
+      "start": 28.367,
+      "end": 29.0,
       "segment_id": 5,
       "sentence_zh": "报得三春晖。",
       "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
@@ -1539,8 +2347,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 47.35,
-      "end": 49.797,
+      "start": 29.0,
+      "end": 30.267,
       "segment_id": 5,
       "sentence_zh": "报得三春晖。",
       "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
@@ -1560,9 +2368,727 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 49.797,
-      "end": 51.02,
+      "start": 30.267,
+      "end": 30.9,
       "segment_id": 5,
+      "sentence_zh": "报得三春晖。",
+      "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 22,
+      "hanzi": "慈母",
+      "pinyin": "cí mú",
+      "pinyin_base": "cí mǔ",
+      "chars": [
+        {
+          "char": "慈",
+          "pinyin": "cí",
+          "pinyin_base": "cí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "母",
+          "pinyin": "mú",
+          "pinyin_base": "mǔ",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
+        }
+      ],
+      "start": 31.4,
+      "end": 32.467,
+      "segment_id": 6,
+      "sentence_zh": "慈母手中线，",
+      "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "từ mẫu",
+      "meaning_vi": "người mẹ ấm áp, quan tâm",
+      "meaning_en": "warm, caring mother",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 23,
+      "hanzi": "手中",
+      "pinyin": "shǒu zhōng",
+      "pinyin_base": "shǒu zhōng",
+      "chars": [
+        {
+          "char": "手",
+          "pinyin": "shǒu",
+          "pinyin_base": "shǒu",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "中",
+          "pinyin": "zhōng",
+          "pinyin_base": "zhōng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 32.467,
+      "end": 33.533,
+      "segment_id": 6,
+      "sentence_zh": "慈母手中线，",
+      "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thủ trung",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 24,
+      "hanzi": "线",
+      "pinyin": "xiàn",
+      "pinyin_base": "xiàn",
+      "chars": [
+        {
+          "char": "线",
+          "pinyin": "xiàn",
+          "pinyin_base": "xiàn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 33.533,
+      "end": 34.067,
+      "segment_id": 6,
+      "sentence_zh": "慈母手中线，",
+      "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tuyến",
+      "meaning_vi": "sợi, chỉ, dây; đường, tuyến",
+      "meaning_en": "variant of 線|线[xian4]",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 25,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 34.067,
+      "end": 34.6,
+      "segment_id": 6,
+      "sentence_zh": "慈母手中线，",
+      "sentence_vi": "Sợi chỉ trong tay mẹ hiền,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 26,
+      "hanzi": "游子",
+      "pinyin": "yóu zǐ",
+      "pinyin_base": "yóu zǐ",
+      "chars": [
+        {
+          "char": "游",
+          "pinyin": "yóu",
+          "pinyin_base": "yóu",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "子",
+          "pinyin": "zǐ",
+          "pinyin_base": "zǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 35.3,
+      "end": 36.467,
+      "segment_id": 7,
+      "sentence_zh": "游子身上衣。",
+      "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "du tử",
+      "meaning_vi": "người sống hoặc du lịch xa nhà",
+      "meaning_en": "person living or traveling far from home",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 27,
+      "hanzi": "身上",
+      "pinyin": "shēn shàng",
+      "pinyin_base": "shēn shàng",
+      "chars": [
+        {
+          "char": "身",
+          "pinyin": "shēn",
+          "pinyin_base": "shēn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 36.467,
+      "end": 37.633,
+      "segment_id": 7,
+      "sentence_zh": "游子身上衣。",
+      "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thân thượng",
+      "meaning_vi": "trên người; trong người (mang theo)",
+      "meaning_en": "on the body; at hand; among",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 28,
+      "hanzi": "衣",
+      "pinyin": "yī",
+      "pinyin_base": "yī",
+      "chars": [
+        {
+          "char": "衣",
+          "pinyin": "yī",
+          "pinyin_base": "yī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 37.633,
+      "end": 38.217,
+      "segment_id": 7,
+      "sentence_zh": "游子身上衣。",
+      "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "y",
+      "meaning_vi": "quần áo; Lượng từ: 件[jian4]; Bộ Khang Hy số 145",
+      "meaning_en": "clothes; CL:件[jian4]; Kangxi radical 145",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 29,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 38.217,
+      "end": 38.8,
+      "segment_id": 7,
+      "sentence_zh": "游子身上衣。",
+      "sentence_vi": "Thành tấm áo trên mình đứa con đi xa.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 30,
+      "hanzi": "临行",
+      "pinyin": "lín xíng",
+      "pinyin_base": "lín xíng",
+      "chars": [
+        {
+          "char": "临",
+          "pinyin": "lín",
+          "pinyin_base": "lín",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "行",
+          "pinyin": "xíng",
+          "pinyin_base": "xíng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 39.4,
+      "end": 40.533,
+      "segment_id": 8,
+      "sentence_zh": "临行密密缝，",
+      "sentence_vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "lâm hành",
+      "meaning_vi": "khi rời đi; sắp khởi hành",
+      "meaning_en": "on leaving; on the point of departure",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 31,
+      "hanzi": "密密缝",
+      "pinyin": "mì mì féng",
+      "pinyin_base": "mì mì féng",
+      "chars": [
+        {
+          "char": "密",
+          "pinyin": "mì",
+          "pinyin_base": "mì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "密",
+          "pinyin": "mì",
+          "pinyin_base": "mì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "缝",
+          "pinyin": "féng",
+          "pinyin_base": "féng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 40.533,
+      "end": 42.233,
+      "segment_id": 8,
+      "sentence_zh": "临行密密缝，",
+      "sentence_vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mật mật phùng",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 32,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 42.233,
+      "end": 42.8,
+      "segment_id": 8,
+      "sentence_zh": "临行密密缝，",
+      "sentence_vi": "Lúc con sắp đi, mẹ khâu từng mũi thật dày,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 33,
+      "hanzi": "意恐",
+      "pinyin": "yì kǒng",
+      "pinyin_base": "yì kǒng",
+      "chars": [
+        {
+          "char": "意",
+          "pinyin": "yì",
+          "pinyin_base": "yì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "恐",
+          "pinyin": "kǒng",
+          "pinyin_base": "kǒng",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 43.4,
+      "end": 44.533,
+      "segment_id": 9,
+      "sentence_zh": "意恐迟迟归。",
+      "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ý khủng",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 34,
+      "hanzi": "迟迟",
+      "pinyin": "chí chí",
+      "pinyin_base": "chí chí",
+      "chars": [
+        {
+          "char": "迟",
+          "pinyin": "chí",
+          "pinyin_base": "chí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "迟",
+          "pinyin": "chí",
+          "pinyin_base": "chí",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 44.533,
+      "end": 45.667,
+      "segment_id": 9,
+      "sentence_zh": "意恐迟迟归。",
+      "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "trì trì",
+      "meaning_vi": "muộn (với một nhiệm vụ, v.v.); chậm",
+      "meaning_en": "late (with a task etc); slow",
+      "hsk_level": 7,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 35,
+      "hanzi": "归",
+      "pinyin": "guī",
+      "pinyin_base": "guī",
+      "chars": [
+        {
+          "char": "归",
+          "pinyin": "guī",
+          "pinyin_base": "guī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 45.667,
+      "end": 46.233,
+      "segment_id": 9,
+      "sentence_zh": "意恐迟迟归。",
+      "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "quy",
+      "meaning_vi": "về, trở về; trả lại; thuộc về; họ Quy",
+      "meaning_en": "to return; to go back to; to give back to; (of a responsibility) to be taken care of by; to belong to; to gather together; (used between two identical verbs) despite; to marry (of a woman) (old); division on the abacus with a one-digit divisor",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 36,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 46.233,
+      "end": 46.8,
+      "segment_id": 9,
+      "sentence_zh": "意恐迟迟归。",
+      "sentence_vi": "Chỉ sợ con chậm ngày trở về.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 37,
+      "hanzi": "谁言寸草",
+      "pinyin": "shéi yán cùn cǎo",
+      "pinyin_base": "shéi yán cùn cǎo",
+      "chars": [
+        {
+          "char": "谁",
+          "pinyin": "shéi",
+          "pinyin_base": "shéi",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "言",
+          "pinyin": "yán",
+          "pinyin_base": "yán",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "寸",
+          "pinyin": "cùn",
+          "pinyin_base": "cùn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "草",
+          "pinyin": "cǎo",
+          "pinyin_base": "cǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 47.3,
+      "end": 49.633,
+      "segment_id": 10,
+      "sentence_zh": "谁言寸草心，",
+      "sentence_vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "thùy ngôn thốn thảo",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 38,
+      "hanzi": "心",
+      "pinyin": "xīn",
+      "pinyin_base": "xīn",
+      "chars": [
+        {
+          "char": "心",
+          "pinyin": "xīn",
+          "pinyin_base": "xīn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 49.633,
+      "end": 50.217,
+      "segment_id": 10,
+      "sentence_zh": "谁言寸草心，",
+      "sentence_vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tâm",
+      "meaning_vi": "tim; lòng, tâm; giữa, trung tâm",
+      "meaning_en": "heart; mind; intention; center; core; CL:顆|颗[ke1],個|个[ge4]",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 39,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 50.217,
+      "end": 50.8,
+      "segment_id": 10,
+      "sentence_zh": "谁言寸草心，",
+      "sentence_vi": "Ai bảo tấm lòng nhỏ như ngọn cỏ,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 40,
+      "hanzi": "报得",
+      "pinyin": "bào dé",
+      "pinyin_base": "bào dé",
+      "chars": [
+        {
+          "char": "报",
+          "pinyin": "bào",
+          "pinyin_base": "bào",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "得",
+          "pinyin": "dé",
+          "pinyin_base": "dé",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 51.4,
+      "end": 52.6,
+      "segment_id": 11,
+      "sentence_zh": "报得三春晖。",
+      "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "báo đắc",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 41,
+      "hanzi": "三",
+      "pinyin": "sān",
+      "pinyin_base": "sān",
+      "chars": [
+        {
+          "char": "三",
+          "pinyin": "sān",
+          "pinyin_base": "sān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 52.6,
+      "end": 53.2,
+      "segment_id": 11,
+      "sentence_zh": "报得三春晖。",
+      "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tam",
+      "meaning_vi": "ba",
+      "meaning_en": "three; 3",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 42,
+      "hanzi": "春晖",
+      "pinyin": "chūn huī",
+      "pinyin_base": "chūn huī",
+      "chars": [
+        {
+          "char": "春",
+          "pinyin": "chūn",
+          "pinyin_base": "chūn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "晖",
+          "pinyin": "huī",
+          "pinyin_base": "huī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 53.2,
+      "end": 54.4,
+      "segment_id": 11,
+      "sentence_zh": "报得三春晖。",
+      "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "xuân ?",
+      "meaning_vi": "nghĩa đen: ánh nắng mùa xuân; nghĩa bóng: tình yêu của cha mẹ (thường là tình mẹ)",
+      "meaning_en": "lit. spring sunshine; fig. parental (often maternal) love",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 43,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 54.4,
+      "end": 55.0,
+      "segment_id": 11,
       "sentence_zh": "报得三春晖。",
       "sentence_vi": "Đền đáp nổi nắng ấm ba tháng xuân.",
       "is_punct": true,

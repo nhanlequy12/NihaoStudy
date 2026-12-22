@@ -28,7 +28,7 @@
   "translation_engine": "manual-claude",
   "subtitle_mode": "full",
   "created_at": "2026-12-20T09:12:53+00:00",
-  "updated_at": "2026-12-20T09:12:53+00:00",
+  "updated_at": "2026-12-22T03:26:19+00:00",
   "stats": {
     "total_words": 292,
     "total_segments": 25,
@@ -2754,8 +2754,8 @@
       "start": 30.94,
       "end": 36.88,
       "zh": "这个冰雪城里头看到了漂亮的雪景，还有咱们这个冰雕，太棒了，太棒了。",
-      "pinyin": "zhè ge bīng xuě chéng lǐ tou kàn dào le piào liàng de xué jǐng hái yǒu zán men zhè ge bīng diāo tài bàng le tài bàng le",
-      "pinyin_base": "zhè ge bīng xuě chéng lǐ tou kàn dào le piào liàng de xuě jǐng hái yǒu zán men zhè ge bīng diāo tài bàng le tài bàng le",
+      "pinyin": "zhè ge bīng xuě chéng lǐ tou kàn dào le piào liang de xué jǐng hái yǒu zán men zhè ge bīng diāo tài bàng le tài bàng le",
+      "pinyin_base": "zhè ge bīng xuě chéng lǐ tou kàn dào le piào liang de xuě jǐng hái yǒu zán men zhè ge bīng diāo tài bàng le tài bàng le",
       "vi": "Trong thành phố băng tuyết này được ngắm cảnh tuyết đẹp, còn có tượng băng nữa, tuyệt quá, tuyệt quá.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -2977,8 +2977,8 @@
         {
           "index": 80,
           "hanzi": "漂亮",
-          "pinyin": "piào liàng",
-          "pinyin_base": "piào liàng",
+          "pinyin": "piào liang",
+          "pinyin_base": "piào liang",
           "chars": [
             {
               "char": "漂",
@@ -2990,10 +2990,10 @@
             },
             {
               "char": "亮",
-              "pinyin": "liàng",
-              "pinyin_base": "liàng",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "liang",
+              "pinyin_base": "liang",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -3415,8 +3415,8 @@
       "start": 36.88,
       "end": 42.455,
       "zh": "我一定会去我家乡推荐我这么漂亮的地方，让我们家乡人也来这玩玩。",
-      "pinyin": "wǒ yí dìng huì qù wǒ jiā xiāng tuī jiàn wǒ zhè me piào liàng de dì fāng ràng wǒ men jiā xiāng rén yě lái zhè wán wán",
-      "pinyin_base": "wǒ yī dìng huì qù wǒ jiā xiāng tuī jiàn wǒ zhè me piào liàng de dì fāng ràng wǒ men jiā xiāng rén yě lái zhè wán wán",
+      "pinyin": "wǒ yí dìng huì qù wǒ jiā xiāng tuī jiàn wǒ zhè me piào liang de dì fāng ràng wǒ men jiā xiāng rén yě lái zhè wán wán",
+      "pinyin_base": "wǒ yī dìng huì qù wǒ jiā xiāng tuī jiàn wǒ zhè me piào liang de dì fāng ràng wǒ men jiā xiāng rén yě lái zhè wán wán",
       "vi": "Nhất định tôi sẽ giới thiệu nơi đẹp thế này với quê tôi, để người quê tôi cũng đến đây chơi.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -3728,8 +3728,8 @@
         {
           "index": 102,
           "hanzi": "漂亮",
-          "pinyin": "piào liàng",
-          "pinyin_base": "piào liàng",
+          "pinyin": "piào liang",
+          "pinyin_base": "piào liang",
           "chars": [
             {
               "char": "漂",
@@ -3741,10 +3741,10 @@
             },
             {
               "char": "亮",
-              "pinyin": "liàng",
-              "pinyin_base": "liàng",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "liang",
+              "pinyin_base": "liang",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -15120,8 +15120,8 @@
     {
       "index": 80,
       "hanzi": "漂亮",
-      "pinyin": "piào liàng",
-      "pinyin_base": "piào liàng",
+      "pinyin": "piào liang",
+      "pinyin_base": "piào liang",
       "chars": [
         {
           "char": "漂",
@@ -15133,10 +15133,10 @@
         },
         {
           "char": "亮",
-          "pinyin": "liàng",
-          "pinyin_base": "liàng",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "liang",
+          "pinyin_base": "liang",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -15856,8 +15856,8 @@
     {
       "index": 102,
       "hanzi": "漂亮",
-      "pinyin": "piào liàng",
-      "pinyin_base": "piào liàng",
+      "pinyin": "piào liang",
+      "pinyin_base": "piào liang",
       "chars": [
         {
           "char": "漂",
@@ -15869,10 +15869,10 @@
         },
         {
           "char": "亮",
-          "pinyin": "liàng",
-          "pinyin_base": "liàng",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "liang",
+          "pinyin_base": "liang",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],

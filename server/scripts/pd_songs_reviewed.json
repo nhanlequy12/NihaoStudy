@@ -1,117 +1,270 @@
 {
-  "commons": {
-    "File:松花江上－辛瑞芳.opus": {
-      "title": "松花江上 (Trên sông Tùng Hoa · Trương Hàn Huy)",
-      "artist": "Trương Hàn Huy (lời & nhạc, 1936) · Tân Thụy Phương hát (1939)",
-      "pd_note": "Lời và nhạc của Trương Hàn Huy (1902–1946), tác giả mất đã hơn 70 năm nên thuộc phạm vi công cộng; bản thu năm 1939 cũng thuộc phạm vi công cộng (PD-China)",
-      "unsynced": true,
-      "segments": [
-        [
-          "我的家在东北松花江上，",
-          "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,"
-        ],
-        [
-          "那里有森林煤矿，",
-          "Nơi ấy có rừng xanh, có mỏ than,"
-        ],
-        [
-          "还有那满山遍野的大豆高粱。",
-          "Lại có đậu nành, cao lương phủ khắp núi đồi."
-        ],
-        [
-          "我的家在东北松花江上，",
-          "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,"
-        ],
-        [
-          "那里有我的同胞，",
-          "Nơi ấy có đồng bào tôi,"
-        ],
-        [
-          "还有那衰老的爹娘。",
-          "Và cả cha mẹ đã già yếu."
-        ],
-        [
-          "“九一八”，“九一八”，",
-          "Ngày 18/9, ngày 18/9,"
-        ],
-        [
-          "从那个悲惨的时候，",
-          "Từ thời khắc bi thảm ấy,"
-        ],
-        [
-          "“九一八”，“九一八”，",
-          "Ngày 18/9, ngày 18/9,"
-        ],
-        [
-          "从那个悲惨的时候，",
-          "Từ thời khắc bi thảm ấy,"
-        ],
-        [
-          "脱离了我的家乡，",
-          "Tôi phải rời xa quê nhà,"
-        ],
-        [
-          "抛弃那无尽的宝藏，",
-          "Bỏ lại kho báu vô tận,"
-        ],
-        [
-          "流浪！流浪！",
-          "Lưu lạc! Lưu lạc!"
-        ],
-        [
-          "整日价在关内流浪！",
-          "Suốt ngày lưu lạc trong quan nội!"
-        ],
-        [
-          "哪年，哪月，",
-          "Năm nào, tháng nào,"
-        ],
-        [
-          "才能够回到我那可爱的故乡？",
-          "Tôi mới được về lại quê hương yêu dấu?"
-        ],
-        [
-          "哪年，哪月，",
-          "Năm nào, tháng nào,"
-        ],
-        [
-          "才能够收回那无尽的宝藏？",
-          "Mới giành lại được kho báu vô tận ấy?"
-        ],
-        [
-          "爹娘啊，爹娘啊，",
-          "Cha mẹ ơi, cha mẹ ơi,"
-        ],
-        [
-          "什么时候，才能欢聚在一堂？",
-          "Đến bao giờ mới được sum họp một nhà?"
-        ]
-      ]
-    }
-  },
   "youtube": [
+    {
+      "content_id": "pd_song_280bcfd6ab",
+      "title": "松花江上 (Trên sông Tùng Hoa · Trương Hàn Huy)",
+      "artist": "Trương Hàn Huy (lời & nhạc, 1936) · Trần Vũ Mông hát",
+      "pd_note": "Lời và nhạc của Trương Hàn Huy (1902–1946), tác giả mất đã hơn 70 năm nên thuộc phạm vi công cộng",
+      "embed_id": "xKUCJngNDE8",
+      "lines": [
+        ["我的家在东北松花江上，", "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,"],
+        ["那里有森林煤矿，", "Nơi ấy có rừng xanh, có mỏ than,"],
+        ["还有那满山遍野的大豆高粱。", "Lại có đậu nành, cao lương phủ khắp núi đồi."],
+        ["那里有我的同胞，", "Nơi ấy có đồng bào tôi,"],
+        ["还有那衰老的爹娘。", "Và cả cha mẹ đã già yếu."],
+        ["“九一八”，“九一八”，", "Ngày 18/9, ngày 18/9,"],
+        ["从那个悲惨的时候，", "Từ thời khắc bi thảm ấy,"],
+        ["脱离了我的家乡，", "Tôi phải rời xa quê nhà,"],
+        ["抛弃那无尽的宝藏，", "Bỏ lại kho báu vô tận,"],
+        ["流浪！流浪！", "Lưu lạc! Lưu lạc!"],
+        ["整日价在关内流浪！", "Suốt ngày lưu lạc trong quan nội!"],
+        ["哪年，哪月，", "Năm nào, tháng nào,"],
+        ["才能够回到我那可爱的故乡？", "Tôi mới được về lại quê hương yêu dấu?"],
+        ["才能够收回我那无尽的宝藏？", "Mới giành lại được kho báu vô tận ấy?"],
+        ["爹娘啊，爹娘啊，", "Cha mẹ ơi, cha mẹ ơi,"],
+        ["什么时候，才能欢聚在一堂？", "Đến bao giờ mới được sum họp một nhà?"]
+      ],
+      "times": [
+        [17.6, 25.2, 0],
+        [26.0, 31.8, 1],
+        [33.8, 45.5, 2],
+        [48.0, 56.2, 0],
+        [56.7, 64.4, 3],
+        [64.8, 75.7, 4],
+        [76.0, 80.8, 5],
+        [82.0, 88.8, 6],
+        [89.0, 93.7, 5],
+        [94.0, 99.8, 6],
+        [101.8, 106.7, 7],
+        [107.0, 112.8, 8],
+        [113.6, 119.0, 9],
+        [119.6, 127.8, 10],
+        [128.0, 132.7, 11],
+        [133.0, 140.8, 12],
+        [142.0, 146.7, 11],
+        [147.0, 155.8, 13],
+        [156.2, 166.5, 14],
+        [166.8, 182.8, 15]
+      ]
+    },
+    {
+      "content_id": "pd_song_05ae7add0b",
+      "title": "茉莉花 (Hoa Nhài · Dân ca Giang Tô)",
+      "artist": "Dân ca cổ truyền Trung Quốc (Public Domain)",
+      "pd_note": "Dân ca Giang Tô cổ truyền, thuộc phạm vi công cộng",
+      "embed_id": "ItPX_lJjyPE",
+      "lines": [
+        ["好一朵美丽的茉莉花，", "Ôi một đóa hoa nhài thật xinh đẹp,"],
+        ["芬芳美丽满枝桠，", "Hương thơm ngào ngạt, xinh tươi đầy cành,"],
+        ["又香又白人人夸。", "Vừa thơm vừa trắng, ai ai cũng khen."],
+        ["让我来将你摘下，", "Hãy để ta hái lấy đóa hoa này,"],
+        ["送给别人家。", "Đem tặng cho nhà người khác."],
+        ["茉莉花呀茉莉花。", "Hoa nhài ơi, hoa nhài ơi."]
+      ],
+      "times": [
+        [21.8, 27.6, 0],
+        [27.7, 33.5, 0],
+        [34.0, 39.6, 1],
+        [40.0, 44.4, 2],
+        [45.0, 50.4, 3],
+        [51.0, 54.8, 4],
+        [55.2, 65.0, 5],
+        [72.8, 78.6, 0],
+        [78.7, 84.6, 0],
+        [85.0, 90.6, 1],
+        [91.0, 96.0, 2],
+        [96.6, 102.2, 3],
+        [102.6, 107.1, 4],
+        [107.6, 118.0, 5]
+      ]
+    },
+    {
+      "content_id": "pd_song_6b2eec0f2e",
+      "title": "水调歌头·明月几时有 (Thủy Điệu Ca Đầu · Thơ Tống phổ nhạc)",
+      "artist": "Tô Thức (Tống triều · Public Domain)",
+      "pd_note": "Từ của Tô Thức (1037–1101), thuộc phạm vi công cộng; bản hát đổi chữ 又恐 thành 唯恐",
+      "embed_id": "wA0H7Zvb0u4",
+      "lines": [
+        ["明月几时有，把酒问青天。", "Trăng sáng có từ bao giờ, nâng chén rượu hỏi trời xanh."],
+        ["不知天上宫阙，今夕是何年。", "Chẳng hay cung điện trên trời, đêm nay là năm nào."],
+        ["我欲乘风归去，唯恐琼楼玉宇，", "Ta muốn cưỡi gió bay về, chỉ e lầu quỳnh gác ngọc,"],
+        ["高处不胜寒，起舞弄清影，", "Chốn cao chẳng chịu nổi giá lạnh, đứng dậy múa cùng bóng trong,"],
+        ["何似在人间。", "Nào đâu bằng ở chốn nhân gian."],
+        ["转朱阁，低绮户，照无眠。", "Ánh trăng vòng qua gác son, rọi xuống khung cửa lụa, chiếu người thao thức."],
+        ["不应有恨，何事长向别时圆。", "Trăng chẳng nên có oán hận, cớ sao cứ tròn mãi lúc chia ly."],
+        ["人有悲欢离合，月有阴晴圆缺，", "Người có buồn vui tan hợp, trăng có mờ tỏ tròn khuyết,"],
+        ["此事古难全，但愿人长久，", "Chuyện này xưa nay khó trọn vẹn, chỉ mong người bền lâu,"],
+        ["千里共婵娟。", "Cách ngàn dặm cùng ngắm ánh trăng chung."],
+        ["别时圆。", "Tròn lúc chia ly."]
+      ],
+      "times": [
+        [37.0, 47.0, 0],
+        [48.0, 61.6, 1],
+        [65.0, 75.5, 2],
+        [76.0, 85.7, 3],
+        [87.0, 91.8, 4],
+        [95.0, 105.0, 5],
+        [106.0, 117.3, 6],
+        [120.0, 129.6, 7],
+        [131.0, 140.4, 8],
+        [141.0, 148.0, 9],
+        [172.0, 182.8, 5],
+        [183.0, 193.7, 6],
+        [194.0, 203.6, 10],
+        [205.0, 215.4, 7],
+        [216.0, 225.3, 8],
+        [226.0, 235.4, 9]
+      ]
+    },
+    {
+      "content_id": "pd_song_39107f5779",
+      "title": "送别 (Tiễn Biệt · Lý Thúc Đồng)",
+      "artist": "Lý Thúc Đồng · John P. Ordway (Public Domain) · Tề Dự hát",
+      "pd_note": "Lời của Lý Thúc Đồng (1880–1942), nhạc của John P. Ordway (1824–1880), đều thuộc phạm vi công cộng",
+      "embed_id": "76XjSH1KpBM",
+      "lines": [
+        ["长亭外，古道边，", "Ngoài trường đình, bên đường xưa,"],
+        ["芳草碧连天。", "Cỏ thơm xanh ngút tận chân trời."],
+        ["晚风拂柳笛声残，", "Gió chiều lướt liễu, tiếng sáo tàn,"],
+        ["夕阳山外山。", "Hoàng hôn khuất sau núi non trùng điệp."],
+        ["天之涯，", "Nơi chân trời,"],
+        ["地之角，", "Nơi góc bể,"],
+        ["知交半零落。", "Bạn tri kỷ nay đã tan tác nửa phần."],
+        ["一觚浊酒尽余欢，", "Một chén rượu đục uống cạn niềm vui còn lại,"],
+        ["今宵别梦寒。", "Đêm nay giấc mộng chia ly lạnh giá."],
+        ["问君此去几时还，", "Hỏi người chuyến này đi bao giờ trở lại,"],
+        ["来时莫徘徊。", "Lúc về chớ nên ngập ngừng."]
+      ],
+      "times": [
+        [26.6, 34.0, 0],
+        [34.6, 41.5, 1],
+        [42.0, 48.8, 2],
+        [49.2, 56.6, 3],
+        [57.0, 59.9, 4],
+        [60.3, 63.9, 5],
+        [64.3, 71.4, 6],
+        [71.9, 79.0, 7],
+        [79.4, 88.0, 8],
+        [106.8, 113.9, 0],
+        [114.4, 120.8, 1],
+        [121.2, 128.0, 2],
+        [128.3, 135.8, 3],
+        [136.2, 139.1, 4],
+        [139.4, 142.9, 5],
+        [143.3, 150.2, 6],
+        [150.6, 157.8, 9],
+        [158.1, 166.0, 10],
+        [181.0, 183.9, 4],
+        [184.2, 187.8, 5],
+        [188.2, 195.1, 6],
+        [195.5, 203.0, 7],
+        [203.3, 210.3, 8],
+        [210.6, 217.6, 9],
+        [218.0, 229.0, 10]
+      ]
+    },
+    {
+      "content_id": "pd_song_ee996738a5",
+      "title": "康定情歌 (Tình Ca Khang Định · Dân ca Tứ Xuyên)",
+      "artist": "Dân ca Khang Định (Public Domain)",
+      "pd_note": "Dân ca Khang Định (Tứ Xuyên), thuộc phạm vi công cộng",
+      "embed_id": "K6VhJlESchM",
+      "lines": [
+        ["跑马溜溜的山上，一朵溜溜的云哟，", "Trên ngọn núi Bào Mã có một áng mây lững lờ trôi,"],
+        ["端端溜溜的照在，康定溜溜的城哟。", "Mây ngay ngắn soi bóng xuống thành Khang Định."],
+        ["月亮弯弯，康定溜溜的城哟。", "Vầng trăng cong cong trên thành Khang Định."],
+        ["李家溜溜的大姐，人才溜溜的好哟，", "Cô chị lớn nhà họ Lý, người vừa xinh đẹp lại nết na,"],
+        ["张家溜溜的大哥，看上溜溜的她哟。", "Anh cả nhà họ Trương đã đem lòng thương mến nàng."],
+        ["月亮弯弯，看上溜溜的她哟。", "Vầng trăng cong cong, đã đem lòng thương mến nàng."],
+        ["一来溜溜的看上，人才溜溜的好哟，", "Một là thương vì người xinh đẹp nết na,"],
+        ["二来溜溜的看上，会当溜溜的家哟。", "Hai là thương vì khéo vun vén việc nhà."],
+        ["月亮弯弯，会当溜溜的家哟。", "Vầng trăng cong cong, khéo vun vén việc nhà."],
+        ["世间溜溜的女子，任我溜溜的爱哟，", "Con gái trên đời, mặc ta thương ta mến,"],
+        ["世间溜溜的男子，任你溜溜的求哟。", "Con trai trên đời, mặc nàng ngỏ lời cầu."],
+        ["月亮弯弯，任你溜溜的求哟。", "Vầng trăng cong cong, mặc nàng ngỏ lời cầu."]
+      ],
+      "times": [
+        [25.0, 32.8, 0],
+        [33.0, 40.8, 1],
+        [41.0, 53.0, 2],
+        [64.0, 71.3, 3],
+        [71.5, 78.8, 4],
+        [79.0, 91.5, 5],
+        [110.0, 117.8, 6],
+        [118.0, 125.8, 7],
+        [126.0, 138.0, 8],
+        [151.0, 160.3, 9],
+        [160.5, 169.8, 10],
+        [170.0, 184.0, 11]
+      ]
+    },
+    {
+      "content_id": "pd_song_da15c1ca6b",
+      "title": "静夜思 (Tĩnh Dạ Tứ · Thơ Lý Bạch phổ nhạc)",
+      "artist": "Lý Bạch (Đường triều · Public Domain)",
+      "pd_note": "Thơ Lý Bạch (701–762), thuộc phạm vi công cộng",
+      "embed_id": "FcGW_6t59CY",
+      "lines": [
+        ["床前明月光，", "Trước giường ánh trăng sáng,"],
+        ["疑是地上霜。", "Ngỡ là sương phủ mặt đất."],
+        ["举头望明月，", "Ngẩng đầu ngắm vầng trăng sáng,"],
+        ["低头思故乡。", "Cúi đầu nhớ cố hương."]
+      ],
+      "times": [
+        [14.0, 16.3, 0],
+        [16.5, 18.8, 1],
+        [19.0, 21.3, 2],
+        [21.5, 23.8, 3],
+        [24.0, 26.7, 0],
+        [27.0, 29.3, 1],
+        [29.5, 31.8, 2],
+        [32.0, 34.3, 3],
+        [34.5, 36.8, 0],
+        [37.0, 39.3, 1],
+        [39.5, 41.8, 2],
+        [42.0, 44.3, 3],
+        [44.5, 46.8, 0],
+        [47.0, 49.3, 1],
+        [49.5, 52.2, 2],
+        [52.5, 54.4, 3],
+        [55.0, 57.3, 0],
+        [57.5, 59.7, 1],
+        [60.0, 62.3, 2],
+        [62.5, 64.8, 3],
+        [65.0, 67.3, 0],
+        [67.5, 69.8, 1],
+        [70.0, 72.8, 2],
+        [73.0, 74.9, 3],
+        [78.0, 80.8, 0],
+        [81.0, 84.3, 1],
+        [93.0, 95.8, 2],
+        [96.0, 99.3, 3]
+      ]
+    },
     {
       "title": "春晓 (Xuân Hiểu · Mạnh Hạo Nhiên)",
       "artist": "Mạnh Hạo Nhiên (Đường triều · Public Domain)",
       "pd_note": "Thơ Mạnh Hạo Nhiên (689–740), thuộc phạm vi công cộng",
       "embed_id": "usxTT3Z-RHE",
       "lines": [
-        [
-          "春眠不觉晓，",
-          "Giấc xuân ngủ say, chẳng hay trời đã sáng,"
-        ],
-        [
-          "处处闻啼鸟。",
-          "Khắp nơi vang tiếng chim hót."
-        ],
-        [
-          "夜来风雨声，",
-          "Đêm qua nghe tiếng gió mưa,"
-        ],
-        [
-          "花落知多少。",
-          "Chẳng biết hoa đã rụng bao nhiêu."
-        ]
+        ["春眠不觉晓，", "Giấc xuân ngủ say, chẳng hay trời đã sáng,"],
+        ["处处闻啼鸟。", "Khắp nơi vang tiếng chim hót."],
+        ["夜来风雨声，", "Đêm qua nghe tiếng gió mưa,"],
+        ["花落知多少。", "Chẳng biết hoa đã rụng bao nhiêu."]
+      ],
+      "times": [
+        [14.2, 16.5, 0],
+        [16.6, 18.7, 1],
+        [18.8, 20.8, 2],
+        [20.9, 22.8, 3],
+        [31.0, 33.3, 0],
+        [33.4, 35.1, 1],
+        [35.2, 37.2, 2],
+        [37.5, 39.6, 3],
+        [47.4, 49.1, 0],
+        [49.3, 51.5, 1],
+        [51.6, 53.6, 2],
+        [53.8, 55.4, 3]
       ]
     },
     {
@@ -120,22 +273,24 @@
       "pd_note": "Thơ Vương Chi Hoán (688–742), thuộc phạm vi công cộng",
       "embed_id": "8c3H5-qL2MA",
       "lines": [
-        [
-          "白日依山尽，",
-          "Mặt trời tựa núi lặn dần,"
-        ],
-        [
-          "黄河入海流。",
-          "Sông Hoàng Hà chảy ra biển."
-        ],
-        [
-          "欲穷千里目，",
-          "Muốn phóng mắt nhìn xa nghìn dặm,"
-        ],
-        [
-          "更上一层楼。",
-          "Hãy lên thêm một tầng lầu nữa."
-        ]
+        ["白日依山尽，", "Mặt trời tựa núi lặn dần,"],
+        ["黄河入海流。", "Sông Hoàng Hà chảy ra biển."],
+        ["欲穷千里目，", "Muốn phóng mắt nhìn xa nghìn dặm,"],
+        ["更上一层楼。", "Hãy lên thêm một tầng lầu nữa."]
+      ],
+      "times": [
+        [6.2, 9.2, 0],
+        [9.6, 13.0, 1],
+        [13.3, 16.5, 2],
+        [16.9, 19.7, 3],
+        [20.3, 23.6, 0],
+        [24.3, 27.5, 1],
+        [28.1, 31.0, 2],
+        [31.7, 34.3, 3],
+        [35.7, 38.6, 0],
+        [39.0, 42.5, 1],
+        [42.9, 46.0, 2],
+        [46.4, 49.8, 3]
       ]
     },
     {
@@ -144,22 +299,24 @@
       "pd_note": "Thơ Lạc Tân Vương (khoảng 640–684), thuộc phạm vi công cộng",
       "embed_id": "gCWpgh8Syl4",
       "lines": [
-        [
-          "鹅，鹅，鹅，",
-          "Ngỗng, ngỗng, ngỗng,"
-        ],
-        [
-          "曲项向天歌。",
-          "Cong cổ ngửa lên trời mà hát."
-        ],
-        [
-          "白毛浮绿水，",
-          "Lông trắng nổi trên nước biếc,"
-        ],
-        [
-          "红掌拨清波。",
-          "Chân hồng khua sóng nước trong."
-        ]
+        ["鹅，鹅，鹅，", "Ngỗng, ngỗng, ngỗng,"],
+        ["曲项向天歌。", "Cong cổ ngửa lên trời mà hát."],
+        ["白毛浮绿水，", "Lông trắng nổi trên nước biếc,"],
+        ["红掌拨清波。", "Chân hồng khua sóng nước trong."]
+      ],
+      "times": [
+        [7.5, 10.5, 0],
+        [10.8, 14.6, 1],
+        [15.0, 18.2, 2],
+        [18.6, 22.2, 3],
+        [23.2, 25.9, 0],
+        [26.4, 29.7, 1],
+        [30.0, 33.3, 2],
+        [33.6, 37.5, 3],
+        [38.4, 41.3, 0],
+        [41.6, 45.5, 1],
+        [45.8, 49.1, 2],
+        [49.4, 53.1, 3]
       ]
     },
     {
@@ -168,22 +325,24 @@
       "pd_note": "Thơ Lý Thân (772–846), bài thứ hai trong chùm Mẫn nông, thuộc phạm vi công cộng",
       "embed_id": "fg023pxlIro",
       "lines": [
-        [
-          "锄禾日当午，",
-          "Làm cỏ lúa giữa trưa nắng gắt,"
-        ],
-        [
-          "汗滴禾下土。",
-          "Mồ hôi nhỏ xuống đất dưới gốc lúa."
-        ],
-        [
-          "谁知盘中飧，",
-          "Ai hay bữa cơm trong mâm,"
-        ],
-        [
-          "粒粒皆辛苦。",
-          "Từng hạt đều là bao vất vả."
-        ]
+        ["锄禾日当午，", "Làm cỏ lúa giữa trưa nắng gắt,"],
+        ["汗滴禾下土。", "Mồ hôi nhỏ xuống đất dưới gốc lúa."],
+        ["谁知盘中飧，", "Ai hay bữa cơm trong mâm,"],
+        ["粒粒皆辛苦。", "Từng hạt đều là bao vất vả."]
+      ],
+      "times": [
+        [7.1, 11.1, 0],
+        [11.4, 14.9, 1],
+        [15.2, 18.9, 2],
+        [19.2, 23.2, 3],
+        [23.8, 27.0, 0],
+        [27.5, 31.0, 1],
+        [31.9, 35.3, 2],
+        [35.9, 38.2, 3],
+        [38.9, 42.5, 0],
+        [43.0, 46.5, 1],
+        [47.0, 50.5, 2],
+        [51.0, 54.9, 3]
       ]
     },
     {
@@ -192,22 +351,24 @@
       "pd_note": "Thơ Vương Duy (701–761), thuộc phạm vi công cộng",
       "embed_id": "UhSe4jmLyOo",
       "lines": [
-        [
-          "红豆生南国，",
-          "Đậu đỏ mọc ở phương Nam,"
-        ],
-        [
-          "春来发几枝。",
-          "Xuân về nảy thêm mấy cành."
-        ],
-        [
-          "愿君多采撷，",
-          "Mong người hãy hái thật nhiều,"
-        ],
-        [
-          "此物最相思。",
-          "Vật này gợi nỗi nhớ nhung nhất."
-        ]
+        ["红豆生南国，", "Đậu đỏ mọc ở phương Nam,"],
+        ["春来发几枝。", "Xuân về nảy thêm mấy cành."],
+        ["愿君多采撷，", "Mong người hãy hái thật nhiều,"],
+        ["此物最相思。", "Vật này gợi nỗi nhớ nhung nhất."]
+      ],
+      "times": [
+        [6.7, 10.3, 0],
+        [10.7, 14.5, 1],
+        [14.8, 18.1, 2],
+        [18.4, 22.6, 3],
+        [23.6, 27.0, 0],
+        [27.4, 31.4, 1],
+        [31.8, 35.6, 2],
+        [36.0, 39.0, 3],
+        [39.3, 42.8, 0],
+        [43.1, 47.1, 1],
+        [47.4, 51.0, 2],
+        [51.4, 56.2, 3]
       ]
     },
     {
@@ -216,30 +377,26 @@
       "pd_note": "Thơ Mạnh Giao (751–814), thuộc phạm vi công cộng",
       "embed_id": "-4asTHlO1rU",
       "lines": [
-        [
-          "慈母手中线，",
-          "Sợi chỉ trong tay mẹ hiền,"
-        ],
-        [
-          "游子身上衣。",
-          "Thành tấm áo trên mình đứa con đi xa."
-        ],
-        [
-          "临行密密缝，",
-          "Lúc con sắp đi, mẹ khâu từng mũi thật dày,"
-        ],
-        [
-          "意恐迟迟归。",
-          "Chỉ sợ con chậm ngày trở về."
-        ],
-        [
-          "谁言寸草心，",
-          "Ai bảo tấm lòng nhỏ như ngọn cỏ,"
-        ],
-        [
-          "报得三春晖。",
-          "Đền đáp nổi nắng ấm ba tháng xuân."
-        ]
+        ["慈母手中线，", "Sợi chỉ trong tay mẹ hiền,"],
+        ["游子身上衣。", "Thành tấm áo trên mình đứa con đi xa."],
+        ["临行密密缝，", "Lúc con sắp đi, mẹ khâu từng mũi thật dày,"],
+        ["意恐迟迟归。", "Chỉ sợ con chậm ngày trở về."],
+        ["谁言寸草心，", "Ai bảo tấm lòng nhỏ như ngọn cỏ,"],
+        ["报得三春晖。", "Đền đáp nổi nắng ấm ba tháng xuân."]
+      ],
+      "times": [
+        [7.1, 10.9, 0],
+        [11.2, 14.6, 1],
+        [14.8, 19.0, 2],
+        [19.2, 22.6, 3],
+        [22.9, 26.7, 4],
+        [27.1, 30.9, 5],
+        [31.4, 34.6, 0],
+        [35.3, 38.8, 1],
+        [39.4, 42.8, 2],
+        [43.4, 46.8, 3],
+        [47.3, 50.8, 4],
+        [51.4, 55.0, 5]
       ]
     },
     {
@@ -248,22 +405,24 @@
       "pd_note": "Thơ Trương Kế (thế kỷ 8), thuộc phạm vi công cộng",
       "embed_id": "ETCrUg3LslI",
       "lines": [
-        [
-          "月落乌啼霜满天，",
-          "Trăng lặn, quạ kêu, sương giăng đầy trời,"
-        ],
-        [
-          "江枫渔火对愁眠。",
-          "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn."
-        ],
-        [
-          "姑苏城外寒山寺，",
-          "Chùa Hàn Sơn ngoài thành Cô Tô,"
-        ],
-        [
-          "夜半钟声到客船。",
-          "Nửa đêm tiếng chuông vọng tới thuyền khách."
-        ]
+        ["月落乌啼霜满天，", "Trăng lặn, quạ kêu, sương giăng đầy trời,"],
+        ["江枫渔火对愁眠。", "Hàng phong bên sông, đèn thuyền chài, đối giấc ngủ buồn."],
+        ["姑苏城外寒山寺，", "Chùa Hàn Sơn ngoài thành Cô Tô,"],
+        ["夜半钟声到客船。", "Nửa đêm tiếng chuông vọng tới thuyền khách."]
+      ],
+      "times": [
+        [6.7, 11.3, 0],
+        [11.7, 16.6, 1],
+        [17.0, 21.8, 2],
+        [22.2, 26.2, 3],
+        [27.1, 29.8, 0],
+        [30.1, 32.2, 1],
+        [32.5, 35.3, 2],
+        [35.5, 37.6, 3],
+        [37.9, 42.6, 0],
+        [42.9, 48.0, 1],
+        [48.3, 53.0, 2],
+        [53.4, 57.8, 3]
       ]
     },
     {
@@ -272,22 +431,24 @@
       "pd_note": "Thơ Đỗ Mục (803–852), thuộc phạm vi công cộng",
       "embed_id": "BT624KrJbRg",
       "lines": [
-        [
-          "清明时节雨纷纷，",
-          "Tiết Thanh minh mưa rơi lất phất,"
-        ],
-        [
-          "路上行人欲断魂。",
-          "Người đi đường buồn như mất hồn."
-        ],
-        [
-          "借问酒家何处有，",
-          "Thử hỏi quán rượu ở nơi đâu,"
-        ],
-        [
-          "牧童遥指杏花村。",
-          "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa."
-        ]
+        ["清明时节雨纷纷，", "Tiết Thanh minh mưa rơi lất phất,"],
+        ["路上行人欲断魂。", "Người đi đường buồn như mất hồn."],
+        ["借问酒家何处有，", "Thử hỏi quán rượu ở nơi đâu,"],
+        ["牧童遥指杏花村。", "Cậu bé chăn trâu chỉ về phía xóm Hạnh Hoa xa xa."]
+      ],
+      "times": [
+        [7.0, 11.0, 0],
+        [11.4, 15.4, 1],
+        [15.7, 19.5, 2],
+        [19.8, 23.5, 3],
+        [24.1, 27.7, 0],
+        [28.3, 32.0, 1],
+        [32.5, 36.2, 2],
+        [36.5, 39.6, 3],
+        [39.9, 44.5, 0],
+        [44.8, 48.5, 1],
+        [48.9, 52.9, 2],
+        [53.2, 57.1, 3]
       ]
     },
     {
@@ -296,22 +457,20 @@
       "pd_note": "Thơ Vương Duy (701–761), thuộc phạm vi công cộng",
       "embed_id": "-hCOS4_GL14",
       "lines": [
-        [
-          "独在异乡为异客，",
-          "Một mình nơi đất lạ làm khách lạ,"
-        ],
-        [
-          "每逢佳节倍思亲。",
-          "Mỗi dịp lễ tết lại càng nhớ người thân."
-        ],
-        [
-          "遥知兄弟登高处，",
-          "Ở xa vẫn biết anh em đang lên núi cao,"
-        ],
-        [
-          "遍插茱萸少一人。",
-          "Ai cũng cài cành thù du, chỉ thiếu một người."
-        ]
+        ["独在异乡为异客，", "Một mình nơi đất lạ làm khách lạ,"],
+        ["每逢佳节倍思亲。", "Mỗi dịp lễ tết lại càng nhớ người thân."],
+        ["遥知兄弟登高处，", "Ở xa vẫn biết anh em đang lên núi cao,"],
+        ["遍插茱萸少一人。", "Ai cũng cài cành thù du, chỉ thiếu một người."]
+      ],
+      "times": [
+        [10.7, 15.7, 0],
+        [16.2, 21.3, 1],
+        [21.9, 26.7, 2],
+        [27.0, 31.7, 3],
+        [32.0, 36.4, 0],
+        [37.2, 41.8, 1],
+        [43.2, 47.0, 2],
+        [48.0, 52.8, 3]
       ]
     },
     {
@@ -320,22 +479,24 @@
       "pd_note": "Thơ Đỗ Mục (803–852), thuộc phạm vi công cộng",
       "embed_id": "-QaktZhWT8A",
       "lines": [
-        [
-          "远上寒山石径斜，",
-          "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,"
-        ],
-        [
-          "白云深处有人家。",
-          "Nơi sâu trong mây trắng có nhà người ở."
-        ],
-        [
-          "停车坐爱枫林晚，",
-          "Dừng xe vì yêu rừng phong lúc chiều tà,"
-        ],
-        [
-          "霜叶红于二月花。",
-          "Lá nhuốm sương còn đỏ hơn hoa tháng hai."
-        ]
+        ["远上寒山石径斜，", "Xa xa lên núi lạnh, lối đá nghiêng nghiêng,"],
+        ["白云深处有人家。", "Nơi sâu trong mây trắng có nhà người ở."],
+        ["停车坐爱枫林晚，", "Dừng xe vì yêu rừng phong lúc chiều tà,"],
+        ["霜叶红于二月花。", "Lá nhuốm sương còn đỏ hơn hoa tháng hai."]
+      ],
+      "times": [
+        [29.5, 33.6, 0],
+        [34.0, 37.4, 1],
+        [38.0, 41.4, 2],
+        [41.7, 45.2, 3],
+        [45.9, 48.7, 0],
+        [49.0, 53.0, 1],
+        [54.0, 56.7, 2],
+        [57.0, 60.3, 3],
+        [60.8, 64.3, 0],
+        [64.9, 67.9, 1],
+        [68.2, 71.9, 2],
+        [72.2, 76.2, 3]
       ]
     },
     {
@@ -344,74 +505,66 @@
       "pd_note": "Thơ Lý Bạch (701–762), thuộc phạm vi công cộng",
       "embed_id": "wJXSQN7o_BU",
       "lines": [
-        [
-          "危楼高百尺，",
-          "Lầu cao chót vót trăm thước,"
-        ],
-        [
-          "手可摘星辰。",
-          "Đưa tay có thể hái được sao trời."
-        ],
-        [
-          "不敢高声语，",
-          "Chẳng dám cất tiếng nói to,"
-        ],
-        [
-          "恐惊天上人。",
-          "Sợ làm kinh động người trên trời."
-        ]
+        ["危楼高百尺，", "Lầu cao chót vót trăm thước,"],
+        ["手可摘星辰。", "Đưa tay có thể hái được sao trời."],
+        ["不敢高声语，", "Chẳng dám cất tiếng nói to,"],
+        ["恐惊天上人。", "Sợ làm kinh động người trên trời."]
+      ],
+      "times": [
+        [7.1, 10.9, 0],
+        [11.1, 14.9, 1],
+        [15.1, 18.9, 2],
+        [19.5, 23.0, 3],
+        [23.6, 27.0, 0],
+        [27.6, 31.2, 1],
+        [31.8, 35.6, 2],
+        [36.0, 38.8, 3],
+        [39.9, 43.3, 0],
+        [43.5, 47.8, 1],
+        [48.2, 51.7, 2],
+        [52.1, 55.4, 3]
       ]
     },
     {
       "title": "满江红·写怀 (Mãn Giang Hồng · Nhạc Phi)",
       "artist": "Nhạc Phi (Tống triều · Public Domain)",
       "pd_note": "Từ của Nhạc Phi (1103–1142), thuộc phạm vi công cộng",
-      "embed_id": "1kyLX3G7OHE",
+      "embed_id": "C-3KWwZIRCA",
       "lines": [
-        [
-          "怒发冲冠，凭栏处、潇潇雨歇。",
-          "Giận dựng tóc gáy, tựa lan can, cơn mưa rả rích vừa tạnh."
-        ],
-        [
-          "抬望眼，仰天长啸，壮怀激烈。",
-          "Ngước mắt nhìn, ngửa mặt lên trời thét dài, chí lớn sục sôi."
-        ],
-        [
-          "三十功名尘与土，",
-          "Ba mươi tuổi, công danh như bụi đất,"
-        ],
-        [
-          "八千里路云和月。",
-          "Tám nghìn dặm đường chỉ có mây và trăng."
-        ],
-        [
-          "莫等闲，白了少年头，空悲切。",
-          "Đừng để ngày tháng trôi uổng, đến khi tóc xanh bạc trắng chỉ còn buồn suông."
-        ],
-        [
-          "靖康耻，犹未雪；",
-          "Nỗi nhục Tĩnh Khang vẫn chưa rửa;"
-        ],
-        [
-          "臣子恨，何时灭！",
-          "Mối hận bề tôi bao giờ mới nguôi!"
-        ],
-        [
-          "驾长车，踏破贺兰山缺。",
-          "Đánh xe dài, đạp phá cửa ải núi Hạ Lan."
-        ],
-        [
-          "壮志饥餐胡虏肉，",
-          "Chí lớn, đói thì ăn thịt quân giặc,"
-        ],
-        [
-          "笑谈渴饮匈奴血。",
-          "Cười nói, khát thì uống máu quân thù."
-        ],
-        [
-          "待从头、收拾旧山河，朝天阙。",
-          "Đợi ngày làm lại từ đầu, thu về non sông cũ, rồi về chầu cửa trời."
-        ]
+        ["怒发冲冠，凭栏处，", "Giận dựng tóc gáy, đứng tựa lan can,"],
+        ["潇潇雨歇。", "Cơn mưa rả rích vừa tạnh."],
+        ["抬望眼，仰天长啸，", "Ngước mắt nhìn, ngửa mặt lên trời thét dài,"],
+        ["壮怀激烈。", "Chí lớn sục sôi."],
+        ["三十功名尘与土，", "Ba mươi tuổi, công danh như bụi đất,"],
+        ["八千里路云和月。", "Tám nghìn dặm đường chỉ có mây và trăng."],
+        ["莫等闲，白了少年头，", "Đừng để ngày tháng trôi uổng, tóc xanh thành bạc trắng,"],
+        ["空悲切。", "Chỉ còn buồn suông."],
+        ["靖康耻，犹未雪；", "Nỗi nhục Tĩnh Khang vẫn chưa rửa;"],
+        ["臣子恨，何时灭！", "Mối hận bề tôi bao giờ mới nguôi!"],
+        ["驾长车，", "Đánh cỗ xe dài,"],
+        ["踏破贺兰山缺。", "Đạp phá cửa ải núi Hạ Lan."],
+        ["壮志饥餐胡虏肉，", "Chí lớn, đói thì ăn thịt quân giặc,"],
+        ["笑谈渴饮匈奴血。", "Cười nói, khát thì uống máu quân thù."],
+        ["待从头，收拾旧山河，", "Đợi ngày làm lại từ đầu, thu về non sông cũ,"],
+        ["朝天阙。", "Rồi về chầu cửa trời."]
+      ],
+      "times": [
+        [21.2, 27.3, 0],
+        [27.7, 33.7, 1],
+        [34.0, 40.4, 2],
+        [41.0, 43.4, 3],
+        [44.0, 50.0, 4],
+        [50.6, 56.6, 5],
+        [57.2, 63.0, 6],
+        [63.4, 66.1, 7],
+        [79.5, 84.2, 8],
+        [84.8, 89.6, 9],
+        [90.2, 92.4, 10],
+        [92.7, 97.4, 11],
+        [98.0, 102.8, 12],
+        [103.4, 108.2, 13],
+        [108.8, 114.2, 14],
+        [114.8, 124.3, 15]
       ]
     },
     {
@@ -420,58 +573,83 @@
       "pd_note": "Thơ Lý Bạch (701–762), thuộc phạm vi công cộng",
       "embed_id": "oTtekmZdEd4",
       "lines": [
-        [
-          "君不见，黄河之水天上来，奔流到海不复回。",
-          "Người chẳng thấy sao, nước Hoàng Hà từ trời đổ xuống, chảy xiết ra biển chẳng quay về."
-        ],
-        [
-          "君不见，高堂明镜悲白发，朝如青丝暮成雪。",
-          "Người chẳng thấy sao, trước gương sáng nơi nhà cao buồn mái tóc bạc, sáng còn như tơ xanh, chiều đã trắng như tuyết."
-        ],
-        [
-          "人生得意须尽欢，莫使金樽空对月。",
-          "Đời người lúc đắc ý hãy vui cho thỏa, đừng để chén vàng trơ trọi dưới trăng."
-        ],
-        [
-          "天生我材必有用，千金散尽还复来。",
-          "Trời sinh ra ta ắt có chỗ dùng, nghìn vàng tiêu hết rồi sẽ lại về."
-        ],
-        [
-          "烹羊宰牛且为乐，会须一饮三百杯。",
-          "Mổ dê giết trâu cứ việc vui chơi, phải uống một lần ba trăm chén."
-        ],
-        [
-          "岑夫子，丹丘生，将进酒，杯莫停。",
-          "Bác Sầm ơi, anh Đan Khâu ơi, mời uống rượu, chén đừng ngừng."
-        ],
-        [
-          "与君歌一曲，请君为我倾耳听。",
-          "Ta hát cùng các bạn một khúc, xin các bạn lắng tai nghe ta."
-        ],
-        [
-          "钟鼓馔玉不足贵，但愿长醉不复醒。",
-          "Chuông trống, cỗ ngọc chẳng đáng quý, chỉ mong say mãi không tỉnh lại."
-        ],
-        [
-          "古来圣贤皆寂寞，惟有饮者留其名。",
-          "Xưa nay thánh hiền đều cô quạnh, chỉ người uống rượu là lưu danh."
-        ],
-        [
-          "陈王昔时宴平乐，斗酒十千恣欢谑。",
-          "Trần Vương thuở trước mở tiệc ở Bình Lạc, đấu rượu mười nghìn, mặc sức vui đùa."
-        ],
-        [
-          "主人何为言少钱，径须沽取对君酌。",
-          "Chủ nhân sao lại nói thiếu tiền, cứ mua rượu về cùng các bạn rót uống."
-        ],
-        [
-          "五花马，千金裘，",
-          "Ngựa năm sắc, áo cừu nghìn vàng,"
-        ],
-        [
-          "呼儿将出换美酒，与尔同销万古愁。",
-          "Gọi con đem ra đổi lấy rượu ngon, cùng các bạn tiêu tan mối sầu muôn thuở."
-        ]
+        ["君不见，", "Người chẳng thấy sao,"],
+        ["黄河之水天上来，", "Nước Hoàng Hà từ trời đổ xuống,"],
+        ["奔流到海不复回。", "Chảy xiết ra biển chẳng quay về."],
+        ["高堂明镜悲白发，", "Trước gương sáng nơi nhà cao buồn mái tóc bạc,"],
+        ["朝如青丝暮成雪。", "Sáng còn như tơ xanh, chiều đã trắng như tuyết."],
+        ["人生得意须尽欢，", "Đời người lúc đắc ý hãy vui cho thỏa,"],
+        ["莫使金樽空对月。", "Đừng để chén vàng trơ trọi dưới trăng."],
+        ["天生我材必有用，", "Trời sinh ra ta ắt có chỗ dùng,"],
+        ["千金散尽还复来。", "Nghìn vàng tiêu hết rồi sẽ lại về."],
+        ["烹羊宰牛且为乐，", "Mổ dê giết trâu cứ việc vui chơi,"],
+        ["会须一饮三百杯。", "Phải uống một lần ba trăm chén."],
+        ["岑夫子，丹丘生，", "Bác Sầm ơi, anh Đan Khâu ơi,"],
+        ["将进酒，杯莫停。", "Mời uống rượu, chén đừng ngừng."],
+        ["与君歌一曲，", "Ta hát tặng các bạn một khúc,"],
+        ["请君为我倾耳听。", "Xin các bạn lắng tai nghe ta."],
+        ["钟鼓馔玉不足贵，", "Chuông trống, cỗ ngọc chẳng đáng quý,"],
+        ["但愿长醉不复醒。", "Chỉ mong say mãi không tỉnh lại."],
+        ["古来圣贤皆寂寞，", "Xưa nay thánh hiền đều cô quạnh,"],
+        ["惟有饮者留其名。", "Chỉ người uống rượu là lưu danh."],
+        ["陈王昔时宴平乐，", "Trần Vương thuở trước mở tiệc ở Bình Lạc,"],
+        ["斗酒十千恣欢谑。", "Đấu rượu mười nghìn, mặc sức vui đùa."],
+        ["主人何为言少钱，", "Chủ nhân sao lại nói thiếu tiền,"],
+        ["径须沽取对君酌。", "Cứ mua rượu về cùng các bạn rót uống."],
+        ["五花马，千金裘，", "Ngựa năm sắc, áo cừu nghìn vàng,"],
+        ["呼儿将出换美酒，", "Gọi con đem ra đổi lấy rượu ngon,"],
+        ["将进酒，将进酒，", "Mời uống rượu, mời uống rượu,"],
+        ["与尔同销万古愁。", "Cùng các bạn tiêu tan mối sầu muôn thuở."]
+      ],
+      "times": [
+        [8.0, 11.7, 0],
+        [12.0, 17.7, 1],
+        [18.0, 24.7, 2],
+        [25.0, 27.7, 3],
+        [28.0, 32.6, 3],
+        [33.0, 43.7, 4],
+        [69.0, 69.9, 0],
+        [70.0, 75.7, 1],
+        [76.0, 85.7, 2],
+        [86.0, 86.9, 3],
+        [87.0, 92.7, 3],
+        [93.0, 101.7, 4],
+        [119.0, 120.7, 5],
+        [121.0, 122.7, 6],
+        [123.0, 124.7, 7],
+        [125.0, 126.7, 8],
+        [127.0, 128.7, 9],
+        [129.0, 131.7, 10],
+        [132.0, 133.7, 11],
+        [134.0, 135.7, 12],
+        [136.0, 138.8, 13],
+        [140.0, 143.7, 14],
+        [144.0, 152.7, 15],
+        [153.0, 160.7, 16],
+        [161.0, 169.4, 17],
+        [170.0, 178.7, 18],
+        [195.0, 196.7, 5],
+        [197.0, 198.7, 6],
+        [199.0, 200.7, 7],
+        [201.0, 202.7, 8],
+        [203.0, 204.7, 9],
+        [205.0, 206.7, 10],
+        [207.0, 208.9, 11],
+        [209.7, 211.7, 12],
+        [212.0, 214.7, 13],
+        [215.0, 220.7, 14],
+        [221.0, 227.7, 19],
+        [228.0, 236.7, 20],
+        [237.0, 243.7, 21],
+        [244.0, 253.7, 22],
+        [254.0, 261.7, 23],
+        [262.0, 270.7, 24],
+        [271.0, 278.7, 25],
+        [279.0, 297.7, 26],
+        [298.0, 299.7, 5],
+        [300.0, 301.7, 6],
+        [302.0, 303.7, 7],
+        [304.0, 307.7, 8]
       ]
     },
     {
@@ -480,54 +658,42 @@
       "pd_note": "Lời là bài thơ năm 1920 của Lưu Bán Nông (1891–1934), tác giả mất đã hơn 70 năm nên lời thuộc phạm vi công cộng; nhạc của Triệu Nguyên Nhậm chỉ được nghe qua trình phát YouTube chính thức",
       "embed_id": "3JwIxFlPeuY",
       "lines": [
-        [
-          "天上飘着些微云，地上吹着些微风。",
-          "Trên trời trôi vài gợn mây, dưới đất thổi làn gió nhẹ."
-        ],
-        [
-          "啊！微风吹动了我头发，",
-          "A! Gió nhẹ lay động mái tóc tôi,"
-        ],
-        [
-          "教我如何不想她？",
-          "Bảo tôi làm sao không nhớ nàng?"
-        ],
-        [
-          "月光恋爱着海洋，海洋恋爱着月光。",
-          "Ánh trăng đắm say biển cả, biển cả đắm say ánh trăng."
-        ],
-        [
-          "啊！这般蜜也似的银夜，",
-          "A! Đêm bạc ngọt ngào như mật thế này,"
-        ],
-        [
-          "教我如何不想她？",
-          "Bảo tôi làm sao không nhớ nàng?"
-        ],
-        [
-          "水面落花慢慢流，水底鱼儿慢慢游。",
-          "Hoa rụng trên mặt nước chầm chậm trôi, cá dưới đáy nước thong thả bơi."
-        ],
-        [
-          "啊！燕子你说些什么话？",
-          "A! Chim én ơi, em đang nói gì thế?"
-        ],
-        [
-          "教我如何不想她？",
-          "Bảo tôi làm sao không nhớ nàng?"
-        ],
-        [
-          "枯树在冷风里摇，野火在暮色中烧。",
-          "Cây khô lay trong gió lạnh, lửa đồng cháy trong chiều tà."
-        ],
-        [
-          "啊！西天还有些儿残霞，",
-          "A! Trời tây còn sót chút ráng chiều,"
-        ],
-        [
-          "教我如何不想她？",
-          "Bảo tôi làm sao không nhớ nàng?"
-        ]
+        ["天上飘着些微云，", "Trên trời trôi vài gợn mây,"],
+        ["地上吹着些微风。", "Dưới đất thổi làn gió nhẹ."],
+        ["啊！", "A!"],
+        ["微风吹动了我头发，", "Gió nhẹ lay động mái tóc tôi,"],
+        ["教我如何不想她？", "Bảo tôi làm sao không nhớ nàng?"],
+        ["月光恋爱着海洋，", "Ánh trăng đắm say biển cả,"],
+        ["海洋恋爱着月光。", "Biển cả đắm say ánh trăng."],
+        ["这般蜜也似的银夜，", "Đêm bạc ngọt ngào như mật thế này,"],
+        ["水面落花慢慢流，", "Hoa rụng trên mặt nước chầm chậm trôi,"],
+        ["水底鱼儿慢慢游。", "Cá dưới đáy nước thong thả bơi."],
+        ["燕子你说些什么话？", "Chim én ơi, em đang nói gì thế?"],
+        ["枯树在冷风里摇，", "Cây khô lay trong gió lạnh,"],
+        ["野火在暮色中烧。", "Lửa đồng cháy trong chiều tà."],
+        ["西天还有些儿残霞，", "Trời tây còn sót chút ráng chiều,"]
+      ],
+      "times": [
+        [17.0, 29.5, 0],
+        [31.0, 44.7, 1],
+        [46.0, 50.3, 2],
+        [50.8, 59.8, 3],
+        [60.0, 71.7, 4],
+        [81.0, 90.7, 5],
+        [94.0, 104.7, 6],
+        [107.0, 111.3, 2],
+        [111.7, 118.8, 7],
+        [119.0, 129.7, 4],
+        [148.0, 159.7, 8],
+        [163.0, 173.7, 9],
+        [176.0, 179.6, 2],
+        [180.0, 183.7, 10],
+        [184.0, 195.7, 4],
+        [202.0, 210.7, 11],
+        [211.0, 219.7, 12],
+        [222.0, 225.6, 2],
+        [226.0, 232.7, 13],
+        [234.0, 252.7, 4]
       ]
     }
   ],
@@ -537,14 +703,8 @@
       "artist": "李玉刚",
       "embed_id": "gLIc2xM754E",
       "lines": [
-        [
-          "《刚好遇见你》讲述人与人之间难得的相遇与缘分。",
-          "'Gặp Người Đúng Lúc' kể về cuộc gặp gỡ hiếm có và duyên phận giữa người với người."
-        ],
-        [
-          "关键词：遇见、缘分、珍惜、回忆、思念。",
-          "Từ khóa: gặp gỡ, duyên phận, trân trọng, ký ức, nhớ nhung."
-        ]
+        ["《刚好遇见你》讲述人与人之间难得的相遇与缘分。", "'Gặp Người Đúng Lúc' kể về cuộc gặp gỡ hiếm có và duyên phận giữa người với người."],
+        ["关键词：遇见、缘分、珍惜、回忆、思念。", "Từ khóa: gặp gỡ, duyên phận, trân trọng, ký ức, nhớ nhung."]
       ]
     }
   ]

@@ -28,7 +28,7 @@
   "translation_engine": "manual-claude",
   "subtitle_mode": "full",
   "created_at": "2026-12-20T09:13:44+00:00",
-  "updated_at": "2026-12-20T09:13:44+00:00",
+  "updated_at": "2026-12-22T03:26:22+00:00",
   "stats": {
     "total_words": 520,
     "total_segments": 36,
@@ -3493,8 +3493,8 @@
       "start": 31.91,
       "end": 38.13,
       "zh": "其实爆红的时候呢，我也是一个刚入社会、一个初出茅庐的一个青年。",
-      "pinyin": "qí shí bào hóng de shí hòu ne wó yě shì yí ge gāng rù shè huì yí ge chū chū máo lú de yí ge qīng nián",
-      "pinyin_base": "qí shí bào hóng de shí hòu ne wǒ yě shì yī ge gāng rù shè huì yī ge chū chū máo lú de yī ge qīng nián",
+      "pinyin": "qí shí bào hóng de shí hou ne wó yě shì yí ge gāng rù shè huì yí ge chū chū máo lú de yí ge qīng nián",
+      "pinyin_base": "qí shí bào hóng de shí hou ne wǒ yě shì yī ge gāng rù shè huì yī ge chū chū máo lú de yī ge qīng nián",
       "vi": "Thật ra lúc nổi tiếng, tôi cũng chỉ là một người trẻ mới bước vào đời, còn non nớt.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -3610,8 +3610,8 @@
         {
           "index": 101,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -3623,10 +3623,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -4147,8 +4147,8 @@
       "start": 38.43,
       "end": 43.41,
       "zh": "那个时候就是突然面对很多镜头，面对很多网友的关心，",
-      "pinyin": "nà ge shí hòu jiù shì tū rán miàn duì hěn duō jìng tóu miàn duì hěn duō wáng yǒu de guān xīn",
-      "pinyin_base": "nà ge shí hòu jiù shì tū rán miàn duì hěn duō jìng tóu miàn duì hěn duō wǎng yǒu de guān xīn",
+      "pinyin": "nà ge shí hou jiù shì tū rán miàn duì hěn duō jìng tóu miàn duì hěn duō wáng yǒu de guān xīn",
+      "pinyin_base": "nà ge shí hou jiù shì tū rán miàn duì hěn duō jìng tóu miàn duì hěn duō wǎng yǒu de guān xīn",
       "vi": "Lúc đó bỗng phải đối mặt với rất nhiều ống kính, rất nhiều sự quan tâm của cư dân mạng,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -4196,8 +4196,8 @@
         {
           "index": 118,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -4209,10 +4209,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -4810,8 +4810,8 @@
       "start": 45.74,
       "end": 51.54,
       "zh": "但是那个时候呢也是不断地调整自己，要更好地去展现我们的演出，",
-      "pinyin": "dàn shì nà ge shí hòu ne yě shì bú duàn de tiáo zhěng zì jǐ yào gèng hǎo de qù zhǎn xiàn wǒ men de yǎn chū",
-      "pinyin_base": "dàn shì nà ge shí hòu ne yě shì bù duàn de tiáo zhěng zì jǐ yào gèng hǎo de qù zhǎn xiàn wǒ men de yǎn chū",
+      "pinyin": "dàn shì nà ge shí hou ne yě shì bú duàn de tiáo zhěng zì jǐ yào gèng hǎo de qù zhǎn xiàn wǒ men de yǎn chū",
+      "pinyin_base": "dàn shì nà ge shí hou ne yě shì bù duàn de tiáo zhěng zì jǐ yào gèng hǎo de qù zhǎn xiàn wǒ men de yǎn chū",
       "vi": "Nhưng lúc đó tôi cũng không ngừng điều chỉnh bản thân để thể hiện tiết mục tốt hơn,",
       "confidence": 0.936,
       "low_confidence": false,
@@ -4897,8 +4897,8 @@
         {
           "index": 137,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -4910,10 +4910,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -8980,8 +8980,8 @@
       "start": 83.1,
       "end": 90.895,
       "zh": "可能很多朋友呢觉得我干了这么多年的一个博主的工作，是不是收入上百万啊什么的？",
-      "pinyin": "kě néng hěn duō péng yǒu ne jué de wǒ gàn le zhè me duō nián de yí ge bó zhǔ de gōng zuò shì bu shì shōu rù shàng bǎi wàn a shén me de",
-      "pinyin_base": "kě néng hěn duō péng yǒu ne jué de wǒ gàn le zhè me duō nián de yī ge bó zhǔ de gōng zuò shì bù shì shōu rù shàng bǎi wàn a shén me de",
+      "pinyin": "kě néng hěn duō péng you ne jué de wǒ gàn le zhè me duō nián de yí ge bó zhǔ de gōng zuò shì bu shì shōu rù shàng bǎi wàn a shén me de",
+      "pinyin_base": "kě néng hěn duō péng you ne jué de wǒ gàn le zhè me duō nián de yī ge bó zhǔ de gōng zuò shì bù shì shōu rù shàng bǎi wàn a shén me de",
       "vi": "Có thể nhiều người nghĩ tôi làm blogger bao năm nay, chắc thu nhập cả triệu tệ?",
       "confidence": 0.93,
       "low_confidence": false,
@@ -9067,8 +9067,8 @@
         {
           "index": 261,
           "hanzi": "朋友",
-          "pinyin": "péng yǒu",
-          "pinyin_base": "péng yǒu",
+          "pinyin": "péng you",
+          "pinyin_base": "péng you",
           "chars": [
             {
               "char": "朋",
@@ -9080,10 +9080,10 @@
             },
             {
               "char": "友",
-              "pinyin": "yǒu",
-              "pinyin_base": "yǒu",
-              "tone": 3,
-              "tone_base": 3,
+              "pinyin": "you",
+              "pinyin_base": "you",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -10300,8 +10300,8 @@
       "start": 96.68,
       "end": 101.9,
       "zh": "其实看到这些留言的时候还很惊异啊，就是怎么会有这样的想法呢？",
-      "pinyin": "qí shí kàn dào zhè xiē liú yán de shí hòu hái hěn jīng yì a jiù shì zěn me huì yǒu zhè yàng de xiáng fǎ ne",
-      "pinyin_base": "qí shí kàn dào zhè xiē liú yán de shí hòu hái hěn jīng yì a jiù shì zěn me huì yǒu zhè yàng de xiǎng fǎ ne",
+      "pinyin": "qí shí kàn dào zhè xiē liú yán de shí hou hái hěn jīng yì a jiù shì zěn me huì yǒu zhè yàng de xiáng fǎ ne",
+      "pinyin_base": "qí shí kàn dào zhè xiē liú yán de shí hou hái hěn jīng yì a jiù shì zěn me huì yǒu zhè yàng de xiǎng fǎ ne",
       "vi": "Lúc đọc những bình luận đó tôi khá ngạc nhiên, sao lại có người nghĩ vậy nhỉ?",
       "confidence": 0.93,
       "low_confidence": false,
@@ -10493,8 +10493,8 @@
         {
           "index": 301,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -10506,10 +10506,10 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -12092,8 +12092,8 @@
       "start": 112.34,
       "end": 118.44,
       "zh": "让我们的人生的路不走歪，好好地、踏实地去做自己该做的事情。",
-      "pinyin": "ràng wǒ men de rén shēng de lù bù zǒu wāi háo hǎo de tā shi de qù zuò zì jǐ gāi zuò de shì qíng",
-      "pinyin_base": "ràng wǒ men de rén shēng de lù bù zǒu wāi hǎo hǎo de tā shi de qù zuò zì jǐ gāi zuò de shì qíng",
+      "pinyin": "ràng wǒ men de rén shēng de lù bù zǒu wāi háo hǎo de tā shi de qù zuò zì jǐ gāi zuò de shì qing",
+      "pinyin_base": "ràng wǒ men de rén shēng de lù bù zǒu wāi hǎo hǎo de tā shi de qù zuò zì jǐ gāi zuò de shì qing",
       "vi": "để chúng tôi không đi lệch đường, chăm chỉ, chắc chắn làm việc mình nên làm.",
       "confidence": 0.936,
       "low_confidence": false,
@@ -12733,8 +12733,8 @@
         {
           "index": 368,
           "hanzi": "事情",
-          "pinyin": "shì qíng",
-          "pinyin_base": "shì qíng",
+          "pinyin": "shì qing",
+          "pinyin_base": "shì qing",
           "chars": [
             {
               "char": "事",
@@ -12746,10 +12746,10 @@
             },
             {
               "char": "情",
-              "pinyin": "qíng",
-              "pinyin_base": "qíng",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "qing",
+              "pinyin_base": "qing",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -14805,8 +14805,8 @@
       "start": 137.44,
       "end": 144.78,
       "zh": "但是依然到今天，有这么多人在关心着我、关爱着我，甚至说是在看到我离职消息之后呢，",
-      "pinyin": "dàn shì yī rán dào jīn tiān yǒu zhè me duō rén zài guān xīn zhe wǒ guān ài zhe wǒ shèn zhì shuō shì zài kàn dào wǒ lí zhí xiāo xī zhī hòu ne",
-      "pinyin_base": "dàn shì yī rán dào jīn tiān yǒu zhè me duō rén zài guān xīn zhe wǒ guān ài zhe wǒ shèn zhì shuō shì zài kàn dào wǒ lí zhí xiāo xī zhī hòu ne",
+      "pinyin": "dàn shì yī rán dào jīn tiān yǒu zhè me duō rén zài guān xīn zhe wǒ guān ài zhe wǒ shèn zhì shuō shì zài kàn dào wǒ lí zhí xiāo xi zhī hòu ne",
+      "pinyin_base": "dàn shì yī rán dào jīn tiān yǒu zhè me duō rén zài guān xīn zhe wǒ guān ài zhe wǒ shèn zhì shuō shì zài kàn dào wǒ lí zhí xiāo xi zhī hòu ne",
       "vi": "Nhưng đến hôm nay vẫn có rất nhiều người quan tâm, yêu thương tôi, thậm chí vừa thấy tin tôi nghỉ việc",
       "confidence": 0.93,
       "low_confidence": false,
@@ -15589,8 +15589,8 @@
         {
           "index": 450,
           "hanzi": "消息",
-          "pinyin": "xiāo xī",
-          "pinyin_base": "xiāo xī",
+          "pinyin": "xiāo xi",
+          "pinyin_base": "xiāo xi",
           "chars": [
             {
               "char": "消",
@@ -15602,10 +15602,10 @@
             },
             {
               "char": "息",
-              "pinyin": "xī",
-              "pinyin_base": "xī",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "xi",
+              "pinyin_base": "xi",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -24596,8 +24596,8 @@
     {
       "index": 101,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -24609,10 +24609,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -25167,8 +25167,8 @@
     {
       "index": 118,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -25180,10 +25180,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -25838,8 +25838,8 @@
     {
       "index": 137,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -25851,10 +25851,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -29903,8 +29903,8 @@
     {
       "index": 261,
       "hanzi": "朋友",
-      "pinyin": "péng yǒu",
-      "pinyin_base": "péng yǒu",
+      "pinyin": "péng you",
+      "pinyin_base": "péng you",
       "chars": [
         {
           "char": "朋",
@@ -29916,10 +29916,10 @@
         },
         {
           "char": "友",
-          "pinyin": "yǒu",
-          "pinyin_base": "yǒu",
-          "tone": 3,
-          "tone_base": 3,
+          "pinyin": "you",
+          "pinyin_base": "you",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -31299,8 +31299,8 @@
     {
       "index": 301,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -31312,10 +31312,10 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -33494,8 +33494,8 @@
     {
       "index": 368,
       "hanzi": "事情",
-      "pinyin": "shì qíng",
-      "pinyin_base": "shì qíng",
+      "pinyin": "shì qing",
+      "pinyin_base": "shì qing",
       "chars": [
         {
           "char": "事",
@@ -33507,10 +33507,10 @@
         },
         {
           "char": "情",
-          "pinyin": "qíng",
-          "pinyin_base": "qíng",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "qing",
+          "pinyin_base": "qing",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -36260,8 +36260,8 @@
     {
       "index": 450,
       "hanzi": "消息",
-      "pinyin": "xiāo xī",
-      "pinyin_base": "xiāo xī",
+      "pinyin": "xiāo xi",
+      "pinyin_base": "xiāo xi",
       "chars": [
         {
           "char": "消",
@@ -36273,10 +36273,10 @@
         },
         {
           "char": "息",
-          "pinyin": "xī",
-          "pinyin_base": "xī",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "xi",
+          "pinyin_base": "xi",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],

@@ -37,7 +37,9 @@ TW_TO_MAINLAND = {
     ("究", "jiù"): "jiū", ("携", "xī"): "xié", ("酵", "xiào"): "jiào", ("迹", "jī"): "jì", ("绩", "jī"): "jì",
     ("骤", "zòu"): "zhòu", ("蹈", "dào"): "dǎo", ("咋", "zé"): "zǎ", ("熟", "shóu"): "shú", ("会", "huǐ"): "huì",
     ("儿", "ēr"): "er", ("框", "kuāng"): "kuàng",
-    ("寂", "jí"): "jì", ("撷", "jié"): "xié",
+    ("寂", "jí"): "jì", ("撷", "jié"): "xié", ("危", "wéi"): "wēi", ("夕", "xì"): "xī", ("昔", "xí"): "xī",
+    ("帆", "fán"): "fān", ("颇", "pǒ"): "pō", ("菌", "jùn"): "jūn", ("谑", "nüè"): "xuè", ("胜", "shēng"): "shèng",
+    ("哟", "yāo"): "yo",
 }
 # Khóa là regex (lookaround không tốn ký tự): mỗi phần tử của tuple ứng với một chữ của đoạn khớp, None = giữ nguyên.
 PHRASE_FIX = {
@@ -45,6 +47,12 @@ PHRASE_FIX = {
     # 发 = tóc đọc fà (g2pW cho fā); tránh 明白发生, 带头发起
     "怒发": (None, "fà"), "(?<!明)白发": (None, "fà"), "头发(?![起布表展动生现])": (None, "fa"),
     "驾长车": (None, "cháng"), "曲项": ("qū",), "匈奴血": (None, None, "xuè"), "(?<=[整成])[日天]价": (None, "jie"),
+    "将进酒": ("qiāng",), "干活": ("gàn",), "蒙古": ("měng",), "(?<![相类近酷形神])似的": ("shì", "de"),
+    # thanh nhẹ bắt buộc mà g2pW hay bỏ; 大学生, 小学生 vẫn đọc shēng
+    "时候": (None, "hou"), "朋友": (None, "you"), "喜欢": (None, "huan"), "衣服": (None, "fu"), "漂亮": (None, "liang"),
+    "月亮": (None, "liang"), "消息": (None, "xi"), "休息": (None, "xi"), "事情": (None, "qing"), "知识": (None, "shi"),
+    "收拾": (None, "shi"), "味道": (None, "dao"), "骆驼": (None, "tuo"), "活泼": (None, "po"), "[早晚]上(?!班)": (None, "shang"),
+    "(?<![科大中小留])学生": (None, "sheng"),
     "那里": (None, "li"), "(?<=假期，如果你再)长": ("cháng",),
 }
 

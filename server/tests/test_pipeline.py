@@ -306,3 +306,13 @@ def test_image_ocr_confidence_and_bbox_model():
     ordered = _sort_reading_order(raw_lines)
     assert [x.text for x in ordered] == ["A1", "A2", "B1", "B2"]
 
+
+def test_pinyin_mainland_readings_and_neutral_tones():
+    eng = PinyinEngine(Path(__file__).resolve().parents[1] / "models_cache")
+    base = lambda zh: [w["pinyin_base"].replace(" ", "") for w in eng.annotate_sentence(zh) if not w["is_punct"]]
+    text = lambda zh: "".join(base(zh))
+    assert text("危楼高百尺") == "wēilóugāobǎichǐ"
+    assert text("将进酒，杯莫停") == "qiāngjìnjiǔbēimòtíng"
+    assert text("夕阳山外山") == "xīyángshānwàishān"
+    assert text("学生的时候") == "xuéshengdeshíhou" and "xuéshēng" in text("他是大学生")
+    assert "sìde" in text("很相似的银夜") and "shìde" in text("蜜也似的银夜")

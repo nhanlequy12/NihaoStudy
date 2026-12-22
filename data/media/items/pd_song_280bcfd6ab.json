@@ -4,42 +4,42 @@
   "title": "松花江上 (Trên sông Tùng Hoa · Trương Hàn Huy)",
   "content_type": "song",
   "topic": "Thơ & Dân ca",
-  "artist": "Trương Hàn Huy (lời & nhạc, 1936) · Tân Thụy Phương hát (1939)",
+  "artist": "Trương Hàn Huy (lời & nhạc, 1936) · Trần Vũ Mông hát",
   "status": "published",
   "source": {
-    "source_type": "public_domain",
-    "source_name": "Wikimedia Commons (File:松花江上－辛瑞芳.opus) · Lời và nhạc của Trương Hàn Huy (1902–1946), tác giả mất đã hơn 70 năm nên thuộc phạm vi công cộng; bản thu năm 1939 cũng thuộc phạm vi công cộng (PD-China)",
-    "author": "Gelin Records (歌林唱片)",
-    "license": "Public domain (bản ghi) · Lời thuộc phạm vi công cộng",
-    "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%9D%BE%E8%8A%B1%E6%B1%9F%E4%B8%8A%EF%BC%8D%E8%BE%9B%E7%91%9E%E8%8A%B3.opus",
+    "source_type": "official_embed",
+    "source_name": "YouTube · 华策影视官方频道 China Huace TV Official Channel (Lời: Public Domain)",
+    "author": "Trương Hàn Huy (lời & nhạc, 1936) · Trần Vũ Mông hát",
+    "license": "YouTube Official IFrame Embed · Lời và nhạc của Trương Hàn Huy (1902–1946), tác giả mất đã hơn 70 năm nên thuộc phạm vi công cộng",
+    "source_url": "https://www.youtube.com/watch?v=xKUCJngNDE8",
     "permission_proof": "",
-    "embed_platform": null,
-    "embed_id": "",
-    "thumbnail_url": "",
+    "embed_platform": "youtube",
+    "embed_id": "xKUCJngNDE8",
+    "thumbnail_url": "https://i.ytimg.com/vi/xKUCJngNDE8/hqdefault.jpg",
     "public_thumbnail_url": ""
   },
-  "media_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/56/%E6%9D%BE%E8%8A%B1%E6%B1%9F%E4%B8%8A%EF%BC%8D%E8%BE%9B%E7%91%9E%E8%8A%B3.opus/%E6%9D%BE%E8%8A%B1%E6%B1%9F%E4%B8%8A%EF%BC%8D%E8%BE%9B%E7%91%9E%E8%8A%B3.opus.mp3",
-  "public_media_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/56/%E6%9D%BE%E8%8A%B1%E6%B1%9F%E4%B8%8A%EF%BC%8D%E8%BE%9B%E7%91%9E%E8%8A%B3.opus/%E6%9D%BE%E8%8A%B1%E6%B1%9F%E4%B8%8A%EF%BC%8D%E8%BE%9B%E7%91%9E%E8%8A%B3.opus.mp3",
-  "media_filename": "media.webm",
+  "media_url": "",
+  "public_media_url": "",
+  "media_filename": "",
   "image_width": 0,
   "image_height": 0,
-  "duration": 343.061,
-  "asr_engine": "public_domain_lyrics",
+  "duration": 191.0,
+  "asr_engine": "video-captions",
   "translation_engine": "nihao-authored",
   "subtitle_mode": "full",
-  "created_at": "2026-12-20T09:18:43+00:00",
-  "updated_at": "2026-12-20T09:18:43+00:00",
+  "created_at": "2026-12-22T03:15:38+00:00",
+  "updated_at": "2026-12-22T03:27:22+00:00",
   "stats": {
-    "total_words": 93,
+    "total_words": 94,
     "total_segments": 20,
-    "low_confidence_words": 93,
-    "low_confidence_segments": 20,
+    "low_confidence_words": 0,
+    "low_confidence_segments": 0,
     "pinyin_engine": "pypinyin+g2pW",
     "hsk_estimate": {
       "estimated_level": 5,
-      "coverage": 0.72,
+      "coverage": 0.723,
       "distribution": {
-        "1": 40,
+        "1": 41,
         "2": 4,
         "3": 5,
         "4": 4,
@@ -52,17 +52,15 @@
   "segments": [
     {
       "id": 0,
-      "start": 20.0,
-      "end": 36.86,
+      "start": 17.6,
+      "end": 25.2,
       "zh": "我的家在东北松花江上，",
       "pinyin": "wǒ de jiā zài dōng běi sōng huā jiāng shàng",
       "pinyin_base": "wǒ de jiā zài dōng běi sōng huā jiāng shàng",
       "vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "7 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -80,17 +78,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 20.0,
-          "end": 21.533,
+          "start": 17.6,
+          "end": 18.291,
           "segment_id": 0,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "ngã",
           "meaning_vi": "tôi, mình",
           "meaning_en": "I; me; my",
@@ -112,17 +108,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 21.533,
-          "end": 23.065,
+          "start": 18.291,
+          "end": 18.982,
           "segment_id": 0,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đích",
           "meaning_vi": "của (trợ từ sở hữu)",
           "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -144,17 +138,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 23.065,
-          "end": 24.598,
+          "start": 18.982,
+          "end": 19.673,
           "segment_id": 0,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "gia",
           "meaning_vi": "nhà, gia đình",
           "meaning_en": "used in 傢伙|家伙[jia1 huo5] and 傢俱|家俱[jia1 ju4]",
@@ -176,17 +168,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 24.598,
-          "end": 26.131,
+          "start": 19.673,
+          "end": 20.364,
           "segment_id": 0,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tại",
           "meaning_vi": "ở, tại; đang",
           "meaning_en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
@@ -216,17 +206,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 26.131,
-          "end": 29.196,
+          "start": 20.364,
+          "end": 21.745,
           "segment_id": 0,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đông bắc",
           "meaning_vi": "đông bắc; vùng Đông Bắc (Trung Quốc)",
           "meaning_en": "northeast",
@@ -264,17 +252,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 29.196,
-          "end": 33.795,
+          "start": 21.745,
+          "end": 23.818,
           "segment_id": 0,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tùng hoa giang",
           "meaning_vi": "sông Tùng Hoa ở tỉnh Cát Lâm 吉林省 chảy qua Cáp Nhĩ Tân 哈爾濱|哈尔滨[Ha1 er3 bin1], phụ lưu của Hắc Long Giang 黑龍江|黑龙江",
           "meaning_en": "Songhua River in Jilin province 吉林省 through Harbin 哈爾濱|哈尔滨[Ha1 er3 bin1], a tributary of Heilongjiang 黑龍江|黑龙江",
@@ -296,17 +282,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 33.795,
-          "end": 35.327,
+          "start": 23.818,
+          "end": 24.509,
           "segment_id": 0,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "thượng",
           "meaning_vi": "trên",
           "meaning_en": "used in 上聲|上声[shang3 sheng1]",
@@ -319,8 +303,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 35.327,
-          "end": 36.86,
+          "start": 24.509,
+          "end": 25.2,
           "segment_id": 0,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
@@ -338,17 +322,15 @@
     },
     {
       "id": 1,
-      "start": 37.36,
-      "end": 49.49,
+      "start": 26.0,
+      "end": 31.8,
       "zh": "那里有森林煤矿，",
       "pinyin": "nà li yǒu sēn lín méi kuàng",
       "pinyin_base": "nà li yǒu sēn lín méi kuàng",
       "vi": "Nơi ấy có rừng xanh, có mỏ than,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "4 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -374,17 +356,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 37.36,
-          "end": 40.392,
+          "start": 26.0,
+          "end": 27.45,
           "segment_id": 1,
           "sentence_zh": "那里有森林煤矿，",
           "sentence_vi": "Nơi ấy có rừng xanh, có mỏ than,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na lý",
           "meaning_vi": "ở đó, chỗ kia",
           "meaning_en": "there; that place",
@@ -406,17 +386,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 40.392,
-          "end": 41.909,
+          "start": 27.45,
+          "end": 28.175,
           "segment_id": 1,
           "sentence_zh": "那里有森林煤矿，",
           "sentence_vi": "Nơi ấy có rừng xanh, có mỏ than,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hữu",
           "meaning_vi": "có",
           "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
@@ -446,17 +424,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 41.909,
-          "end": 44.941,
+          "start": 28.175,
+          "end": 29.625,
           "segment_id": 1,
           "sentence_zh": "那里有森林煤矿，",
           "sentence_vi": "Nơi ấy có rừng xanh, có mỏ than,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "sâm lâm",
           "meaning_vi": "rừng",
           "meaning_en": "forest; CL:片[pian4]",
@@ -486,17 +462,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 44.941,
-          "end": 47.974,
+          "start": 29.625,
+          "end": 31.075,
           "segment_id": 1,
           "sentence_zh": "那里有森林煤矿，",
           "sentence_vi": "Nơi ấy có rừng xanh, có mỏ than,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "môi khoáng",
           "meaning_vi": "mỏ than; vỉa than",
           "meaning_en": "coal mine; coal seam",
@@ -509,8 +483,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 47.974,
-          "end": 49.49,
+          "start": 31.075,
+          "end": 31.8,
           "segment_id": 1,
           "sentence_zh": "那里有森林煤矿，",
           "sentence_vi": "Nơi ấy có rừng xanh, có mỏ than,",
@@ -528,17 +502,15 @@
     },
     {
       "id": 2,
-      "start": 49.99,
-      "end": 70.01,
+      "start": 33.8,
+      "end": 45.5,
       "zh": "还有那满山遍野的大豆高粱。",
       "pinyin": "hái yǒu nà mǎn shān biàn yě de dà dòu gāo liáng",
       "pinyin_base": "hái yǒu nà mǎn shān biàn yě de dà dòu gāo liáng",
       "vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "6 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -564,17 +536,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 49.99,
-          "end": 53.07,
+          "start": 33.8,
+          "end": 35.6,
           "segment_id": 2,
           "sentence_zh": "还有那满山遍野的大豆高粱。",
           "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hoàn hữu",
           "meaning_vi": "còn, vẫn còn; ngoài ra còn",
           "meaning_en": "there still remain(s); there is (or are) still; in addition",
@@ -596,17 +566,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 53.07,
-          "end": 54.61,
+          "start": 35.6,
+          "end": 36.5,
           "segment_id": 2,
           "sentence_zh": "还有那满山遍野的大豆高粱。",
           "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na",
           "meaning_vi": "kia, đó",
           "meaning_en": "variant of 哪[na3]",
@@ -652,17 +620,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 54.61,
-          "end": 60.77,
+          "start": 36.5,
+          "end": 40.1,
           "segment_id": 2,
           "sentence_zh": "还有那满山遍野的大豆高粱。",
           "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "mãn sơn biến dã",
           "meaning_vi": "phủ khắp mọi nơi; khắp núi đồi",
           "meaning_en": "covering the whole land; over hills and dales",
@@ -684,17 +650,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 60.77,
-          "end": 62.31,
+          "start": 40.1,
+          "end": 41.0,
           "segment_id": 2,
           "sentence_zh": "还有那满山遍野的大豆高粱。",
           "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đích",
           "meaning_vi": "của (trợ từ sở hữu)",
           "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -724,17 +688,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 62.31,
-          "end": 65.39,
+          "start": 41.0,
+          "end": 42.8,
           "segment_id": 2,
           "sentence_zh": "还有那满山遍野的大豆高粱。",
           "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đại đậu",
           "meaning_vi": "đậu nành",
           "meaning_en": "soybean",
@@ -764,17 +726,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 65.39,
-          "end": 68.47,
+          "start": 42.8,
+          "end": 44.6,
           "segment_id": 2,
           "sentence_zh": "还有那满山遍野的大豆高粱。",
           "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "cao ?",
           "meaning_vi": "cây cao lương; cao lương thường (Sorghum vulgare)",
           "meaning_en": "sorghum; common sorghum (Sorghum vulgare)",
@@ -787,8 +747,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 68.47,
-          "end": 70.01,
+          "start": 44.6,
+          "end": 45.5,
           "segment_id": 2,
           "sentence_zh": "还有那满山遍野的大豆高粱。",
           "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
@@ -806,17 +766,15 @@
     },
     {
       "id": 3,
-      "start": 70.51,
-      "end": 87.37,
+      "start": 48.0,
+      "end": 56.2,
       "zh": "我的家在东北松花江上，",
       "pinyin": "wǒ de jiā zài dōng běi sōng huā jiāng shàng",
       "pinyin_base": "wǒ de jiā zài dōng běi sōng huā jiāng shàng",
       "vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "7 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -834,17 +792,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 70.51,
-          "end": 72.043,
+          "start": 48.0,
+          "end": 48.745,
           "segment_id": 3,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "ngã",
           "meaning_vi": "tôi, mình",
           "meaning_en": "I; me; my",
@@ -866,17 +822,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 72.043,
-          "end": 73.575,
+          "start": 48.745,
+          "end": 49.491,
           "segment_id": 3,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đích",
           "meaning_vi": "của (trợ từ sở hữu)",
           "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -898,17 +852,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 73.575,
-          "end": 75.108,
+          "start": 49.491,
+          "end": 50.236,
           "segment_id": 3,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "gia",
           "meaning_vi": "nhà, gia đình",
           "meaning_en": "used in 傢伙|家伙[jia1 huo5] and 傢俱|家俱[jia1 ju4]",
@@ -930,17 +882,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 75.108,
-          "end": 76.641,
+          "start": 50.236,
+          "end": 50.982,
           "segment_id": 3,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tại",
           "meaning_vi": "ở, tại; đang",
           "meaning_en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
@@ -970,17 +920,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 76.641,
-          "end": 79.706,
+          "start": 50.982,
+          "end": 52.473,
           "segment_id": 3,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đông bắc",
           "meaning_vi": "đông bắc; vùng Đông Bắc (Trung Quốc)",
           "meaning_en": "northeast",
@@ -1018,17 +966,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 79.706,
-          "end": 84.305,
+          "start": 52.473,
+          "end": 54.709,
           "segment_id": 3,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tùng hoa giang",
           "meaning_vi": "sông Tùng Hoa ở tỉnh Cát Lâm 吉林省 chảy qua Cáp Nhĩ Tân 哈爾濱|哈尔滨[Ha1 er3 bin1], phụ lưu của Hắc Long Giang 黑龍江|黑龙江",
           "meaning_en": "Songhua River in Jilin province 吉林省 through Harbin 哈爾濱|哈尔滨[Ha1 er3 bin1], a tributary of Heilongjiang 黑龍江|黑龙江",
@@ -1050,17 +996,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 84.305,
-          "end": 85.837,
+          "start": 54.709,
+          "end": 55.455,
           "segment_id": 3,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.53s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "thượng",
           "meaning_vi": "trên",
           "meaning_en": "used in 上聲|上声[shang3 sheng1]",
@@ -1073,8 +1017,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 85.837,
-          "end": 87.37,
+          "start": 55.455,
+          "end": 56.2,
           "segment_id": 3,
           "sentence_zh": "我的家在东北松花江上，",
           "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
@@ -1092,17 +1036,15 @@
     },
     {
       "id": 4,
-      "start": 87.87,
-      "end": 100.0,
+      "start": 56.7,
+      "end": 64.4,
       "zh": "那里有我的同胞，",
       "pinyin": "nà li yóu wǒ de tóng bāo",
       "pinyin_base": "nà li yǒu wǒ de tóng bāo",
       "vi": "Nơi ấy có đồng bào tôi,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "5 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -1128,17 +1070,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 87.87,
-          "end": 90.903,
+          "start": 56.7,
+          "end": 58.625,
           "segment_id": 4,
           "sentence_zh": "那里有我的同胞，",
           "sentence_vi": "Nơi ấy có đồng bào tôi,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na lý",
           "meaning_vi": "ở đó, chỗ kia",
           "meaning_en": "there; that place",
@@ -1160,17 +1100,15 @@
               "sandhi_rule": "tone3_pair"
             }
           ],
-          "start": 90.903,
-          "end": 92.419,
+          "start": 58.625,
+          "end": 59.587,
           "segment_id": 4,
           "sentence_zh": "那里有我的同胞，",
           "sentence_vi": "Nơi ấy có đồng bào tôi,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hữu",
           "meaning_vi": "có",
           "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
@@ -1192,17 +1130,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 92.419,
-          "end": 93.935,
+          "start": 59.587,
+          "end": 60.55,
           "segment_id": 4,
           "sentence_zh": "那里有我的同胞，",
           "sentence_vi": "Nơi ấy có đồng bào tôi,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "ngã",
           "meaning_vi": "tôi, mình",
           "meaning_en": "I; me; my",
@@ -1224,17 +1160,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 93.935,
-          "end": 95.451,
+          "start": 60.55,
+          "end": 61.512,
           "segment_id": 4,
           "sentence_zh": "那里有我的同胞，",
           "sentence_vi": "Nơi ấy có đồng bào tôi,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đích",
           "meaning_vi": "của (trợ từ sở hữu)",
           "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -1264,17 +1198,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 95.451,
-          "end": 98.484,
+          "start": 61.512,
+          "end": 63.438,
           "segment_id": 4,
           "sentence_zh": "那里有我的同胞，",
           "sentence_vi": "Nơi ấy có đồng bào tôi,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đồng bào",
           "meaning_vi": "đồng bào; anh chị em ruột",
           "meaning_en": "born of the same parents; sibling; fellow citizen; compatriot",
@@ -1287,8 +1219,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 98.484,
-          "end": 100.0,
+          "start": 63.438,
+          "end": 64.4,
           "segment_id": 4,
           "sentence_zh": "那里有我的同胞，",
           "sentence_vi": "Nơi ấy có đồng bào tôi,",
@@ -1306,17 +1238,15 @@
     },
     {
       "id": 5,
-      "start": 100.5,
-      "end": 114.21,
+      "start": 64.8,
+      "end": 75.7,
       "zh": "还有那衰老的爹娘。",
       "pinyin": "hái yǒu nà shuāi lǎo de diē niáng",
       "pinyin_base": "hái yǒu nà shuāi lǎo de diē niáng",
       "vi": "Và cả cha mẹ đã già yếu.",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "5 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -1342,17 +1272,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 100.5,
-          "end": 103.547,
+          "start": 64.8,
+          "end": 67.222,
           "segment_id": 5,
           "sentence_zh": "还有那衰老的爹娘。",
           "sentence_vi": "Và cả cha mẹ đã già yếu.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hoàn hữu",
           "meaning_vi": "còn, vẫn còn; ngoài ra còn",
           "meaning_en": "there still remain(s); there is (or are) still; in addition",
@@ -1374,17 +1302,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 103.547,
-          "end": 105.07,
+          "start": 67.222,
+          "end": 68.433,
           "segment_id": 5,
           "sentence_zh": "还有那衰老的爹娘。",
           "sentence_vi": "Và cả cha mẹ đã già yếu.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na",
           "meaning_vi": "kia, đó",
           "meaning_en": "variant of 哪[na3]",
@@ -1414,17 +1340,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 105.07,
-          "end": 108.117,
+          "start": 68.433,
+          "end": 70.856,
           "segment_id": 5,
           "sentence_zh": "还有那衰老的爹娘。",
           "sentence_vi": "Và cả cha mẹ đã già yếu.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "suy lão",
           "meaning_vi": "già yếu, lão hóa",
           "meaning_en": "to age; to deteriorate with age; old and weak",
@@ -1446,17 +1370,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 108.117,
-          "end": 109.64,
+          "start": 70.856,
+          "end": 72.067,
           "segment_id": 5,
           "sentence_zh": "还有那衰老的爹娘。",
           "sentence_vi": "Và cả cha mẹ đã già yếu.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đích",
           "meaning_vi": "của (trợ từ sở hữu)",
           "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -1486,17 +1408,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 109.64,
-          "end": 112.687,
+          "start": 72.067,
+          "end": 74.489,
           "segment_id": 5,
           "sentence_zh": "还有那衰老的爹娘。",
           "sentence_vi": "Và cả cha mẹ đã già yếu.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đa nương",
           "meaning_vi": "(tiếng địa phương) cha mẹ",
           "meaning_en": "(dialect) parents",
@@ -1509,8 +1429,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 112.687,
-          "end": 114.21,
+          "start": 74.489,
+          "end": 75.7,
           "segment_id": 5,
           "sentence_zh": "还有那衰老的爹娘。",
           "sentence_vi": "Và cả cha mẹ đã già yếu.",
@@ -1528,17 +1448,15 @@
     },
     {
       "id": 6,
-      "start": 114.71,
-      "end": 133.15,
+      "start": 76.0,
+      "end": 80.8,
       "zh": "“九一八”，“九一八”，",
       "pinyin": "jiǔ yī bā jiǔ yī bā",
       "pinyin_base": "jiǔ yī bā jiǔ yī bā",
       "vi": "Ngày 18/9, ngày 18/9,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "2 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -1547,8 +1465,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 114.71,
-          "end": 116.247,
+          "start": 76.0,
+          "end": 76.4,
           "segment_id": 6,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -1593,17 +1511,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 116.247,
-          "end": 120.857,
+          "start": 76.4,
+          "end": 77.6,
           "segment_id": 6,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "cửu nhất bát",
           "meaning_vi": "",
           "meaning_en": "",
@@ -1616,8 +1532,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 120.857,
-          "end": 122.393,
+          "start": 77.6,
+          "end": 78.0,
           "segment_id": 6,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -1637,8 +1553,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 122.393,
-          "end": 123.93,
+          "start": 78.0,
+          "end": 78.4,
           "segment_id": 6,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -1658,8 +1574,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 123.93,
-          "end": 125.467,
+          "start": 78.4,
+          "end": 78.8,
           "segment_id": 6,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -1704,17 +1620,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 125.467,
-          "end": 130.077,
+          "start": 78.8,
+          "end": 80.0,
           "segment_id": 6,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "cửu nhất bát",
           "meaning_vi": "",
           "meaning_en": "",
@@ -1727,8 +1641,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 130.077,
-          "end": 131.613,
+          "start": 80.0,
+          "end": 80.4,
           "segment_id": 6,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -1748,8 +1662,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 131.613,
-          "end": 133.15,
+          "start": 80.4,
+          "end": 80.8,
           "segment_id": 6,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -1767,17 +1681,15 @@
     },
     {
       "id": 7,
-      "start": 133.65,
-      "end": 147.35,
+      "start": 82.0,
+      "end": 88.8,
       "zh": "从那个悲惨的时候，",
-      "pinyin": "cóng nà ge bēi cǎn de shí hòu",
-      "pinyin_base": "cóng nà ge bēi cǎn de shí hòu",
+      "pinyin": "cóng nà ge bēi cǎn de shí hou",
+      "pinyin_base": "cóng nà ge bēi cǎn de shí hou",
       "vi": "Từ thời khắc bi thảm ấy,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "5 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -1795,17 +1707,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 133.65,
-          "end": 135.172,
+          "start": 82.0,
+          "end": 82.756,
           "segment_id": 7,
           "sentence_zh": "从那个悲惨的时候，",
           "sentence_vi": "Từ thời khắc bi thảm ấy,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tòng",
           "meaning_vi": "từ (nơi/thời điểm)",
           "meaning_en": "variant of 從|从[cong2]",
@@ -1835,17 +1745,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 135.172,
-          "end": 138.217,
+          "start": 82.756,
+          "end": 84.267,
           "segment_id": 7,
           "sentence_zh": "从那个悲惨的时候，",
           "sentence_vi": "Từ thời khắc bi thảm ấy,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na cá",
           "meaning_vi": "cái đó, cái kia; (khẩu ngữ) ừm, cái đó (từ đệm khi nói)",
           "meaning_en": "that one; that thing; that (as opposed to this); (used before a verb or adjective for emphasis); (used to humorously or indirectly refer to sth embarrassing, funny etc, or when one can't think of the right word); (used in speech as a filler, similar to \"umm\", \"you know\" etc); (euph.) menstruation; sex; also pr. [nei4 ge5]",
@@ -1875,17 +1783,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 138.217,
-          "end": 141.261,
+          "start": 84.267,
+          "end": 85.778,
           "segment_id": 7,
           "sentence_zh": "从那个悲惨的时候，",
           "sentence_vi": "Từ thời khắc bi thảm ấy,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "bi thảm",
           "meaning_vi": "bi thảm, thê thảm",
           "meaning_en": "miserable; tragic",
@@ -1907,17 +1813,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 141.261,
-          "end": 142.783,
+          "start": 85.778,
+          "end": 86.533,
           "segment_id": 7,
           "sentence_zh": "从那个悲惨的时候，",
           "sentence_vi": "Từ thời khắc bi thảm ấy,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đích",
           "meaning_vi": "của (trợ từ sở hữu)",
           "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -1927,8 +1831,8 @@
         {
           "index": 52,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -1940,24 +1844,22 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
-          "start": 142.783,
-          "end": 145.828,
+          "start": 86.533,
+          "end": 88.044,
           "segment_id": 7,
           "sentence_zh": "从那个悲惨的时候，",
           "sentence_vi": "Từ thời khắc bi thảm ấy,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "thời hậu",
           "meaning_vi": "lúc, khi",
           "meaning_en": "time; length of time; moment; period",
@@ -1970,8 +1872,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 145.828,
-          "end": 147.35,
+          "start": 88.044,
+          "end": 88.8,
           "segment_id": 7,
           "sentence_zh": "从那个悲惨的时候，",
           "sentence_vi": "Từ thời khắc bi thảm ấy,",
@@ -1989,17 +1891,15 @@
     },
     {
       "id": 8,
-      "start": 147.85,
-      "end": 166.3,
+      "start": 89.0,
+      "end": 93.7,
       "zh": "“九一八”，“九一八”，",
       "pinyin": "jiǔ yī bā jiǔ yī bā",
       "pinyin_base": "jiǔ yī bā jiǔ yī bā",
       "vi": "Ngày 18/9, ngày 18/9,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "2 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -2008,8 +1908,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 147.85,
-          "end": 149.387,
+          "start": 89.0,
+          "end": 89.392,
           "segment_id": 8,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -2054,17 +1954,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 149.387,
-          "end": 154.0,
+          "start": 89.392,
+          "end": 90.567,
           "segment_id": 8,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "cửu nhất bát",
           "meaning_vi": "",
           "meaning_en": "",
@@ -2077,8 +1975,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 154.0,
-          "end": 155.537,
+          "start": 90.567,
+          "end": 90.958,
           "segment_id": 8,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -2098,8 +1996,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 155.537,
-          "end": 157.075,
+          "start": 90.958,
+          "end": 91.35,
           "segment_id": 8,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -2119,8 +2017,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 157.075,
-          "end": 158.612,
+          "start": 91.35,
+          "end": 91.742,
           "segment_id": 8,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -2165,17 +2063,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 158.612,
-          "end": 163.225,
+          "start": 91.742,
+          "end": 92.917,
           "segment_id": 8,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "cửu nhất bát",
           "meaning_vi": "",
           "meaning_en": "",
@@ -2188,8 +2084,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 163.225,
-          "end": 164.762,
+          "start": 92.917,
+          "end": 93.308,
           "segment_id": 8,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -2209,8 +2105,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 164.762,
-          "end": 166.3,
+          "start": 93.308,
+          "end": 93.7,
           "segment_id": 8,
           "sentence_zh": "“九一八”，“九一八”，",
           "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -2228,17 +2124,15 @@
     },
     {
       "id": 9,
-      "start": 166.8,
-      "end": 180.5,
+      "start": 94.0,
+      "end": 99.8,
       "zh": "从那个悲惨的时候，",
-      "pinyin": "cóng nà ge bēi cǎn de shí hòu",
-      "pinyin_base": "cóng nà ge bēi cǎn de shí hòu",
+      "pinyin": "cóng nà ge bēi cǎn de shí hou",
+      "pinyin_base": "cóng nà ge bēi cǎn de shí hou",
       "vi": "Từ thời khắc bi thảm ấy,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "5 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -2256,17 +2150,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 166.8,
-          "end": 168.322,
+          "start": 94.0,
+          "end": 94.644,
           "segment_id": 9,
           "sentence_zh": "从那个悲惨的时候，",
           "sentence_vi": "Từ thời khắc bi thảm ấy,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tòng",
           "meaning_vi": "từ (nơi/thời điểm)",
           "meaning_en": "variant of 從|从[cong2]",
@@ -2296,17 +2188,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 168.322,
-          "end": 171.367,
+          "start": 94.644,
+          "end": 95.933,
           "segment_id": 9,
           "sentence_zh": "从那个悲惨的时候，",
           "sentence_vi": "Từ thời khắc bi thảm ấy,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na cá",
           "meaning_vi": "cái đó, cái kia; (khẩu ngữ) ừm, cái đó (từ đệm khi nói)",
           "meaning_en": "that one; that thing; that (as opposed to this); (used before a verb or adjective for emphasis); (used to humorously or indirectly refer to sth embarrassing, funny etc, or when one can't think of the right word); (used in speech as a filler, similar to \"umm\", \"you know\" etc); (euph.) menstruation; sex; also pr. [nei4 ge5]",
@@ -2336,17 +2226,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 171.367,
-          "end": 174.411,
+          "start": 95.933,
+          "end": 97.222,
           "segment_id": 9,
           "sentence_zh": "从那个悲惨的时候，",
           "sentence_vi": "Từ thời khắc bi thảm ấy,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "bi thảm",
           "meaning_vi": "bi thảm, thê thảm",
           "meaning_en": "miserable; tragic",
@@ -2368,17 +2256,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 174.411,
-          "end": 175.933,
+          "start": 97.222,
+          "end": 97.867,
           "segment_id": 9,
           "sentence_zh": "从那个悲惨的时候，",
           "sentence_vi": "Từ thời khắc bi thảm ấy,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đích",
           "meaning_vi": "của (trợ từ sở hữu)",
           "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -2388,8 +2274,8 @@
         {
           "index": 66,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -2401,24 +2287,22 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
-          "start": 175.933,
-          "end": 178.978,
+          "start": 97.867,
+          "end": 99.156,
           "segment_id": 9,
           "sentence_zh": "从那个悲惨的时候，",
           "sentence_vi": "Từ thời khắc bi thảm ấy,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "thời hậu",
           "meaning_vi": "lúc, khi",
           "meaning_en": "time; length of time; moment; period",
@@ -2431,8 +2315,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 178.978,
-          "end": 180.5,
+          "start": 99.156,
+          "end": 99.8,
           "segment_id": 9,
           "sentence_zh": "从那个悲惨的时候，",
           "sentence_vi": "Từ thời khắc bi thảm ấy,",
@@ -2450,17 +2334,15 @@
     },
     {
       "id": 10,
-      "start": 181.0,
-      "end": 193.13,
+      "start": 101.8,
+      "end": 106.7,
       "zh": "脱离了我的家乡，",
       "pinyin": "tuō lí le wǒ de jiā xiāng",
       "pinyin_base": "tuō lí le wǒ de jiā xiāng",
       "vi": "Tôi phải rời xa quê nhà,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "5 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -2486,17 +2368,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 181.0,
-          "end": 184.032,
+          "start": 101.8,
+          "end": 103.025,
           "segment_id": 10,
           "sentence_zh": "脱离了我的家乡，",
           "sentence_vi": "Tôi phải rời xa quê nhà,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "thoát ly",
           "meaning_vi": "thoát khỏi, tách khỏi, xa rời",
           "meaning_en": "to separate oneself from; to break away from; diastasis (medicine); abscission; abjunction (botany)",
@@ -2518,17 +2398,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 184.032,
-          "end": 185.549,
+          "start": 103.025,
+          "end": 103.638,
           "segment_id": 10,
           "sentence_zh": "脱离了我的家乡，",
           "sentence_vi": "Tôi phải rời xa quê nhà,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "liễu",
           "meaning_vi": "rồi (trợ từ hoàn thành / thay đổi)",
           "meaning_en": "(completed action marker); (modal particle indicating change of state, situation now); (modal particle intensifying preceding clause)",
@@ -2550,17 +2428,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 185.549,
-          "end": 187.065,
+          "start": 103.638,
+          "end": 104.25,
           "segment_id": 10,
           "sentence_zh": "脱离了我的家乡，",
           "sentence_vi": "Tôi phải rời xa quê nhà,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "ngã",
           "meaning_vi": "tôi, mình",
           "meaning_en": "I; me; my",
@@ -2582,17 +2458,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 187.065,
-          "end": 188.581,
+          "start": 104.25,
+          "end": 104.862,
           "segment_id": 10,
           "sentence_zh": "脱离了我的家乡，",
           "sentence_vi": "Tôi phải rời xa quê nhà,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đích",
           "meaning_vi": "của (trợ từ sở hữu)",
           "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -2622,17 +2496,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 188.581,
-          "end": 191.614,
+          "start": 104.862,
+          "end": 106.088,
           "segment_id": 10,
           "sentence_zh": "脱离了我的家乡，",
           "sentence_vi": "Tôi phải rời xa quê nhà,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "gia hương",
           "meaning_vi": "quê hương, quê nhà",
           "meaning_en": "hometown; native place; CL:個|个[ge4]",
@@ -2645,8 +2517,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 191.614,
-          "end": 193.13,
+          "start": 106.088,
+          "end": 106.7,
           "segment_id": 10,
           "sentence_zh": "脱离了我的家乡，",
           "sentence_vi": "Tôi phải rời xa quê nhà,",
@@ -2664,17 +2536,15 @@
     },
     {
       "id": 11,
-      "start": 193.63,
-      "end": 207.33,
+      "start": 107.0,
+      "end": 112.8,
       "zh": "抛弃那无尽的宝藏，",
       "pinyin": "pāo qì nà wú jìn de bǎo zàng",
       "pinyin_base": "pāo qì nà wú jìn de bǎo zàng",
       "vi": "Bỏ lại kho báu vô tận,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "5 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -2700,17 +2570,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 193.63,
-          "end": 196.674,
+          "start": 107.0,
+          "end": 108.289,
           "segment_id": 11,
           "sentence_zh": "抛弃那无尽的宝藏，",
           "sentence_vi": "Bỏ lại kho báu vô tận,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "phao khí",
           "meaning_vi": "vứt bỏ, ruồng bỏ, bỏ rơi",
           "meaning_en": "to abandon; to discard; to renounce",
@@ -2732,17 +2600,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 196.674,
-          "end": 198.197,
+          "start": 108.289,
+          "end": 108.933,
           "segment_id": 11,
           "sentence_zh": "抛弃那无尽的宝藏，",
           "sentence_vi": "Bỏ lại kho báu vô tận,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na",
           "meaning_vi": "kia, đó",
           "meaning_en": "variant of 哪[na3]",
@@ -2772,17 +2638,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 198.197,
-          "end": 201.241,
+          "start": 108.933,
+          "end": 110.222,
           "segment_id": 11,
           "sentence_zh": "抛弃那无尽的宝藏，",
           "sentence_vi": "Bỏ lại kho báu vô tận,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "vô tận",
           "meaning_vi": "vô tận; không cạn kiệt",
           "meaning_en": "endless; inexhaustible",
@@ -2804,17 +2668,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 201.241,
-          "end": 202.763,
+          "start": 110.222,
+          "end": 110.867,
           "segment_id": 11,
           "sentence_zh": "抛弃那无尽的宝藏，",
           "sentence_vi": "Bỏ lại kho báu vô tận,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đích",
           "meaning_vi": "của (trợ từ sở hữu)",
           "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -2844,17 +2706,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 202.763,
-          "end": 205.808,
+          "start": 110.867,
+          "end": 112.156,
           "segment_id": 11,
           "sentence_zh": "抛弃那无尽的宝藏，",
           "sentence_vi": "Bỏ lại kho báu vô tận,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "bảo tàng",
           "meaning_vi": "mỏ khoáng sản quý; kho báu; （nghĩa bóng）kho báu; (Phật giáo) kho tàng pháp bảo của Phật",
           "meaning_en": "precious mineral deposits; hidden treasure; (fig.) treasure; (Buddhism) the treasure of Buddha's law",
@@ -2867,8 +2727,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 205.808,
-          "end": 207.33,
+          "start": 112.156,
+          "end": 112.8,
           "segment_id": 11,
           "sentence_zh": "抛弃那无尽的宝藏，",
           "sentence_vi": "Bỏ lại kho báu vô tận,",
@@ -2886,17 +2746,15 @@
     },
     {
       "id": 12,
-      "start": 207.83,
-      "end": 216.81,
+      "start": 113.6,
+      "end": 119.0,
       "zh": "流浪！流浪！",
       "pinyin": "liú làng liú làng",
       "pinyin_base": "liú làng liú làng",
       "vi": "Lưu lạc! Lưu lạc!",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "2 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -2922,17 +2780,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 207.83,
-          "end": 210.823,
+          "start": 113.6,
+          "end": 115.4,
           "segment_id": 12,
           "sentence_zh": "流浪！流浪！",
           "sentence_vi": "Lưu lạc! Lưu lạc!",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.50s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "lưu lãng",
           "meaning_vi": "lang thang, phiêu bạt; (động vật) hoang, vô chủ",
           "meaning_en": "to drift about; to wander; to roam; nomadic; homeless; unsettled (e.g. population); vagrant",
@@ -2945,8 +2801,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 210.823,
-          "end": 212.32,
+          "start": 115.4,
+          "end": 116.3,
           "segment_id": 12,
           "sentence_zh": "流浪！流浪！",
           "sentence_vi": "Lưu lạc! Lưu lạc!",
@@ -2983,17 +2839,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 212.32,
-          "end": 215.313,
+          "start": 116.3,
+          "end": 118.1,
           "segment_id": 12,
           "sentence_zh": "流浪！流浪！",
           "sentence_vi": "Lưu lạc! Lưu lạc!",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.50s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "lưu lãng",
           "meaning_vi": "lang thang, phiêu bạt; (động vật) hoang, vô chủ",
           "meaning_en": "to drift about; to wander; to roam; nomadic; homeless; unsettled (e.g. population); vagrant",
@@ -3006,8 +2860,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 215.313,
-          "end": 216.81,
+          "start": 118.1,
+          "end": 119.0,
           "segment_id": 12,
           "sentence_zh": "流浪！流浪！",
           "sentence_vi": "Lưu lạc! Lưu lạc!",
@@ -3025,17 +2879,15 @@
     },
     {
       "id": 13,
-      "start": 217.31,
-      "end": 231.01,
+      "start": 119.6,
+      "end": 127.8,
       "zh": "整日价在关内流浪！",
       "pinyin": "zhěng rì jie zài guān nèi liú làng",
       "pinyin_base": "zhěng rì jie zài guān nèi liú làng",
       "vi": "Suốt ngày lưu lạc trong quan nội!",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "4 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -3069,17 +2921,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 217.31,
-          "end": 221.877,
+          "start": 119.6,
+          "end": 122.333,
           "segment_id": 13,
           "sentence_zh": "整日价在关内流浪！",
           "sentence_vi": "Suốt ngày lưu lạc trong quan nội!",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "chỉnh nhật giá",
           "meaning_vi": "",
           "meaning_en": "",
@@ -3101,17 +2951,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 221.877,
-          "end": 223.399,
+          "start": 122.333,
+          "end": 123.244,
           "segment_id": 13,
           "sentence_zh": "整日价在关内流浪！",
           "sentence_vi": "Suốt ngày lưu lạc trong quan nội!",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tại",
           "meaning_vi": "ở, tại; đang",
           "meaning_en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
@@ -3141,17 +2989,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 223.399,
-          "end": 226.443,
+          "start": 123.244,
+          "end": 125.067,
           "segment_id": 13,
           "sentence_zh": "整日价在关内流浪！",
           "sentence_vi": "Suốt ngày lưu lạc trong quan nội!",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "quan nội",
           "meaning_vi": "",
           "meaning_en": "the region inside the major mountain passes of ancient China",
@@ -3181,17 +3027,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 226.443,
-          "end": 229.488,
+          "start": 125.067,
+          "end": 126.889,
           "segment_id": 13,
           "sentence_zh": "整日价在关内流浪！",
           "sentence_vi": "Suốt ngày lưu lạc trong quan nội!",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "lưu lãng",
           "meaning_vi": "lang thang, phiêu bạt; (động vật) hoang, vô chủ",
           "meaning_en": "to drift about; to wander; to roam; nomadic; homeless; unsettled (e.g. population); vagrant",
@@ -3204,8 +3048,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 229.488,
-          "end": 231.01,
+          "start": 126.889,
+          "end": 127.8,
           "segment_id": 13,
           "sentence_zh": "整日价在关内流浪！",
           "sentence_vi": "Suốt ngày lưu lạc trong quan nội!",
@@ -3223,17 +3067,15 @@
     },
     {
       "id": 14,
-      "start": 231.51,
-      "end": 240.48,
+      "start": 128.0,
+      "end": 132.7,
       "zh": "哪年，哪月，",
       "pinyin": "nǎ nián nǎ yuè",
       "pinyin_base": "nǎ nián nǎ yuè",
       "vi": "Năm nào, tháng nào,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "2 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -3259,17 +3101,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 231.51,
-          "end": 234.5,
+          "start": 128.0,
+          "end": 129.567,
           "segment_id": 14,
           "sentence_zh": "哪年，哪月，",
           "sentence_vi": "Năm nào, tháng nào,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.50s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na niên",
           "meaning_vi": "",
           "meaning_en": "",
@@ -3282,8 +3122,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 234.5,
-          "end": 235.995,
+          "start": 129.567,
+          "end": 130.35,
           "segment_id": 14,
           "sentence_zh": "哪年，哪月，",
           "sentence_vi": "Năm nào, tháng nào,",
@@ -3320,17 +3160,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 235.995,
-          "end": 238.985,
+          "start": 130.35,
+          "end": 131.917,
           "segment_id": 14,
           "sentence_zh": "哪年，哪月，",
           "sentence_vi": "Năm nào, tháng nào,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.50s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na nguyệt",
           "meaning_vi": "",
           "meaning_en": "",
@@ -3343,8 +3181,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 238.985,
-          "end": 240.48,
+          "start": 131.917,
+          "end": 132.7,
           "segment_id": 14,
           "sentence_zh": "哪年，哪月，",
           "sentence_vi": "Năm nào, tháng nào,",
@@ -3362,17 +3200,15 @@
     },
     {
       "id": 15,
-      "start": 240.98,
-      "end": 261.0,
+      "start": 133.0,
+      "end": 140.8,
       "zh": "才能够回到我那可爱的故乡？",
       "pinyin": "cái néng gòu huí dào wǒ nà kě ài de gù xiāng",
       "pinyin_base": "cái néng gòu huí dào wǒ nà kě ài de gù xiāng",
       "vi": "Tôi mới được về lại quê hương yêu dấu?",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "8 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -3390,17 +3226,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 240.98,
-          "end": 242.52,
+          "start": 133.0,
+          "end": 133.6,
           "segment_id": 15,
           "sentence_zh": "才能够回到我那可爱的故乡？",
           "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tài",
           "meaning_vi": "mới (muộn, ít); tài năng",
           "meaning_en": "ability; talent; sb of a certain type; a capable individual; then and only then; just now; (before an expression of quantity) only; (emphatic, esp. in contrast or correction) really; actually",
@@ -3430,17 +3264,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 242.52,
-          "end": 245.6,
+          "start": 133.6,
+          "end": 134.8,
           "segment_id": 15,
           "sentence_zh": "才能够回到我那可爱的故乡？",
           "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "năng cấu",
           "meaning_vi": "có thể, có khả năng",
           "meaning_en": "to be capable of; to be able to; can",
@@ -3470,17 +3302,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 245.6,
-          "end": 248.68,
+          "start": 134.8,
+          "end": 136.0,
           "segment_id": 15,
           "sentence_zh": "才能够回到我那可爱的故乡？",
           "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hồi đáo",
           "meaning_vi": "trở về (một nơi), về đến",
           "meaning_en": "to return to",
@@ -3502,17 +3332,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 248.68,
-          "end": 250.22,
+          "start": 136.0,
+          "end": 136.6,
           "segment_id": 15,
           "sentence_zh": "才能够回到我那可爱的故乡？",
           "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "ngã",
           "meaning_vi": "tôi, mình",
           "meaning_en": "I; me; my",
@@ -3534,17 +3362,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 250.22,
-          "end": 251.76,
+          "start": 136.6,
+          "end": 137.2,
           "segment_id": 15,
           "sentence_zh": "才能够回到我那可爱的故乡？",
           "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na",
           "meaning_vi": "kia, đó",
           "meaning_en": "variant of 哪[na3]",
@@ -3574,17 +3400,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 251.76,
-          "end": 254.84,
+          "start": 137.2,
+          "end": 138.4,
           "segment_id": 15,
           "sentence_zh": "才能够回到我那可爱的故乡？",
           "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "khả ái",
           "meaning_vi": "đáng yêu, dễ thương",
           "meaning_en": "adorable; cute; lovely",
@@ -3606,17 +3430,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 254.84,
-          "end": 256.38,
+          "start": 138.4,
+          "end": 139.0,
           "segment_id": 15,
           "sentence_zh": "才能够回到我那可爱的故乡？",
           "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đích",
           "meaning_vi": "của (trợ từ sở hữu)",
           "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -3646,17 +3468,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 256.38,
-          "end": 259.46,
+          "start": 139.0,
+          "end": 140.2,
           "segment_id": 15,
           "sentence_zh": "才能够回到我那可爱的故乡？",
           "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "cố hương",
           "meaning_vi": "quê hương, cố hương",
           "meaning_en": "home; homeland; native place; CL:個|个[ge4]",
@@ -3669,8 +3489,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 259.46,
-          "end": 261.0,
+          "start": 140.2,
+          "end": 140.8,
           "segment_id": 15,
           "sentence_zh": "才能够回到我那可爱的故乡？",
           "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
@@ -3688,17 +3508,15 @@
     },
     {
       "id": 16,
-      "start": 261.5,
-      "end": 270.47,
+      "start": 142.0,
+      "end": 146.7,
       "zh": "哪年，哪月，",
       "pinyin": "nǎ nián nǎ yuè",
       "pinyin_base": "nǎ nián nǎ yuè",
       "vi": "Năm nào, tháng nào,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "2 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -3724,17 +3542,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 261.5,
-          "end": 264.49,
+          "start": 142.0,
+          "end": 143.567,
           "segment_id": 16,
           "sentence_zh": "哪年，哪月，",
           "sentence_vi": "Năm nào, tháng nào,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.50s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na niên",
           "meaning_vi": "",
           "meaning_en": "",
@@ -3747,8 +3563,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 264.49,
-          "end": 265.985,
+          "start": 143.567,
+          "end": 144.35,
           "segment_id": 16,
           "sentence_zh": "哪年，哪月，",
           "sentence_vi": "Năm nào, tháng nào,",
@@ -3785,17 +3601,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 265.985,
-          "end": 268.975,
+          "start": 144.35,
+          "end": 145.917,
           "segment_id": 16,
           "sentence_zh": "哪年，哪月，",
           "sentence_vi": "Năm nào, tháng nào,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.50s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na nguyệt",
           "meaning_vi": "",
           "meaning_en": "",
@@ -3808,8 +3622,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 268.975,
-          "end": 270.47,
+          "start": 145.917,
+          "end": 146.7,
           "segment_id": 16,
           "sentence_zh": "哪年，哪月，",
           "sentence_vi": "Năm nào, tháng nào,",
@@ -3827,17 +3641,15 @@
     },
     {
       "id": 17,
-      "start": 270.97,
-      "end": 289.41,
-      "zh": "才能够收回那无尽的宝藏？",
-      "pinyin": "cái néng gòu shōu huí nà wú jìn de bǎo zàng",
-      "pinyin_base": "cái néng gòu shōu huí nà wú jìn de bǎo zàng",
+      "start": 147.0,
+      "end": 155.8,
+      "zh": "才能够收回我那无尽的宝藏？",
+      "pinyin": "cái néng gòu shōu huí wǒ nà wú jìn de bǎo zàng",
+      "pinyin_base": "cái néng gòu shōu huí wǒ nà wú jìn de bǎo zàng",
       "vi": "Mới giành lại được kho báu vô tận ấy?",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "7 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -3855,17 +3667,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 270.97,
-          "end": 272.507,
+          "start": 147.0,
+          "end": 147.677,
           "segment_id": 17,
-          "sentence_zh": "才能够收回那无尽的宝藏？",
+          "sentence_zh": "才能够收回我那无尽的宝藏？",
           "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tài",
           "meaning_vi": "mới (muộn, ít); tài năng",
           "meaning_en": "ability; talent; sb of a certain type; a capable individual; then and only then; just now; (before an expression of quantity) only; (emphatic, esp. in contrast or correction) really; actually",
@@ -3895,17 +3705,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 272.507,
-          "end": 275.58,
+          "start": 147.677,
+          "end": 149.031,
           "segment_id": 17,
-          "sentence_zh": "才能够收回那无尽的宝藏？",
+          "sentence_zh": "才能够收回我那无尽的宝藏？",
           "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "năng cấu",
           "meaning_vi": "có thể, có khả năng",
           "meaning_en": "to be capable of; to be able to; can",
@@ -3935,17 +3743,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 275.58,
-          "end": 278.653,
+          "start": 149.031,
+          "end": 150.385,
           "segment_id": 17,
-          "sentence_zh": "才能够收回那无尽的宝藏？",
+          "sentence_zh": "才能够收回我那无尽的宝藏？",
           "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "thu hồi",
           "meaning_vi": "thu hồi, lấy lại; rút lại (lời nói, quyết định)",
           "meaning_en": "to regain; to retake; to take back; to withdraw; to revoke",
@@ -3954,6 +3760,36 @@
         },
         {
           "index": 109,
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "chars": [
+            {
+              "char": "我",
+              "pinyin": "wǒ",
+              "pinyin_base": "wǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 150.385,
+          "end": 151.062,
+          "segment_id": 17,
+          "sentence_zh": "才能够收回我那无尽的宝藏？",
+          "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ngã",
+          "meaning_vi": "tôi, mình",
+          "meaning_en": "I; me; my",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 110,
           "hanzi": "那",
           "pinyin": "nà",
           "pinyin_base": "nà",
@@ -3967,17 +3803,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 278.653,
-          "end": 280.19,
+          "start": 151.062,
+          "end": 151.738,
           "segment_id": 17,
-          "sentence_zh": "才能够收回那无尽的宝藏？",
+          "sentence_zh": "才能够收回我那无尽的宝藏？",
           "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "na",
           "meaning_vi": "kia, đó",
           "meaning_en": "variant of 哪[na3]",
@@ -3985,7 +3819,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 110,
+          "index": 111,
           "hanzi": "无尽",
           "pinyin": "wú jìn",
           "pinyin_base": "wú jìn",
@@ -4007,17 +3841,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 280.19,
-          "end": 283.263,
+          "start": 151.738,
+          "end": 153.092,
           "segment_id": 17,
-          "sentence_zh": "才能够收回那无尽的宝藏？",
+          "sentence_zh": "才能够收回我那无尽的宝藏？",
           "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "vô tận",
           "meaning_vi": "vô tận; không cạn kiệt",
           "meaning_en": "endless; inexhaustible",
@@ -4025,7 +3857,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 111,
+          "index": 112,
           "hanzi": "的",
           "pinyin": "de",
           "pinyin_base": "de",
@@ -4039,17 +3871,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 283.263,
-          "end": 284.8,
+          "start": 153.092,
+          "end": 153.769,
           "segment_id": 17,
-          "sentence_zh": "才能够收回那无尽的宝藏？",
+          "sentence_zh": "才能够收回我那无尽的宝藏？",
           "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đích",
           "meaning_vi": "của (trợ từ sở hữu)",
           "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -4057,7 +3887,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 112,
+          "index": 113,
           "hanzi": "宝藏",
           "pinyin": "bǎo zàng",
           "pinyin_base": "bǎo zàng",
@@ -4079,17 +3909,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 284.8,
-          "end": 287.873,
+          "start": 153.769,
+          "end": 155.123,
           "segment_id": 17,
-          "sentence_zh": "才能够收回那无尽的宝藏？",
+          "sentence_zh": "才能够收回我那无尽的宝藏？",
           "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "bảo tàng",
           "meaning_vi": "mỏ khoáng sản quý; kho báu; （nghĩa bóng）kho báu; (Phật giáo) kho tàng pháp bảo của Phật",
           "meaning_en": "precious mineral deposits; hidden treasure; (fig.) treasure; (Buddhism) the treasure of Buddha's law",
@@ -4097,15 +3925,15 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 113,
+          "index": 114,
           "hanzi": "？",
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 287.873,
-          "end": 289.41,
+          "start": 155.123,
+          "end": 155.8,
           "segment_id": 17,
-          "sentence_zh": "才能够收回那无尽的宝藏？",
+          "sentence_zh": "才能够收回我那无尽的宝藏？",
           "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
           "is_punct": true,
           "confidence": 1.0,
@@ -4121,21 +3949,19 @@
     },
     {
       "id": 18,
-      "start": 289.91,
-      "end": 302.04,
+      "start": 156.2,
+      "end": 166.5,
       "zh": "爹娘啊，爹娘啊，",
       "pinyin": "diē niáng a diē niáng a",
       "pinyin_base": "diē niáng a diē niáng a",
       "vi": "Cha mẹ ơi, cha mẹ ơi,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "4 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
-          "index": 114,
+          "index": 115,
           "hanzi": "爹娘",
           "pinyin": "diē niáng",
           "pinyin_base": "diē niáng",
@@ -4157,17 +3983,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 289.91,
-          "end": 292.942,
+          "start": 156.2,
+          "end": 158.775,
           "segment_id": 18,
           "sentence_zh": "爹娘啊，爹娘啊，",
           "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đa nương",
           "meaning_vi": "(tiếng địa phương) cha mẹ",
           "meaning_en": "(dialect) parents",
@@ -4175,7 +3999,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 115,
+          "index": 116,
           "hanzi": "啊",
           "pinyin": "a",
           "pinyin_base": "a",
@@ -4189,17 +4013,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 292.942,
-          "end": 294.459,
+          "start": 158.775,
+          "end": 160.062,
           "segment_id": 18,
           "sentence_zh": "爹娘啊，爹娘啊，",
           "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "a",
           "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
           "meaning_en": "interjection of surprise; Ah!; Oh!",
@@ -4207,13 +4029,13 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 116,
+          "index": 117,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 294.459,
-          "end": 295.975,
+          "start": 160.062,
+          "end": 161.35,
           "segment_id": 18,
           "sentence_zh": "爹娘啊，爹娘啊，",
           "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
@@ -4228,7 +4050,7 @@
           "dict_source": ""
         },
         {
-          "index": 117,
+          "index": 118,
           "hanzi": "爹娘",
           "pinyin": "diē niáng",
           "pinyin_base": "diē niáng",
@@ -4250,17 +4072,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 295.975,
-          "end": 299.008,
+          "start": 161.35,
+          "end": 163.925,
           "segment_id": 18,
           "sentence_zh": "爹娘啊，爹娘啊，",
           "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "đa nương",
           "meaning_vi": "(tiếng địa phương) cha mẹ",
           "meaning_en": "(dialect) parents",
@@ -4268,7 +4088,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 118,
+          "index": 119,
           "hanzi": "啊",
           "pinyin": "a",
           "pinyin_base": "a",
@@ -4282,17 +4102,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 299.008,
-          "end": 300.524,
+          "start": 163.925,
+          "end": 165.212,
           "segment_id": 18,
           "sentence_zh": "爹娘啊，爹娘啊，",
           "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.52s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "a",
           "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
           "meaning_en": "interjection of surprise; Ah!; Oh!",
@@ -4300,13 +4118,13 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 119,
+          "index": 120,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 300.524,
-          "end": 302.04,
+          "start": 165.212,
+          "end": 166.5,
           "segment_id": 18,
           "sentence_zh": "爹娘啊，爹娘啊，",
           "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
@@ -4324,21 +4142,19 @@
     },
     {
       "id": 19,
-      "start": 302.54,
-      "end": 322.56,
+      "start": 166.8,
+      "end": 182.8,
       "zh": "什么时候，才能欢聚在一堂？",
-      "pinyin": "shén me shí hòu cái néng huān jù zài yì táng",
-      "pinyin_base": "shén me shí hòu cái néng huān jù zài yī táng",
+      "pinyin": "shén me shí hou cái néng huān jù zài yì táng",
+      "pinyin_base": "shén me shí hou cái néng huān jù zài yī táng",
       "vi": "Đến bao giờ mới được sum họp một nhà?",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "6 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
-          "index": 120,
+          "index": 121,
           "hanzi": "什么",
           "pinyin": "shén me",
           "pinyin_base": "shén me",
@@ -4360,17 +4176,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 302.54,
-          "end": 305.62,
+          "start": 166.8,
+          "end": 169.262,
           "segment_id": 19,
           "sentence_zh": "什么时候，才能欢聚在一堂？",
           "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "thập ma",
           "meaning_vi": "gì, cái gì",
           "meaning_en": "what?; something; anything",
@@ -4378,10 +4192,10 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 121,
+          "index": 122,
           "hanzi": "时候",
-          "pinyin": "shí hòu",
-          "pinyin_base": "shí hòu",
+          "pinyin": "shí hou",
+          "pinyin_base": "shí hou",
           "chars": [
             {
               "char": "时",
@@ -4393,24 +4207,22 @@
             },
             {
               "char": "候",
-              "pinyin": "hòu",
-              "pinyin_base": "hòu",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "hou",
+              "pinyin_base": "hou",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
-          "start": 305.62,
-          "end": 308.7,
+          "start": 169.262,
+          "end": 171.723,
           "segment_id": 19,
           "sentence_zh": "什么时候，才能欢聚在一堂？",
           "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "thời hậu",
           "meaning_vi": "lúc, khi",
           "meaning_en": "time; length of time; moment; period",
@@ -4418,13 +4230,13 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 122,
+          "index": 123,
           "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 308.7,
-          "end": 310.24,
+          "start": 171.723,
+          "end": 172.954,
           "segment_id": 19,
           "sentence_zh": "什么时候，才能欢聚在一堂？",
           "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
@@ -4439,7 +4251,7 @@
           "dict_source": ""
         },
         {
-          "index": 123,
+          "index": 124,
           "hanzi": "才能",
           "pinyin": "cái néng",
           "pinyin_base": "cái néng",
@@ -4461,17 +4273,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 310.24,
-          "end": 313.32,
+          "start": 172.954,
+          "end": 175.415,
           "segment_id": 19,
           "sentence_zh": "什么时候，才能欢聚在一堂？",
           "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tài năng",
           "meaning_vi": "tài năng, năng lực; (才 + 能) mới có thể",
           "meaning_en": "talent; ability; capacity",
@@ -4479,7 +4289,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 124,
+          "index": 125,
           "hanzi": "欢聚",
           "pinyin": "huān jù",
           "pinyin_base": "huān jù",
@@ -4501,17 +4311,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 313.32,
-          "end": 316.4,
+          "start": 175.415,
+          "end": 177.877,
           "segment_id": 19,
           "sentence_zh": "什么时候，才能欢聚在一堂？",
           "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hoan tụ",
           "meaning_vi": "tụ họp giao lưu; ăn mừng; tiệc tùng; lễ kỷ niệm",
           "meaning_en": "to get together socially; to celebrate; party; celebration",
@@ -4519,7 +4327,7 @@
           "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 125,
+          "index": 126,
           "hanzi": "在",
           "pinyin": "zài",
           "pinyin_base": "zài",
@@ -4533,17 +4341,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 316.4,
-          "end": 317.94,
+          "start": 177.877,
+          "end": 179.108,
           "segment_id": 19,
           "sentence_zh": "什么时候，才能欢聚在一堂？",
           "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tại",
           "meaning_vi": "ở, tại; đang",
           "meaning_en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
@@ -4551,7 +4357,7 @@
           "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
         },
         {
-          "index": 126,
+          "index": 127,
           "hanzi": "一堂",
           "pinyin": "yì táng",
           "pinyin_base": "yī táng",
@@ -4573,17 +4379,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 317.94,
-          "end": 321.02,
+          "start": 179.108,
+          "end": 181.569,
           "segment_id": 19,
           "sentence_zh": "什么时候，才能欢聚在一堂？",
           "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.54s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "nhất đường",
           "meaning_vi": "",
           "meaning_en": "",
@@ -4591,13 +4395,13 @@
           "dict_source": ""
         },
         {
-          "index": 127,
+          "index": 128,
           "hanzi": "？",
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 321.02,
-          "end": 322.56,
+          "start": 181.569,
+          "end": 182.8,
           "segment_id": 19,
           "sentence_zh": "什么时候，才能欢聚在一堂？",
           "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
@@ -4630,17 +4434,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 20.0,
-      "end": 21.533,
+      "start": 17.6,
+      "end": 18.291,
       "segment_id": 0,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "ngã",
       "meaning_vi": "tôi, mình",
       "meaning_en": "I; me; my",
@@ -4662,17 +4464,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 21.533,
-      "end": 23.065,
+      "start": 18.291,
+      "end": 18.982,
       "segment_id": 0,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đích",
       "meaning_vi": "của (trợ từ sở hữu)",
       "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -4694,17 +4494,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 23.065,
-      "end": 24.598,
+      "start": 18.982,
+      "end": 19.673,
       "segment_id": 0,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "gia",
       "meaning_vi": "nhà, gia đình",
       "meaning_en": "used in 傢伙|家伙[jia1 huo5] and 傢俱|家俱[jia1 ju4]",
@@ -4726,17 +4524,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 24.598,
-      "end": 26.131,
+      "start": 19.673,
+      "end": 20.364,
       "segment_id": 0,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tại",
       "meaning_vi": "ở, tại; đang",
       "meaning_en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
@@ -4766,17 +4562,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 26.131,
-      "end": 29.196,
+      "start": 20.364,
+      "end": 21.745,
       "segment_id": 0,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đông bắc",
       "meaning_vi": "đông bắc; vùng Đông Bắc (Trung Quốc)",
       "meaning_en": "northeast",
@@ -4814,17 +4608,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 29.196,
-      "end": 33.795,
+      "start": 21.745,
+      "end": 23.818,
       "segment_id": 0,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tùng hoa giang",
       "meaning_vi": "sông Tùng Hoa ở tỉnh Cát Lâm 吉林省 chảy qua Cáp Nhĩ Tân 哈爾濱|哈尔滨[Ha1 er3 bin1], phụ lưu của Hắc Long Giang 黑龍江|黑龙江",
       "meaning_en": "Songhua River in Jilin province 吉林省 through Harbin 哈爾濱|哈尔滨[Ha1 er3 bin1], a tributary of Heilongjiang 黑龍江|黑龙江",
@@ -4846,17 +4638,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 33.795,
-      "end": 35.327,
+      "start": 23.818,
+      "end": 24.509,
       "segment_id": 0,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "thượng",
       "meaning_vi": "trên",
       "meaning_en": "used in 上聲|上声[shang3 sheng1]",
@@ -4869,8 +4659,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 35.327,
-      "end": 36.86,
+      "start": 24.509,
+      "end": 25.2,
       "segment_id": 0,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
@@ -4907,17 +4697,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 37.36,
-      "end": 40.392,
+      "start": 26.0,
+      "end": 27.45,
       "segment_id": 1,
       "sentence_zh": "那里有森林煤矿，",
       "sentence_vi": "Nơi ấy có rừng xanh, có mỏ than,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na lý",
       "meaning_vi": "ở đó, chỗ kia",
       "meaning_en": "there; that place",
@@ -4939,17 +4727,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 40.392,
-      "end": 41.909,
+      "start": 27.45,
+      "end": 28.175,
       "segment_id": 1,
       "sentence_zh": "那里有森林煤矿，",
       "sentence_vi": "Nơi ấy có rừng xanh, có mỏ than,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hữu",
       "meaning_vi": "có",
       "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
@@ -4979,17 +4765,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 41.909,
-      "end": 44.941,
+      "start": 28.175,
+      "end": 29.625,
       "segment_id": 1,
       "sentence_zh": "那里有森林煤矿，",
       "sentence_vi": "Nơi ấy có rừng xanh, có mỏ than,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "sâm lâm",
       "meaning_vi": "rừng",
       "meaning_en": "forest; CL:片[pian4]",
@@ -5019,17 +4803,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 44.941,
-      "end": 47.974,
+      "start": 29.625,
+      "end": 31.075,
       "segment_id": 1,
       "sentence_zh": "那里有森林煤矿，",
       "sentence_vi": "Nơi ấy có rừng xanh, có mỏ than,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "môi khoáng",
       "meaning_vi": "mỏ than; vỉa than",
       "meaning_en": "coal mine; coal seam",
@@ -5042,8 +4824,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 47.974,
-      "end": 49.49,
+      "start": 31.075,
+      "end": 31.8,
       "segment_id": 1,
       "sentence_zh": "那里有森林煤矿，",
       "sentence_vi": "Nơi ấy có rừng xanh, có mỏ than,",
@@ -5080,17 +4862,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 49.99,
-      "end": 53.07,
+      "start": 33.8,
+      "end": 35.6,
       "segment_id": 2,
       "sentence_zh": "还有那满山遍野的大豆高粱。",
       "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hoàn hữu",
       "meaning_vi": "còn, vẫn còn; ngoài ra còn",
       "meaning_en": "there still remain(s); there is (or are) still; in addition",
@@ -5112,17 +4892,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 53.07,
-      "end": 54.61,
+      "start": 35.6,
+      "end": 36.5,
       "segment_id": 2,
       "sentence_zh": "还有那满山遍野的大豆高粱。",
       "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na",
       "meaning_vi": "kia, đó",
       "meaning_en": "variant of 哪[na3]",
@@ -5168,17 +4946,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 54.61,
-      "end": 60.77,
+      "start": 36.5,
+      "end": 40.1,
       "segment_id": 2,
       "sentence_zh": "还有那满山遍野的大豆高粱。",
       "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "mãn sơn biến dã",
       "meaning_vi": "phủ khắp mọi nơi; khắp núi đồi",
       "meaning_en": "covering the whole land; over hills and dales",
@@ -5200,17 +4976,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 60.77,
-      "end": 62.31,
+      "start": 40.1,
+      "end": 41.0,
       "segment_id": 2,
       "sentence_zh": "还有那满山遍野的大豆高粱。",
       "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đích",
       "meaning_vi": "của (trợ từ sở hữu)",
       "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -5240,17 +5014,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 62.31,
-      "end": 65.39,
+      "start": 41.0,
+      "end": 42.8,
       "segment_id": 2,
       "sentence_zh": "还有那满山遍野的大豆高粱。",
       "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đại đậu",
       "meaning_vi": "đậu nành",
       "meaning_en": "soybean",
@@ -5280,17 +5052,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 65.39,
-      "end": 68.47,
+      "start": 42.8,
+      "end": 44.6,
       "segment_id": 2,
       "sentence_zh": "还有那满山遍野的大豆高粱。",
       "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "cao ?",
       "meaning_vi": "cây cao lương; cao lương thường (Sorghum vulgare)",
       "meaning_en": "sorghum; common sorghum (Sorghum vulgare)",
@@ -5303,8 +5073,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 68.47,
-      "end": 70.01,
+      "start": 44.6,
+      "end": 45.5,
       "segment_id": 2,
       "sentence_zh": "还有那满山遍野的大豆高粱。",
       "sentence_vi": "Lại có đậu nành, cao lương phủ khắp núi đồi.",
@@ -5333,17 +5103,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 70.51,
-      "end": 72.043,
+      "start": 48.0,
+      "end": 48.745,
       "segment_id": 3,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "ngã",
       "meaning_vi": "tôi, mình",
       "meaning_en": "I; me; my",
@@ -5365,17 +5133,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 72.043,
-      "end": 73.575,
+      "start": 48.745,
+      "end": 49.491,
       "segment_id": 3,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đích",
       "meaning_vi": "của (trợ từ sở hữu)",
       "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -5397,17 +5163,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 73.575,
-      "end": 75.108,
+      "start": 49.491,
+      "end": 50.236,
       "segment_id": 3,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "gia",
       "meaning_vi": "nhà, gia đình",
       "meaning_en": "used in 傢伙|家伙[jia1 huo5] and 傢俱|家俱[jia1 ju4]",
@@ -5429,17 +5193,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 75.108,
-      "end": 76.641,
+      "start": 50.236,
+      "end": 50.982,
       "segment_id": 3,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tại",
       "meaning_vi": "ở, tại; đang",
       "meaning_en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
@@ -5469,17 +5231,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 76.641,
-      "end": 79.706,
+      "start": 50.982,
+      "end": 52.473,
       "segment_id": 3,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đông bắc",
       "meaning_vi": "đông bắc; vùng Đông Bắc (Trung Quốc)",
       "meaning_en": "northeast",
@@ -5517,17 +5277,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 79.706,
-      "end": 84.305,
+      "start": 52.473,
+      "end": 54.709,
       "segment_id": 3,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tùng hoa giang",
       "meaning_vi": "sông Tùng Hoa ở tỉnh Cát Lâm 吉林省 chảy qua Cáp Nhĩ Tân 哈爾濱|哈尔滨[Ha1 er3 bin1], phụ lưu của Hắc Long Giang 黑龍江|黑龙江",
       "meaning_en": "Songhua River in Jilin province 吉林省 through Harbin 哈爾濱|哈尔滨[Ha1 er3 bin1], a tributary of Heilongjiang 黑龍江|黑龙江",
@@ -5549,17 +5307,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 84.305,
-      "end": 85.837,
+      "start": 54.709,
+      "end": 55.455,
       "segment_id": 3,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.53s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "thượng",
       "meaning_vi": "trên",
       "meaning_en": "used in 上聲|上声[shang3 sheng1]",
@@ -5572,8 +5328,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 85.837,
-      "end": 87.37,
+      "start": 55.455,
+      "end": 56.2,
       "segment_id": 3,
       "sentence_zh": "我的家在东北松花江上，",
       "sentence_vi": "Nhà tôi ở vùng Đông Bắc, bên sông Tùng Hoa,",
@@ -5610,17 +5366,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 87.87,
-      "end": 90.903,
+      "start": 56.7,
+      "end": 58.625,
       "segment_id": 4,
       "sentence_zh": "那里有我的同胞，",
       "sentence_vi": "Nơi ấy có đồng bào tôi,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na lý",
       "meaning_vi": "ở đó, chỗ kia",
       "meaning_en": "there; that place",
@@ -5642,17 +5396,15 @@
           "sandhi_rule": "tone3_pair"
         }
       ],
-      "start": 90.903,
-      "end": 92.419,
+      "start": 58.625,
+      "end": 59.587,
       "segment_id": 4,
       "sentence_zh": "那里有我的同胞，",
       "sentence_vi": "Nơi ấy có đồng bào tôi,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hữu",
       "meaning_vi": "có",
       "meaning_en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)",
@@ -5674,17 +5426,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 92.419,
-      "end": 93.935,
+      "start": 59.587,
+      "end": 60.55,
       "segment_id": 4,
       "sentence_zh": "那里有我的同胞，",
       "sentence_vi": "Nơi ấy có đồng bào tôi,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "ngã",
       "meaning_vi": "tôi, mình",
       "meaning_en": "I; me; my",
@@ -5706,17 +5456,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 93.935,
-      "end": 95.451,
+      "start": 60.55,
+      "end": 61.512,
       "segment_id": 4,
       "sentence_zh": "那里有我的同胞，",
       "sentence_vi": "Nơi ấy có đồng bào tôi,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đích",
       "meaning_vi": "của (trợ từ sở hữu)",
       "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -5746,17 +5494,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 95.451,
-      "end": 98.484,
+      "start": 61.512,
+      "end": 63.438,
       "segment_id": 4,
       "sentence_zh": "那里有我的同胞，",
       "sentence_vi": "Nơi ấy có đồng bào tôi,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đồng bào",
       "meaning_vi": "đồng bào; anh chị em ruột",
       "meaning_en": "born of the same parents; sibling; fellow citizen; compatriot",
@@ -5769,8 +5515,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 98.484,
-      "end": 100.0,
+      "start": 63.438,
+      "end": 64.4,
       "segment_id": 4,
       "sentence_zh": "那里有我的同胞，",
       "sentence_vi": "Nơi ấy có đồng bào tôi,",
@@ -5807,17 +5553,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 100.5,
-      "end": 103.547,
+      "start": 64.8,
+      "end": 67.222,
       "segment_id": 5,
       "sentence_zh": "还有那衰老的爹娘。",
       "sentence_vi": "Và cả cha mẹ đã già yếu.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hoàn hữu",
       "meaning_vi": "còn, vẫn còn; ngoài ra còn",
       "meaning_en": "there still remain(s); there is (or are) still; in addition",
@@ -5839,17 +5583,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 103.547,
-      "end": 105.07,
+      "start": 67.222,
+      "end": 68.433,
       "segment_id": 5,
       "sentence_zh": "还有那衰老的爹娘。",
       "sentence_vi": "Và cả cha mẹ đã già yếu.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na",
       "meaning_vi": "kia, đó",
       "meaning_en": "variant of 哪[na3]",
@@ -5879,17 +5621,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 105.07,
-      "end": 108.117,
+      "start": 68.433,
+      "end": 70.856,
       "segment_id": 5,
       "sentence_zh": "还有那衰老的爹娘。",
       "sentence_vi": "Và cả cha mẹ đã già yếu.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "suy lão",
       "meaning_vi": "già yếu, lão hóa",
       "meaning_en": "to age; to deteriorate with age; old and weak",
@@ -5911,17 +5651,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 108.117,
-      "end": 109.64,
+      "start": 70.856,
+      "end": 72.067,
       "segment_id": 5,
       "sentence_zh": "还有那衰老的爹娘。",
       "sentence_vi": "Và cả cha mẹ đã già yếu.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đích",
       "meaning_vi": "của (trợ từ sở hữu)",
       "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -5951,17 +5689,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 109.64,
-      "end": 112.687,
+      "start": 72.067,
+      "end": 74.489,
       "segment_id": 5,
       "sentence_zh": "还有那衰老的爹娘。",
       "sentence_vi": "Và cả cha mẹ đã già yếu.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đa nương",
       "meaning_vi": "(tiếng địa phương) cha mẹ",
       "meaning_en": "(dialect) parents",
@@ -5974,8 +5710,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 112.687,
-      "end": 114.21,
+      "start": 74.489,
+      "end": 75.7,
       "segment_id": 5,
       "sentence_zh": "还有那衰老的爹娘。",
       "sentence_vi": "Và cả cha mẹ đã già yếu.",
@@ -5995,8 +5731,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 114.71,
-      "end": 116.247,
+      "start": 76.0,
+      "end": 76.4,
       "segment_id": 6,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -6041,17 +5777,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 116.247,
-      "end": 120.857,
+      "start": 76.4,
+      "end": 77.6,
       "segment_id": 6,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "cửu nhất bát",
       "meaning_vi": "",
       "meaning_en": "",
@@ -6064,8 +5798,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 120.857,
-      "end": 122.393,
+      "start": 77.6,
+      "end": 78.0,
       "segment_id": 6,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -6085,8 +5819,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 122.393,
-      "end": 123.93,
+      "start": 78.0,
+      "end": 78.4,
       "segment_id": 6,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -6106,8 +5840,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 123.93,
-      "end": 125.467,
+      "start": 78.4,
+      "end": 78.8,
       "segment_id": 6,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -6152,17 +5886,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 125.467,
-      "end": 130.077,
+      "start": 78.8,
+      "end": 80.0,
       "segment_id": 6,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "cửu nhất bát",
       "meaning_vi": "",
       "meaning_en": "",
@@ -6175,8 +5907,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 130.077,
-      "end": 131.613,
+      "start": 80.0,
+      "end": 80.4,
       "segment_id": 6,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -6196,8 +5928,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 131.613,
-      "end": 133.15,
+      "start": 80.4,
+      "end": 80.8,
       "segment_id": 6,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -6226,17 +5958,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 133.65,
-      "end": 135.172,
+      "start": 82.0,
+      "end": 82.756,
       "segment_id": 7,
       "sentence_zh": "从那个悲惨的时候，",
       "sentence_vi": "Từ thời khắc bi thảm ấy,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tòng",
       "meaning_vi": "từ (nơi/thời điểm)",
       "meaning_en": "variant of 從|从[cong2]",
@@ -6266,17 +5996,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 135.172,
-      "end": 138.217,
+      "start": 82.756,
+      "end": 84.267,
       "segment_id": 7,
       "sentence_zh": "从那个悲惨的时候，",
       "sentence_vi": "Từ thời khắc bi thảm ấy,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na cá",
       "meaning_vi": "cái đó, cái kia; (khẩu ngữ) ừm, cái đó (từ đệm khi nói)",
       "meaning_en": "that one; that thing; that (as opposed to this); (used before a verb or adjective for emphasis); (used to humorously or indirectly refer to sth embarrassing, funny etc, or when one can't think of the right word); (used in speech as a filler, similar to \"umm\", \"you know\" etc); (euph.) menstruation; sex; also pr. [nei4 ge5]",
@@ -6306,17 +6034,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 138.217,
-      "end": 141.261,
+      "start": 84.267,
+      "end": 85.778,
       "segment_id": 7,
       "sentence_zh": "从那个悲惨的时候，",
       "sentence_vi": "Từ thời khắc bi thảm ấy,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "bi thảm",
       "meaning_vi": "bi thảm, thê thảm",
       "meaning_en": "miserable; tragic",
@@ -6338,17 +6064,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 141.261,
-      "end": 142.783,
+      "start": 85.778,
+      "end": 86.533,
       "segment_id": 7,
       "sentence_zh": "从那个悲惨的时候，",
       "sentence_vi": "Từ thời khắc bi thảm ấy,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đích",
       "meaning_vi": "của (trợ từ sở hữu)",
       "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -6358,8 +6082,8 @@
     {
       "index": 52,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -6371,24 +6095,22 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
-      "start": 142.783,
-      "end": 145.828,
+      "start": 86.533,
+      "end": 88.044,
       "segment_id": 7,
       "sentence_zh": "从那个悲惨的时候，",
       "sentence_vi": "Từ thời khắc bi thảm ấy,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "thời hậu",
       "meaning_vi": "lúc, khi",
       "meaning_en": "time; length of time; moment; period",
@@ -6401,8 +6123,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 145.828,
-      "end": 147.35,
+      "start": 88.044,
+      "end": 88.8,
       "segment_id": 7,
       "sentence_zh": "从那个悲惨的时候，",
       "sentence_vi": "Từ thời khắc bi thảm ấy,",
@@ -6422,8 +6144,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 147.85,
-      "end": 149.387,
+      "start": 89.0,
+      "end": 89.392,
       "segment_id": 8,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -6468,17 +6190,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 149.387,
-      "end": 154.0,
+      "start": 89.392,
+      "end": 90.567,
       "segment_id": 8,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "cửu nhất bát",
       "meaning_vi": "",
       "meaning_en": "",
@@ -6491,8 +6211,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 154.0,
-      "end": 155.537,
+      "start": 90.567,
+      "end": 90.958,
       "segment_id": 8,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -6512,8 +6232,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 155.537,
-      "end": 157.075,
+      "start": 90.958,
+      "end": 91.35,
       "segment_id": 8,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -6533,8 +6253,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 157.075,
-      "end": 158.612,
+      "start": 91.35,
+      "end": 91.742,
       "segment_id": 8,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -6579,17 +6299,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 158.612,
-      "end": 163.225,
+      "start": 91.742,
+      "end": 92.917,
       "segment_id": 8,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "cửu nhất bát",
       "meaning_vi": "",
       "meaning_en": "",
@@ -6602,8 +6320,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 163.225,
-      "end": 164.762,
+      "start": 92.917,
+      "end": 93.308,
       "segment_id": 8,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -6623,8 +6341,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 164.762,
-      "end": 166.3,
+      "start": 93.308,
+      "end": 93.7,
       "segment_id": 8,
       "sentence_zh": "“九一八”，“九一八”，",
       "sentence_vi": "Ngày 18/9, ngày 18/9,",
@@ -6653,17 +6371,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 166.8,
-      "end": 168.322,
+      "start": 94.0,
+      "end": 94.644,
       "segment_id": 9,
       "sentence_zh": "从那个悲惨的时候，",
       "sentence_vi": "Từ thời khắc bi thảm ấy,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tòng",
       "meaning_vi": "từ (nơi/thời điểm)",
       "meaning_en": "variant of 從|从[cong2]",
@@ -6693,17 +6409,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 168.322,
-      "end": 171.367,
+      "start": 94.644,
+      "end": 95.933,
       "segment_id": 9,
       "sentence_zh": "从那个悲惨的时候，",
       "sentence_vi": "Từ thời khắc bi thảm ấy,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na cá",
       "meaning_vi": "cái đó, cái kia; (khẩu ngữ) ừm, cái đó (từ đệm khi nói)",
       "meaning_en": "that one; that thing; that (as opposed to this); (used before a verb or adjective for emphasis); (used to humorously or indirectly refer to sth embarrassing, funny etc, or when one can't think of the right word); (used in speech as a filler, similar to \"umm\", \"you know\" etc); (euph.) menstruation; sex; also pr. [nei4 ge5]",
@@ -6733,17 +6447,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 171.367,
-      "end": 174.411,
+      "start": 95.933,
+      "end": 97.222,
       "segment_id": 9,
       "sentence_zh": "从那个悲惨的时候，",
       "sentence_vi": "Từ thời khắc bi thảm ấy,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "bi thảm",
       "meaning_vi": "bi thảm, thê thảm",
       "meaning_en": "miserable; tragic",
@@ -6765,17 +6477,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 174.411,
-      "end": 175.933,
+      "start": 97.222,
+      "end": 97.867,
       "segment_id": 9,
       "sentence_zh": "从那个悲惨的时候，",
       "sentence_vi": "Từ thời khắc bi thảm ấy,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đích",
       "meaning_vi": "của (trợ từ sở hữu)",
       "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -6785,8 +6495,8 @@
     {
       "index": 66,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -6798,24 +6508,22 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
-      "start": 175.933,
-      "end": 178.978,
+      "start": 97.867,
+      "end": 99.156,
       "segment_id": 9,
       "sentence_zh": "从那个悲惨的时候，",
       "sentence_vi": "Từ thời khắc bi thảm ấy,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "thời hậu",
       "meaning_vi": "lúc, khi",
       "meaning_en": "time; length of time; moment; period",
@@ -6828,8 +6536,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 178.978,
-      "end": 180.5,
+      "start": 99.156,
+      "end": 99.8,
       "segment_id": 9,
       "sentence_zh": "从那个悲惨的时候，",
       "sentence_vi": "Từ thời khắc bi thảm ấy,",
@@ -6866,17 +6574,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 181.0,
-      "end": 184.032,
+      "start": 101.8,
+      "end": 103.025,
       "segment_id": 10,
       "sentence_zh": "脱离了我的家乡，",
       "sentence_vi": "Tôi phải rời xa quê nhà,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "thoát ly",
       "meaning_vi": "thoát khỏi, tách khỏi, xa rời",
       "meaning_en": "to separate oneself from; to break away from; diastasis (medicine); abscission; abjunction (botany)",
@@ -6898,17 +6604,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 184.032,
-      "end": 185.549,
+      "start": 103.025,
+      "end": 103.638,
       "segment_id": 10,
       "sentence_zh": "脱离了我的家乡，",
       "sentence_vi": "Tôi phải rời xa quê nhà,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "liễu",
       "meaning_vi": "rồi (trợ từ hoàn thành / thay đổi)",
       "meaning_en": "(completed action marker); (modal particle indicating change of state, situation now); (modal particle intensifying preceding clause)",
@@ -6930,17 +6634,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 185.549,
-      "end": 187.065,
+      "start": 103.638,
+      "end": 104.25,
       "segment_id": 10,
       "sentence_zh": "脱离了我的家乡，",
       "sentence_vi": "Tôi phải rời xa quê nhà,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "ngã",
       "meaning_vi": "tôi, mình",
       "meaning_en": "I; me; my",
@@ -6962,17 +6664,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 187.065,
-      "end": 188.581,
+      "start": 104.25,
+      "end": 104.862,
       "segment_id": 10,
       "sentence_zh": "脱离了我的家乡，",
       "sentence_vi": "Tôi phải rời xa quê nhà,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đích",
       "meaning_vi": "của (trợ từ sở hữu)",
       "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -7002,17 +6702,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 188.581,
-      "end": 191.614,
+      "start": 104.862,
+      "end": 106.088,
       "segment_id": 10,
       "sentence_zh": "脱离了我的家乡，",
       "sentence_vi": "Tôi phải rời xa quê nhà,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "gia hương",
       "meaning_vi": "quê hương, quê nhà",
       "meaning_en": "hometown; native place; CL:個|个[ge4]",
@@ -7025,8 +6723,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 191.614,
-      "end": 193.13,
+      "start": 106.088,
+      "end": 106.7,
       "segment_id": 10,
       "sentence_zh": "脱离了我的家乡，",
       "sentence_vi": "Tôi phải rời xa quê nhà,",
@@ -7063,17 +6761,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 193.63,
-      "end": 196.674,
+      "start": 107.0,
+      "end": 108.289,
       "segment_id": 11,
       "sentence_zh": "抛弃那无尽的宝藏，",
       "sentence_vi": "Bỏ lại kho báu vô tận,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "phao khí",
       "meaning_vi": "vứt bỏ, ruồng bỏ, bỏ rơi",
       "meaning_en": "to abandon; to discard; to renounce",
@@ -7095,17 +6791,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 196.674,
-      "end": 198.197,
+      "start": 108.289,
+      "end": 108.933,
       "segment_id": 11,
       "sentence_zh": "抛弃那无尽的宝藏，",
       "sentence_vi": "Bỏ lại kho báu vô tận,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na",
       "meaning_vi": "kia, đó",
       "meaning_en": "variant of 哪[na3]",
@@ -7135,17 +6829,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 198.197,
-      "end": 201.241,
+      "start": 108.933,
+      "end": 110.222,
       "segment_id": 11,
       "sentence_zh": "抛弃那无尽的宝藏，",
       "sentence_vi": "Bỏ lại kho báu vô tận,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "vô tận",
       "meaning_vi": "vô tận; không cạn kiệt",
       "meaning_en": "endless; inexhaustible",
@@ -7167,17 +6859,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 201.241,
-      "end": 202.763,
+      "start": 110.222,
+      "end": 110.867,
       "segment_id": 11,
       "sentence_zh": "抛弃那无尽的宝藏，",
       "sentence_vi": "Bỏ lại kho báu vô tận,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đích",
       "meaning_vi": "của (trợ từ sở hữu)",
       "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -7207,17 +6897,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 202.763,
-      "end": 205.808,
+      "start": 110.867,
+      "end": 112.156,
       "segment_id": 11,
       "sentence_zh": "抛弃那无尽的宝藏，",
       "sentence_vi": "Bỏ lại kho báu vô tận,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "bảo tàng",
       "meaning_vi": "mỏ khoáng sản quý; kho báu; （nghĩa bóng）kho báu; (Phật giáo) kho tàng pháp bảo của Phật",
       "meaning_en": "precious mineral deposits; hidden treasure; (fig.) treasure; (Buddhism) the treasure of Buddha's law",
@@ -7230,8 +6918,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 205.808,
-      "end": 207.33,
+      "start": 112.156,
+      "end": 112.8,
       "segment_id": 11,
       "sentence_zh": "抛弃那无尽的宝藏，",
       "sentence_vi": "Bỏ lại kho báu vô tận,",
@@ -7268,17 +6956,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 207.83,
-      "end": 210.823,
+      "start": 113.6,
+      "end": 115.4,
       "segment_id": 12,
       "sentence_zh": "流浪！流浪！",
       "sentence_vi": "Lưu lạc! Lưu lạc!",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.50s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "lưu lãng",
       "meaning_vi": "lang thang, phiêu bạt; (động vật) hoang, vô chủ",
       "meaning_en": "to drift about; to wander; to roam; nomadic; homeless; unsettled (e.g. population); vagrant",
@@ -7291,8 +6977,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 210.823,
-      "end": 212.32,
+      "start": 115.4,
+      "end": 116.3,
       "segment_id": 12,
       "sentence_zh": "流浪！流浪！",
       "sentence_vi": "Lưu lạc! Lưu lạc!",
@@ -7329,17 +7015,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 212.32,
-      "end": 215.313,
+      "start": 116.3,
+      "end": 118.1,
       "segment_id": 12,
       "sentence_zh": "流浪！流浪！",
       "sentence_vi": "Lưu lạc! Lưu lạc!",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.50s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "lưu lãng",
       "meaning_vi": "lang thang, phiêu bạt; (động vật) hoang, vô chủ",
       "meaning_en": "to drift about; to wander; to roam; nomadic; homeless; unsettled (e.g. population); vagrant",
@@ -7352,8 +7036,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 215.313,
-      "end": 216.81,
+      "start": 118.1,
+      "end": 119.0,
       "segment_id": 12,
       "sentence_zh": "流浪！流浪！",
       "sentence_vi": "Lưu lạc! Lưu lạc!",
@@ -7398,17 +7082,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 217.31,
-      "end": 221.877,
+      "start": 119.6,
+      "end": 122.333,
       "segment_id": 13,
       "sentence_zh": "整日价在关内流浪！",
       "sentence_vi": "Suốt ngày lưu lạc trong quan nội!",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "chỉnh nhật giá",
       "meaning_vi": "",
       "meaning_en": "",
@@ -7430,17 +7112,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 221.877,
-      "end": 223.399,
+      "start": 122.333,
+      "end": 123.244,
       "segment_id": 13,
       "sentence_zh": "整日价在关内流浪！",
       "sentence_vi": "Suốt ngày lưu lạc trong quan nội!",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tại",
       "meaning_vi": "ở, tại; đang",
       "meaning_en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
@@ -7470,17 +7150,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 223.399,
-      "end": 226.443,
+      "start": 123.244,
+      "end": 125.067,
       "segment_id": 13,
       "sentence_zh": "整日价在关内流浪！",
       "sentence_vi": "Suốt ngày lưu lạc trong quan nội!",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "quan nội",
       "meaning_vi": "",
       "meaning_en": "the region inside the major mountain passes of ancient China",
@@ -7510,17 +7188,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 226.443,
-      "end": 229.488,
+      "start": 125.067,
+      "end": 126.889,
       "segment_id": 13,
       "sentence_zh": "整日价在关内流浪！",
       "sentence_vi": "Suốt ngày lưu lạc trong quan nội!",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "lưu lãng",
       "meaning_vi": "lang thang, phiêu bạt; (động vật) hoang, vô chủ",
       "meaning_en": "to drift about; to wander; to roam; nomadic; homeless; unsettled (e.g. population); vagrant",
@@ -7533,8 +7209,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 229.488,
-      "end": 231.01,
+      "start": 126.889,
+      "end": 127.8,
       "segment_id": 13,
       "sentence_zh": "整日价在关内流浪！",
       "sentence_vi": "Suốt ngày lưu lạc trong quan nội!",
@@ -7571,17 +7247,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 231.51,
-      "end": 234.5,
+      "start": 128.0,
+      "end": 129.567,
       "segment_id": 14,
       "sentence_zh": "哪年，哪月，",
       "sentence_vi": "Năm nào, tháng nào,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.50s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na niên",
       "meaning_vi": "",
       "meaning_en": "",
@@ -7594,8 +7268,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 234.5,
-      "end": 235.995,
+      "start": 129.567,
+      "end": 130.35,
       "segment_id": 14,
       "sentence_zh": "哪年，哪月，",
       "sentence_vi": "Năm nào, tháng nào,",
@@ -7632,17 +7306,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 235.995,
-      "end": 238.985,
+      "start": 130.35,
+      "end": 131.917,
       "segment_id": 14,
       "sentence_zh": "哪年，哪月，",
       "sentence_vi": "Năm nào, tháng nào,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.50s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na nguyệt",
       "meaning_vi": "",
       "meaning_en": "",
@@ -7655,8 +7327,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 238.985,
-      "end": 240.48,
+      "start": 131.917,
+      "end": 132.7,
       "segment_id": 14,
       "sentence_zh": "哪年，哪月，",
       "sentence_vi": "Năm nào, tháng nào,",
@@ -7685,17 +7357,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 240.98,
-      "end": 242.52,
+      "start": 133.0,
+      "end": 133.6,
       "segment_id": 15,
       "sentence_zh": "才能够回到我那可爱的故乡？",
       "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tài",
       "meaning_vi": "mới (muộn, ít); tài năng",
       "meaning_en": "ability; talent; sb of a certain type; a capable individual; then and only then; just now; (before an expression of quantity) only; (emphatic, esp. in contrast or correction) really; actually",
@@ -7725,17 +7395,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 242.52,
-      "end": 245.6,
+      "start": 133.6,
+      "end": 134.8,
       "segment_id": 15,
       "sentence_zh": "才能够回到我那可爱的故乡？",
       "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "năng cấu",
       "meaning_vi": "có thể, có khả năng",
       "meaning_en": "to be capable of; to be able to; can",
@@ -7765,17 +7433,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 245.6,
-      "end": 248.68,
+      "start": 134.8,
+      "end": 136.0,
       "segment_id": 15,
       "sentence_zh": "才能够回到我那可爱的故乡？",
       "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hồi đáo",
       "meaning_vi": "trở về (một nơi), về đến",
       "meaning_en": "to return to",
@@ -7797,17 +7463,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 248.68,
-      "end": 250.22,
+      "start": 136.0,
+      "end": 136.6,
       "segment_id": 15,
       "sentence_zh": "才能够回到我那可爱的故乡？",
       "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "ngã",
       "meaning_vi": "tôi, mình",
       "meaning_en": "I; me; my",
@@ -7829,17 +7493,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 250.22,
-      "end": 251.76,
+      "start": 136.6,
+      "end": 137.2,
       "segment_id": 15,
       "sentence_zh": "才能够回到我那可爱的故乡？",
       "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na",
       "meaning_vi": "kia, đó",
       "meaning_en": "variant of 哪[na3]",
@@ -7869,17 +7531,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 251.76,
-      "end": 254.84,
+      "start": 137.2,
+      "end": 138.4,
       "segment_id": 15,
       "sentence_zh": "才能够回到我那可爱的故乡？",
       "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "khả ái",
       "meaning_vi": "đáng yêu, dễ thương",
       "meaning_en": "adorable; cute; lovely",
@@ -7901,17 +7561,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 254.84,
-      "end": 256.38,
+      "start": 138.4,
+      "end": 139.0,
       "segment_id": 15,
       "sentence_zh": "才能够回到我那可爱的故乡？",
       "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đích",
       "meaning_vi": "của (trợ từ sở hữu)",
       "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -7941,17 +7599,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 256.38,
-      "end": 259.46,
+      "start": 139.0,
+      "end": 140.2,
       "segment_id": 15,
       "sentence_zh": "才能够回到我那可爱的故乡？",
       "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "cố hương",
       "meaning_vi": "quê hương, cố hương",
       "meaning_en": "home; homeland; native place; CL:個|个[ge4]",
@@ -7964,8 +7620,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 259.46,
-      "end": 261.0,
+      "start": 140.2,
+      "end": 140.8,
       "segment_id": 15,
       "sentence_zh": "才能够回到我那可爱的故乡？",
       "sentence_vi": "Tôi mới được về lại quê hương yêu dấu?",
@@ -8002,17 +7658,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 261.5,
-      "end": 264.49,
+      "start": 142.0,
+      "end": 143.567,
       "segment_id": 16,
       "sentence_zh": "哪年，哪月，",
       "sentence_vi": "Năm nào, tháng nào,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.50s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na niên",
       "meaning_vi": "",
       "meaning_en": "",
@@ -8025,8 +7679,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 264.49,
-      "end": 265.985,
+      "start": 143.567,
+      "end": 144.35,
       "segment_id": 16,
       "sentence_zh": "哪年，哪月，",
       "sentence_vi": "Năm nào, tháng nào,",
@@ -8063,17 +7717,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 265.985,
-      "end": 268.975,
+      "start": 144.35,
+      "end": 145.917,
       "segment_id": 16,
       "sentence_zh": "哪年，哪月，",
       "sentence_vi": "Năm nào, tháng nào,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.50s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na nguyệt",
       "meaning_vi": "",
       "meaning_en": "",
@@ -8086,8 +7738,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 268.975,
-      "end": 270.47,
+      "start": 145.917,
+      "end": 146.7,
       "segment_id": 16,
       "sentence_zh": "哪年，哪月，",
       "sentence_vi": "Năm nào, tháng nào,",
@@ -8116,17 +7768,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 270.97,
-      "end": 272.507,
+      "start": 147.0,
+      "end": 147.677,
       "segment_id": 17,
-      "sentence_zh": "才能够收回那无尽的宝藏？",
+      "sentence_zh": "才能够收回我那无尽的宝藏？",
       "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tài",
       "meaning_vi": "mới (muộn, ít); tài năng",
       "meaning_en": "ability; talent; sb of a certain type; a capable individual; then and only then; just now; (before an expression of quantity) only; (emphatic, esp. in contrast or correction) really; actually",
@@ -8156,17 +7806,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 272.507,
-      "end": 275.58,
+      "start": 147.677,
+      "end": 149.031,
       "segment_id": 17,
-      "sentence_zh": "才能够收回那无尽的宝藏？",
+      "sentence_zh": "才能够收回我那无尽的宝藏？",
       "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "năng cấu",
       "meaning_vi": "có thể, có khả năng",
       "meaning_en": "to be capable of; to be able to; can",
@@ -8196,17 +7844,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 275.58,
-      "end": 278.653,
+      "start": 149.031,
+      "end": 150.385,
       "segment_id": 17,
-      "sentence_zh": "才能够收回那无尽的宝藏？",
+      "sentence_zh": "才能够收回我那无尽的宝藏？",
       "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "thu hồi",
       "meaning_vi": "thu hồi, lấy lại; rút lại (lời nói, quyết định)",
       "meaning_en": "to regain; to retake; to take back; to withdraw; to revoke",
@@ -8215,6 +7861,36 @@
     },
     {
       "index": 109,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pinyin_base": "wǒ",
+      "chars": [
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 150.385,
+      "end": 151.062,
+      "segment_id": 17,
+      "sentence_zh": "才能够收回我那无尽的宝藏？",
+      "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ngã",
+      "meaning_vi": "tôi, mình",
+      "meaning_en": "I; me; my",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 110,
       "hanzi": "那",
       "pinyin": "nà",
       "pinyin_base": "nà",
@@ -8228,17 +7904,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 278.653,
-      "end": 280.19,
+      "start": 151.062,
+      "end": 151.738,
       "segment_id": 17,
-      "sentence_zh": "才能够收回那无尽的宝藏？",
+      "sentence_zh": "才能够收回我那无尽的宝藏？",
       "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "na",
       "meaning_vi": "kia, đó",
       "meaning_en": "variant of 哪[na3]",
@@ -8246,7 +7920,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 110,
+      "index": 111,
       "hanzi": "无尽",
       "pinyin": "wú jìn",
       "pinyin_base": "wú jìn",
@@ -8268,17 +7942,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 280.19,
-      "end": 283.263,
+      "start": 151.738,
+      "end": 153.092,
       "segment_id": 17,
-      "sentence_zh": "才能够收回那无尽的宝藏？",
+      "sentence_zh": "才能够收回我那无尽的宝藏？",
       "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "vô tận",
       "meaning_vi": "vô tận; không cạn kiệt",
       "meaning_en": "endless; inexhaustible",
@@ -8286,7 +7958,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 111,
+      "index": 112,
       "hanzi": "的",
       "pinyin": "de",
       "pinyin_base": "de",
@@ -8300,17 +7972,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 283.263,
-      "end": 284.8,
+      "start": 153.092,
+      "end": 153.769,
       "segment_id": 17,
-      "sentence_zh": "才能够收回那无尽的宝藏？",
+      "sentence_zh": "才能够收回我那无尽的宝藏？",
       "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đích",
       "meaning_vi": "của (trợ từ sở hữu)",
       "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
@@ -8318,7 +7988,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 112,
+      "index": 113,
       "hanzi": "宝藏",
       "pinyin": "bǎo zàng",
       "pinyin_base": "bǎo zàng",
@@ -8340,17 +8010,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 284.8,
-      "end": 287.873,
+      "start": 153.769,
+      "end": 155.123,
       "segment_id": 17,
-      "sentence_zh": "才能够收回那无尽的宝藏？",
+      "sentence_zh": "才能够收回我那无尽的宝藏？",
       "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "bảo tàng",
       "meaning_vi": "mỏ khoáng sản quý; kho báu; （nghĩa bóng）kho báu; (Phật giáo) kho tàng pháp bảo của Phật",
       "meaning_en": "precious mineral deposits; hidden treasure; (fig.) treasure; (Buddhism) the treasure of Buddha's law",
@@ -8358,15 +8026,15 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 113,
+      "index": 114,
       "hanzi": "？",
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 287.873,
-      "end": 289.41,
+      "start": 155.123,
+      "end": 155.8,
       "segment_id": 17,
-      "sentence_zh": "才能够收回那无尽的宝藏？",
+      "sentence_zh": "才能够收回我那无尽的宝藏？",
       "sentence_vi": "Mới giành lại được kho báu vô tận ấy?",
       "is_punct": true,
       "confidence": 1.0,
@@ -8379,7 +8047,7 @@
       "dict_source": ""
     },
     {
-      "index": 114,
+      "index": 115,
       "hanzi": "爹娘",
       "pinyin": "diē niáng",
       "pinyin_base": "diē niáng",
@@ -8401,63 +8069,59 @@
           "sandhi_rule": null
         }
       ],
-      "start": 289.91,
-      "end": 292.942,
+      "start": 156.2,
+      "end": 158.775,
       "segment_id": 18,
       "sentence_zh": "爹娘啊，爹娘啊，",
       "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đa nương",
       "meaning_vi": "(tiếng địa phương) cha mẹ",
       "meaning_en": "(dialect) parents",
       "hsk_level": null,
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
-    },
-    {
-      "index": 115,
-      "hanzi": "啊",
-      "pinyin": "a",
-      "pinyin_base": "a",
-      "chars": [
-        {
-          "char": "啊",
-          "pinyin": "a",
-          "pinyin_base": "a",
-          "tone": 5,
-          "tone_base": 5,
-          "sandhi_rule": null
-        }
-      ],
-      "start": 292.942,
-      "end": 294.459,
-      "segment_id": 18,
-      "sentence_zh": "爹娘啊，爹娘啊，",
-      "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
-      "is_punct": false,
-      "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
-      "han_viet": "a",
-      "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
-      "meaning_en": "interjection of surprise; Ah!; Oh!",
-      "hsk_level": 2,
-      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
       "index": 116,
+      "hanzi": "啊",
+      "pinyin": "a",
+      "pinyin_base": "a",
+      "chars": [
+        {
+          "char": "啊",
+          "pinyin": "a",
+          "pinyin_base": "a",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 158.775,
+      "end": 160.062,
+      "segment_id": 18,
+      "sentence_zh": "爹娘啊，爹娘啊，",
+      "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "a",
+      "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
+      "meaning_en": "interjection of surprise; Ah!; Oh!",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 117,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 294.459,
-      "end": 295.975,
+      "start": 160.062,
+      "end": 161.35,
       "segment_id": 18,
       "sentence_zh": "爹娘啊，爹娘啊，",
       "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
@@ -8472,7 +8136,7 @@
       "dict_source": ""
     },
     {
-      "index": 117,
+      "index": 118,
       "hanzi": "爹娘",
       "pinyin": "diē niáng",
       "pinyin_base": "diē niáng",
@@ -8494,17 +8158,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 295.975,
-      "end": 299.008,
+      "start": 161.35,
+      "end": 163.925,
       "segment_id": 18,
       "sentence_zh": "爹娘啊，爹娘啊，",
       "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "đa nương",
       "meaning_vi": "(tiếng địa phương) cha mẹ",
       "meaning_en": "(dialect) parents",
@@ -8512,7 +8174,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 118,
+      "index": 119,
       "hanzi": "啊",
       "pinyin": "a",
       "pinyin_base": "a",
@@ -8526,17 +8188,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 299.008,
-      "end": 300.524,
+      "start": 163.925,
+      "end": 165.212,
       "segment_id": 18,
       "sentence_zh": "爹娘啊，爹娘啊，",
       "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.52s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "a",
       "meaning_vi": "à, nhé, mà (trợ từ ngữ khí cuối câu); a, ôi (thán từ)",
       "meaning_en": "interjection of surprise; Ah!; Oh!",
@@ -8544,13 +8204,13 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 119,
+      "index": 120,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 300.524,
-      "end": 302.04,
+      "start": 165.212,
+      "end": 166.5,
       "segment_id": 18,
       "sentence_zh": "爹娘啊，爹娘啊，",
       "sentence_vi": "Cha mẹ ơi, cha mẹ ơi,",
@@ -8565,7 +8225,7 @@
       "dict_source": ""
     },
     {
-      "index": 120,
+      "index": 121,
       "hanzi": "什么",
       "pinyin": "shén me",
       "pinyin_base": "shén me",
@@ -8587,17 +8247,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 302.54,
-      "end": 305.62,
+      "start": 166.8,
+      "end": 169.262,
       "segment_id": 19,
       "sentence_zh": "什么时候，才能欢聚在一堂？",
       "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "thập ma",
       "meaning_vi": "gì, cái gì",
       "meaning_en": "what?; something; anything",
@@ -8605,10 +8263,10 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 121,
+      "index": 122,
       "hanzi": "时候",
-      "pinyin": "shí hòu",
-      "pinyin_base": "shí hòu",
+      "pinyin": "shí hou",
+      "pinyin_base": "shí hou",
       "chars": [
         {
           "char": "时",
@@ -8620,24 +8278,22 @@
         },
         {
           "char": "候",
-          "pinyin": "hòu",
-          "pinyin_base": "hòu",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hou",
+          "pinyin_base": "hou",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
-      "start": 305.62,
-      "end": 308.7,
+      "start": 169.262,
+      "end": 171.723,
       "segment_id": 19,
       "sentence_zh": "什么时候，才能欢聚在一堂？",
       "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "thời hậu",
       "meaning_vi": "lúc, khi",
       "meaning_en": "time; length of time; moment; period",
@@ -8645,13 +8301,13 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 122,
+      "index": 123,
       "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 308.7,
-      "end": 310.24,
+      "start": 171.723,
+      "end": 172.954,
       "segment_id": 19,
       "sentence_zh": "什么时候，才能欢聚在一堂？",
       "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
@@ -8666,7 +8322,7 @@
       "dict_source": ""
     },
     {
-      "index": 123,
+      "index": 124,
       "hanzi": "才能",
       "pinyin": "cái néng",
       "pinyin_base": "cái néng",
@@ -8688,17 +8344,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 310.24,
-      "end": 313.32,
+      "start": 172.954,
+      "end": 175.415,
       "segment_id": 19,
       "sentence_zh": "什么时候，才能欢聚在一堂？",
       "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tài năng",
       "meaning_vi": "tài năng, năng lực; (才 + 能) mới có thể",
       "meaning_en": "talent; ability; capacity",
@@ -8706,7 +8360,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 124,
+      "index": 125,
       "hanzi": "欢聚",
       "pinyin": "huān jù",
       "pinyin_base": "huān jù",
@@ -8728,17 +8382,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 313.32,
-      "end": 316.4,
+      "start": 175.415,
+      "end": 177.877,
       "segment_id": 19,
       "sentence_zh": "什么时候，才能欢聚在一堂？",
       "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hoan tụ",
       "meaning_vi": "tụ họp giao lưu; ăn mừng; tiệc tùng; lễ kỷ niệm",
       "meaning_en": "to get together socially; to celebrate; party; celebration",
@@ -8746,7 +8398,7 @@
       "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 125,
+      "index": 126,
       "hanzi": "在",
       "pinyin": "zài",
       "pinyin_base": "zài",
@@ -8760,17 +8412,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 316.4,
-      "end": 317.94,
+      "start": 177.877,
+      "end": 179.108,
       "segment_id": 19,
       "sentence_zh": "什么时候，才能欢聚在一堂？",
       "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tại",
       "meaning_vi": "ở, tại; đang",
       "meaning_en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
@@ -8778,7 +8428,7 @@
       "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
     },
     {
-      "index": 126,
+      "index": 127,
       "hanzi": "一堂",
       "pinyin": "yì táng",
       "pinyin_base": "yī táng",
@@ -8800,17 +8450,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 317.94,
-      "end": 321.02,
+      "start": 179.108,
+      "end": 181.569,
       "segment_id": 19,
       "sentence_zh": "什么时候，才能欢聚在一堂？",
       "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.54s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "nhất đường",
       "meaning_vi": "",
       "meaning_en": "",
@@ -8818,13 +8466,13 @@
       "dict_source": ""
     },
     {
-      "index": 127,
+      "index": 128,
       "hanzi": "？",
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 321.02,
-      "end": 322.56,
+      "start": 181.569,
+      "end": 182.8,
       "segment_id": 19,
       "sentence_zh": "什么时候，才能欢聚在一堂？",
       "sentence_vi": "Đến bao giờ mới được sum họp một nhà?",

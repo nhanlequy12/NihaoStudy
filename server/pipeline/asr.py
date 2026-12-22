@@ -1,6 +1,7 @@
 """Mandarin ASR engines with character/word-level timestamps: FunASR (Paraformer / SenseVoice) and faster-whisper."""
 from __future__ import annotations
 
+import difflib
 import logging
 import re
 import threading
@@ -70,6 +71,66 @@ def _interpolate_char_stamps(text: str, start: float, end: float, conf: float = 
         )
         for i, c in enumerate(chars)
     ]
+
+
+def align_reviewed(asr_stamps: list[list], reviewed_texts: list[str]) -> list[list[CharStamp]]:
+    """Give every non-space char of each reviewed sentence a timestamp taken from the ASR char it aligns to."""
+    src = [s for s in asr_stamps if _HAN_OR_ALNUM_RE.match(s[0])]
+    tgt = [(si, ch) for si, t in enumerate(reviewed_texts) for ch in t if not ch.isspace()]
+    tgt_content = [i for i, (_, ch) in enumerate(tgt) if _HAN_OR_ALNUM_RE.match(ch)]
+    times: dict[int, tuple[float, float, float]] = {}
+    sm = difflib.SequenceMatcher(None, [s[0] for s in src], [tgt[i][1] for i in tgt_content], autojunk=False)
+    for op, a0, a1, b0, b1 in sm.get_opcodes():
+        if op == "equal" or (op == "replace" and a1 - a0 == b1 - b0):
+            for k in range(b1 - b0):
+                s = src[a0 + k]
+                times[tgt_content[b0 + k]] = (s[1], s[2], s[3] if op == "equal" else 1.0)
+        elif op == "replace":  # different length: spread the edited chars over the replaced span
+            st, en = src[a0][1], src[a1 - 1][2]
+            step = (en - st) / (b1 - b0)
+            for k in range(b1 - b0):
+                times[tgt_content[b0 + k]] = (st + k * step, st + (k + 1) * step, 1.0)
+    # Inserted chars (no ASR counterpart) and punctuation take the time of the nearest timed char before them.
+    out: list[list[CharStamp]] = [[] for _ in reviewed_texts]
+    last = (src[0][1] if src else 0.0)
+    for i, (si, ch) in enumerate(tgt):
+        if i in times:
+            st, en, conf = times[i]
+        else:
+            nxt = next((times[j][0] for j in range(i + 1, len(tgt)) if j in times), last + 0.15)
+            is_content = _HAN_OR_ALNUM_RE.match(ch) is not None
+            st, en, conf = last, (min(nxt, last + 0.15) if is_content else last), 1.0
+        out[si].append(CharStamp(char=ch, start=round(st, 3), end=round(max(en, st), 3), confidence=conf))
+        last = max(last, en)
+    return out
+
+
+def align_lyrics(segs: list[RawSegment], texts: list[str]) -> list[dict[str, Any]]:
+    """Time each known lyric line from what the model heard. Lines it did not hear share the gap around them ("guessed")."""
+    stamps = [[c.char, c.start, c.end, c.confidence] for s in segs for c in s.char_stamps]
+    if not stamps:
+        return []
+    rows: list[dict[str, Any]] = []
+    for zh, st_list in zip(texts, align_reviewed(stamps, [to_simplified(t) for t in texts])):
+        cs = [c for c in st_list if _HAN_OR_ALNUM_RE.match(c.char)]
+        while len(cs) > 1 and cs[1].start - cs[0].end > 2.0:  # unheard first chars sit at the end of the previous line
+            cs.pop(0)
+        start, end = (cs[0].start, cs[-1].end) if cs else (0.0, 0.0)
+        rows.append({"start": start, "end": end, "zh": zh, "guessed": end - start <= 0.16 * len(cs)})  # align_reviewed gives unheard chars 0.15 s
+    i = 0
+    while i < len(rows):
+        j = i
+        while j < len(rows) and rows[j]["guessed"]:
+            j += 1
+        if j > i:
+            n = j - i
+            hi = rows[j]["start"] if j < len(rows) else None
+            lo = rows[i - 1]["end"] if i else max(0.0, (hi or 0.0) - 3.0 * n)
+            step = ((hi - lo) if hi is not None else 3.0 * n) / n
+            for k in range(n):
+                rows[i + k].update(start=round(lo + k * step, 2), end=round(lo + (k + 1) * step, 2))
+        i = j + 1
+    return rows
 
 
 def _split_long_segment(seg: RawSegment, max_chars: int = 28, pause_gap_s: float = 0.55) -> list[RawSegment]:

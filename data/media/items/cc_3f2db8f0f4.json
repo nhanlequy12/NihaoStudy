@@ -28,7 +28,7 @@
   "translation_engine": "manual-claude",
   "subtitle_mode": "full",
   "created_at": "2026-12-20T09:13:24+00:00",
-  "updated_at": "2026-12-20T09:13:24+00:00",
+  "updated_at": "2026-12-22T03:26:22+00:00",
   "stats": {
     "total_words": 543,
     "total_segments": 38,
@@ -2165,8 +2165,8 @@
       "start": 20.79,
       "end": 26.27,
       "zh": "乃至泡茶的器皿都颇有讲究，对于不少茶友来说是一门技术。",
-      "pinyin": "nǎi zhì pào chá de qì mǐn dōu pó yóu jiǎng jiū duì yú bù shǎo chá yǒu lái shuō shì yì mén jì shù",
-      "pinyin_base": "nǎi zhì pào chá de qì mǐn dōu pǒ yǒu jiǎng jiū duì yú bù shǎo chá yǒu lái shuō shì yī mén jì shù",
+      "pinyin": "nǎi zhì pào chá de qì mǐn dōu pō yóu jiǎng jiū duì yú bù shǎo chá yǒu lái shuō shì yì mén jì shù",
+      "pinyin_base": "nǎi zhì pào chá de qì mǐn dōu pō yǒu jiǎng jiū duì yú bù shǎo chá yǒu lái shuō shì yī mén jì shù",
       "vi": "cả dụng cụ pha cũng rất cầu kỳ, với nhiều người yêu trà đó là cả một kỹ thuật.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -2350,16 +2350,16 @@
         {
           "index": 64,
           "hanzi": "颇",
-          "pinyin": "pó",
-          "pinyin_base": "pǒ",
+          "pinyin": "pō",
+          "pinyin_base": "pō",
           "chars": [
             {
               "char": "颇",
-              "pinyin": "pó",
-              "pinyin_base": "pǒ",
-              "tone": 2,
-              "tone_base": 3,
-              "sandhi_rule": "tone3_triple_2_1"
+              "pinyin": "pō",
+              "pinyin_base": "pō",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
             }
           ],
           "start": 22.53,
@@ -2389,7 +2389,7 @@
               "pinyin_base": "yǒu",
               "tone": 2,
               "tone_base": 3,
-              "sandhi_rule": "tone3_triple_2_1"
+              "sandhi_rule": "tone3_pair"
             }
           ],
           "start": 22.77,
@@ -11704,8 +11704,8 @@
       "start": 117.09,
       "end": 125.8,
       "zh": "负责人傅震帆告诉记者，正是看好茶文化及茶周边市场，他将铝合金材质引入茶包装行业，",
-      "pinyin": "fù zé rén fù zhèn fán gào sù jì zhě zhèng shì kàn hǎo chá wén huà jí chá zhōu biān shì chǎng tā jiāng lǚ hé jīn cái zhì yǐn rù chá bāo zhuāng háng yè",
-      "pinyin_base": "fù zé rén fù zhèn fán gào sù jì zhě zhèng shì kàn hǎo chá wén huà jí chá zhōu biān shì chǎng tā jiāng lǚ hé jīn cái zhì yǐn rù chá bāo zhuāng háng yè",
+      "pinyin": "fù zé rén fù zhèn fān gào sù jì zhě zhèng shì kàn hǎo chá wén huà jí chá zhōu biān shì chǎng tā jiāng lǚ hé jīn cái zhì yǐn rù chá bāo zhuāng háng yè",
+      "pinyin_base": "fù zé rén fù zhèn fān gào sù jì zhě zhèng shì kàn hǎo chá wén huà jí chá zhōu biān shì chǎng tā jiāng lǚ hé jīn cái zhì yǐn rù chá bāo zhuāng háng yè",
       "vi": "Người phụ trách Phó Chấn Phàm cho biết chính vì tin vào thị trường văn hóa trà và sản phẩm đi kèm nên anh đã đưa hợp kim nhôm vào ngành bao bì trà,",
       "confidence": 0.937,
       "low_confidence": false,
@@ -11761,8 +11761,8 @@
         {
           "index": 334,
           "hanzi": "傅震帆",
-          "pinyin": "fù zhèn fán",
-          "pinyin_base": "fù zhèn fán",
+          "pinyin": "fù zhèn fān",
+          "pinyin_base": "fù zhèn fān",
           "chars": [
             {
               "char": "傅",
@@ -11782,10 +11782,10 @@
             },
             {
               "char": "帆",
-              "pinyin": "fán",
-              "pinyin_base": "fán",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "fān",
+              "pinyin_base": "fān",
+              "tone": 1,
+              "tone_base": 1,
               "sandhi_rule": null
             }
           ],
@@ -24537,16 +24537,16 @@
     {
       "index": 64,
       "hanzi": "颇",
-      "pinyin": "pó",
-      "pinyin_base": "pǒ",
+      "pinyin": "pō",
+      "pinyin_base": "pō",
       "chars": [
         {
           "char": "颇",
-          "pinyin": "pó",
-          "pinyin_base": "pǒ",
-          "tone": 2,
-          "tone_base": 3,
-          "sandhi_rule": "tone3_triple_2_1"
+          "pinyin": "pō",
+          "pinyin_base": "pō",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
         }
       ],
       "start": 22.53,
@@ -24576,7 +24576,7 @@
           "pinyin_base": "yǒu",
           "tone": 2,
           "tone_base": 3,
-          "sandhi_rule": "tone3_triple_2_1"
+          "sandhi_rule": "tone3_pair"
         }
       ],
       "start": 22.77,
@@ -33693,8 +33693,8 @@
     {
       "index": 334,
       "hanzi": "傅震帆",
-      "pinyin": "fù zhèn fán",
-      "pinyin_base": "fù zhèn fán",
+      "pinyin": "fù zhèn fān",
+      "pinyin_base": "fù zhèn fān",
       "chars": [
         {
           "char": "傅",
@@ -33714,10 +33714,10 @@
         },
         {
           "char": "帆",
-          "pinyin": "fán",
-          "pinyin_base": "fán",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "fān",
+          "pinyin_base": "fān",
+          "tone": 1,
+          "tone_base": 1,
           "sandhi_rule": null
         }
       ],

@@ -53,7 +53,7 @@ from server.models import (
     validate_source_and_license,
 )
 from server.pipeline.accuracy import evaluate_accuracy, parse_reference
-from server.pipeline.asr import ASREngineManager
+from server.pipeline.asr import ASREngineManager, align_lyrics
 from server.pipeline.audio import extract_wav_16k
 from server.pipeline.confidence import flag_low_confidence
 from server.pipeline.exporters import export_ass, export_vtt
@@ -235,8 +235,10 @@ def preview_translate(req: TranslatePreviewRequest):
 
 
 @app.post("/api/lyrics/transcribe", dependencies=[Depends(require_admin)])
-def transcribe_lyrics(file: UploadFile = File(...), engine: str = Form("faster-whisper-large-v3")):
+def transcribe_lyrics(file: UploadFile = File(...), engine: str = Form("faster-whisper-large-v3"), text: str = Form("")):
     """Nghe một tệp nhạc trên máy, trả lời bài kèm mốc thời gian và bản dịch máy.
+
+    Có `text` (lời đúng, mỗi dòng một câu) thì giữ nguyên lời đó, chỉ lấy mốc thời gian từ model.
 
     Không lưu tệp, không tạo mục trong thư viện: lời bài hát có bản quyền chỉ nằm trong trình duyệt
     của người học (localStorage), không bao giờ đi qua export_static_catalog.
@@ -246,6 +248,9 @@ def transcribe_lyrics(file: UploadFile = File(...), engine: str = Form("faster-w
         raise HTTPException(status_code=400, detail=f"Định dạng '{ext}' không hỗ trợ. Nhận: {', '.join(sorted(LYRICS_AUDIO_EXTS))}.")
     if engine not in LYRICS_ENGINES:
         raise HTTPException(status_code=400, detail=f"Model không hỗ trợ: {engine}")
+    known = [ln.strip() for ln in text.splitlines() if ln.strip()]
+    if len(known) > 500 or len(text) > 20000:
+        raise HTTPException(status_code=400, detail="Lời quá dài: tối đa 500 dòng.")
     tmp = Path(tempfile.mkdtemp(prefix="nihao-lyrics-"))
     try:
         src = tmp / f"song{ext}"
@@ -254,7 +259,8 @@ def transcribe_lyrics(file: UploadFile = File(...), engine: str = Form("faster-w
         used, segs = asr_executor.submit(asr_manager.transcribe, wav, engine).result()
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
-    lines = [{"start": round(s.start, 2), "end": round(s.end, 2), "zh": s.text.strip()} for s in segs if s.text.strip()]
+    lines = align_lyrics(segs, known) if known else [
+        {"start": round(s.start, 2), "end": round(s.end, 2), "zh": s.text.strip()} for s in segs if s.text.strip()]
     try:
         trans_engine, vi = translator.translate_sentences([ln["zh"] for ln in lines])
     except Exception:

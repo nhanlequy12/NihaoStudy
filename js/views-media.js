@@ -194,7 +194,6 @@
                   ${learnable(it) && window.MediaLevel ? MediaLevel.badgeHtml(it.content_id) : ""}
                   ${local ? `<span class="pill blue">Lời tự thêm</span>`
                     : !isFull ? `<span class="small muted">Chưa có lời · tự thêm trên máy</span>`
-                    : it.asr_engine === "public_domain_lyrics" ? `<span class="pill gold">Lời 3 dòng · chưa khớp nhạc</span>`
                     : `<span class="pill green">${vis ? "Chú thích 3 dòng" : "Đủ phụ đề 3 dòng"}</span>`}
                 </div>
               </div>
@@ -276,7 +275,7 @@
             const isImg = doc.content_type === "image" || doc.content_type === "meme";
             const starter = doc.subtitle_mode === "study_starter";
             const actions = el.querySelector("#mp-actions");
-            const lyricsLabel = starter ? (doc.content_type === "song" ? "Thêm lời" : "Thêm phụ đề") : doc._local ? "Sửa lời" : doc._unsynced ? "Khớp lời theo nhạc" : "";
+            const lyricsLabel = starter ? (doc.content_type === "song" ? "Thêm lời" : "Thêm phụ đề") : doc._local ? "Sửa lời" : "";
             if (!isImg && lyricsLabel) actions.insertAdjacentHTML("beforeend", `<a class="btn btn-sm" href="#/media/lyrics/${encodeURIComponent(id)}">${ic("pen")}<span>${lyricsLabel}</span></a>`);
             hasServer().then((on) => {
               if (on && el.isConnected) actions.insertAdjacentHTML("beforeend", `<a class="btn btn-sm" href="#/media/edit/${encodeURIComponent(id)}">${ic("pen")}<span>${isImg ? "Sửa chú thích" : "Sửa phụ đề"}</span></a><a class="btn btn-sm" href="#/media/admin">${ic("settings")}<span>Quản lý</span></a>`);

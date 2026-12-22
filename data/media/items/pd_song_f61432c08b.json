@@ -24,39 +24,37 @@
   "image_width": 0,
   "image_height": 0,
   "duration": 54.0,
-  "asr_engine": "public_domain_lyrics",
+  "asr_engine": "video-captions",
   "translation_engine": "nihao-authored",
   "subtitle_mode": "full",
-  "created_at": "2026-12-20T09:18:45+00:00",
-  "updated_at": "2026-12-20T09:18:45+00:00",
+  "created_at": "2026-12-22T03:15:49+00:00",
+  "updated_at": "2026-12-22T03:27:29+00:00",
   "stats": {
-    "total_words": 7,
-    "total_segments": 4,
-    "low_confidence_words": 7,
-    "low_confidence_segments": 4,
+    "total_words": 21,
+    "total_segments": 12,
+    "low_confidence_words": 0,
+    "low_confidence_segments": 0,
     "pinyin_engine": "pypinyin+g2pW",
     "hsk_estimate": {
       "estimated_level": 6,
       "coverage": 0.143,
       "distribution": {
-        "6": 1
+        "6": 3
       }
     }
   },
   "segments": [
     {
       "id": 0,
-      "start": 4.32,
-      "end": 15.16,
+      "start": 6.2,
+      "end": 9.2,
       "zh": "白日依山尽，",
       "pinyin": "bái rì yī shān jìn",
       "pinyin_base": "bái rì yī shān jìn",
       "vi": "Mặt trời tựa núi lặn dần,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "3 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -82,17 +80,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 4.32,
-          "end": 7.933,
+          "start": 6.2,
+          "end": 7.2,
           "segment_id": 0,
           "sentence_zh": "白日依山尽，",
           "sentence_vi": "Mặt trời tựa núi lặn dần,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.81s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "bạch nhật",
           "meaning_vi": "ban ngày; mặt trời; thời gian",
           "meaning_en": "daytime; sun; time",
@@ -122,17 +118,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 7.933,
-          "end": 11.547,
+          "start": 7.2,
+          "end": 8.2,
           "segment_id": 0,
           "sentence_zh": "白日依山尽，",
           "sentence_vi": "Mặt trời tựa núi lặn dần,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.81s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "y sơn",
           "meaning_vi": "",
           "meaning_en": "",
@@ -154,17 +148,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 11.547,
-          "end": 13.353,
+          "start": 8.2,
+          "end": 8.7,
           "segment_id": 0,
           "sentence_zh": "白日依山尽，",
           "sentence_vi": "Mặt trời tựa núi lặn dần,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.81s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "tận",
           "meaning_vi": "hết, tận; dùng hết, cố hết sức; làm tròn (trách nhiệm); (đọc jǐn) càng… càng tốt, trong phạm vi tối đa",
           "meaning_en": "to the greatest extent; (when used before a noun of location) furthest or extreme; to be within the limits of; to give priority to",
@@ -177,8 +169,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 13.353,
-          "end": 15.16,
+          "start": 8.7,
+          "end": 9.2,
           "segment_id": 0,
           "sentence_zh": "白日依山尽，",
           "sentence_vi": "Mặt trời tựa núi lặn dần,",
@@ -196,17 +188,15 @@
     },
     {
       "id": 1,
-      "start": 15.66,
-      "end": 26.5,
+      "start": 9.6,
+      "end": 13.0,
       "zh": "黄河入海流。",
       "pinyin": "huáng hé rù hǎi liú",
       "pinyin_base": "huáng hé rù hǎi liú",
       "vi": "Sông Hoàng Hà chảy ra biển.",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "2 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -232,17 +222,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 15.66,
-          "end": 19.273,
+          "start": 9.6,
+          "end": 10.733,
           "segment_id": 1,
           "sentence_zh": "黄河入海流。",
           "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.81s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "hoàng hà",
           "meaning_vi": "sông Hoàng Hà hoặc Hoàng Hà",
           "meaning_en": "Yellow River or Huang He",
@@ -280,17 +268,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 19.273,
-          "end": 24.693,
+          "start": 10.733,
+          "end": 12.433,
           "segment_id": 1,
           "sentence_zh": "黄河入海流。",
           "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.81s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "nhập hải lưu",
           "meaning_vi": "",
           "meaning_en": "",
@@ -303,8 +289,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 24.693,
-          "end": 26.5,
+          "start": 12.433,
+          "end": 13.0,
           "segment_id": 1,
           "sentence_zh": "黄河入海流。",
           "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
@@ -322,17 +308,15 @@
     },
     {
       "id": 2,
-      "start": 27.0,
-      "end": 37.84,
+      "start": 13.3,
+      "end": 16.5,
       "zh": "欲穷千里目，",
       "pinyin": "yù qióng qiān lǐ mù",
       "pinyin_base": "yù qióng qiān lǐ mù",
       "vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "1 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -382,17 +366,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 27.0,
-          "end": 36.033,
+          "start": 13.3,
+          "end": 15.967,
           "segment_id": 2,
           "sentence_zh": "欲穷千里目，",
           "sentence_vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.81s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "dục cùng thiên lý mục",
           "meaning_vi": "",
           "meaning_en": "",
@@ -405,8 +387,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 36.033,
-          "end": 37.84,
+          "start": 15.967,
+          "end": 16.5,
           "segment_id": 2,
           "sentence_zh": "欲穷千里目，",
           "sentence_vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
@@ -424,17 +406,15 @@
     },
     {
       "id": 3,
-      "start": 38.34,
-      "end": 49.18,
+      "start": 16.9,
+      "end": 19.7,
       "zh": "更上一层楼。",
       "pinyin": "gèng shàng yì céng lóu",
       "pinyin_base": "gèng shàng yī céng lóu",
       "vi": "Hãy lên thêm một tầng lầu nữa.",
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "1 từ cần kiểm tra"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "bbox": null,
       "words": [
         {
@@ -484,17 +464,15 @@
               "sandhi_rule": null
             }
           ],
-          "start": 38.34,
-          "end": 47.373,
+          "start": 16.9,
+          "end": 19.233,
           "segment_id": 3,
           "sentence_zh": "更上一层楼。",
           "sentence_vi": "Hãy lên thêm một tầng lầu nữa.",
           "is_punct": false,
           "confidence": 1.0,
-          "low_confidence": true,
-          "confidence_reasons": [
-            "Thời lượng bất thường (1.81s/chữ)"
-          ],
+          "low_confidence": false,
+          "confidence_reasons": [],
           "han_viet": "cánh thượng nhất tầng lâu",
           "meaning_vi": "nâng lên một bậc; đưa lên một mức",
           "meaning_en": "to take it up a notch; to bring it up a level",
@@ -507,9 +485,925 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 47.373,
-          "end": 49.18,
+          "start": 19.233,
+          "end": 19.7,
           "segment_id": 3,
+          "sentence_zh": "更上一层楼。",
+          "sentence_vi": "Hãy lên thêm một tầng lầu nữa.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 20.3,
+      "end": 23.6,
+      "zh": "白日依山尽，",
+      "pinyin": "bái rì yī shān jìn",
+      "pinyin_base": "bái rì yī shān jìn",
+      "vi": "Mặt trời tựa núi lặn dần,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 11,
+          "hanzi": "白日",
+          "pinyin": "bái rì",
+          "pinyin_base": "bái rì",
+          "chars": [
+            {
+              "char": "白",
+              "pinyin": "bái",
+              "pinyin_base": "bái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "日",
+              "pinyin": "rì",
+              "pinyin_base": "rì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 20.3,
+          "end": 21.4,
+          "segment_id": 4,
+          "sentence_zh": "白日依山尽，",
+          "sentence_vi": "Mặt trời tựa núi lặn dần,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "bạch nhật",
+          "meaning_vi": "ban ngày; mặt trời; thời gian",
+          "meaning_en": "daytime; sun; time",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 12,
+          "hanzi": "依山",
+          "pinyin": "yī shān",
+          "pinyin_base": "yī shān",
+          "chars": [
+            {
+              "char": "依",
+              "pinyin": "yī",
+              "pinyin_base": "yī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "山",
+              "pinyin": "shān",
+              "pinyin_base": "shān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 21.4,
+          "end": 22.5,
+          "segment_id": 4,
+          "sentence_zh": "白日依山尽，",
+          "sentence_vi": "Mặt trời tựa núi lặn dần,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "y sơn",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 13,
+          "hanzi": "尽",
+          "pinyin": "jìn",
+          "pinyin_base": "jìn",
+          "chars": [
+            {
+              "char": "尽",
+              "pinyin": "jìn",
+              "pinyin_base": "jìn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 22.5,
+          "end": 23.05,
+          "segment_id": 4,
+          "sentence_zh": "白日依山尽，",
+          "sentence_vi": "Mặt trời tựa núi lặn dần,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tận",
+          "meaning_vi": "hết, tận; dùng hết, cố hết sức; làm tròn (trách nhiệm); (đọc jǐn) càng… càng tốt, trong phạm vi tối đa",
+          "meaning_en": "to the greatest extent; (when used before a noun of location) furthest or extreme; to be within the limits of; to give priority to",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 14,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 23.05,
+          "end": 23.6,
+          "segment_id": 4,
+          "sentence_zh": "白日依山尽，",
+          "sentence_vi": "Mặt trời tựa núi lặn dần,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 24.3,
+      "end": 27.5,
+      "zh": "黄河入海流。",
+      "pinyin": "huáng hé rù hǎi liú",
+      "pinyin_base": "huáng hé rù hǎi liú",
+      "vi": "Sông Hoàng Hà chảy ra biển.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 15,
+          "hanzi": "黄河",
+          "pinyin": "huáng hé",
+          "pinyin_base": "huáng hé",
+          "chars": [
+            {
+              "char": "黄",
+              "pinyin": "huáng",
+              "pinyin_base": "huáng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "河",
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 24.3,
+          "end": 25.367,
+          "segment_id": 5,
+          "sentence_zh": "黄河入海流。",
+          "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hoàng hà",
+          "meaning_vi": "sông Hoàng Hà hoặc Hoàng Hà",
+          "meaning_en": "Yellow River or Huang He",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 16,
+          "hanzi": "入海流",
+          "pinyin": "rù hǎi liú",
+          "pinyin_base": "rù hǎi liú",
+          "chars": [
+            {
+              "char": "入",
+              "pinyin": "rù",
+              "pinyin_base": "rù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "海",
+              "pinyin": "hǎi",
+              "pinyin_base": "hǎi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "流",
+              "pinyin": "liú",
+              "pinyin_base": "liú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 25.367,
+          "end": 26.967,
+          "segment_id": 5,
+          "sentence_zh": "黄河入海流。",
+          "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhập hải lưu",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 17,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 26.967,
+          "end": 27.5,
+          "segment_id": 5,
+          "sentence_zh": "黄河入海流。",
+          "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 28.1,
+      "end": 31.0,
+      "zh": "欲穷千里目，",
+      "pinyin": "yù qióng qiān lǐ mù",
+      "pinyin_base": "yù qióng qiān lǐ mù",
+      "vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 18,
+          "hanzi": "欲穷千里目",
+          "pinyin": "yù qióng qiān lǐ mù",
+          "pinyin_base": "yù qióng qiān lǐ mù",
+          "chars": [
+            {
+              "char": "欲",
+              "pinyin": "yù",
+              "pinyin_base": "yù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "穷",
+              "pinyin": "qióng",
+              "pinyin_base": "qióng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "千",
+              "pinyin": "qiān",
+              "pinyin_base": "qiān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "里",
+              "pinyin": "lǐ",
+              "pinyin_base": "lǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "目",
+              "pinyin": "mù",
+              "pinyin_base": "mù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 28.1,
+          "end": 30.517,
+          "segment_id": 6,
+          "sentence_zh": "欲穷千里目，",
+          "sentence_vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "dục cùng thiên lý mục",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 19,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 30.517,
+          "end": 31.0,
+          "segment_id": 6,
+          "sentence_zh": "欲穷千里目，",
+          "sentence_vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 31.7,
+      "end": 34.3,
+      "zh": "更上一层楼。",
+      "pinyin": "gèng shàng yì céng lóu",
+      "pinyin_base": "gèng shàng yī céng lóu",
+      "vi": "Hãy lên thêm một tầng lầu nữa.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 20,
+          "hanzi": "更上一层楼",
+          "pinyin": "gèng shàng yì céng lóu",
+          "pinyin_base": "gèng shàng yī céng lóu",
+          "chars": [
+            {
+              "char": "更",
+              "pinyin": "gèng",
+              "pinyin_base": "gèng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "一",
+              "pinyin": "yì",
+              "pinyin_base": "yī",
+              "tone": 4,
+              "tone_base": 1,
+              "sandhi_rule": "yi_before_tone123"
+            },
+            {
+              "char": "层",
+              "pinyin": "céng",
+              "pinyin_base": "céng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "楼",
+              "pinyin": "lóu",
+              "pinyin_base": "lóu",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 31.7,
+          "end": 33.867,
+          "segment_id": 7,
+          "sentence_zh": "更上一层楼。",
+          "sentence_vi": "Hãy lên thêm một tầng lầu nữa.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "cánh thượng nhất tầng lâu",
+          "meaning_vi": "nâng lên một bậc; đưa lên một mức",
+          "meaning_en": "to take it up a notch; to bring it up a level",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 21,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 33.867,
+          "end": 34.3,
+          "segment_id": 7,
+          "sentence_zh": "更上一层楼。",
+          "sentence_vi": "Hãy lên thêm một tầng lầu nữa.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 35.7,
+      "end": 38.6,
+      "zh": "白日依山尽，",
+      "pinyin": "bái rì yī shān jìn",
+      "pinyin_base": "bái rì yī shān jìn",
+      "vi": "Mặt trời tựa núi lặn dần,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 22,
+          "hanzi": "白日",
+          "pinyin": "bái rì",
+          "pinyin_base": "bái rì",
+          "chars": [
+            {
+              "char": "白",
+              "pinyin": "bái",
+              "pinyin_base": "bái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "日",
+              "pinyin": "rì",
+              "pinyin_base": "rì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 35.7,
+          "end": 36.667,
+          "segment_id": 8,
+          "sentence_zh": "白日依山尽，",
+          "sentence_vi": "Mặt trời tựa núi lặn dần,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "bạch nhật",
+          "meaning_vi": "ban ngày; mặt trời; thời gian",
+          "meaning_en": "daytime; sun; time",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 23,
+          "hanzi": "依山",
+          "pinyin": "yī shān",
+          "pinyin_base": "yī shān",
+          "chars": [
+            {
+              "char": "依",
+              "pinyin": "yī",
+              "pinyin_base": "yī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "山",
+              "pinyin": "shān",
+              "pinyin_base": "shān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 36.667,
+          "end": 37.633,
+          "segment_id": 8,
+          "sentence_zh": "白日依山尽，",
+          "sentence_vi": "Mặt trời tựa núi lặn dần,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "y sơn",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 24,
+          "hanzi": "尽",
+          "pinyin": "jìn",
+          "pinyin_base": "jìn",
+          "chars": [
+            {
+              "char": "尽",
+              "pinyin": "jìn",
+              "pinyin_base": "jìn",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 37.633,
+          "end": 38.117,
+          "segment_id": 8,
+          "sentence_zh": "白日依山尽，",
+          "sentence_vi": "Mặt trời tựa núi lặn dần,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tận",
+          "meaning_vi": "hết, tận; dùng hết, cố hết sức; làm tròn (trách nhiệm); (đọc jǐn) càng… càng tốt, trong phạm vi tối đa",
+          "meaning_en": "to the greatest extent; (when used before a noun of location) furthest or extreme; to be within the limits of; to give priority to",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 25,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 38.117,
+          "end": 38.6,
+          "segment_id": 8,
+          "sentence_zh": "白日依山尽，",
+          "sentence_vi": "Mặt trời tựa núi lặn dần,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 39.0,
+      "end": 42.5,
+      "zh": "黄河入海流。",
+      "pinyin": "huáng hé rù hǎi liú",
+      "pinyin_base": "huáng hé rù hǎi liú",
+      "vi": "Sông Hoàng Hà chảy ra biển.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 26,
+          "hanzi": "黄河",
+          "pinyin": "huáng hé",
+          "pinyin_base": "huáng hé",
+          "chars": [
+            {
+              "char": "黄",
+              "pinyin": "huáng",
+              "pinyin_base": "huáng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "河",
+              "pinyin": "hé",
+              "pinyin_base": "hé",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 39.0,
+          "end": 40.167,
+          "segment_id": 9,
+          "sentence_zh": "黄河入海流。",
+          "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hoàng hà",
+          "meaning_vi": "sông Hoàng Hà hoặc Hoàng Hà",
+          "meaning_en": "Yellow River or Huang He",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 27,
+          "hanzi": "入海流",
+          "pinyin": "rù hǎi liú",
+          "pinyin_base": "rù hǎi liú",
+          "chars": [
+            {
+              "char": "入",
+              "pinyin": "rù",
+              "pinyin_base": "rù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "海",
+              "pinyin": "hǎi",
+              "pinyin_base": "hǎi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "流",
+              "pinyin": "liú",
+              "pinyin_base": "liú",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 40.167,
+          "end": 41.917,
+          "segment_id": 9,
+          "sentence_zh": "黄河入海流。",
+          "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhập hải lưu",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 28,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 41.917,
+          "end": 42.5,
+          "segment_id": 9,
+          "sentence_zh": "黄河入海流。",
+          "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 42.9,
+      "end": 46.0,
+      "zh": "欲穷千里目，",
+      "pinyin": "yù qióng qiān lǐ mù",
+      "pinyin_base": "yù qióng qiān lǐ mù",
+      "vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 29,
+          "hanzi": "欲穷千里目",
+          "pinyin": "yù qióng qiān lǐ mù",
+          "pinyin_base": "yù qióng qiān lǐ mù",
+          "chars": [
+            {
+              "char": "欲",
+              "pinyin": "yù",
+              "pinyin_base": "yù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "穷",
+              "pinyin": "qióng",
+              "pinyin_base": "qióng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "千",
+              "pinyin": "qiān",
+              "pinyin_base": "qiān",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "里",
+              "pinyin": "lǐ",
+              "pinyin_base": "lǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "目",
+              "pinyin": "mù",
+              "pinyin_base": "mù",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 42.9,
+          "end": 45.483,
+          "segment_id": 10,
+          "sentence_zh": "欲穷千里目，",
+          "sentence_vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "dục cùng thiên lý mục",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 30,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 45.483,
+          "end": 46.0,
+          "segment_id": 10,
+          "sentence_zh": "欲穷千里目，",
+          "sentence_vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 46.4,
+      "end": 49.8,
+      "zh": "更上一层楼。",
+      "pinyin": "gèng shàng yì céng lóu",
+      "pinyin_base": "gèng shàng yī céng lóu",
+      "vi": "Hãy lên thêm một tầng lầu nữa.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 31,
+          "hanzi": "更上一层楼",
+          "pinyin": "gèng shàng yì céng lóu",
+          "pinyin_base": "gèng shàng yī céng lóu",
+          "chars": [
+            {
+              "char": "更",
+              "pinyin": "gèng",
+              "pinyin_base": "gèng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "上",
+              "pinyin": "shàng",
+              "pinyin_base": "shàng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "一",
+              "pinyin": "yì",
+              "pinyin_base": "yī",
+              "tone": 4,
+              "tone_base": 1,
+              "sandhi_rule": "yi_before_tone123"
+            },
+            {
+              "char": "层",
+              "pinyin": "céng",
+              "pinyin_base": "céng",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "楼",
+              "pinyin": "lóu",
+              "pinyin_base": "lóu",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 46.4,
+          "end": 49.233,
+          "segment_id": 11,
+          "sentence_zh": "更上一层楼。",
+          "sentence_vi": "Hãy lên thêm một tầng lầu nữa.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "cánh thượng nhất tầng lâu",
+          "meaning_vi": "nâng lên một bậc; đưa lên một mức",
+          "meaning_en": "to take it up a notch; to bring it up a level",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 32,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 49.233,
+          "end": 49.8,
+          "segment_id": 11,
           "sentence_zh": "更上一层楼。",
           "sentence_vi": "Hãy lên thêm một tầng lầu nữa.",
           "is_punct": true,
@@ -549,17 +1443,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 4.32,
-      "end": 7.933,
+      "start": 6.2,
+      "end": 7.2,
       "segment_id": 0,
       "sentence_zh": "白日依山尽，",
       "sentence_vi": "Mặt trời tựa núi lặn dần,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.81s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "bạch nhật",
       "meaning_vi": "ban ngày; mặt trời; thời gian",
       "meaning_en": "daytime; sun; time",
@@ -589,17 +1481,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 7.933,
-      "end": 11.547,
+      "start": 7.2,
+      "end": 8.2,
       "segment_id": 0,
       "sentence_zh": "白日依山尽，",
       "sentence_vi": "Mặt trời tựa núi lặn dần,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.81s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "y sơn",
       "meaning_vi": "",
       "meaning_en": "",
@@ -621,17 +1511,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 11.547,
-      "end": 13.353,
+      "start": 8.2,
+      "end": 8.7,
       "segment_id": 0,
       "sentence_zh": "白日依山尽，",
       "sentence_vi": "Mặt trời tựa núi lặn dần,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.81s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "tận",
       "meaning_vi": "hết, tận; dùng hết, cố hết sức; làm tròn (trách nhiệm); (đọc jǐn) càng… càng tốt, trong phạm vi tối đa",
       "meaning_en": "to the greatest extent; (when used before a noun of location) furthest or extreme; to be within the limits of; to give priority to",
@@ -644,8 +1532,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 13.353,
-      "end": 15.16,
+      "start": 8.7,
+      "end": 9.2,
       "segment_id": 0,
       "sentence_zh": "白日依山尽，",
       "sentence_vi": "Mặt trời tựa núi lặn dần,",
@@ -682,17 +1570,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 15.66,
-      "end": 19.273,
+      "start": 9.6,
+      "end": 10.733,
       "segment_id": 1,
       "sentence_zh": "黄河入海流。",
       "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.81s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "hoàng hà",
       "meaning_vi": "sông Hoàng Hà hoặc Hoàng Hà",
       "meaning_en": "Yellow River or Huang He",
@@ -730,17 +1616,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 19.273,
-      "end": 24.693,
+      "start": 10.733,
+      "end": 12.433,
       "segment_id": 1,
       "sentence_zh": "黄河入海流。",
       "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.81s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "nhập hải lưu",
       "meaning_vi": "",
       "meaning_en": "",
@@ -753,8 +1637,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 24.693,
-      "end": 26.5,
+      "start": 12.433,
+      "end": 13.0,
       "segment_id": 1,
       "sentence_zh": "黄河入海流。",
       "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
@@ -815,17 +1699,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 27.0,
-      "end": 36.033,
+      "start": 13.3,
+      "end": 15.967,
       "segment_id": 2,
       "sentence_zh": "欲穷千里目，",
       "sentence_vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.81s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "dục cùng thiên lý mục",
       "meaning_vi": "",
       "meaning_en": "",
@@ -838,8 +1720,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 36.033,
-      "end": 37.84,
+      "start": 15.967,
+      "end": 16.5,
       "segment_id": 2,
       "sentence_zh": "欲穷千里目，",
       "sentence_vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
@@ -900,17 +1782,15 @@
           "sandhi_rule": null
         }
       ],
-      "start": 38.34,
-      "end": 47.373,
+      "start": 16.9,
+      "end": 19.233,
       "segment_id": 3,
       "sentence_zh": "更上一层楼。",
       "sentence_vi": "Hãy lên thêm một tầng lầu nữa.",
       "is_punct": false,
       "confidence": 1.0,
-      "low_confidence": true,
-      "confidence_reasons": [
-        "Thời lượng bất thường (1.81s/chữ)"
-      ],
+      "low_confidence": false,
+      "confidence_reasons": [],
       "han_viet": "cánh thượng nhất tầng lâu",
       "meaning_vi": "nâng lên một bậc; đưa lên một mức",
       "meaning_en": "to take it up a notch; to bring it up a level",
@@ -923,9 +1803,805 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 47.373,
-      "end": 49.18,
+      "start": 19.233,
+      "end": 19.7,
       "segment_id": 3,
+      "sentence_zh": "更上一层楼。",
+      "sentence_vi": "Hãy lên thêm một tầng lầu nữa.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 11,
+      "hanzi": "白日",
+      "pinyin": "bái rì",
+      "pinyin_base": "bái rì",
+      "chars": [
+        {
+          "char": "白",
+          "pinyin": "bái",
+          "pinyin_base": "bái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "日",
+          "pinyin": "rì",
+          "pinyin_base": "rì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 20.3,
+      "end": 21.4,
+      "segment_id": 4,
+      "sentence_zh": "白日依山尽，",
+      "sentence_vi": "Mặt trời tựa núi lặn dần,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "bạch nhật",
+      "meaning_vi": "ban ngày; mặt trời; thời gian",
+      "meaning_en": "daytime; sun; time",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 12,
+      "hanzi": "依山",
+      "pinyin": "yī shān",
+      "pinyin_base": "yī shān",
+      "chars": [
+        {
+          "char": "依",
+          "pinyin": "yī",
+          "pinyin_base": "yī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "山",
+          "pinyin": "shān",
+          "pinyin_base": "shān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 21.4,
+      "end": 22.5,
+      "segment_id": 4,
+      "sentence_zh": "白日依山尽，",
+      "sentence_vi": "Mặt trời tựa núi lặn dần,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "y sơn",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 13,
+      "hanzi": "尽",
+      "pinyin": "jìn",
+      "pinyin_base": "jìn",
+      "chars": [
+        {
+          "char": "尽",
+          "pinyin": "jìn",
+          "pinyin_base": "jìn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 22.5,
+      "end": 23.05,
+      "segment_id": 4,
+      "sentence_zh": "白日依山尽，",
+      "sentence_vi": "Mặt trời tựa núi lặn dần,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tận",
+      "meaning_vi": "hết, tận; dùng hết, cố hết sức; làm tròn (trách nhiệm); (đọc jǐn) càng… càng tốt, trong phạm vi tối đa",
+      "meaning_en": "to the greatest extent; (when used before a noun of location) furthest or extreme; to be within the limits of; to give priority to",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 14,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 23.05,
+      "end": 23.6,
+      "segment_id": 4,
+      "sentence_zh": "白日依山尽，",
+      "sentence_vi": "Mặt trời tựa núi lặn dần,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 15,
+      "hanzi": "黄河",
+      "pinyin": "huáng hé",
+      "pinyin_base": "huáng hé",
+      "chars": [
+        {
+          "char": "黄",
+          "pinyin": "huáng",
+          "pinyin_base": "huáng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "河",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 24.3,
+      "end": 25.367,
+      "segment_id": 5,
+      "sentence_zh": "黄河入海流。",
+      "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hoàng hà",
+      "meaning_vi": "sông Hoàng Hà hoặc Hoàng Hà",
+      "meaning_en": "Yellow River or Huang He",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 16,
+      "hanzi": "入海流",
+      "pinyin": "rù hǎi liú",
+      "pinyin_base": "rù hǎi liú",
+      "chars": [
+        {
+          "char": "入",
+          "pinyin": "rù",
+          "pinyin_base": "rù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "海",
+          "pinyin": "hǎi",
+          "pinyin_base": "hǎi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "流",
+          "pinyin": "liú",
+          "pinyin_base": "liú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 25.367,
+      "end": 26.967,
+      "segment_id": 5,
+      "sentence_zh": "黄河入海流。",
+      "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhập hải lưu",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 17,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 26.967,
+      "end": 27.5,
+      "segment_id": 5,
+      "sentence_zh": "黄河入海流。",
+      "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 18,
+      "hanzi": "欲穷千里目",
+      "pinyin": "yù qióng qiān lǐ mù",
+      "pinyin_base": "yù qióng qiān lǐ mù",
+      "chars": [
+        {
+          "char": "欲",
+          "pinyin": "yù",
+          "pinyin_base": "yù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "穷",
+          "pinyin": "qióng",
+          "pinyin_base": "qióng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "千",
+          "pinyin": "qiān",
+          "pinyin_base": "qiān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "里",
+          "pinyin": "lǐ",
+          "pinyin_base": "lǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "目",
+          "pinyin": "mù",
+          "pinyin_base": "mù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 28.1,
+      "end": 30.517,
+      "segment_id": 6,
+      "sentence_zh": "欲穷千里目，",
+      "sentence_vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "dục cùng thiên lý mục",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 19,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 30.517,
+      "end": 31.0,
+      "segment_id": 6,
+      "sentence_zh": "欲穷千里目，",
+      "sentence_vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 20,
+      "hanzi": "更上一层楼",
+      "pinyin": "gèng shàng yì céng lóu",
+      "pinyin_base": "gèng shàng yī céng lóu",
+      "chars": [
+        {
+          "char": "更",
+          "pinyin": "gèng",
+          "pinyin_base": "gèng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "一",
+          "pinyin": "yì",
+          "pinyin_base": "yī",
+          "tone": 4,
+          "tone_base": 1,
+          "sandhi_rule": "yi_before_tone123"
+        },
+        {
+          "char": "层",
+          "pinyin": "céng",
+          "pinyin_base": "céng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "楼",
+          "pinyin": "lóu",
+          "pinyin_base": "lóu",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 31.7,
+      "end": 33.867,
+      "segment_id": 7,
+      "sentence_zh": "更上一层楼。",
+      "sentence_vi": "Hãy lên thêm một tầng lầu nữa.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "cánh thượng nhất tầng lâu",
+      "meaning_vi": "nâng lên một bậc; đưa lên một mức",
+      "meaning_en": "to take it up a notch; to bring it up a level",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 21,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 33.867,
+      "end": 34.3,
+      "segment_id": 7,
+      "sentence_zh": "更上一层楼。",
+      "sentence_vi": "Hãy lên thêm một tầng lầu nữa.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 22,
+      "hanzi": "白日",
+      "pinyin": "bái rì",
+      "pinyin_base": "bái rì",
+      "chars": [
+        {
+          "char": "白",
+          "pinyin": "bái",
+          "pinyin_base": "bái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "日",
+          "pinyin": "rì",
+          "pinyin_base": "rì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 35.7,
+      "end": 36.667,
+      "segment_id": 8,
+      "sentence_zh": "白日依山尽，",
+      "sentence_vi": "Mặt trời tựa núi lặn dần,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "bạch nhật",
+      "meaning_vi": "ban ngày; mặt trời; thời gian",
+      "meaning_en": "daytime; sun; time",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 23,
+      "hanzi": "依山",
+      "pinyin": "yī shān",
+      "pinyin_base": "yī shān",
+      "chars": [
+        {
+          "char": "依",
+          "pinyin": "yī",
+          "pinyin_base": "yī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "山",
+          "pinyin": "shān",
+          "pinyin_base": "shān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 36.667,
+      "end": 37.633,
+      "segment_id": 8,
+      "sentence_zh": "白日依山尽，",
+      "sentence_vi": "Mặt trời tựa núi lặn dần,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "y sơn",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 24,
+      "hanzi": "尽",
+      "pinyin": "jìn",
+      "pinyin_base": "jìn",
+      "chars": [
+        {
+          "char": "尽",
+          "pinyin": "jìn",
+          "pinyin_base": "jìn",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 37.633,
+      "end": 38.117,
+      "segment_id": 8,
+      "sentence_zh": "白日依山尽，",
+      "sentence_vi": "Mặt trời tựa núi lặn dần,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tận",
+      "meaning_vi": "hết, tận; dùng hết, cố hết sức; làm tròn (trách nhiệm); (đọc jǐn) càng… càng tốt, trong phạm vi tối đa",
+      "meaning_en": "to the greatest extent; (when used before a noun of location) furthest or extreme; to be within the limits of; to give priority to",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 25,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 38.117,
+      "end": 38.6,
+      "segment_id": 8,
+      "sentence_zh": "白日依山尽，",
+      "sentence_vi": "Mặt trời tựa núi lặn dần,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 26,
+      "hanzi": "黄河",
+      "pinyin": "huáng hé",
+      "pinyin_base": "huáng hé",
+      "chars": [
+        {
+          "char": "黄",
+          "pinyin": "huáng",
+          "pinyin_base": "huáng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "河",
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 39.0,
+      "end": 40.167,
+      "segment_id": 9,
+      "sentence_zh": "黄河入海流。",
+      "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hoàng hà",
+      "meaning_vi": "sông Hoàng Hà hoặc Hoàng Hà",
+      "meaning_en": "Yellow River or Huang He",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 27,
+      "hanzi": "入海流",
+      "pinyin": "rù hǎi liú",
+      "pinyin_base": "rù hǎi liú",
+      "chars": [
+        {
+          "char": "入",
+          "pinyin": "rù",
+          "pinyin_base": "rù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "海",
+          "pinyin": "hǎi",
+          "pinyin_base": "hǎi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "流",
+          "pinyin": "liú",
+          "pinyin_base": "liú",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 40.167,
+      "end": 41.917,
+      "segment_id": 9,
+      "sentence_zh": "黄河入海流。",
+      "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhập hải lưu",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 28,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 41.917,
+      "end": 42.5,
+      "segment_id": 9,
+      "sentence_zh": "黄河入海流。",
+      "sentence_vi": "Sông Hoàng Hà chảy ra biển.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 29,
+      "hanzi": "欲穷千里目",
+      "pinyin": "yù qióng qiān lǐ mù",
+      "pinyin_base": "yù qióng qiān lǐ mù",
+      "chars": [
+        {
+          "char": "欲",
+          "pinyin": "yù",
+          "pinyin_base": "yù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "穷",
+          "pinyin": "qióng",
+          "pinyin_base": "qióng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "千",
+          "pinyin": "qiān",
+          "pinyin_base": "qiān",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "里",
+          "pinyin": "lǐ",
+          "pinyin_base": "lǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "目",
+          "pinyin": "mù",
+          "pinyin_base": "mù",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 42.9,
+      "end": 45.483,
+      "segment_id": 10,
+      "sentence_zh": "欲穷千里目，",
+      "sentence_vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "dục cùng thiên lý mục",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 30,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 45.483,
+      "end": 46.0,
+      "segment_id": 10,
+      "sentence_zh": "欲穷千里目，",
+      "sentence_vi": "Muốn phóng mắt nhìn xa nghìn dặm,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 31,
+      "hanzi": "更上一层楼",
+      "pinyin": "gèng shàng yì céng lóu",
+      "pinyin_base": "gèng shàng yī céng lóu",
+      "chars": [
+        {
+          "char": "更",
+          "pinyin": "gèng",
+          "pinyin_base": "gèng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "上",
+          "pinyin": "shàng",
+          "pinyin_base": "shàng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "一",
+          "pinyin": "yì",
+          "pinyin_base": "yī",
+          "tone": 4,
+          "tone_base": 1,
+          "sandhi_rule": "yi_before_tone123"
+        },
+        {
+          "char": "层",
+          "pinyin": "céng",
+          "pinyin_base": "céng",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "楼",
+          "pinyin": "lóu",
+          "pinyin_base": "lóu",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 46.4,
+      "end": 49.233,
+      "segment_id": 11,
+      "sentence_zh": "更上一层楼。",
+      "sentence_vi": "Hãy lên thêm một tầng lầu nữa.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "cánh thượng nhất tầng lâu",
+      "meaning_vi": "nâng lên một bậc; đưa lên một mức",
+      "meaning_en": "to take it up a notch; to bring it up a level",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 32,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 49.233,
+      "end": 49.8,
+      "segment_id": 11,
       "sentence_zh": "更上一层楼。",
       "sentence_vi": "Hãy lên thêm một tầng lầu nữa.",
       "is_punct": true,

@@ -28,7 +28,7 @@
   "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
   "subtitle_mode": "full",
   "created_at": "2026-12-18T06:54:38+00:00",
-  "updated_at": "2026-12-20T09:19:40+00:00",
+  "updated_at": "2026-12-22T03:26:20+00:00",
   "stats": {
     "total_words": 420,
     "total_segments": 32,
@@ -55,8 +55,8 @@
       "start": 0.39,
       "end": 8.97,
       "zh": "在新疆巴音、郭冷蒙古自治州博湖县牧名巴都马拉的一千多份骆驼带上了北斗卫星导航项圈。",
-      "pinyin": "zài xīn jiāng bā yīn guō lěng méng gǔ zì zhì zhōu bó hú xiàn mù míng bā dū mǎ lā de yì qiān duō fèn luò tuó dài shàng le béi dǒu wèi xīng dǎo háng xiàng quān",
-      "pinyin_base": "zài xīn jiāng bā yīn guō lěng méng gǔ zì zhì zhōu bó hú xiàn mù míng bā dū mǎ lā de yī qiān duō fèn luò tuó dài shàng le běi dǒu wèi xīng dǎo háng xiàng quān",
+      "pinyin": "zài xīn jiāng bā yīn guō lěng méng gǔ zì zhì zhōu bó hú xiàn mù míng bā dū mǎ lā de yì qiān duō fèn luò tuo dài shàng le béi dǒu wèi xīng dǎo háng xiàng quān",
+      "pinyin_base": "zài xīn jiāng bā yīn guō lěng měng gǔ zì zhì zhōu bó hú xiàn mù míng bā dū mǎ lā de yī qiān duō fèn luò tuo dài shàng le běi dǒu wèi xīng dǎo háng xiàng quān",
       "vi": "Tại huyện Bác Hồ, châu tự trị Mông Cổ Bayingolin (Tân Cương), hơn một nghìn con lạc đà của mục dân Ba Đô Mã Lạp đã được đeo vòng định vị vệ tinh Bắc Đẩu.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -232,15 +232,15 @@
           "index": 5,
           "hanzi": "蒙古",
           "pinyin": "méng gǔ",
-          "pinyin_base": "méng gǔ",
+          "pinyin_base": "měng gǔ",
           "chars": [
             {
               "char": "蒙",
               "pinyin": "méng",
-              "pinyin_base": "méng",
+              "pinyin_base": "měng",
               "tone": 2,
-              "tone_base": 2,
-              "sandhi_rule": null
+              "tone_base": 3,
+              "sandhi_rule": "tone3_triple_1_2"
             },
             {
               "char": "古",
@@ -603,8 +603,8 @@
         {
           "index": 15,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -616,10 +616,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -2965,8 +2965,8 @@
       "start": 30.77,
       "end": 36.89,
       "zh": "马拉告诉记者，骆驼采取的是戈壁滩上放羊的模式，往年每天忙着放牧，",
-      "pinyin": "mǎ lā gào sù jì zhě luò tuó cái qǔ de shì gē bì tān shàng fàng yáng de mó shì wǎng nián měi tiān máng zhe fàng mù",
-      "pinyin_base": "mǎ lā gào sù jì zhě luò tuó cǎi qǔ de shì gē bì tān shàng fàng yáng de mó shì wǎng nián měi tiān máng zhe fàng mù",
+      "pinyin": "mǎ lā gào sù jì zhě luò tuo cái qǔ de shì gē bì tān shàng fàng yáng de mó shì wǎng nián měi tiān máng zhe fàng mù",
+      "pinyin_base": "mǎ lā gào sù jì zhě luò tuo cǎi qǔ de shì gē bì tān shàng fàng yáng de mó shì wǎng nián měi tiān máng zhe fàng mù",
       "vi": "Mã Lạp chia sẻ với phóng viên rằng lạc đà được chăn thả tự do trên sa mạc Gobi, những năm trước ngày nào cũng bận đi chăn,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -3111,8 +3111,8 @@
         {
           "index": 87,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -3124,10 +3124,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -3649,8 +3649,8 @@
       "start": 36.89,
       "end": 39.57,
       "zh": "根本没法腾出手来干其他的事情。",
-      "pinyin": "gēn běn méi fǎ téng chū shǒu lái gān qí tā de shì qíng",
-      "pinyin_base": "gēn běn méi fǎ téng chū shǒu lái gān qí tā de shì qíng",
+      "pinyin": "gēn běn méi fǎ téng chū shǒu lái gān qí tā de shì qing",
+      "pinyin_base": "gēn běn méi fǎ téng chū shǒu lái gān qí tā de shì qing",
       "vi": "hầu như không rảnh tay để làm việc gì khác.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -3932,8 +3932,8 @@
         {
           "index": 111,
           "hanzi": "事情",
-          "pinyin": "shì qíng",
-          "pinyin_base": "shì qíng",
+          "pinyin": "shì qing",
+          "pinyin_base": "shì qing",
           "chars": [
             {
               "char": "事",
@@ -3945,10 +3945,10 @@
             },
             {
               "char": "情",
-              "pinyin": "qíng",
-              "pinyin_base": "qíng",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "qing",
+              "pinyin_base": "qing",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -3995,8 +3995,8 @@
       "start": 39.57,
       "end": 43.47,
       "zh": "现在，每一份骆驼都有自己的电子身份证。",
-      "pinyin": "xiàn zài měi yí fèn luò tuó dōu yǒu zì jǐ de diàn zǐ shēn fèn zhèng",
-      "pinyin_base": "xiàn zài měi yī fèn luò tuó dōu yǒu zì jǐ de diàn zǐ shēn fèn zhèng",
+      "pinyin": "xiàn zài měi yí fèn luò tuo dōu yǒu zì jǐ de diàn zǐ shēn fèn zhèng",
+      "pinyin_base": "xiàn zài měi yī fèn luò tuo dōu yǒu zì jǐ de diàn zǐ shēn fèn zhèng",
       "vi": "Giờ đây, mỗi con lạc đà đều có thẻ căn cước điện tử riêng.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -4133,8 +4133,8 @@
         {
           "index": 117,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -4146,10 +4146,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -4408,8 +4408,8 @@
       "start": 43.47,
       "end": 49.79,
       "zh": "植入电子芯片的骆驼，可以通过手持阅读器，轻松识别出芯片编码信息，",
-      "pinyin": "zhí rù diàn zǐ xīn piàn de luò tuó ké yǐ tōng guò shǒu chí yuè dú qì qīng sōng shí bié chū xīn piàn biān mǎ xìn xī",
-      "pinyin_base": "zhí rù diàn zǐ xīn piàn de luò tuó kě yǐ tōng guò shǒu chí yuè dú qì qīng sōng shí bié chū xīn piàn biān mǎ xìn xī",
+      "pinyin": "zhí rù diàn zǐ xīn piàn de luò tuo ké yǐ tōng guò shǒu chí yuè dú qì qīng sōng shí bié chū xīn piàn biān mǎ xìn xī",
+      "pinyin_base": "zhí rù diàn zǐ xīn piàn de luò tuo kě yǐ tōng guò shǒu chí yuè dú qì qīng sōng shí bié chū xīn piàn biān mǎ xìn xī",
       "vi": "Những con lạc đà gắn chip điện tử có thể dễ dàng nhận diện mã số qua máy đọc cầm tay,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -4563,8 +4563,8 @@
         {
           "index": 129,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -4576,10 +4576,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -5876,8 +5876,8 @@
       "start": 58.47,
       "end": 66.01,
       "zh": "啊，骑到他这个骆驼一到那一会嘛，就一一一两天时间到到了一会儿吃的没样，",
-      "pinyin": "ā qí dào tā zhè ge luò tuó yí dào nà yí huì ma jiù yī yi yī liǎng tiān shí jiān dào dào le yí huì er chī de méi yàng",
-      "pinyin_base": "ā qí dào tā zhè ge luò tuó yī dào nà yī huì ma jiù yī yī yī liǎng tiān shí jiān dào dào le yī huì er chī de méi yàng",
+      "pinyin": "ā qí dào tā zhè ge luò tuo yí dào nà yí huì ma jiù yī yi yī liǎng tiān shí jiān dào dào le yí huì er chī de méi yàng",
+      "pinyin_base": "ā qí dào tā zhè ge luò tuo yī dào nà yī huì ma jiù yī yī yī liǎng tiān shí jiān dào dào le yī huì er chī de méi yàng",
       "vi": "chạy đi tìm một chuyến mất cả một hai ngày, ăn uống dọc đường chẳng ra bữa,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -6044,8 +6044,8 @@
         {
           "index": 172,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -6057,10 +6057,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -7247,8 +7247,8 @@
       "start": 71.45,
       "end": 76.59,
       "zh": "我们现在微信用微信盯了一会儿嘛，我们就方便我们的骆驼也不干，",
-      "pinyin": "wǒ men xiàn zài wēi xìn yòng wēi xìn dīng le yí huì er ma wǒ men jiù fāng biàn wǒ men de luò tuó yě bù gān",
-      "pinyin_base": "wǒ men xiàn zài wēi xìn yòng wēi xìn dīng le yī huì er ma wǒ men jiù fāng biàn wǒ men de luò tuó yě bù gān",
+      "pinyin": "wǒ men xiàn zài wēi xìn yòng wēi xìn dīng le yí huì er ma wǒ men jiù fāng biàn wǒ men de luò tuo yě bù gān",
+      "pinyin_base": "wǒ men xiàn zài wēi xìn yòng wēi xìn dīng le yī huì er ma wǒ men jiù fāng biàn wǒ men de luò tuo yě bù gān",
       "vi": "Giờ mở WeChat xem một lát là biết ngay, rất tiện mà đàn lạc đà cũng chẳng lo thất lạc,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -7771,8 +7771,8 @@
         {
           "index": 224,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -7784,10 +7784,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -7924,8 +7924,8 @@
       "start": 76.89,
       "end": 80.135,
       "zh": "我们的房子手机还一干，拿个骆驼",
-      "pinyin": "wǒ men de fáng zi shǒu jī hái yì gān ná ge luò tuó",
-      "pinyin_base": "wǒ men de fáng zi shǒu jī hái yī gān ná ge luò tuó",
+      "pinyin": "wǒ men de fáng zi shǒu jī hái yì gān ná ge luò tuo",
+      "pinyin_base": "wǒ men de fáng zi shǒu jī hái yī gān ná ge luò tuo",
       "vi": "ngồi trong nhà cầm điện thoại xem là biết từng con đang đi đâu,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -8206,8 +8206,8 @@
         {
           "index": 237,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -8219,10 +8219,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -8248,8 +8248,8 @@
       "start": 81.0,
       "end": 83.44,
       "zh": "吃草的，哪个骆驼喝水的呢？",
-      "pinyin": "chī cǎo de nǎ ge luò tuó hē shuǐ de ne",
-      "pinyin_base": "chī cǎo de nǎ ge luò tuó hē shuǐ de ne",
+      "pinyin": "chī cǎo de nǎ ge luò tuo hē shuǐ de ne",
+      "pinyin_base": "chī cǎo de nǎ ge luò tuo hē shuǐ de ne",
       "vi": "con nào đang ăn cỏ, con nào đang uống nước.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -8408,8 +8408,8 @@
         {
           "index": 243,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -8421,10 +8421,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -9004,8 +9004,8 @@
       "start": 88.62,
       "end": 96.0,
       "zh": "村民王太河在了解了卫星定位、放牧能够省时省力的优点后，也萌生了养殖骆驼的想法。",
-      "pinyin": "cūn mín wáng tài hé zài liáo jiě le wèi xīng dìng wèi fàng mù néng gòu shěng shí shěng lì de yōu diǎn hòu yě méng shēng le yǎng zhí luò tuó de xiáng fǎ",
-      "pinyin_base": "cūn mín wáng tài hé zài liǎo jiě le wèi xīng dìng wèi fàng mù néng gòu shěng shí shěng lì de yōu diǎn hòu yě méng shēng le yǎng zhí luò tuó de xiǎng fǎ",
+      "pinyin": "cūn mín wáng tài hé zài liáo jiě le wèi xīng dìng wèi fàng mù néng gòu shěng shí shěng lì de yōu diǎn hòu yě méng shēng le yǎng zhí luò tuo de xiáng fǎ",
+      "pinyin_base": "cūn mín wáng tài hé zài liǎo jiě le wèi xīng dìng wèi fàng mù néng gòu shěng shí shěng lì de yōu diǎn hòu yě méng shēng le yǎng zhí luò tuo de xiǎng fǎ",
       "vi": "Sau khi biết ưu điểm tiết kiệm thời gian và công sức của chăn thả bằng vệ tinh, dân làng Vương Thái Hà cũng nảy ra ý định nuôi lạc đà.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -9679,8 +9679,8 @@
         {
           "index": 280,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -9692,10 +9692,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -10474,8 +10474,8 @@
       "start": 102.14,
       "end": 110.96,
       "zh": "用，以确保美峰骆驼的健康状况，从而真正的实现智能放牧，现在养骆驼真方便卫星定位，",
-      "pinyin": "yòng yǐ què báo měi fēng luò tuó de jiàn kāng zhuàng kuàng cóng ér zhēn zhèng de shí xiàn zhì néng fàng mù xiàn zài yǎng luò tuó zhēn fāng biàn wèi xīng dìng wèi",
-      "pinyin_base": "yòng yǐ què bǎo měi fēng luò tuó de jiàn kāng zhuàng kuàng cóng ér zhēn zhèng de shí xiàn zhì néng fàng mù xiàn zài yǎng luò tuó zhēn fāng biàn wèi xīng dìng wèi",
+      "pinyin": "yòng yǐ què báo měi fēng luò tuo de jiàn kāng zhuàng kuàng cóng ér zhēn zhèng de shí xiàn zhì néng fàng mù xiàn zài yǎng luò tuo zhēn fāng biàn wèi xīng dìng wèi",
+      "pinyin_base": "yòng yǐ què bǎo měi fēng luò tuo de jiàn kāng zhuàng kuàng cóng ér zhēn zhèng de shí xiàn zhì néng fàng mù xiàn zài yǎng luò tuo zhēn fāng biàn wèi xīng dìng wèi",
       "vi": "để đảm bảo sức khỏe cho từng con lạc đà và thực sự chuyển sang chăn thả thông minh — giờ nuôi lạc đà có định vị vệ tinh tiện thật.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -10642,8 +10642,8 @@
         {
           "index": 308,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -10655,10 +10655,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -11094,8 +11094,8 @@
         {
           "index": 321,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -11107,10 +11107,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -11301,8 +11301,8 @@
       "start": 110.96,
       "end": 113.8,
       "zh": "做的房子都能可以看到骆驼在哪里啊。",
-      "pinyin": "zuò de fáng zi dōu néng ké yǐ kàn dào luò tuó zài ná lǐ a",
-      "pinyin_base": "zuò de fáng zi dōu néng kě yǐ kàn dào luò tuó zài nǎ lǐ a",
+      "pinyin": "zuò de fáng zi dōu néng ké yǐ kàn dào luò tuo zài ná lǐ a",
+      "pinyin_base": "zuò de fáng zi dōu néng kě yǐ kàn dào luò tuo zài nǎ lǐ a",
       "vi": "Ngồi trong nhà cũng thấy ngay đàn lạc đà đang ở đâu.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -11546,8 +11546,8 @@
         {
           "index": 334,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -11559,10 +11559,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -15144,8 +15144,8 @@
       "start": 152.94,
       "end": 160.16,
       "zh": "骆驼养殖户还将骆驼迁至景区，供游客骑行，给村民带来了可观的收入，",
-      "pinyin": "luò tuó yǎng zhí hù hái jiāng luò tuó qiān zhì jǐng qū gōng yóu kè qí xíng gěi cūn mín dài lái le kě guān de shōu rù",
-      "pinyin_base": "luò tuó yǎng zhí hù hái jiāng luò tuó qiān zhì jǐng qū gōng yóu kè qí xíng gěi cūn mín dài lái le kě guān de shōu rù",
+      "pinyin": "luò tuo yǎng zhí hù hái jiāng luò tuo qiān zhì jǐng qū gōng yóu kè qí xíng gěi cūn mín dài lái le kě guān de shōu rù",
+      "pinyin_base": "luò tuo yǎng zhí hù hái jiāng luò tuo qiān zhì jǐng qū gōng yóu kè qí xíng gěi cūn mín dài lái le kě guān de shōu rù",
       "vi": "các hộ nuôi còn đưa lạc đà đến khu du lịch cho du khách cưỡi trải nghiệm, mang lại nguồn thu đáng kể cho dân làng.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -15155,8 +15155,8 @@
         {
           "index": 435,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -15168,10 +15168,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -15299,8 +15299,8 @@
         {
           "index": 439,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -15312,10 +15312,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -15828,8 +15828,8 @@
       "start": 160.52,
       "end": 164.68,
       "zh": "骆驼奶、骆驼酒、骆驼奶、疙瘩等以及",
-      "pinyin": "luò tuó nǎi luò tuó jiǔ luò tuó nǎi gē da déng yǐ jí",
-      "pinyin_base": "luò tuó nǎi luò tuó jiǔ luò tuó nǎi gē da děng yǐ jí",
+      "pinyin": "luò tuo nǎi luò tuo jiǔ luò tuo nǎi gē da déng yǐ jí",
+      "pinyin_base": "luò tuo nǎi luò tuo jiǔ luò tuo nǎi gē da děng yǐ jí",
       "vi": "Sữa lạc đà, rượu sữa lạc đà, phô mai sữa lạc đà...",
       "confidence": 0.93,
       "low_confidence": false,
@@ -15839,8 +15839,8 @@
         {
           "index": 455,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -15852,10 +15852,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -15928,8 +15928,8 @@
         {
           "index": 458,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -15941,10 +15941,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -16017,8 +16017,8 @@
         {
           "index": 461,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -16030,10 +16030,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -16594,8 +16594,8 @@
       "start": 169.92,
       "end": 174.965,
       "zh": "骆驼养殖已成为往本地村民增收致富的特色产业。",
-      "pinyin": "luò tuó yǎng zhí yǐ chéng wéi wáng běn dì cūn mín zēng shōu zhì fù de tè sè chǎn yè",
-      "pinyin_base": "luò tuó yǎng zhí yǐ chéng wéi wǎng běn dì cūn mín zēng shōu zhì fù de tè sè chǎn yè",
+      "pinyin": "luò tuo yǎng zhí yǐ chéng wéi wáng běn dì cūn mín zēng shōu zhì fù de tè sè chǎn yè",
+      "pinyin_base": "luò tuo yǎng zhí yǐ chéng wéi wǎng běn dì cūn mín zēng shōu zhì fù de tè sè chǎn yè",
       "vi": "Nghề nuôi lạc đà đã trở thành ngành kinh tế đặc trưng giúp người dân địa phương tăng thu nhập và làm giàu.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -16605,8 +16605,8 @@
         {
           "index": 477,
           "hanzi": "骆驼",
-          "pinyin": "luò tuó",
-          "pinyin_base": "luò tuó",
+          "pinyin": "luò tuo",
+          "pinyin_base": "luò tuo",
           "chars": [
             {
               "char": "骆",
@@ -16618,10 +16618,10 @@
             },
             {
               "char": "驼",
-              "pinyin": "tuó",
-              "pinyin_base": "tuó",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "tuo",
+              "pinyin_base": "tuo",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -17206,15 +17206,15 @@
       "index": 5,
       "hanzi": "蒙古",
       "pinyin": "méng gǔ",
-      "pinyin_base": "méng gǔ",
+      "pinyin_base": "měng gǔ",
       "chars": [
         {
           "char": "蒙",
           "pinyin": "méng",
-          "pinyin_base": "méng",
+          "pinyin_base": "měng",
           "tone": 2,
-          "tone_base": 2,
-          "sandhi_rule": null
+          "tone_base": 3,
+          "sandhi_rule": "tone3_triple_1_2"
         },
         {
           "char": "古",
@@ -17501,16 +17501,16 @@
     {
       "index": 13,
       "hanzi": "一千多",
-      "pinyin": "yī qiān duō",
+      "pinyin": "yì qiān duō",
       "pinyin_base": "yī qiān duō",
       "chars": [
         {
           "char": "一",
-          "pinyin": "yī",
+          "pinyin": "yì",
           "pinyin_base": "yī",
-          "tone": 1,
+          "tone": 4,
           "tone_base": 1,
-          "sandhi_rule": null
+          "sandhi_rule": "yi_before_tone123"
         },
         {
           "char": "千",
@@ -17577,8 +17577,8 @@
     {
       "index": 15,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -17590,10 +17590,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -18984,15 +18984,15 @@
     {
       "index": 56,
       "hanzi": "微信",
-      "pinyin": "wéi xìn",
-      "pinyin_base": "wéi xìn",
+      "pinyin": "wēi xìn",
+      "pinyin_base": "wēi xìn",
       "chars": [
         {
           "char": "微",
-          "pinyin": "wéi",
-          "pinyin_base": "wéi",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "wēi",
+          "pinyin_base": "wēi",
+          "tone": 1,
+          "tone_base": 1,
           "sandhi_rule": null
         },
         {
@@ -19598,15 +19598,15 @@
     {
       "index": 75,
       "hanzi": "微信",
-      "pinyin": "wéi xìn",
-      "pinyin_base": "wéi xìn",
+      "pinyin": "wēi xìn",
+      "pinyin_base": "wēi xìn",
       "chars": [
         {
           "char": "微",
-          "pinyin": "wéi",
-          "pinyin_base": "wéi",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "wēi",
+          "pinyin_base": "wēi",
+          "tone": 1,
+          "tone_base": 1,
           "sandhi_rule": null
         },
         {
@@ -19763,8 +19763,8 @@
     {
       "index": 80,
       "hanzi": "上息巴",
-      "pinyin": "shàng xí bā",
-      "pinyin_base": "shàng xí bā",
+      "pinyin": "shàng xī bā",
+      "pinyin_base": "shàng xī bā",
       "chars": [
         {
           "char": "上",
@@ -19776,10 +19776,10 @@
         },
         {
           "char": "息",
-          "pinyin": "xí",
-          "pinyin_base": "xí",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "xī",
+          "pinyin_base": "xī",
+          "tone": 1,
+          "tone_base": 1,
           "sandhi_rule": null
         },
         {
@@ -19995,8 +19995,8 @@
     {
       "index": 87,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -20008,10 +20008,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -20801,8 +20801,8 @@
     {
       "index": 111,
       "hanzi": "事情",
-      "pinyin": "shì qíng",
-      "pinyin_base": "shì qíng",
+      "pinyin": "shì qing",
+      "pinyin_base": "shì qing",
       "chars": [
         {
           "char": "事",
@@ -20814,10 +20814,10 @@
         },
         {
           "char": "情",
-          "pinyin": "qíng",
-          "pinyin_base": "qíng",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "qing",
+          "pinyin_base": "qing",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -20987,8 +20987,8 @@
     {
       "index": 117,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -21000,10 +21000,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -21402,8 +21402,8 @@
     {
       "index": 129,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -21415,10 +21415,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -21680,15 +21680,15 @@
     {
       "index": 137,
       "hanzi": "识别",
-      "pinyin": "shì bié",
-      "pinyin_base": "shì bié",
+      "pinyin": "shí bié",
+      "pinyin_base": "shí bié",
       "chars": [
         {
           "char": "识",
-          "pinyin": "shì",
-          "pinyin_base": "shì",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "shí",
+          "pinyin_base": "shí",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         },
         {
@@ -21824,8 +21824,8 @@
     {
       "index": 141,
       "hanzi": "信息",
-      "pinyin": "xìn xí",
-      "pinyin_base": "xìn xí",
+      "pinyin": "xìn xī",
+      "pinyin_base": "xìn xī",
       "chars": [
         {
           "char": "信",
@@ -21837,10 +21837,10 @@
         },
         {
           "char": "息",
-          "pinyin": "xí",
-          "pinyin_base": "xí",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "xī",
+          "pinyin_base": "xī",
+          "tone": 1,
+          "tone_base": 1,
           "sandhi_rule": null
         }
       ],
@@ -22239,15 +22239,15 @@
     {
       "index": 153,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -22838,8 +22838,8 @@
     {
       "index": 172,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -22851,10 +22851,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -22944,23 +22944,23 @@
     {
       "index": 175,
       "hanzi": "一会",
-      "pinyin": "yì huǐ",
-      "pinyin_base": "yī huǐ",
+      "pinyin": "yí huì",
+      "pinyin_base": "yī huì",
       "chars": [
         {
           "char": "一",
-          "pinyin": "yì",
+          "pinyin": "yí",
           "pinyin_base": "yī",
-          "tone": 4,
+          "tone": 2,
           "tone_base": 1,
-          "sandhi_rule": "yi_before_tone123"
+          "sandhi_rule": "yi_before_tone4"
         },
         {
           "char": "会",
-          "pinyin": "huǐ",
-          "pinyin_base": "huǐ",
-          "tone": 3,
-          "tone_base": 3,
+          "pinyin": "huì",
+          "pinyin_base": "huì",
+          "tone": 4,
+          "tone_base": 4,
           "sandhi_rule": null
         }
       ],
@@ -23275,31 +23275,31 @@
     {
       "index": 185,
       "hanzi": "一会儿",
-      "pinyin": "yì huǐ ēr",
-      "pinyin_base": "yī huǐ ēr",
+      "pinyin": "yí huì er",
+      "pinyin_base": "yī huì er",
       "chars": [
         {
           "char": "一",
-          "pinyin": "yì",
+          "pinyin": "yí",
           "pinyin_base": "yī",
-          "tone": 4,
+          "tone": 2,
           "tone_base": 1,
-          "sandhi_rule": "yi_before_tone123"
+          "sandhi_rule": "yi_before_tone4"
         },
         {
           "char": "会",
-          "pinyin": "huǐ",
-          "pinyin_base": "huǐ",
-          "tone": 3,
-          "tone_base": 3,
+          "pinyin": "huì",
+          "pinyin_base": "huì",
+          "tone": 4,
+          "tone_base": 4,
           "sandhi_rule": null
         },
         {
           "char": "儿",
-          "pinyin": "ēr",
-          "pinyin_base": "ēr",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "er",
+          "pinyin_base": "er",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -24098,15 +24098,15 @@
     {
       "index": 211,
       "hanzi": "微",
-      "pinyin": "wéi",
-      "pinyin_base": "wéi",
+      "pinyin": "wēi",
+      "pinyin_base": "wēi",
       "chars": [
         {
           "char": "微",
-          "pinyin": "wéi",
-          "pinyin_base": "wéi",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "wēi",
+          "pinyin_base": "wēi",
+          "tone": 1,
+          "tone_base": 1,
           "sandhi_rule": null
         }
       ],
@@ -24166,15 +24166,15 @@
     {
       "index": 213,
       "hanzi": "微信",
-      "pinyin": "wéi xìn",
-      "pinyin_base": "wéi xìn",
+      "pinyin": "wēi xìn",
+      "pinyin_base": "wēi xìn",
       "chars": [
         {
           "char": "微",
-          "pinyin": "wéi",
-          "pinyin_base": "wéi",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "wēi",
+          "pinyin_base": "wēi",
+          "tone": 1,
+          "tone_base": 1,
           "sandhi_rule": null
         },
         {
@@ -24264,31 +24264,31 @@
     {
       "index": 216,
       "hanzi": "一会儿",
-      "pinyin": "yì huǐ ēr",
-      "pinyin_base": "yī huǐ ēr",
+      "pinyin": "yí huì er",
+      "pinyin_base": "yī huì er",
       "chars": [
         {
           "char": "一",
-          "pinyin": "yì",
+          "pinyin": "yí",
           "pinyin_base": "yī",
-          "tone": 4,
+          "tone": 2,
           "tone_base": 1,
-          "sandhi_rule": "yi_before_tone123"
+          "sandhi_rule": "yi_before_tone4"
         },
         {
           "char": "会",
-          "pinyin": "huǐ",
-          "pinyin_base": "huǐ",
-          "tone": 3,
-          "tone_base": 3,
+          "pinyin": "huì",
+          "pinyin_base": "huì",
+          "tone": 4,
+          "tone_base": 4,
           "sandhi_rule": null
         },
         {
           "char": "儿",
-          "pinyin": "ēr",
-          "pinyin_base": "ēr",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "er",
+          "pinyin_base": "er",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -24535,8 +24535,8 @@
     {
       "index": 224,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -24548,10 +24548,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -24955,8 +24955,8 @@
     {
       "index": 237,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -24968,10 +24968,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -25142,8 +25142,8 @@
     {
       "index": 243,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -25155,10 +25155,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -26383,8 +26383,8 @@
     {
       "index": 280,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -26396,10 +26396,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -26888,15 +26888,15 @@
     {
       "index": 295,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -27316,8 +27316,8 @@
     {
       "index": 308,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -27329,10 +27329,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -27768,8 +27768,8 @@
     {
       "index": 321,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -27781,10 +27781,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -28205,8 +28205,8 @@
     {
       "index": 334,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -28218,10 +28218,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -29753,15 +29753,15 @@
     {
       "index": 378,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -30633,15 +30633,15 @@
     {
       "index": 404,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -31709,8 +31709,8 @@
     {
       "index": 435,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -31722,10 +31722,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -31853,8 +31853,8 @@
     {
       "index": 439,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -31866,10 +31866,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -32378,8 +32378,8 @@
     {
       "index": 455,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -32391,10 +32391,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -32467,8 +32467,8 @@
     {
       "index": 458,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -32480,10 +32480,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -32556,8 +32556,8 @@
     {
       "index": 461,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -32569,10 +32569,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -33114,8 +33114,8 @@
     {
       "index": 477,
       "hanzi": "骆驼",
-      "pinyin": "luò tuó",
-      "pinyin_base": "luò tuó",
+      "pinyin": "luò tuo",
+      "pinyin_base": "luò tuo",
       "chars": [
         {
           "char": "骆",
@@ -33127,10 +33127,10 @@
         },
         {
           "char": "驼",
-          "pinyin": "tuó",
-          "pinyin_base": "tuó",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "tuo",
+          "pinyin_base": "tuo",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],

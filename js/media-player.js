@@ -459,6 +459,8 @@
     let abLoop = { a: null, b: null, active: false };
     let filterLowOnly = false;
     let rafId = 0;
+    let gapNext = -1;           // đang ở đoạn không có lời: câu sắp tới
+    let seekTo = null, seekAt = 0;
     let userScrolledTranscript = false;
     let scrollTimer = 0;
 
@@ -593,7 +595,8 @@
     function renderActiveSubtitle(seg) {
       const p = getPrefs();
       if (!seg) {
-        subBox.innerHTML = `<div class="mp-sub-empty">…</div>`;
+        const nx = segs[gapNext];
+        subBox.innerHTML = `<div class="mp-sub-empty">${nx ? `Câu tiếp theo: <span class="zh" lang="zh-CN">${esc(nx.zh)}</span>` : "Hết lời"}</div>`;
         return;
       }
       const wordsHtml = (seg.words || []).map((w) => renderWordHtml(w, p.useSandhi)).join("");
@@ -630,17 +633,24 @@
     }
 
     function findSegmentAt(t) {
-      for (let i = 0; i < segs.length; i++) {
-        if (t >= segs[i].start - 0.05 && t <= segs[i].end + 0.08) return i;
-      }
-      return -1;
+      const i = nextSegAfter(t + 0.05) - 1, s = segs[i], nx = segs[i + 1];
+      if (!s) return -1;
+      const hold = nx && nx.start - s.end < 1.5 ? nx.start : s.end + 0.08;   // nghỉ lấy hơi: giữ câu vừa hát
+      return t <= Math.max(hold, s.end + 0.08) ? i : -1;
+    }
+    // câu đầu tiên bắt đầu sau thời điểm t; segs.length nếu đã qua câu cuối
+    function nextSegAfter(t) {
+      const i = segs.findIndex((s) => s.start > t);
+      return i < 0 ? segs.length : i;
     }
 
     function highlightTranscriptCue(segIdx) {
       trList.querySelectorAll(".mp-cue").forEach((el) => {
         const on = +el.dataset.seg === segIdx;
         el.classList.toggle("active", on);
-        if (on && !userScrolledTranscript) el.scrollIntoView({ block: "nearest", behavior: "smooth" });
+        if (!on || userScrolledTranscript) return;
+        const r = el.getBoundingClientRect(), l = trList.getBoundingClientRect();   // chỉ cuộn khung lời, không kéo cả trang
+        if (r.top < l.top || r.bottom > l.bottom) trList.scrollBy({ top: r.top - l.top - l.height / 3, behavior: "smooth" });
       });
     }
 
@@ -667,27 +677,43 @@
       renderActiveSubtitle(seg);
       highlightTranscriptCue(clamped);
       if (manual) return;   // mốc giả: không tua video
-      ctrl.seek(seg.start + 0.01);
+      seekHold(seg.start + 0.01);
       if (autoPlay) ctrl.play();
+    }
+
+    // tua rồi giữ câu đang hiện cho tới khi trình phát tới đúng chỗ
+    function seekHold(t) {
+      seekTo = t; seekAt = Date.now();
+      ctrl.seek(t);
     }
 
     function tick() {
       if (!container.isConnected) { cancelAnimationFrame(rafId); ctrl.destroy(); return; }
       const t = ctrl.getTime();
 
+      // YouTube còn trả thời điểm cũ cho tới khi tua xong: giữ câu vừa chọn, không nháy về câu trước
+      if (seekTo != null) {
+        if (ctrl.isPaused()) seekAt = Date.now();   // trình phát còn đang tải: chưa tính giờ chờ
+        if (Math.abs(t - seekTo) > 0.6 && Date.now() - seekAt < 2500) { rafId = requestAnimationFrame(tick); return; }
+        seekTo = null;
+      }
+
       if (manual) { /* mốc thời gian không đúng: không lặp theo câu */ }
       else if (abLoop.active && abLoop.a != null && abLoop.b != null && !ctrl.isPaused()) {
-        if (t >= abLoop.b || t < abLoop.a - 0.15) ctrl.seek(abLoop.a);
+        if (t >= abLoop.b || t < abLoop.a - 0.15) seekHold(abLoop.a);
       } else if (loopSentence && activeSegIdx >= 0 && !ctrl.isPaused()) {
         const curSeg = segs[activeSegIdx];
-        if (curSeg && t >= curSeg.end + 0.04) ctrl.seek(curSeg.start + 0.01);
+        if (curSeg && t >= curSeg.end + 0.04) seekHold(curSeg.start + 0.01);
       }
+      if (seekTo != null) { rafId = requestAnimationFrame(tick); return; }
 
       let idx = manual ? activeSegIdx : findSegmentAt(t);
       if (idx < 0 && segs.length && (manual || (ctrl.isPaused() && t < 0.05))) idx = 0;
 
-      if (idx !== activeSegIdx) {
+      const gap = idx < 0 ? nextSegAfter(t) : -1;
+      if (idx !== activeSegIdx || gap !== gapNext) {
         activeSegIdx = idx;
+        gapNext = gap;
         activeWordIdx = -1;
         renderActiveSubtitle(idx >= 0 ? segs[idx] : null);
         highlightTranscriptCue(idx);
@@ -723,20 +749,21 @@
       closePopover();
       jumpToSegment(+cue.dataset.seg, !manual);
     });
-    trList.addEventListener("scroll", () => {
+    // chỉ tính lần cuộn của người dùng; nghe "scroll" thì lần tự cuộn theo lời cũng bị tính
+    ["wheel", "touchmove", "pointerdown"].forEach((ev) => trList.addEventListener(ev, () => {
       userScrolledTranscript = true;
       clearTimeout(scrollTimer);
       scrollTimer = setTimeout(() => { userScrolledTranscript = false; }, 3500);
-    }, { passive: true });
+    }, { passive: true }));
 
     playBtn.onclick = () => { if (ctrl.isPaused()) ctrl.play(); else ctrl.pause(); };
 
     container.querySelector("#mp-prev").onclick = () => {
-      const cur = activeSegIdx >= 0 ? activeSegIdx : 0;
+      const cur = activeSegIdx >= 0 ? activeSegIdx : gapNext;
       jumpToSegment(Math.max(0, cur - 1), !manual);
     };
     container.querySelector("#mp-next").onclick = () => {
-      const cur = activeSegIdx >= 0 ? activeSegIdx : -1;
+      const cur = activeSegIdx >= 0 ? activeSegIdx : gapNext - 1;
       jumpToSegment(Math.min(segs.length - 1, cur + 1), !manual);
     };
 

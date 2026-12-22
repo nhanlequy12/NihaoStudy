@@ -10,24 +10,28 @@
     "source_type": "official_embed",
     "source_name": "YouTube · BRSR Music (Lời: Public Domain)",
     "author": "Dân ca cổ truyền Trung Quốc (Public Domain)",
-    "license": "YouTube Official IFrame Embed · Lời bài hát/thơ thuộc Public Domain",
+    "license": "YouTube Official IFrame Embed · Dân ca Giang Tô cổ truyền, thuộc phạm vi công cộng",
     "source_url": "https://www.youtube.com/watch?v=ItPX_lJjyPE",
     "permission_proof": "",
     "embed_platform": "youtube",
     "embed_id": "ItPX_lJjyPE",
-    "thumbnail_url": "https://i.ytimg.com/vi/ItPX_lJjyPE/hqdefault.jpg"
+    "thumbnail_url": "https://i.ytimg.com/vi/ItPX_lJjyPE/hqdefault.jpg",
+    "public_thumbnail_url": ""
   },
   "media_url": "",
+  "public_media_url": "",
   "media_filename": "",
-  "duration": 49.5,
-  "asr_engine": "public_domain_lyrics",
+  "image_width": 0,
+  "image_height": 0,
+  "duration": 136.0,
+  "asr_engine": "video-captions",
   "translation_engine": "nihao-authored",
   "subtitle_mode": "full",
-  "created_at": "2026-12-18T06:51:09+00:00",
-  "updated_at": "2026-12-18T07:29:59+00:00",
+  "created_at": "2026-12-22T03:15:40+00:00",
+  "updated_at": "2026-12-22T03:27:20+00:00",
   "stats": {
-    "total_words": 30,
-    "total_segments": 7,
+    "total_words": 60,
+    "total_segments": 14,
     "low_confidence_words": 0,
     "low_confidence_segments": 0,
     "pinyin_engine": "pypinyin+g2pW",
@@ -35,21 +39,21 @@
       "estimated_level": 4,
       "coverage": 0.667,
       "distribution": {
-        "1": 7,
-        "2": 1,
-        "3": 3,
-        "4": 6,
-        "5": 1,
-        "6": 1,
-        "7": 1
+        "1": 14,
+        "2": 2,
+        "3": 6,
+        "4": 12,
+        "5": 2,
+        "6": 2,
+        "7": 2
       }
     }
   },
   "segments": [
     {
       "id": 0,
-      "start": 6.0,
-      "end": 12.0,
+      "start": 21.8,
+      "end": 27.6,
       "zh": "好一朵美丽的茉莉花，",
       "pinyin": "hǎo yì duó měi lì de mò lì huā",
       "pinyin_base": "hǎo yī duǒ měi lì de mò lì huā",
@@ -57,6 +61,7 @@
       "confidence": 1.0,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 0,
@@ -89,8 +94,8 @@
               "sandhi_rule": "tone3_pair"
             }
           ],
-          "start": 6.0,
-          "end": 7.8,
+          "start": 21.8,
+          "end": 23.54,
           "segment_id": 0,
           "sentence_zh": "好一朵美丽的茉莉花，",
           "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
@@ -127,8 +132,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 7.8,
-          "end": 9.0,
+          "start": 23.54,
+          "end": 24.7,
           "segment_id": 0,
           "sentence_zh": "好一朵美丽的茉莉花，",
           "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
@@ -157,8 +162,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 9.0,
-          "end": 9.6,
+          "start": 24.7,
+          "end": 25.28,
           "segment_id": 0,
           "sentence_zh": "好一朵美丽的茉莉花，",
           "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
@@ -203,8 +208,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 9.6,
-          "end": 11.4,
+          "start": 25.28,
+          "end": 27.02,
           "segment_id": 0,
           "sentence_zh": "好一朵美丽的茉莉花，",
           "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
@@ -224,8 +229,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 11.4,
-          "end": 12.0,
+          "start": 27.02,
+          "end": 27.6,
           "segment_id": 0,
           "sentence_zh": "好一朵美丽的茉莉花，",
           "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
@@ -243,15 +248,16 @@
     },
     {
       "id": 1,
-      "start": 12.2,
-      "end": 18.0,
-      "zh": "好一朵美丽的茉莉花。",
+      "start": 27.7,
+      "end": 33.5,
+      "zh": "好一朵美丽的茉莉花，",
       "pinyin": "hǎo yì duó měi lì de mò lì huā",
       "pinyin_base": "hǎo yī duǒ měi lì de mò lì huā",
-      "vi": "Ôi một đóa hoa nhài thật xinh đẹp.",
+      "vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
       "confidence": 1.0,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 5,
@@ -284,11 +290,11 @@
               "sandhi_rule": "tone3_pair"
             }
           ],
-          "start": 12.2,
-          "end": 13.94,
+          "start": 27.7,
+          "end": 29.44,
           "segment_id": 1,
-          "sentence_zh": "好一朵美丽的茉莉花。",
-          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp.",
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
           "is_punct": false,
           "confidence": 1.0,
           "low_confidence": false,
@@ -322,11 +328,11 @@
               "sandhi_rule": null
             }
           ],
-          "start": 13.94,
-          "end": 15.1,
+          "start": 29.44,
+          "end": 30.6,
           "segment_id": 1,
-          "sentence_zh": "好一朵美丽的茉莉花。",
-          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp.",
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
           "is_punct": false,
           "confidence": 1.0,
           "low_confidence": false,
@@ -352,11 +358,11 @@
               "sandhi_rule": null
             }
           ],
-          "start": 15.1,
-          "end": 15.68,
+          "start": 30.6,
+          "end": 31.18,
           "segment_id": 1,
-          "sentence_zh": "好一朵美丽的茉莉花。",
-          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp.",
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
           "is_punct": false,
           "confidence": 1.0,
           "low_confidence": false,
@@ -398,11 +404,11 @@
               "sandhi_rule": null
             }
           ],
-          "start": 15.68,
-          "end": 17.42,
+          "start": 31.18,
+          "end": 32.92,
           "segment_id": 1,
-          "sentence_zh": "好一朵美丽的茉莉花。",
-          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp.",
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
           "is_punct": false,
           "confidence": 1.0,
           "low_confidence": false,
@@ -415,15 +421,15 @@
         },
         {
           "index": 9,
-          "hanzi": "。",
+          "hanzi": "，",
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 17.42,
-          "end": 18.0,
+          "start": 32.92,
+          "end": 33.5,
           "segment_id": 1,
-          "sentence_zh": "好一朵美丽的茉莉花。",
-          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp.",
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
           "is_punct": true,
           "confidence": 1.0,
           "low_confidence": false,
@@ -438,8 +444,8 @@
     },
     {
       "id": 2,
-      "start": 18.2,
-      "end": 24.5,
+      "start": 34.0,
+      "end": 39.6,
       "zh": "芬芳美丽满枝桠，",
       "pinyin": "fēn fāng měi lì mǎn zhī yā",
       "pinyin_base": "fēn fāng měi lì mǎn zhī yā",
@@ -447,6 +453,7 @@
       "confidence": 1.0,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 10,
@@ -471,8 +478,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 18.2,
-          "end": 19.775,
+          "start": 34.0,
+          "end": 35.4,
           "segment_id": 2,
           "sentence_zh": "芬芳美丽满枝桠，",
           "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
@@ -509,8 +516,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 19.775,
-          "end": 21.35,
+          "start": 35.4,
+          "end": 36.8,
           "segment_id": 2,
           "sentence_zh": "芬芳美丽满枝桠，",
           "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
@@ -539,8 +546,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 21.35,
-          "end": 22.137,
+          "start": 36.8,
+          "end": 37.5,
           "segment_id": 2,
           "sentence_zh": "芬芳美丽满枝桠，",
           "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
@@ -577,8 +584,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 22.137,
-          "end": 23.712,
+          "start": 37.5,
+          "end": 38.9,
           "segment_id": 2,
           "sentence_zh": "芬芳美丽满枝桠，",
           "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
@@ -598,8 +605,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 23.712,
-          "end": 24.5,
+          "start": 38.9,
+          "end": 39.6,
           "segment_id": 2,
           "sentence_zh": "芬芳美丽满枝桠，",
           "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
@@ -617,8 +624,8 @@
     },
     {
       "id": 3,
-      "start": 24.7,
-      "end": 30.5,
+      "start": 40.0,
+      "end": 44.4,
       "zh": "又香又白人人夸。",
       "pinyin": "yòu xiāng yòu bái rén rén kuā",
       "pinyin_base": "yòu xiāng yòu bái rén rén kuā",
@@ -626,6 +633,7 @@
       "confidence": 1.0,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 15,
@@ -642,8 +650,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 24.7,
-          "end": 25.425,
+          "start": 40.0,
+          "end": 40.55,
           "segment_id": 3,
           "sentence_zh": "又香又白人人夸。",
           "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -672,8 +680,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 25.425,
-          "end": 26.15,
+          "start": 40.55,
+          "end": 41.1,
           "segment_id": 3,
           "sentence_zh": "又香又白人人夸。",
           "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -702,8 +710,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 26.15,
-          "end": 26.875,
+          "start": 41.1,
+          "end": 41.65,
           "segment_id": 3,
           "sentence_zh": "又香又白人人夸。",
           "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -740,8 +748,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 26.875,
-          "end": 28.325,
+          "start": 41.65,
+          "end": 42.75,
           "segment_id": 3,
           "sentence_zh": "又香又白人人夸。",
           "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -770,8 +778,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 28.325,
-          "end": 29.05,
+          "start": 42.75,
+          "end": 43.3,
           "segment_id": 3,
           "sentence_zh": "又香又白人人夸。",
           "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -800,8 +808,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 29.05,
-          "end": 29.775,
+          "start": 43.3,
+          "end": 43.85,
           "segment_id": 3,
           "sentence_zh": "又香又白人人夸。",
           "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -821,8 +829,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 29.775,
-          "end": 30.5,
+          "start": 43.85,
+          "end": 44.4,
           "segment_id": 3,
           "sentence_zh": "又香又白人人夸。",
           "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -840,8 +848,8 @@
     },
     {
       "id": 4,
-      "start": 31.0,
-      "end": 37.0,
+      "start": 45.0,
+      "end": 50.4,
       "zh": "让我来将你摘下，",
       "pinyin": "ràng wǒ lái jiāng nǐ zhāi xià",
       "pinyin_base": "ràng wǒ lái jiāng nǐ zhāi xià",
@@ -849,6 +857,7 @@
       "confidence": 1.0,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 22,
@@ -865,8 +874,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 31.0,
-          "end": 31.75,
+          "start": 45.0,
+          "end": 45.675,
           "segment_id": 4,
           "sentence_zh": "让我来将你摘下，",
           "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -895,8 +904,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 31.75,
-          "end": 32.5,
+          "start": 45.675,
+          "end": 46.35,
           "segment_id": 4,
           "sentence_zh": "让我来将你摘下，",
           "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -925,8 +934,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 32.5,
-          "end": 33.25,
+          "start": 46.35,
+          "end": 47.025,
           "segment_id": 4,
           "sentence_zh": "让我来将你摘下，",
           "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -955,8 +964,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 33.25,
-          "end": 34.0,
+          "start": 47.025,
+          "end": 47.7,
           "segment_id": 4,
           "sentence_zh": "让我来将你摘下，",
           "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -985,8 +994,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 34.0,
-          "end": 34.75,
+          "start": 47.7,
+          "end": 48.375,
           "segment_id": 4,
           "sentence_zh": "让我来将你摘下，",
           "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -1023,8 +1032,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 34.75,
-          "end": 36.25,
+          "start": 48.375,
+          "end": 49.725,
           "segment_id": 4,
           "sentence_zh": "让我来将你摘下，",
           "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -1044,8 +1053,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 36.25,
-          "end": 37.0,
+          "start": 49.725,
+          "end": 50.4,
           "segment_id": 4,
           "sentence_zh": "让我来将你摘下，",
           "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -1063,8 +1072,8 @@
     },
     {
       "id": 5,
-      "start": 37.2,
-      "end": 43.0,
+      "start": 51.0,
+      "end": 54.8,
       "zh": "送给别人家。",
       "pinyin": "sòng gěi bié rén jiā",
       "pinyin_base": "sòng gěi bié rén jiā",
@@ -1072,6 +1081,7 @@
       "confidence": 1.0,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 29,
@@ -1096,8 +1106,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 37.2,
-          "end": 39.133,
+          "start": 51.0,
+          "end": 52.267,
           "segment_id": 5,
           "sentence_zh": "送给别人家。",
           "sentence_vi": "Đem tặng cho nhà người khác.",
@@ -1134,8 +1144,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 39.133,
-          "end": 41.067,
+          "start": 52.267,
+          "end": 53.533,
           "segment_id": 5,
           "sentence_zh": "送给别人家。",
           "sentence_vi": "Đem tặng cho nhà người khác.",
@@ -1164,8 +1174,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 41.067,
-          "end": 42.033,
+          "start": 53.533,
+          "end": 54.167,
           "segment_id": 5,
           "sentence_zh": "送给别人家。",
           "sentence_vi": "Đem tặng cho nhà người khác.",
@@ -1185,8 +1195,8 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 42.033,
-          "end": 43.0,
+          "start": 54.167,
+          "end": 54.8,
           "segment_id": 5,
           "sentence_zh": "送给别人家。",
           "sentence_vi": "Đem tặng cho nhà người khác.",
@@ -1204,8 +1214,8 @@
     },
     {
       "id": 6,
-      "start": 43.5,
-      "end": 49.5,
+      "start": 55.2,
+      "end": 65.0,
       "zh": "茉莉花呀茉莉花。",
       "pinyin": "mò lì huā ya mò lì huā",
       "pinyin_base": "mò lì huā ya mò lì huā",
@@ -1213,6 +1223,7 @@
       "confidence": 1.0,
       "low_confidence": false,
       "confidence_reasons": [],
+      "bbox": null,
       "words": [
         {
           "index": 33,
@@ -1245,8 +1256,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 43.5,
-          "end": 45.75,
+          "start": 55.2,
+          "end": 58.875,
           "segment_id": 6,
           "sentence_zh": "茉莉花呀茉莉花。",
           "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
@@ -1275,8 +1286,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 45.75,
-          "end": 46.5,
+          "start": 58.875,
+          "end": 60.1,
           "segment_id": 6,
           "sentence_zh": "茉莉花呀茉莉花。",
           "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
@@ -1321,8 +1332,8 @@
               "sandhi_rule": null
             }
           ],
-          "start": 46.5,
-          "end": 48.75,
+          "start": 60.1,
+          "end": 63.775,
           "segment_id": 6,
           "sentence_zh": "茉莉花呀茉莉花。",
           "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
@@ -1342,9 +1353,1329 @@
           "pinyin": "",
           "pinyin_base": "",
           "chars": [],
-          "start": 48.75,
-          "end": 49.5,
+          "start": 63.775,
+          "end": 65.0,
           "segment_id": 6,
+          "sentence_zh": "茉莉花呀茉莉花。",
+          "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 72.8,
+      "end": 78.6,
+      "zh": "好一朵美丽的茉莉花，",
+      "pinyin": "hǎo yì duó měi lì de mò lì huā",
+      "pinyin_base": "hǎo yī duǒ měi lì de mò lì huā",
+      "vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 37,
+          "hanzi": "好一朵",
+          "pinyin": "hǎo yì duó",
+          "pinyin_base": "hǎo yī duǒ",
+          "chars": [
+            {
+              "char": "好",
+              "pinyin": "hǎo",
+              "pinyin_base": "hǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "一",
+              "pinyin": "yì",
+              "pinyin_base": "yī",
+              "tone": 4,
+              "tone_base": 1,
+              "sandhi_rule": "yi_before_tone123"
+            },
+            {
+              "char": "朵",
+              "pinyin": "duó",
+              "pinyin_base": "duǒ",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
+            }
+          ],
+          "start": 72.8,
+          "end": 74.54,
+          "segment_id": 7,
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hảo nhất đóa",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 38,
+          "hanzi": "美丽",
+          "pinyin": "měi lì",
+          "pinyin_base": "měi lì",
+          "chars": [
+            {
+              "char": "美",
+              "pinyin": "měi",
+              "pinyin_base": "měi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "丽",
+              "pinyin": "lì",
+              "pinyin_base": "lì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 74.54,
+          "end": 75.7,
+          "segment_id": 7,
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mỹ lệ",
+          "meaning_vi": "xinh đẹp, đẹp",
+          "meaning_en": "beautiful",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 39,
+          "hanzi": "的",
+          "pinyin": "de",
+          "pinyin_base": "de",
+          "chars": [
+            {
+              "char": "的",
+              "pinyin": "de",
+              "pinyin_base": "de",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 75.7,
+          "end": 76.28,
+          "segment_id": 7,
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đích",
+          "meaning_vi": "của (trợ từ sở hữu)",
+          "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 40,
+          "hanzi": "茉莉花",
+          "pinyin": "mò lì huā",
+          "pinyin_base": "mò lì huā",
+          "chars": [
+            {
+              "char": "茉",
+              "pinyin": "mò",
+              "pinyin_base": "mò",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "莉",
+              "pinyin": "lì",
+              "pinyin_base": "lì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "花",
+              "pinyin": "huā",
+              "pinyin_base": "huā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 76.28,
+          "end": 78.02,
+          "segment_id": 7,
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mạt lị hoa",
+          "meaning_vi": "hoa nhài",
+          "meaning_en": "jasmine",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 41,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 78.02,
+          "end": 78.6,
+          "segment_id": 7,
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 78.7,
+      "end": 84.6,
+      "zh": "好一朵美丽的茉莉花，",
+      "pinyin": "hǎo yì duó měi lì de mò lì huā",
+      "pinyin_base": "hǎo yī duǒ měi lì de mò lì huā",
+      "vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 42,
+          "hanzi": "好一朵",
+          "pinyin": "hǎo yì duó",
+          "pinyin_base": "hǎo yī duǒ",
+          "chars": [
+            {
+              "char": "好",
+              "pinyin": "hǎo",
+              "pinyin_base": "hǎo",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "一",
+              "pinyin": "yì",
+              "pinyin_base": "yī",
+              "tone": 4,
+              "tone_base": 1,
+              "sandhi_rule": "yi_before_tone123"
+            },
+            {
+              "char": "朵",
+              "pinyin": "duó",
+              "pinyin_base": "duǒ",
+              "tone": 2,
+              "tone_base": 3,
+              "sandhi_rule": "tone3_pair"
+            }
+          ],
+          "start": 78.7,
+          "end": 80.47,
+          "segment_id": 8,
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hảo nhất đóa",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        },
+        {
+          "index": 43,
+          "hanzi": "美丽",
+          "pinyin": "měi lì",
+          "pinyin_base": "měi lì",
+          "chars": [
+            {
+              "char": "美",
+              "pinyin": "měi",
+              "pinyin_base": "měi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "丽",
+              "pinyin": "lì",
+              "pinyin_base": "lì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 80.47,
+          "end": 81.65,
+          "segment_id": 8,
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mỹ lệ",
+          "meaning_vi": "xinh đẹp, đẹp",
+          "meaning_en": "beautiful",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 44,
+          "hanzi": "的",
+          "pinyin": "de",
+          "pinyin_base": "de",
+          "chars": [
+            {
+              "char": "的",
+              "pinyin": "de",
+              "pinyin_base": "de",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 81.65,
+          "end": 82.24,
+          "segment_id": 8,
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "đích",
+          "meaning_vi": "của (trợ từ sở hữu)",
+          "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 45,
+          "hanzi": "茉莉花",
+          "pinyin": "mò lì huā",
+          "pinyin_base": "mò lì huā",
+          "chars": [
+            {
+              "char": "茉",
+              "pinyin": "mò",
+              "pinyin_base": "mò",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "莉",
+              "pinyin": "lì",
+              "pinyin_base": "lì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "花",
+              "pinyin": "huā",
+              "pinyin_base": "huā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 82.24,
+          "end": 84.01,
+          "segment_id": 8,
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mạt lị hoa",
+          "meaning_vi": "hoa nhài",
+          "meaning_en": "jasmine",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 46,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 84.01,
+          "end": 84.6,
+          "segment_id": 8,
+          "sentence_zh": "好一朵美丽的茉莉花，",
+          "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 85.0,
+      "end": 90.6,
+      "zh": "芬芳美丽满枝桠，",
+      "pinyin": "fēn fāng měi lì mǎn zhī yā",
+      "pinyin_base": "fēn fāng měi lì mǎn zhī yā",
+      "vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 47,
+          "hanzi": "芬芳",
+          "pinyin": "fēn fāng",
+          "pinyin_base": "fēn fāng",
+          "chars": [
+            {
+              "char": "芬",
+              "pinyin": "fēn",
+              "pinyin_base": "fēn",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "芳",
+              "pinyin": "fāng",
+              "pinyin_base": "fāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 85.0,
+          "end": 86.4,
+          "segment_id": 9,
+          "sentence_zh": "芬芳美丽满枝桠，",
+          "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "phân phương",
+          "meaning_vi": "nước hoa; thơm phức",
+          "meaning_en": "perfume; fragrant",
+          "hsk_level": 7,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 48,
+          "hanzi": "美丽",
+          "pinyin": "měi lì",
+          "pinyin_base": "měi lì",
+          "chars": [
+            {
+              "char": "美",
+              "pinyin": "měi",
+              "pinyin_base": "měi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            },
+            {
+              "char": "丽",
+              "pinyin": "lì",
+              "pinyin_base": "lì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 86.4,
+          "end": 87.8,
+          "segment_id": 9,
+          "sentence_zh": "芬芳美丽满枝桠，",
+          "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mỹ lệ",
+          "meaning_vi": "xinh đẹp, đẹp",
+          "meaning_en": "beautiful",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 49,
+          "hanzi": "满",
+          "pinyin": "mǎn",
+          "pinyin_base": "mǎn",
+          "chars": [
+            {
+              "char": "满",
+              "pinyin": "mǎn",
+              "pinyin_base": "mǎn",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 87.8,
+          "end": 88.5,
+          "segment_id": 9,
+          "sentence_zh": "芬芳美丽满枝桠，",
+          "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mãn",
+          "meaning_vi": "đầy",
+          "meaning_en": "to fill; full; filled; packed; fully; completely; quite; to reach the limit; to satisfy; satisfied; contented",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 50,
+          "hanzi": "枝桠",
+          "pinyin": "zhī yā",
+          "pinyin_base": "zhī yā",
+          "chars": [
+            {
+              "char": "枝",
+              "pinyin": "zhī",
+              "pinyin_base": "zhī",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "桠",
+              "pinyin": "yā",
+              "pinyin_base": "yā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 88.5,
+          "end": 89.9,
+          "segment_id": 9,
+          "sentence_zh": "芬芳美丽满枝桠，",
+          "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "chi ?",
+          "meaning_vi": "cành; nhánh",
+          "meaning_en": "branch; twig",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 51,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 89.9,
+          "end": 90.6,
+          "segment_id": 9,
+          "sentence_zh": "芬芳美丽满枝桠，",
+          "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 91.0,
+      "end": 96.0,
+      "zh": "又香又白人人夸。",
+      "pinyin": "yòu xiāng yòu bái rén rén kuā",
+      "pinyin_base": "yòu xiāng yòu bái rén rén kuā",
+      "vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 52,
+          "hanzi": "又",
+          "pinyin": "yòu",
+          "pinyin_base": "yòu",
+          "chars": [
+            {
+              "char": "又",
+              "pinyin": "yòu",
+              "pinyin_base": "yòu",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 91.0,
+          "end": 91.625,
+          "segment_id": 10,
+          "sentence_zh": "又香又白人人夸。",
+          "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hựu",
+          "meaning_vi": "lại, lại nữa",
+          "meaning_en": "(once) again; also; both... and...; and yet; (used for emphasis) anyway",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 53,
+          "hanzi": "香",
+          "pinyin": "xiāng",
+          "pinyin_base": "xiāng",
+          "chars": [
+            {
+              "char": "香",
+              "pinyin": "xiāng",
+              "pinyin_base": "xiāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 91.625,
+          "end": 92.25,
+          "segment_id": 10,
+          "sentence_zh": "又香又白人人夸。",
+          "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hương",
+          "meaning_vi": "thơm, ngon",
+          "meaning_en": "fragrant; sweet smelling; aromatic; savory or appetizing; (to eat) with relish; (of sleep) sound; perfume or spice; joss or incense stick; CL:根[gen1]",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 54,
+          "hanzi": "又",
+          "pinyin": "yòu",
+          "pinyin_base": "yòu",
+          "chars": [
+            {
+              "char": "又",
+              "pinyin": "yòu",
+              "pinyin_base": "yòu",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 92.25,
+          "end": 92.875,
+          "segment_id": 10,
+          "sentence_zh": "又香又白人人夸。",
+          "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "hựu",
+          "meaning_vi": "lại, lại nữa",
+          "meaning_en": "(once) again; also; both... and...; and yet; (used for emphasis) anyway",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 55,
+          "hanzi": "白人",
+          "pinyin": "bái rén",
+          "pinyin_base": "bái rén",
+          "chars": [
+            {
+              "char": "白",
+              "pinyin": "bái",
+              "pinyin_base": "bái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "人",
+              "pinyin": "rén",
+              "pinyin_base": "rén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 92.875,
+          "end": 94.125,
+          "segment_id": 10,
+          "sentence_zh": "又香又白人人夸。",
+          "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "bạch nhân",
+          "meaning_vi": "người đàn ông hoặc phụ nữ da trắng; người da trắng",
+          "meaning_en": "white man or woman; Caucasian",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 56,
+          "hanzi": "人",
+          "pinyin": "rén",
+          "pinyin_base": "rén",
+          "chars": [
+            {
+              "char": "人",
+              "pinyin": "rén",
+              "pinyin_base": "rén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 94.125,
+          "end": 94.75,
+          "segment_id": 10,
+          "sentence_zh": "又香又白人人夸。",
+          "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhân",
+          "meaning_vi": "người",
+          "meaning_en": "person; people; CL:個|个[ge4],位[wei4],名[ming2]",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 57,
+          "hanzi": "夸",
+          "pinyin": "kuā",
+          "pinyin_base": "kuā",
+          "chars": [
+            {
+              "char": "夸",
+              "pinyin": "kuā",
+              "pinyin_base": "kuā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 94.75,
+          "end": 95.375,
+          "segment_id": 10,
+          "sentence_zh": "又香又白人人夸。",
+          "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "khoa",
+          "meaning_vi": "khen; khoác lác",
+          "meaning_en": "used in transliteration",
+          "hsk_level": 6,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 58,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 95.375,
+          "end": 96.0,
+          "segment_id": 10,
+          "sentence_zh": "又香又白人人夸。",
+          "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 96.6,
+      "end": 102.2,
+      "zh": "让我来将你摘下，",
+      "pinyin": "ràng wǒ lái jiāng nǐ zhāi xià",
+      "pinyin_base": "ràng wǒ lái jiāng nǐ zhāi xià",
+      "vi": "Hãy để ta hái lấy đóa hoa này,",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 59,
+          "hanzi": "让",
+          "pinyin": "ràng",
+          "pinyin_base": "ràng",
+          "chars": [
+            {
+              "char": "让",
+              "pinyin": "ràng",
+              "pinyin_base": "ràng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 96.6,
+          "end": 97.3,
+          "segment_id": 11,
+          "sentence_zh": "让我来将你摘下，",
+          "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhượng",
+          "meaning_vi": "để cho, bảo (ai làm gì)",
+          "meaning_en": "to yield; to permit; to let sb do sth; to have sb do sth; to make sb (feel sad etc); by (indicates the agent in a passive clause, like 被[bei4])",
+          "hsk_level": 2,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 60,
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "chars": [
+            {
+              "char": "我",
+              "pinyin": "wǒ",
+              "pinyin_base": "wǒ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 97.3,
+          "end": 98.0,
+          "segment_id": 11,
+          "sentence_zh": "让我来将你摘下，",
+          "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "ngã",
+          "meaning_vi": "tôi, mình",
+          "meaning_en": "I; me; my",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 61,
+          "hanzi": "来",
+          "pinyin": "lái",
+          "pinyin_base": "lái",
+          "chars": [
+            {
+              "char": "来",
+              "pinyin": "lái",
+              "pinyin_base": "lái",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 98.0,
+          "end": 98.7,
+          "segment_id": 11,
+          "sentence_zh": "让我来将你摘下，",
+          "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "lai",
+          "meaning_vi": "đến, tới",
+          "meaning_en": "to come; (used as a substitute for a more specific verb); hither (directional complement for motion toward the speaker, as in 回來|回来[hui2 lai5]); ever since (as in 自古以來|自古以来[zi4 gu3 yi3 lai2]); for the past (amount of time); (prefix) the coming ...; the next ... (as in 來世|来世[lai2 shi4]); (between two verbs) in order to; (after a round number) approximately; (used after 得[de2] to indicate possibility, as in 談得來|谈得来[tan2 de5 lai2], or after 不[bu4] to indicate impossibility, as in 吃不來|吃不来[chi1 bu5 lai2])",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 62,
+          "hanzi": "将",
+          "pinyin": "jiāng",
+          "pinyin_base": "jiāng",
+          "chars": [
+            {
+              "char": "将",
+              "pinyin": "jiāng",
+              "pinyin_base": "jiāng",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 98.7,
+          "end": 99.4,
+          "segment_id": 11,
+          "sentence_zh": "让我来将你摘下，",
+          "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tương",
+          "meaning_vi": "sẽ (văn viết); đem, lấy (như 把)",
+          "meaning_en": "will; shall; to use; to take; to checkmate; just a short while ago; (introduces object of main verb, used in the same way as 把[ba3])",
+          "hsk_level": 4,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 63,
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "pinyin_base": "nǐ",
+          "chars": [
+            {
+              "char": "你",
+              "pinyin": "nǐ",
+              "pinyin_base": "nǐ",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 99.4,
+          "end": 100.1,
+          "segment_id": 11,
+          "sentence_zh": "让我来将你摘下，",
+          "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nhĩ",
+          "meaning_vi": "bạn, anh, chị (ngôi 2)",
+          "meaning_en": "you (informal, as opposed to courteous 您[nin2])",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 64,
+          "hanzi": "摘下",
+          "pinyin": "zhāi xià",
+          "pinyin_base": "zhāi xià",
+          "chars": [
+            {
+              "char": "摘",
+              "pinyin": "zhāi",
+              "pinyin_base": "zhāi",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            },
+            {
+              "char": "下",
+              "pinyin": "xià",
+              "pinyin_base": "xià",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 100.1,
+          "end": 101.5,
+          "segment_id": 11,
+          "sentence_zh": "让我来将你摘下，",
+          "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "trích hạ",
+          "meaning_vi": "tháo xuống; gỡ bỏ (mũ, cánh cửa,...); hái (quả từ trên cây,...); (thể thao) bắt lấy (bóng bật ra,...)",
+          "meaning_en": "to take off; to remove (one's hat, a door from its hinges etc); to pick (a piece of fruit from a tree etc); (sports) to pick off (a rebound etc)",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 65,
+          "hanzi": "，",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 101.5,
+          "end": 102.2,
+          "segment_id": 11,
+          "sentence_zh": "让我来将你摘下，",
+          "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 102.6,
+      "end": 107.1,
+      "zh": "送给别人家。",
+      "pinyin": "sòng gěi bié rén jiā",
+      "pinyin_base": "sòng gěi bié rén jiā",
+      "vi": "Đem tặng cho nhà người khác.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 66,
+          "hanzi": "送给",
+          "pinyin": "sòng gěi",
+          "pinyin_base": "sòng gěi",
+          "chars": [
+            {
+              "char": "送",
+              "pinyin": "sòng",
+              "pinyin_base": "sòng",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "给",
+              "pinyin": "gěi",
+              "pinyin_base": "gěi",
+              "tone": 3,
+              "tone_base": 3,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 102.6,
+          "end": 104.1,
+          "segment_id": 12,
+          "sentence_zh": "送给别人家。",
+          "sentence_vi": "Đem tặng cho nhà người khác.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "tống cấp",
+          "meaning_vi": "tặng cho, biếu",
+          "meaning_en": "to send; to give as a present",
+          "hsk_level": null,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 67,
+          "hanzi": "别人",
+          "pinyin": "bié rén",
+          "pinyin_base": "bié rén",
+          "chars": [
+            {
+              "char": "别",
+              "pinyin": "bié",
+              "pinyin_base": "bié",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            },
+            {
+              "char": "人",
+              "pinyin": "rén",
+              "pinyin_base": "rén",
+              "tone": 2,
+              "tone_base": 2,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 104.1,
+          "end": 105.6,
+          "segment_id": 12,
+          "sentence_zh": "送给别人家。",
+          "sentence_vi": "Đem tặng cho nhà người khác.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "biệt nhân",
+          "meaning_vi": "người khác",
+          "meaning_en": "other people; others; other person",
+          "hsk_level": 3,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 68,
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "pinyin_base": "jiā",
+          "chars": [
+            {
+              "char": "家",
+              "pinyin": "jiā",
+              "pinyin_base": "jiā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 105.6,
+          "end": 106.35,
+          "segment_id": 12,
+          "sentence_zh": "送给别人家。",
+          "sentence_vi": "Đem tặng cho nhà người khác.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "gia",
+          "meaning_vi": "nhà, gia đình",
+          "meaning_en": "used in 傢伙|家伙[jia1 huo5] and 傢俱|家俱[jia1 ju4]",
+          "hsk_level": 1,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 69,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 106.35,
+          "end": 107.1,
+          "segment_id": 12,
+          "sentence_zh": "送给别人家。",
+          "sentence_vi": "Đem tặng cho nhà người khác.",
+          "is_punct": true,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "",
+          "meaning_vi": "",
+          "meaning_en": "",
+          "hsk_level": null,
+          "dict_source": ""
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 107.6,
+      "end": 118.0,
+      "zh": "茉莉花呀茉莉花。",
+      "pinyin": "mò lì huā ya mò lì huā",
+      "pinyin_base": "mò lì huā ya mò lì huā",
+      "vi": "Hoa nhài ơi, hoa nhài ơi.",
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "bbox": null,
+      "words": [
+        {
+          "index": 70,
+          "hanzi": "茉莉花",
+          "pinyin": "mò lì huā",
+          "pinyin_base": "mò lì huā",
+          "chars": [
+            {
+              "char": "茉",
+              "pinyin": "mò",
+              "pinyin_base": "mò",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "莉",
+              "pinyin": "lì",
+              "pinyin_base": "lì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "花",
+              "pinyin": "huā",
+              "pinyin_base": "huā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 107.6,
+          "end": 111.5,
+          "segment_id": 13,
+          "sentence_zh": "茉莉花呀茉莉花。",
+          "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mạt lị hoa",
+          "meaning_vi": "hoa nhài",
+          "meaning_en": "jasmine",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 71,
+          "hanzi": "呀",
+          "pinyin": "ya",
+          "pinyin_base": "ya",
+          "chars": [
+            {
+              "char": "呀",
+              "pinyin": "ya",
+              "pinyin_base": "ya",
+              "tone": 5,
+              "tone_base": 5,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 111.5,
+          "end": 112.8,
+          "segment_id": 13,
+          "sentence_zh": "茉莉花呀茉莉花。",
+          "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "nha",
+          "meaning_vi": "nhé, à, đấy (trợ từ ngữ khí)",
+          "meaning_en": "ah (used to express surprise); (onom.) creaking",
+          "hsk_level": 5,
+          "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 72,
+          "hanzi": "茉莉花",
+          "pinyin": "mò lì huā",
+          "pinyin_base": "mò lì huā",
+          "chars": [
+            {
+              "char": "茉",
+              "pinyin": "mò",
+              "pinyin_base": "mò",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "莉",
+              "pinyin": "lì",
+              "pinyin_base": "lì",
+              "tone": 4,
+              "tone_base": 4,
+              "sandhi_rule": null
+            },
+            {
+              "char": "花",
+              "pinyin": "huā",
+              "pinyin_base": "huā",
+              "tone": 1,
+              "tone_base": 1,
+              "sandhi_rule": null
+            }
+          ],
+          "start": 112.8,
+          "end": 116.7,
+          "segment_id": 13,
+          "sentence_zh": "茉莉花呀茉莉花。",
+          "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
+          "is_punct": false,
+          "confidence": 1.0,
+          "low_confidence": false,
+          "confidence_reasons": [],
+          "han_viet": "mạt lị hoa",
+          "meaning_vi": "hoa nhài",
+          "meaning_en": "jasmine",
+          "hsk_level": null,
+          "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+        },
+        {
+          "index": 73,
+          "hanzi": "。",
+          "pinyin": "",
+          "pinyin_base": "",
+          "chars": [],
+          "start": 116.7,
+          "end": 118.0,
+          "segment_id": 13,
           "sentence_zh": "茉莉花呀茉莉花。",
           "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
           "is_punct": true,
@@ -1392,8 +2723,8 @@
           "sandhi_rule": "tone3_pair"
         }
       ],
-      "start": 6.0,
-      "end": 7.8,
+      "start": 21.8,
+      "end": 23.54,
       "segment_id": 0,
       "sentence_zh": "好一朵美丽的茉莉花，",
       "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
@@ -1430,8 +2761,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 7.8,
-      "end": 9.0,
+      "start": 23.54,
+      "end": 24.7,
       "segment_id": 0,
       "sentence_zh": "好一朵美丽的茉莉花，",
       "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
@@ -1460,8 +2791,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 9.0,
-      "end": 9.6,
+      "start": 24.7,
+      "end": 25.28,
       "segment_id": 0,
       "sentence_zh": "好一朵美丽的茉莉花，",
       "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
@@ -1506,8 +2837,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 9.6,
-      "end": 11.4,
+      "start": 25.28,
+      "end": 27.02,
       "segment_id": 0,
       "sentence_zh": "好一朵美丽的茉莉花，",
       "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
@@ -1527,8 +2858,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 11.4,
-      "end": 12.0,
+      "start": 27.02,
+      "end": 27.6,
       "segment_id": 0,
       "sentence_zh": "好一朵美丽的茉莉花，",
       "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
@@ -1573,11 +2904,11 @@
           "sandhi_rule": "tone3_pair"
         }
       ],
-      "start": 12.2,
-      "end": 13.94,
+      "start": 27.7,
+      "end": 29.44,
       "segment_id": 1,
-      "sentence_zh": "好一朵美丽的茉莉花。",
-      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp.",
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
       "is_punct": false,
       "confidence": 1.0,
       "low_confidence": false,
@@ -1611,11 +2942,11 @@
           "sandhi_rule": null
         }
       ],
-      "start": 13.94,
-      "end": 15.1,
+      "start": 29.44,
+      "end": 30.6,
       "segment_id": 1,
-      "sentence_zh": "好一朵美丽的茉莉花。",
-      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp.",
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
       "is_punct": false,
       "confidence": 1.0,
       "low_confidence": false,
@@ -1641,11 +2972,11 @@
           "sandhi_rule": null
         }
       ],
-      "start": 15.1,
-      "end": 15.68,
+      "start": 30.6,
+      "end": 31.18,
       "segment_id": 1,
-      "sentence_zh": "好一朵美丽的茉莉花。",
-      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp.",
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
       "is_punct": false,
       "confidence": 1.0,
       "low_confidence": false,
@@ -1687,11 +3018,11 @@
           "sandhi_rule": null
         }
       ],
-      "start": 15.68,
-      "end": 17.42,
+      "start": 31.18,
+      "end": 32.92,
       "segment_id": 1,
-      "sentence_zh": "好一朵美丽的茉莉花。",
-      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp.",
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
       "is_punct": false,
       "confidence": 1.0,
       "low_confidence": false,
@@ -1704,15 +3035,15 @@
     },
     {
       "index": 9,
-      "hanzi": "。",
+      "hanzi": "，",
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 17.42,
-      "end": 18.0,
+      "start": 32.92,
+      "end": 33.5,
       "segment_id": 1,
-      "sentence_zh": "好一朵美丽的茉莉花。",
-      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp.",
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
       "is_punct": true,
       "confidence": 1.0,
       "low_confidence": false,
@@ -1746,8 +3077,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 18.2,
-      "end": 19.775,
+      "start": 34.0,
+      "end": 35.4,
       "segment_id": 2,
       "sentence_zh": "芬芳美丽满枝桠，",
       "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
@@ -1784,8 +3115,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 19.775,
-      "end": 21.35,
+      "start": 35.4,
+      "end": 36.8,
       "segment_id": 2,
       "sentence_zh": "芬芳美丽满枝桠，",
       "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
@@ -1814,8 +3145,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 21.35,
-      "end": 22.137,
+      "start": 36.8,
+      "end": 37.5,
       "segment_id": 2,
       "sentence_zh": "芬芳美丽满枝桠，",
       "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
@@ -1852,8 +3183,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 22.137,
-      "end": 23.712,
+      "start": 37.5,
+      "end": 38.9,
       "segment_id": 2,
       "sentence_zh": "芬芳美丽满枝桠，",
       "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
@@ -1873,8 +3204,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 23.712,
-      "end": 24.5,
+      "start": 38.9,
+      "end": 39.6,
       "segment_id": 2,
       "sentence_zh": "芬芳美丽满枝桠，",
       "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
@@ -1903,8 +3234,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 24.7,
-      "end": 25.425,
+      "start": 40.0,
+      "end": 40.55,
       "segment_id": 3,
       "sentence_zh": "又香又白人人夸。",
       "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -1933,8 +3264,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 25.425,
-      "end": 26.15,
+      "start": 40.55,
+      "end": 41.1,
       "segment_id": 3,
       "sentence_zh": "又香又白人人夸。",
       "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -1963,8 +3294,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 26.15,
-      "end": 26.875,
+      "start": 41.1,
+      "end": 41.65,
       "segment_id": 3,
       "sentence_zh": "又香又白人人夸。",
       "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -2001,8 +3332,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 26.875,
-      "end": 28.325,
+      "start": 41.65,
+      "end": 42.75,
       "segment_id": 3,
       "sentence_zh": "又香又白人人夸。",
       "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -2031,8 +3362,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 28.325,
-      "end": 29.05,
+      "start": 42.75,
+      "end": 43.3,
       "segment_id": 3,
       "sentence_zh": "又香又白人人夸。",
       "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -2061,8 +3392,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 29.05,
-      "end": 29.775,
+      "start": 43.3,
+      "end": 43.85,
       "segment_id": 3,
       "sentence_zh": "又香又白人人夸。",
       "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -2082,8 +3413,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 29.775,
-      "end": 30.5,
+      "start": 43.85,
+      "end": 44.4,
       "segment_id": 3,
       "sentence_zh": "又香又白人人夸。",
       "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
@@ -2112,8 +3443,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 31.0,
-      "end": 31.75,
+      "start": 45.0,
+      "end": 45.675,
       "segment_id": 4,
       "sentence_zh": "让我来将你摘下，",
       "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -2142,8 +3473,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 31.75,
-      "end": 32.5,
+      "start": 45.675,
+      "end": 46.35,
       "segment_id": 4,
       "sentence_zh": "让我来将你摘下，",
       "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -2172,8 +3503,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 32.5,
-      "end": 33.25,
+      "start": 46.35,
+      "end": 47.025,
       "segment_id": 4,
       "sentence_zh": "让我来将你摘下，",
       "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -2202,8 +3533,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 33.25,
-      "end": 34.0,
+      "start": 47.025,
+      "end": 47.7,
       "segment_id": 4,
       "sentence_zh": "让我来将你摘下，",
       "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -2232,8 +3563,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 34.0,
-      "end": 34.75,
+      "start": 47.7,
+      "end": 48.375,
       "segment_id": 4,
       "sentence_zh": "让我来将你摘下，",
       "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -2270,8 +3601,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 34.75,
-      "end": 36.25,
+      "start": 48.375,
+      "end": 49.725,
       "segment_id": 4,
       "sentence_zh": "让我来将你摘下，",
       "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -2291,8 +3622,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 36.25,
-      "end": 37.0,
+      "start": 49.725,
+      "end": 50.4,
       "segment_id": 4,
       "sentence_zh": "让我来将你摘下，",
       "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
@@ -2329,8 +3660,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 37.2,
-      "end": 39.133,
+      "start": 51.0,
+      "end": 52.267,
       "segment_id": 5,
       "sentence_zh": "送给别人家。",
       "sentence_vi": "Đem tặng cho nhà người khác.",
@@ -2367,8 +3698,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 39.133,
-      "end": 41.067,
+      "start": 52.267,
+      "end": 53.533,
       "segment_id": 5,
       "sentence_zh": "送给别人家。",
       "sentence_vi": "Đem tặng cho nhà người khác.",
@@ -2397,8 +3728,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 41.067,
-      "end": 42.033,
+      "start": 53.533,
+      "end": 54.167,
       "segment_id": 5,
       "sentence_zh": "送给别人家。",
       "sentence_vi": "Đem tặng cho nhà người khác.",
@@ -2418,8 +3749,8 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 42.033,
-      "end": 43.0,
+      "start": 54.167,
+      "end": 54.8,
       "segment_id": 5,
       "sentence_zh": "送给别人家。",
       "sentence_vi": "Đem tặng cho nhà người khác.",
@@ -2464,8 +3795,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 43.5,
-      "end": 45.75,
+      "start": 55.2,
+      "end": 58.875,
       "segment_id": 6,
       "sentence_zh": "茉莉花呀茉莉花。",
       "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
@@ -2494,8 +3825,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 45.75,
-      "end": 46.5,
+      "start": 58.875,
+      "end": 60.1,
       "segment_id": 6,
       "sentence_zh": "茉莉花呀茉莉花。",
       "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
@@ -2540,8 +3871,8 @@
           "sandhi_rule": null
         }
       ],
-      "start": 46.5,
-      "end": 48.75,
+      "start": 60.1,
+      "end": 63.775,
       "segment_id": 6,
       "sentence_zh": "茉莉花呀茉莉花。",
       "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
@@ -2561,9 +3892,1224 @@
       "pinyin": "",
       "pinyin_base": "",
       "chars": [],
-      "start": 48.75,
-      "end": 49.5,
+      "start": 63.775,
+      "end": 65.0,
       "segment_id": 6,
+      "sentence_zh": "茉莉花呀茉莉花。",
+      "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 37,
+      "hanzi": "好一朵",
+      "pinyin": "hǎo yì duó",
+      "pinyin_base": "hǎo yī duǒ",
+      "chars": [
+        {
+          "char": "好",
+          "pinyin": "hǎo",
+          "pinyin_base": "hǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "一",
+          "pinyin": "yì",
+          "pinyin_base": "yī",
+          "tone": 4,
+          "tone_base": 1,
+          "sandhi_rule": "yi_before_tone123"
+        },
+        {
+          "char": "朵",
+          "pinyin": "duó",
+          "pinyin_base": "duǒ",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
+        }
+      ],
+      "start": 72.8,
+      "end": 74.54,
+      "segment_id": 7,
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hảo nhất đóa",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 38,
+      "hanzi": "美丽",
+      "pinyin": "měi lì",
+      "pinyin_base": "měi lì",
+      "chars": [
+        {
+          "char": "美",
+          "pinyin": "měi",
+          "pinyin_base": "měi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "丽",
+          "pinyin": "lì",
+          "pinyin_base": "lì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 74.54,
+      "end": 75.7,
+      "segment_id": 7,
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mỹ lệ",
+      "meaning_vi": "xinh đẹp, đẹp",
+      "meaning_en": "beautiful",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 39,
+      "hanzi": "的",
+      "pinyin": "de",
+      "pinyin_base": "de",
+      "chars": [
+        {
+          "char": "的",
+          "pinyin": "de",
+          "pinyin_base": "de",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 75.7,
+      "end": 76.28,
+      "segment_id": 7,
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đích",
+      "meaning_vi": "của (trợ từ sở hữu)",
+      "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 40,
+      "hanzi": "茉莉花",
+      "pinyin": "mò lì huā",
+      "pinyin_base": "mò lì huā",
+      "chars": [
+        {
+          "char": "茉",
+          "pinyin": "mò",
+          "pinyin_base": "mò",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "莉",
+          "pinyin": "lì",
+          "pinyin_base": "lì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "花",
+          "pinyin": "huā",
+          "pinyin_base": "huā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 76.28,
+      "end": 78.02,
+      "segment_id": 7,
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mạt lị hoa",
+      "meaning_vi": "hoa nhài",
+      "meaning_en": "jasmine",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 41,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 78.02,
+      "end": 78.6,
+      "segment_id": 7,
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 42,
+      "hanzi": "好一朵",
+      "pinyin": "hǎo yì duó",
+      "pinyin_base": "hǎo yī duǒ",
+      "chars": [
+        {
+          "char": "好",
+          "pinyin": "hǎo",
+          "pinyin_base": "hǎo",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "一",
+          "pinyin": "yì",
+          "pinyin_base": "yī",
+          "tone": 4,
+          "tone_base": 1,
+          "sandhi_rule": "yi_before_tone123"
+        },
+        {
+          "char": "朵",
+          "pinyin": "duó",
+          "pinyin_base": "duǒ",
+          "tone": 2,
+          "tone_base": 3,
+          "sandhi_rule": "tone3_pair"
+        }
+      ],
+      "start": 78.7,
+      "end": 80.47,
+      "segment_id": 8,
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hảo nhất đóa",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 43,
+      "hanzi": "美丽",
+      "pinyin": "měi lì",
+      "pinyin_base": "měi lì",
+      "chars": [
+        {
+          "char": "美",
+          "pinyin": "měi",
+          "pinyin_base": "měi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "丽",
+          "pinyin": "lì",
+          "pinyin_base": "lì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 80.47,
+      "end": 81.65,
+      "segment_id": 8,
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mỹ lệ",
+      "meaning_vi": "xinh đẹp, đẹp",
+      "meaning_en": "beautiful",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 44,
+      "hanzi": "的",
+      "pinyin": "de",
+      "pinyin_base": "de",
+      "chars": [
+        {
+          "char": "的",
+          "pinyin": "de",
+          "pinyin_base": "de",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 81.65,
+      "end": 82.24,
+      "segment_id": 8,
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "đích",
+      "meaning_vi": "của (trợ từ sở hữu)",
+      "meaning_en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\"); also pr. [di4] or [di5] in poetry and songs",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 45,
+      "hanzi": "茉莉花",
+      "pinyin": "mò lì huā",
+      "pinyin_base": "mò lì huā",
+      "chars": [
+        {
+          "char": "茉",
+          "pinyin": "mò",
+          "pinyin_base": "mò",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "莉",
+          "pinyin": "lì",
+          "pinyin_base": "lì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "花",
+          "pinyin": "huā",
+          "pinyin_base": "huā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 82.24,
+      "end": 84.01,
+      "segment_id": 8,
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mạt lị hoa",
+      "meaning_vi": "hoa nhài",
+      "meaning_en": "jasmine",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 46,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 84.01,
+      "end": 84.6,
+      "segment_id": 8,
+      "sentence_zh": "好一朵美丽的茉莉花，",
+      "sentence_vi": "Ôi một đóa hoa nhài thật xinh đẹp,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 47,
+      "hanzi": "芬芳",
+      "pinyin": "fēn fāng",
+      "pinyin_base": "fēn fāng",
+      "chars": [
+        {
+          "char": "芬",
+          "pinyin": "fēn",
+          "pinyin_base": "fēn",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "芳",
+          "pinyin": "fāng",
+          "pinyin_base": "fāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 85.0,
+      "end": 86.4,
+      "segment_id": 9,
+      "sentence_zh": "芬芳美丽满枝桠，",
+      "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "phân phương",
+      "meaning_vi": "nước hoa; thơm phức",
+      "meaning_en": "perfume; fragrant",
+      "hsk_level": 7,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 48,
+      "hanzi": "美丽",
+      "pinyin": "měi lì",
+      "pinyin_base": "měi lì",
+      "chars": [
+        {
+          "char": "美",
+          "pinyin": "měi",
+          "pinyin_base": "měi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        },
+        {
+          "char": "丽",
+          "pinyin": "lì",
+          "pinyin_base": "lì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 86.4,
+      "end": 87.8,
+      "segment_id": 9,
+      "sentence_zh": "芬芳美丽满枝桠，",
+      "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mỹ lệ",
+      "meaning_vi": "xinh đẹp, đẹp",
+      "meaning_en": "beautiful",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 49,
+      "hanzi": "满",
+      "pinyin": "mǎn",
+      "pinyin_base": "mǎn",
+      "chars": [
+        {
+          "char": "满",
+          "pinyin": "mǎn",
+          "pinyin_base": "mǎn",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 87.8,
+      "end": 88.5,
+      "segment_id": 9,
+      "sentence_zh": "芬芳美丽满枝桠，",
+      "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mãn",
+      "meaning_vi": "đầy",
+      "meaning_en": "to fill; full; filled; packed; fully; completely; quite; to reach the limit; to satisfy; satisfied; contented",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 50,
+      "hanzi": "枝桠",
+      "pinyin": "zhī yā",
+      "pinyin_base": "zhī yā",
+      "chars": [
+        {
+          "char": "枝",
+          "pinyin": "zhī",
+          "pinyin_base": "zhī",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "桠",
+          "pinyin": "yā",
+          "pinyin_base": "yā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 88.5,
+      "end": 89.9,
+      "segment_id": 9,
+      "sentence_zh": "芬芳美丽满枝桠，",
+      "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "chi ?",
+      "meaning_vi": "cành; nhánh",
+      "meaning_en": "branch; twig",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 51,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 89.9,
+      "end": 90.6,
+      "segment_id": 9,
+      "sentence_zh": "芬芳美丽满枝桠，",
+      "sentence_vi": "Hương thơm ngào ngạt, xinh tươi đầy cành,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 52,
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "pinyin_base": "yòu",
+      "chars": [
+        {
+          "char": "又",
+          "pinyin": "yòu",
+          "pinyin_base": "yòu",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 91.0,
+      "end": 91.625,
+      "segment_id": 10,
+      "sentence_zh": "又香又白人人夸。",
+      "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hựu",
+      "meaning_vi": "lại, lại nữa",
+      "meaning_en": "(once) again; also; both... and...; and yet; (used for emphasis) anyway",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 53,
+      "hanzi": "香",
+      "pinyin": "xiāng",
+      "pinyin_base": "xiāng",
+      "chars": [
+        {
+          "char": "香",
+          "pinyin": "xiāng",
+          "pinyin_base": "xiāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 91.625,
+      "end": 92.25,
+      "segment_id": 10,
+      "sentence_zh": "又香又白人人夸。",
+      "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hương",
+      "meaning_vi": "thơm, ngon",
+      "meaning_en": "fragrant; sweet smelling; aromatic; savory or appetizing; (to eat) with relish; (of sleep) sound; perfume or spice; joss or incense stick; CL:根[gen1]",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 54,
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "pinyin_base": "yòu",
+      "chars": [
+        {
+          "char": "又",
+          "pinyin": "yòu",
+          "pinyin_base": "yòu",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 92.25,
+      "end": 92.875,
+      "segment_id": 10,
+      "sentence_zh": "又香又白人人夸。",
+      "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "hựu",
+      "meaning_vi": "lại, lại nữa",
+      "meaning_en": "(once) again; also; both... and...; and yet; (used for emphasis) anyway",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 55,
+      "hanzi": "白人",
+      "pinyin": "bái rén",
+      "pinyin_base": "bái rén",
+      "chars": [
+        {
+          "char": "白",
+          "pinyin": "bái",
+          "pinyin_base": "bái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "人",
+          "pinyin": "rén",
+          "pinyin_base": "rén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 92.875,
+      "end": 94.125,
+      "segment_id": 10,
+      "sentence_zh": "又香又白人人夸。",
+      "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "bạch nhân",
+      "meaning_vi": "người đàn ông hoặc phụ nữ da trắng; người da trắng",
+      "meaning_en": "white man or woman; Caucasian",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 56,
+      "hanzi": "人",
+      "pinyin": "rén",
+      "pinyin_base": "rén",
+      "chars": [
+        {
+          "char": "人",
+          "pinyin": "rén",
+          "pinyin_base": "rén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 94.125,
+      "end": 94.75,
+      "segment_id": 10,
+      "sentence_zh": "又香又白人人夸。",
+      "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhân",
+      "meaning_vi": "người",
+      "meaning_en": "person; people; CL:個|个[ge4],位[wei4],名[ming2]",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 57,
+      "hanzi": "夸",
+      "pinyin": "kuā",
+      "pinyin_base": "kuā",
+      "chars": [
+        {
+          "char": "夸",
+          "pinyin": "kuā",
+          "pinyin_base": "kuā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 94.75,
+      "end": 95.375,
+      "segment_id": 10,
+      "sentence_zh": "又香又白人人夸。",
+      "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "khoa",
+      "meaning_vi": "khen; khoác lác",
+      "meaning_en": "used in transliteration",
+      "hsk_level": 6,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 58,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 95.375,
+      "end": 96.0,
+      "segment_id": 10,
+      "sentence_zh": "又香又白人人夸。",
+      "sentence_vi": "Vừa thơm vừa trắng, ai ai cũng khen.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 59,
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "pinyin_base": "ràng",
+      "chars": [
+        {
+          "char": "让",
+          "pinyin": "ràng",
+          "pinyin_base": "ràng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 96.6,
+      "end": 97.3,
+      "segment_id": 11,
+      "sentence_zh": "让我来将你摘下，",
+      "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhượng",
+      "meaning_vi": "để cho, bảo (ai làm gì)",
+      "meaning_en": "to yield; to permit; to let sb do sth; to have sb do sth; to make sb (feel sad etc); by (indicates the agent in a passive clause, like 被[bei4])",
+      "hsk_level": 2,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 60,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pinyin_base": "wǒ",
+      "chars": [
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "pinyin_base": "wǒ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 97.3,
+      "end": 98.0,
+      "segment_id": 11,
+      "sentence_zh": "让我来将你摘下，",
+      "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "ngã",
+      "meaning_vi": "tôi, mình",
+      "meaning_en": "I; me; my",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 61,
+      "hanzi": "来",
+      "pinyin": "lái",
+      "pinyin_base": "lái",
+      "chars": [
+        {
+          "char": "来",
+          "pinyin": "lái",
+          "pinyin_base": "lái",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 98.0,
+      "end": 98.7,
+      "segment_id": 11,
+      "sentence_zh": "让我来将你摘下，",
+      "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "lai",
+      "meaning_vi": "đến, tới",
+      "meaning_en": "to come; (used as a substitute for a more specific verb); hither (directional complement for motion toward the speaker, as in 回來|回来[hui2 lai5]); ever since (as in 自古以來|自古以来[zi4 gu3 yi3 lai2]); for the past (amount of time); (prefix) the coming ...; the next ... (as in 來世|来世[lai2 shi4]); (between two verbs) in order to; (after a round number) approximately; (used after 得[de2] to indicate possibility, as in 談得來|谈得来[tan2 de5 lai2], or after 不[bu4] to indicate impossibility, as in 吃不來|吃不来[chi1 bu5 lai2])",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 62,
+      "hanzi": "将",
+      "pinyin": "jiāng",
+      "pinyin_base": "jiāng",
+      "chars": [
+        {
+          "char": "将",
+          "pinyin": "jiāng",
+          "pinyin_base": "jiāng",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 98.7,
+      "end": 99.4,
+      "segment_id": 11,
+      "sentence_zh": "让我来将你摘下，",
+      "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tương",
+      "meaning_vi": "sẽ (văn viết); đem, lấy (như 把)",
+      "meaning_en": "will; shall; to use; to take; to checkmate; just a short while ago; (introduces object of main verb, used in the same way as 把[ba3])",
+      "hsk_level": 4,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 63,
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "pinyin_base": "nǐ",
+      "chars": [
+        {
+          "char": "你",
+          "pinyin": "nǐ",
+          "pinyin_base": "nǐ",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 99.4,
+      "end": 100.1,
+      "segment_id": 11,
+      "sentence_zh": "让我来将你摘下，",
+      "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nhĩ",
+      "meaning_vi": "bạn, anh, chị (ngôi 2)",
+      "meaning_en": "you (informal, as opposed to courteous 您[nin2])",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 64,
+      "hanzi": "摘下",
+      "pinyin": "zhāi xià",
+      "pinyin_base": "zhāi xià",
+      "chars": [
+        {
+          "char": "摘",
+          "pinyin": "zhāi",
+          "pinyin_base": "zhāi",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        },
+        {
+          "char": "下",
+          "pinyin": "xià",
+          "pinyin_base": "xià",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 100.1,
+      "end": 101.5,
+      "segment_id": 11,
+      "sentence_zh": "让我来将你摘下，",
+      "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "trích hạ",
+      "meaning_vi": "tháo xuống; gỡ bỏ (mũ, cánh cửa,...); hái (quả từ trên cây,...); (thể thao) bắt lấy (bóng bật ra,...)",
+      "meaning_en": "to take off; to remove (one's hat, a door from its hinges etc); to pick (a piece of fruit from a tree etc); (sports) to pick off (a rebound etc)",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 65,
+      "hanzi": "，",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 101.5,
+      "end": 102.2,
+      "segment_id": 11,
+      "sentence_zh": "让我来将你摘下，",
+      "sentence_vi": "Hãy để ta hái lấy đóa hoa này,",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 66,
+      "hanzi": "送给",
+      "pinyin": "sòng gěi",
+      "pinyin_base": "sòng gěi",
+      "chars": [
+        {
+          "char": "送",
+          "pinyin": "sòng",
+          "pinyin_base": "sòng",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "给",
+          "pinyin": "gěi",
+          "pinyin_base": "gěi",
+          "tone": 3,
+          "tone_base": 3,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 102.6,
+      "end": 104.1,
+      "segment_id": 12,
+      "sentence_zh": "送给别人家。",
+      "sentence_vi": "Đem tặng cho nhà người khác.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "tống cấp",
+      "meaning_vi": "tặng cho, biếu",
+      "meaning_en": "to send; to give as a present",
+      "hsk_level": null,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 67,
+      "hanzi": "别人",
+      "pinyin": "bié rén",
+      "pinyin_base": "bié rén",
+      "chars": [
+        {
+          "char": "别",
+          "pinyin": "bié",
+          "pinyin_base": "bié",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        },
+        {
+          "char": "人",
+          "pinyin": "rén",
+          "pinyin_base": "rén",
+          "tone": 2,
+          "tone_base": 2,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 104.1,
+      "end": 105.6,
+      "segment_id": 12,
+      "sentence_zh": "送给别人家。",
+      "sentence_vi": "Đem tặng cho nhà người khác.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "biệt nhân",
+      "meaning_vi": "người khác",
+      "meaning_en": "other people; others; other person",
+      "hsk_level": 3,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 68,
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "pinyin_base": "jiā",
+      "chars": [
+        {
+          "char": "家",
+          "pinyin": "jiā",
+          "pinyin_base": "jiā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 105.6,
+      "end": 106.35,
+      "segment_id": 12,
+      "sentence_zh": "送给别人家。",
+      "sentence_vi": "Đem tặng cho nhà người khác.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "gia",
+      "meaning_vi": "nhà, gia đình",
+      "meaning_en": "used in 傢伙|家伙[jia1 huo5] and 傢俱|家俱[jia1 ju4]",
+      "hsk_level": 1,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 69,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 106.35,
+      "end": 107.1,
+      "segment_id": 12,
+      "sentence_zh": "送给别人家。",
+      "sentence_vi": "Đem tặng cho nhà người khác.",
+      "is_punct": true,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "",
+      "meaning_vi": "",
+      "meaning_en": "",
+      "hsk_level": null,
+      "dict_source": ""
+    },
+    {
+      "index": 70,
+      "hanzi": "茉莉花",
+      "pinyin": "mò lì huā",
+      "pinyin_base": "mò lì huā",
+      "chars": [
+        {
+          "char": "茉",
+          "pinyin": "mò",
+          "pinyin_base": "mò",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "莉",
+          "pinyin": "lì",
+          "pinyin_base": "lì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "花",
+          "pinyin": "huā",
+          "pinyin_base": "huā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 107.6,
+      "end": 111.5,
+      "segment_id": 13,
+      "sentence_zh": "茉莉花呀茉莉花。",
+      "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mạt lị hoa",
+      "meaning_vi": "hoa nhài",
+      "meaning_en": "jasmine",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 71,
+      "hanzi": "呀",
+      "pinyin": "ya",
+      "pinyin_base": "ya",
+      "chars": [
+        {
+          "char": "呀",
+          "pinyin": "ya",
+          "pinyin_base": "ya",
+          "tone": 5,
+          "tone_base": 5,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 111.5,
+      "end": 112.8,
+      "segment_id": 13,
+      "sentence_zh": "茉莉花呀茉莉花。",
+      "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "nha",
+      "meaning_vi": "nhé, à, đấy (trợ từ ngữ khí)",
+      "meaning_en": "ah (used to express surprise); (onom.) creaking",
+      "hsk_level": 5,
+      "dict_source": "Nǐ hǎo · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 72,
+      "hanzi": "茉莉花",
+      "pinyin": "mò lì huā",
+      "pinyin_base": "mò lì huā",
+      "chars": [
+        {
+          "char": "茉",
+          "pinyin": "mò",
+          "pinyin_base": "mò",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "莉",
+          "pinyin": "lì",
+          "pinyin_base": "lì",
+          "tone": 4,
+          "tone_base": 4,
+          "sandhi_rule": null
+        },
+        {
+          "char": "花",
+          "pinyin": "huā",
+          "pinyin_base": "huā",
+          "tone": 1,
+          "tone_base": 1,
+          "sandhi_rule": null
+        }
+      ],
+      "start": 112.8,
+      "end": 116.7,
+      "segment_id": 13,
+      "sentence_zh": "茉莉花呀茉莉花。",
+      "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
+      "is_punct": false,
+      "confidence": 1.0,
+      "low_confidence": false,
+      "confidence_reasons": [],
+      "han_viet": "mạt lị hoa",
+      "meaning_vi": "hoa nhài",
+      "meaning_en": "jasmine",
+      "hsk_level": null,
+      "dict_source": "CVDICT (CC BY-SA 4.0) · CC-CEDICT (CC BY-SA 4.0)"
+    },
+    {
+      "index": 73,
+      "hanzi": "。",
+      "pinyin": "",
+      "pinyin_base": "",
+      "chars": [],
+      "start": 116.7,
+      "end": 118.0,
+      "segment_id": 13,
       "sentence_zh": "茉莉花呀茉莉花。",
       "sentence_vi": "Hoa nhài ơi, hoa nhài ơi.",
       "is_punct": true,

@@ -28,7 +28,7 @@
   "translation_engine": "manual-claude",
   "subtitle_mode": "full",
   "created_at": "2026-12-20T09:13:14+00:00",
-  "updated_at": "2026-12-20T09:13:14+00:00",
+  "updated_at": "2026-12-22T03:26:23+00:00",
   "stats": {
     "total_words": 424,
     "total_segments": 35,
@@ -55,8 +55,8 @@
       "start": 0.39,
       "end": 6.77,
       "zh": "近日，浙江丽水新建小学因为学生表现好能和校长吃饭一事引发关注。",
-      "pinyin": "jìn rì zhè jiāng lí shuǐ xīn jiàn xiǎo xué yīn wèi xué shēng biǎo xiàn hǎo néng hé xiào zhǎng chī fàn yí shì yǐn fā guān zhù",
-      "pinyin_base": "jìn rì zhè jiāng lí shuǐ xīn jiàn xiǎo xué yīn wèi xué shēng biǎo xiàn hǎo néng hé xiào zhǎng chī fàn yī shì yǐn fā guān zhù",
+      "pinyin": "jìn rì zhè jiāng lí shuǐ xīn jiàn xiǎo xué yīn wèi xué sheng biǎo xiàn hǎo néng hé xiào zhǎng chī fàn yí shì yǐn fā guān zhù",
+      "pinyin_base": "jìn rì zhè jiāng lí shuǐ xīn jiàn xiǎo xué yīn wèi xué sheng biǎo xiàn hǎo néng hé xiào zhǎng chī fàn yī shì yǐn fā guān zhù",
       "vi": "Gần đây, trường tiểu học Tân Kiến ở Lệ Thủy, Chiết Giang gây chú ý vì cho học sinh có thành tích tốt được ăn cơm cùng hiệu trưởng.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -315,8 +315,8 @@
         {
           "index": 7,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -328,10 +328,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -674,8 +674,8 @@
       "start": 7.33,
       "end": 14.19,
       "zh": "记者来到该学校探访，只见餐厅里一张特殊的餐桌上整整齐齐地坐着八位学生，",
-      "pinyin": "jì zhě lái dào gāi xué xiào tàn fǎng zhǐ jiàn cān tīng lǐ yì zhāng tè shū de cān zhuō shàng zhéng zhěng qí qí de zuò zhe bā wèi xué shēng",
-      "pinyin_base": "jì zhě lái dào gāi xué xiào tàn fǎng zhǐ jiàn cān tīng lǐ yī zhāng tè shū de cān zhuō shàng zhěng zhěng qí qí de zuò zhe bā wèi xué shēng",
+      "pinyin": "jì zhě lái dào gāi xué xiào tàn fǎng zhǐ jiàn cān tīng lǐ yì zhāng tè shū de cān zhuō shàng zhéng zhěng qí qí de zuò zhe bā wèi xué sheng",
+      "pinyin_base": "jì zhě lái dào gāi xué xiào tàn fǎng zhǐ jiàn cān tīng lǐ yī zhāng tè shū de cān zhuō shàng zhěng zhěng qí qí de zuò zhe bā wèi xué sheng",
       "vi": "Phóng viên đến trường, thấy ở một chiếc bàn đặc biệt trong nhà ăn có tám học sinh ngồi ngay ngắn,",
       "confidence": 0.934,
       "low_confidence": false,
@@ -1328,8 +1328,8 @@
         {
           "index": 35,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -1341,10 +1341,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -1391,8 +1391,8 @@
       "start": 14.63,
       "end": 17.355,
       "zh": "校长刘永武正在和学生们聊天。",
-      "pinyin": "xiào zhǎng liú yóng wǔ zhèng zài hé xué shēng men liáo tiān",
-      "pinyin_base": "xiào zhǎng liú yǒng wǔ zhèng zài hé xué shēng men liáo tiān",
+      "pinyin": "xiào zhǎng liú yóng wǔ zhèng zài hé xué sheng men liáo tiān",
+      "pinyin_base": "xiào zhǎng liú yǒng wǔ zhèng zài hé xué sheng men liáo tiān",
       "vi": "hiệu trưởng Lưu Vĩnh Vũ đang trò chuyện với các em.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -1554,8 +1554,8 @@
         {
           "index": 41,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -1567,10 +1567,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -4516,8 +4516,8 @@
       "start": 49.81,
       "end": 55.91,
       "zh": "希望以这种方式奖励那些表现优秀的学生，让他们拥有一种荣誉感。",
-      "pinyin": "xī wàng yǐ zhè zhǒng fāng shì jiǎng lì nà xiē biǎo xiàn yōu xiù de xué shēng ràng tā men yōng yǒu yì zhǒng róng yù gǎn",
-      "pinyin_base": "xī wàng yǐ zhè zhǒng fāng shì jiǎng lì nà xiē biǎo xiàn yōu xiù de xué shēng ràng tā men yōng yǒu yī zhǒng róng yù gǎn",
+      "pinyin": "xī wàng yǐ zhè zhǒng fāng shì jiǎng lì nà xiē biǎo xiàn yōu xiù de xué sheng ràng tā men yōng yǒu yì zhǒng róng yù gǎn",
+      "pinyin_base": "xī wàng yǐ zhè zhǒng fāng shì jiǎng lì nà xiē biǎo xiàn yōu xiù de xué sheng ràng tā men yōng yǒu yī zhǒng róng yù gǎn",
       "vi": "nhằm khen thưởng học sinh xuất sắc và giúp các em có cảm giác vinh dự.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -4853,8 +4853,8 @@
         {
           "index": 137,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -4866,10 +4866,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -5127,8 +5127,8 @@
       "start": 55.91,
       "end": 62.37,
       "zh": "新建小学校长刘永武称，所谓的优秀并不是单纯地看学生成绩的好坏，",
-      "pinyin": "xīn jiàn xiǎo xué xiào zhǎng liú yóng wǔ chēng suǒ wèi de yōu xiù bìng bú shì dān chún de kàn xué shēng chéng jì de hǎo huài",
-      "pinyin_base": "xīn jiàn xiǎo xué xiào zhǎng liú yǒng wǔ chēng suǒ wèi de yōu xiù bìng bù shì dān chún de kàn xué shēng chéng jì de hǎo huài",
+      "pinyin": "xīn jiàn xiǎo xué xiào zhǎng liú yóng wǔ chēng suǒ wèi de yōu xiù bìng bú shì dān chún de kàn xué sheng chéng jì de hǎo huài",
+      "pinyin_base": "xīn jiàn xiǎo xué xiào zhǎng liú yǒng wǔ chēng suǒ wèi de yōu xiù bìng bù shì dān chún de kàn xué sheng chéng jì de hǎo huài",
       "vi": "Hiệu trưởng Lưu Vĩnh Vũ cho rằng xuất sắc không chỉ đơn thuần là điểm số cao hay thấp,",
       "confidence": 0.934,
       "low_confidence": false,
@@ -5555,8 +5555,8 @@
         {
           "index": 156,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -5568,10 +5568,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -11265,8 +11265,8 @@
       "start": 120.95,
       "end": 127.79,
       "zh": "经过长期观察，他发现乡镇小学的实际情况是，学生和校长接触的时间不多，",
-      "pinyin": "jīng guò cháng qī guān chá tā fā xiàn xiāng zhèn xiǎo xué de shí jì qíng kuàng shì xué shēng hé xiào zhǎng jiē chù de shí jiān bù duō",
-      "pinyin_base": "jīng guò cháng qī guān chá tā fā xiàn xiāng zhèn xiǎo xué de shí jì qíng kuàng shì xué shēng hé xiào zhǎng jiē chù de shí jiān bù duō",
+      "pinyin": "jīng guò cháng qī guān chá tā fā xiàn xiāng zhèn xiǎo xué de shí jì qíng kuàng shì xué sheng hé xiào zhǎng jiē chù de shí jiān bù duō",
+      "pinyin_base": "jīng guò cháng qī guān chá tā fā xiàn xiāng zhèn xiǎo xué de shí jì qíng kuàng shì xué sheng hé xiào zhǎng jiē chù de shí jiān bù duō",
       "vi": "Qua thời gian dài quan sát, ông thấy thực tế ở các trường tiểu học xã, thị trấn là học sinh ít có dịp tiếp xúc với hiệu trưởng,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -11712,8 +11712,8 @@
         {
           "index": 334,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -11725,10 +11725,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -12009,8 +12009,8 @@
       "start": 127.79,
       "end": 131.57,
       "zh": "学生们则会将接触校长当成一种荣誉。",
-      "pinyin": "xué shēng men zé huì jiāng jiē chù xiào zhǎng dàng chéng yì zhǒng róng yù",
-      "pinyin_base": "xué shēng men zé huì jiāng jiē chù xiào zhǎng dàng chéng yī zhǒng róng yù",
+      "pinyin": "xué sheng men zé huì jiāng jiē chù xiào zhǎng dàng chéng yì zhǒng róng yù",
+      "pinyin_base": "xué sheng men zé huì jiāng jiē chù xiào zhǎng dàng chéng yī zhǒng róng yù",
       "vi": "nên các em coi việc được gần hiệu trưởng là một vinh dự.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -12020,8 +12020,8 @@
         {
           "index": 343,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -12033,10 +12033,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -12393,8 +12393,8 @@
       "start": 131.57,
       "end": 137.65,
       "zh": "这种和校长吃饭的方式，除了可以提振学生的自信心和荣誉感之外，",
-      "pinyin": "zhè zhǒng hé xiào zhǎng chī fàn de fāng shì chú le ké yǐ tí zhèn xué shēng de zì xìn xīn hé róng yù gǎn zhī wài",
-      "pinyin_base": "zhè zhǒng hé xiào zhǎng chī fàn de fāng shì chú le kě yǐ tí zhèn xué shēng de zì xìn xīn hé róng yù gǎn zhī wài",
+      "pinyin": "zhè zhǒng hé xiào zhǎng chī fàn de fāng shì chú le ké yǐ tí zhèn xué sheng de zì xìn xīn hé róng yù gǎn zhī wài",
+      "pinyin_base": "zhè zhǒng hé xiào zhǎng chī fàn de fāng shì chú le kě yǐ tí zhèn xué sheng de zì xìn xīn hé róng yù gǎn zhī wài",
       "vi": "Ăn cơm cùng hiệu trưởng không chỉ nâng cao sự tự tin và cảm giác vinh dự của học sinh,",
       "confidence": 0.932,
       "low_confidence": false,
@@ -12751,8 +12751,8 @@
         {
           "index": 364,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -12764,10 +12764,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -13004,8 +13004,8 @@
       "start": 137.65,
       "end": 142.27,
       "zh": "还可以倾听学生心声，近距离了解学生的需求。",
-      "pinyin": "hái ké yǐ qīng tīng xué shēng xīn shēng jìn jù lí liáo jiě xué shēng de xū qiú",
-      "pinyin_base": "hái kě yǐ qīng tīng xué shēng xīn shēng jìn jù lí liǎo jiě xué shēng de xū qiú",
+      "pinyin": "hái ké yǐ qīng tīng xué sheng xīn shēng jìn jù lí liáo jiě xué sheng de xū qiú",
+      "pinyin_base": "hái kě yǐ qīng tīng xué sheng xīn shēng jìn jù lí liǎo jiě xué sheng de xū qiú",
       "vi": "mà còn giúp lắng nghe tiếng lòng và hiểu sát nhu cầu của các em.",
       "confidence": 0.937,
       "low_confidence": false,
@@ -13121,8 +13121,8 @@
         {
           "index": 374,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -13134,10 +13134,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -13302,8 +13302,8 @@
         {
           "index": 379,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -13315,10 +13315,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -15126,8 +15126,8 @@
       "start": 160.12,
       "end": 162.56,
       "zh": "人为地把学生分为三六九等。",
-      "pinyin": "rén wéi de bǎ xué shēng fēn wéi sān liù jiú děng",
-      "pinyin_base": "rén wéi de bǎ xué shēng fēn wéi sān liù jiǔ děng",
+      "pinyin": "rén wéi de bǎ xué sheng fēn wéi sān liù jiú děng",
+      "pinyin_base": "rén wéi de bǎ xué sheng fēn wéi sān liù jiǔ děng",
       "vi": "cố tình chia học sinh thành nhiều đẳng cấp.",
       "confidence": 0.942,
       "low_confidence": false,
@@ -15235,8 +15235,8 @@
         {
           "index": 434,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -15248,10 +15248,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -16308,8 +16308,8 @@
       "start": 172.36,
       "end": 179.26,
       "zh": "可能网上网友的一些评论，更多是站在成人的角度去评价这件事情。",
-      "pinyin": "kě néng wǎng shàng wáng yǒu de yì xiē píng lùn gèng duō shì zhàn zài chéng rén de jiǎo dù qù píng jià zhè jiàn shì qíng",
-      "pinyin_base": "kě néng wǎng shàng wǎng yǒu de yī xiē píng lùn gèng duō shì zhàn zài chéng rén de jiǎo dù qù píng jià zhè jiàn shì qíng",
+      "pinyin": "kě néng wǎng shàng wáng yǒu de yì xiē píng lùn gèng duō shì zhàn zài chéng rén de jiǎo dù qù píng jià zhè jiàn shì qing",
+      "pinyin_base": "kě néng wǎng shàng wǎng yǒu de yī xiē píng lùn gèng duō shì zhàn zài chéng rén de jiǎo dù qù píng jià zhè jiàn shì qing",
       "vi": "Có lẽ bình luận của cư dân mạng phần nhiều đứng ở góc độ người lớn để đánh giá chuyện này.",
       "confidence": 0.94,
       "low_confidence": false,
@@ -16922,8 +16922,8 @@
         {
           "index": 482,
           "hanzi": "事情",
-          "pinyin": "shì qíng",
-          "pinyin_base": "shì qíng",
+          "pinyin": "shì qing",
+          "pinyin_base": "shì qing",
           "chars": [
             {
               "char": "事",
@@ -16935,10 +16935,10 @@
             },
             {
               "char": "情",
-              "pinyin": "qíng",
-              "pinyin_base": "qíng",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "qing",
+              "pinyin_base": "qing",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -17856,8 +17856,8 @@
     {
       "index": 7,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -17869,10 +17869,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -18854,8 +18854,8 @@
     {
       "index": 35,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -18867,10 +18867,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -19065,8 +19065,8 @@
     {
       "index": 41,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -19078,10 +19078,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -22259,8 +22259,8 @@
     {
       "index": 137,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -22272,10 +22272,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -22946,8 +22946,8 @@
     {
       "index": 156,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -22959,10 +22959,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -28923,8 +28923,8 @@
     {
       "index": 334,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -28936,10 +28936,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -29216,8 +29216,8 @@
     {
       "index": 343,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -29229,10 +29229,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -29932,8 +29932,8 @@
     {
       "index": 364,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -29945,10 +29945,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -30287,8 +30287,8 @@
     {
       "index": 374,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -30300,10 +30300,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -30468,8 +30468,8 @@
     {
       "index": 379,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -30481,10 +30481,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -32326,8 +32326,8 @@
     {
       "index": 434,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -32339,10 +32339,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -33968,8 +33968,8 @@
     {
       "index": 482,
       "hanzi": "事情",
-      "pinyin": "shì qíng",
-      "pinyin_base": "shì qíng",
+      "pinyin": "shì qing",
+      "pinyin_base": "shì qing",
       "chars": [
         {
           "char": "事",
@@ -33981,10 +33981,10 @@
         },
         {
           "char": "情",
-          "pinyin": "qíng",
-          "pinyin_base": "qíng",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "qing",
+          "pinyin_base": "qing",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],

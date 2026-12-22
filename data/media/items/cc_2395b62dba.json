@@ -28,7 +28,7 @@
   "translation_engine": "Biên tập tiếng Việt (Nǐ hǎo)",
   "subtitle_mode": "full",
   "created_at": "2026-12-18T06:53:49+00:00",
-  "updated_at": "2026-12-20T05:25:25+00:00",
+  "updated_at": "2026-12-22T03:26:21+00:00",
   "stats": {
     "total_words": 200,
     "total_segments": 19,
@@ -55,8 +55,8 @@
       "start": 0.21,
       "end": 9.23,
       "zh": "九月十一日中秋节前夕，南京财经大学组织开展庆中秋迎国庆二零一九级新生制作手工月饼活动，",
-      "pinyin": "jiǔ yuè shí yī rì zhōng qiū jié qián xì nán jīng cái jīng dà xué zǔ zhī kāi zhǎn qìng zhōng qiū yíng guó qìng èr líng yī jiǔ jí xīn shēng zhì zuò shǒu gōng yuè bǐng huó dòng",
-      "pinyin_base": "jiǔ yuè shí yī rì zhōng qiū jié qián xì nán jīng cái jīng dà xué zǔ zhī kāi zhǎn qìng zhōng qiū yíng guó qìng èr líng yī jiǔ jí xīn shēng zhì zuò shǒu gōng yuè bǐng huó dòng",
+      "pinyin": "jiǔ yuè shí yī rì zhōng qiū jié qián xī nán jīng cái jīng dà xué zǔ zhī kāi zhǎn qìng zhōng qiū yíng guó qìng èr líng yī jiǔ jí xīn shēng zhì zuò shǒu gōng yuè bǐng huó dòng",
+      "pinyin_base": "jiǔ yuè shí yī rì zhōng qiū jié qián xī nán jīng cái jīng dà xué zǔ zhī kāi zhǎn qìng zhōng qiū yíng guó qìng èr líng yī jiǔ jí xīn shēng zhì zuò shǒu gōng yuè bǐng huó dòng",
       "vi": "Ngày 11 tháng 9 trước thềm Trung Thu, Đại học Tài chính – Kinh tế Nam Kinh tổ chức hoạt động làm bánh Trung Thu thủ công cho tân sinh viên khóa 2019 nhân dịp Tết Trung Thu và Quốc khánh.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -196,8 +196,8 @@
         {
           "index": 3,
           "hanzi": "前夕",
-          "pinyin": "qián xì",
-          "pinyin_base": "qián xì",
+          "pinyin": "qián xī",
+          "pinyin_base": "qián xī",
           "chars": [
             {
               "char": "前",
@@ -209,10 +209,10 @@
             },
             {
               "char": "夕",
-              "pinyin": "xì",
-              "pinyin_base": "xì",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "xī",
+              "pinyin_base": "xī",
+              "tone": 1,
+              "tone_base": 1,
               "sandhi_rule": null
             }
           ],
@@ -836,8 +836,8 @@
       "start": 9.23,
       "end": 17.03,
       "zh": "众多外国留学生和中国学生一起体验中华传统文化，寄托对父母的感恩之情和对家乡的思念，",
-      "pinyin": "zhòng duō wài guó liú xué shēng hé zhōng guó xué shēng yì qí tǐ yàn zhōng huá chuán tǒng wén huà jì tuō duì fù mǔ de gǎn ēn zhī qíng hé duì jiā xiāng de sī niàn",
-      "pinyin_base": "zhòng duō wài guó liú xué shēng hé zhōng guó xué shēng yī qǐ tǐ yàn zhōng huá chuán tǒng wén huà jì tuō duì fù mǔ de gǎn ēn zhī qíng hé duì jiā xiāng de sī niàn",
+      "pinyin": "zhòng duō wài guó liú xué shēng hé zhōng guó xué sheng yì qí tǐ yàn zhōng huá chuán tǒng wén huà jì tuō duì fù mǔ de gǎn ēn zhī qíng hé duì jiā xiāng de sī niàn",
+      "pinyin_base": "zhòng duō wài guó liú xué shēng hé zhōng guó xué sheng yī qǐ tǐ yàn zhōng huá chuán tǒng wén huà jì tuō duì fù mǔ de gǎn ēn zhī qíng hé duì jiā xiāng de sī niàn",
       "vi": "Đông đảo du học sinh nước ngoài cùng sinh viên Trung Quốc trải nghiệm văn hóa truyền thống Trung Hoa, gửi gắm lòng biết ơn cha mẹ và nỗi nhớ quê nhà.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -1037,8 +1037,8 @@
         {
           "index": 25,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -1050,10 +1050,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -1974,8 +1974,8 @@
       "start": 20.69,
       "end": 22.91,
       "zh": "我喜欢做饼饼",
-      "pinyin": "wó xǐ huān zuò bíng bǐng",
-      "pinyin_base": "wǒ xǐ huān zuò bǐng bǐng",
+      "pinyin": "wó xǐ huan zuò bíng bǐng",
+      "pinyin_base": "wǒ xǐ huan zuò bǐng bǐng",
       "vi": "Tôi rất thích làm bánh Trung Thu.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -2015,8 +2015,8 @@
         {
           "index": 53,
           "hanzi": "喜欢",
-          "pinyin": "xǐ huān",
-          "pinyin_base": "xǐ huān",
+          "pinyin": "xǐ huan",
+          "pinyin_base": "xǐ huan",
           "chars": [
             {
               "char": "喜",
@@ -2028,10 +2028,10 @@
             },
             {
               "char": "欢",
-              "pinyin": "huān",
-              "pinyin_base": "huān",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "huan",
+              "pinyin_base": "huan",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -3389,8 +3389,8 @@
       "start": 38.47,
       "end": 43.25,
       "zh": "就是呃虽然刚开学不久，但是还是非常想念家里的学生们制作的月饼，",
-      "pinyin": "jiù shì è suī rán gāng kāi xué bù jiǔ dàn shì hái shì fēi cháng xiǎng niàn jiā lǐ de xué shēng men zhì zuò de yuè bǐng",
-      "pinyin_base": "jiù shì è suī rán gāng kāi xué bù jiǔ dàn shì hái shì fēi cháng xiǎng niàn jiā lǐ de xué shēng men zhì zuò de yuè bǐng",
+      "pinyin": "jiù shì è suī rán gāng kāi xué bù jiǔ dàn shì hái shì fēi cháng xiǎng niàn jiā lǐ de xué sheng men zhì zuò de yuè bǐng",
+      "pinyin_base": "jiù shì è suī rán gāng kāi xué bù jiǔ dàn shì hái shì fēi cháng xiǎng niàn jiā lǐ de xué sheng men zhì zuò de yuè bǐng",
       "vi": "Tuy mới nhập học chưa lâu nhưng mình vẫn rất nhớ nhà. Những chiếc bánh Trung Thu do sinh viên làm",
       "confidence": 0.93,
       "low_confidence": false,
@@ -3853,8 +3853,8 @@
         {
           "index": 107,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -3866,10 +3866,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -4456,8 +4456,8 @@
       "start": 47.27,
       "end": 52.21,
       "zh": "月饼上还印有校训制作完成的月饼也将寄往学生的家里。",
-      "pinyin": "yuè bǐng shàng hái yìn yǒu xiào xùn zhì zuò wán chéng de yuè bíng yě jiāng jì wǎng xué shēng de jiā lǐ",
-      "pinyin_base": "yuè bǐng shàng hái yìn yǒu xiào xùn zhì zuò wán chéng de yuè bǐng yě jiāng jì wǎng xué shēng de jiā lǐ",
+      "pinyin": "yuè bǐng shàng hái yìn yǒu xiào xùn zhì zuò wán chéng de yuè bíng yě jiāng jì wǎng xué sheng de jiā lǐ",
+      "pinyin_base": "yuè bǐng shàng hái yìn yǒu xiào xùn zhì zuò wán chéng de yuè bǐng yě jiāng jì wǎng xué sheng de jiā lǐ",
       "vi": "Trên mặt bánh còn in khẩu hiệu của trường; làm xong, bánh cũng sẽ được gửi về gia đình các bạn sinh viên.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -4883,8 +4883,8 @@
         {
           "index": 137,
           "hanzi": "学生",
-          "pinyin": "xué shēng",
-          "pinyin_base": "xué shēng",
+          "pinyin": "xué sheng",
+          "pinyin_base": "xué sheng",
           "chars": [
             {
               "char": "学",
@@ -4896,10 +4896,10 @@
             },
             {
               "char": "生",
-              "pinyin": "shēng",
-              "pinyin_base": "shēng",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "sheng",
+              "pinyin_base": "sheng",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -6664,8 +6664,8 @@
       "start": 67.81,
       "end": 71.27,
       "zh": "我们不吃辣的月饼，可能咱们喜欢，现",
-      "pinyin": "wǒ men bù chī là de yuè bǐng kě néng zán men xǐ huān xiàn",
-      "pinyin_base": "wǒ men bù chī là de yuè bǐng kě néng zán men xǐ huān xiàn",
+      "pinyin": "wǒ men bù chī là de yuè bǐng kě néng zán men xǐ huan xiàn",
+      "pinyin_base": "wǒ men bù chī là de yuè bǐng kě néng zán men xǐ huan xiàn",
       "vi": "Chúng tôi không ăn bánh Trung Thu vị cay, vị ngọt này chắc mọi người sẽ thích; giờ",
       "confidence": 0.93,
       "low_confidence": false,
@@ -6946,8 +6946,8 @@
         {
           "index": 197,
           "hanzi": "喜欢",
-          "pinyin": "xǐ huān",
-          "pinyin_base": "xǐ huān",
+          "pinyin": "xǐ huan",
+          "pinyin_base": "xǐ huan",
           "chars": [
             {
               "char": "喜",
@@ -6959,10 +6959,10 @@
             },
             {
               "char": "欢",
-              "pinyin": "huān",
-              "pinyin_base": "huān",
-              "tone": 1,
-              "tone_base": 1,
+              "pinyin": "huan",
+              "pinyin_base": "huan",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -8130,8 +8130,8 @@
     {
       "index": 3,
       "hanzi": "前夕",
-      "pinyin": "qián xì",
-      "pinyin_base": "qián xì",
+      "pinyin": "qián xī",
+      "pinyin_base": "qián xī",
       "chars": [
         {
           "char": "前",
@@ -8143,10 +8143,10 @@
         },
         {
           "char": "夕",
-          "pinyin": "xì",
-          "pinyin_base": "xì",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "xī",
+          "pinyin_base": "xī",
+          "tone": 1,
+          "tone_base": 1,
           "sandhi_rule": null
         }
       ],
@@ -8888,15 +8888,15 @@
     {
       "index": 23,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -8956,8 +8956,8 @@
     {
       "index": 25,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -8969,10 +8969,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -9417,15 +9417,15 @@
     {
       "index": 38,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -9889,8 +9889,8 @@
     {
       "index": 53,
       "hanzi": "喜欢",
-      "pinyin": "xǐ huān",
-      "pinyin_base": "xǐ huān",
+      "pinyin": "xǐ huan",
+      "pinyin_base": "xǐ huan",
       "chars": [
         {
           "char": "喜",
@@ -9902,10 +9902,10 @@
         },
         {
           "char": "欢",
-          "pinyin": "huān",
-          "pinyin_base": "huān",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "huan",
+          "pinyin_base": "huan",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -11637,8 +11637,8 @@
     {
       "index": 107,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -11650,10 +11650,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -12124,15 +12124,15 @@
     {
       "index": 122,
       "hanzi": "和",
-      "pinyin": "hàn",
-      "pinyin_base": "hàn",
+      "pinyin": "hé",
+      "pinyin_base": "hé",
       "chars": [
         {
           "char": "和",
-          "pinyin": "hàn",
-          "pinyin_base": "hàn",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "hé",
+          "pinyin_base": "hé",
+          "tone": 2,
+          "tone_base": 2,
           "sandhi_rule": null
         }
       ],
@@ -12637,8 +12637,8 @@
     {
       "index": 137,
       "hanzi": "学生",
-      "pinyin": "xué shēng",
-      "pinyin_base": "xué shēng",
+      "pinyin": "xué sheng",
+      "pinyin_base": "xué sheng",
       "chars": [
         {
           "char": "学",
@@ -12650,10 +12650,10 @@
         },
         {
           "char": "生",
-          "pinyin": "shēng",
-          "pinyin_base": "shēng",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "sheng",
+          "pinyin_base": "sheng",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -14655,8 +14655,8 @@
     {
       "index": 197,
       "hanzi": "喜欢",
-      "pinyin": "xǐ huān",
-      "pinyin_base": "xǐ huān",
+      "pinyin": "xǐ huan",
+      "pinyin_base": "xǐ huan",
       "chars": [
         {
           "char": "喜",
@@ -14668,10 +14668,10 @@
         },
         {
           "char": "欢",
-          "pinyin": "huān",
-          "pinyin_base": "huān",
-          "tone": 1,
-          "tone_base": 1,
+          "pinyin": "huan",
+          "pinyin_base": "huan",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],

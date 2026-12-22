@@ -67,9 +67,10 @@
   function build(doc, mode, n = 8) {
     if (!doc || !MODES[mode]) return [];
     const r = rng(hash(`${doc.content_id || doc.title || ""}:${mode}`));
-    const out = [];
+    const out = [], seen = new Set();   // bài hát lặp lại câu: mỗi câu chỉ hỏi một lần
     (doc.segments || []).forEach((seg) => {
-      if (!seg || !seg.zh) return;
+      if (!seg || !seg.zh || seen.has(seg.zh)) return;
+      seen.add(seg.zh);
       const it = mode === "listen" ? listenItem(seg) : mode === "fill" ? fillItem(seg, doc, r) : orderItem(seg, r);
       if (it) out.push(it);
     });

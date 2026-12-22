@@ -28,7 +28,7 @@
   "translation_engine": "manual-claude",
   "subtitle_mode": "full",
   "created_at": "2026-12-20T09:13:32+00:00",
-  "updated_at": "2026-12-20T09:13:32+00:00",
+  "updated_at": "2026-12-22T03:26:25+00:00",
   "stats": {
     "total_words": 367,
     "total_segments": 24,
@@ -55,8 +55,8 @@
       "start": 0.39,
       "end": 6.15,
       "zh": "中国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”项目，",
-      "pinyin": "zhōng guó shēn bào de zhōng cān zhōng guó rén guān yú shí wù pēng rèn jí xiǎng yòng de zhī shí hé shí jiàn xiàng mù",
-      "pinyin_base": "zhōng guó shēn bào de zhōng cān zhōng guó rén guān yú shí wù pēng rèn jí xiǎng yòng de zhī shí hé shí jiàn xiàng mù",
+      "pinyin": "zhōng guó shēn bào de zhōng cān zhōng guó rén guān yú shí wù pēng rèn jí xiǎng yòng de zhī shi hé shí jiàn xiàng mù",
+      "pinyin_base": "zhōng guó shēn bào de zhōng cān zhōng guó rén guān yú shí wù pēng rèn jí xiǎng yòng de zhī shi hé shí jiàn xiàng mù",
       "vi": "Hồ sơ “Ẩm thực Trung Hoa – tri thức và thực hành của người Trung Quốc về nấu nướng và thưởng thức món ăn” do Trung Quốc đề cử",
       "confidence": 0.93,
       "low_confidence": false,
@@ -553,8 +553,8 @@
         {
           "index": 15,
           "hanzi": "知识",
-          "pinyin": "zhī shí",
-          "pinyin_base": "zhī shí",
+          "pinyin": "zhī shi",
+          "pinyin_base": "zhī shi",
           "chars": [
             {
               "char": "知",
@@ -566,10 +566,10 @@
             },
             {
               "char": "识",
-              "pinyin": "shí",
-              "pinyin_base": "shí",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "shi",
+              "pinyin_base": "shi",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -3110,8 +3110,8 @@
       "start": 33.45,
       "end": 42.065,
       "zh": "而是聚焦“中国人关于食物烹饪及享用的知识和实践”这一完整、系统、鲜活的整体性文化体系。",
-      "pinyin": "ér shì jù jiāo zhōng guó rén guān yú shí wù pēng rèn jí xiǎng yòng de zhī shí hé shí jiàn zhè yì wán zhěng xì tǒng xiān huó de zhéng tǐ xìng wén huà tǐ xì",
-      "pinyin_base": "ér shì jù jiāo zhōng guó rén guān yú shí wù pēng rèn jí xiǎng yòng de zhī shí hé shí jiàn zhè yī wán zhěng xì tǒng xiān huó de zhěng tǐ xìng wén huà tǐ xì",
+      "pinyin": "ér shì jù jiāo zhōng guó rén guān yú shí wù pēng rèn jí xiǎng yòng de zhī shi hé shí jiàn zhè yì wán zhěng xì tǒng xiān huó de zhéng tǐ xìng wén huà tǐ xì",
+      "pinyin_base": "ér shì jù jiāo zhōng guó rén guān yú shí wù pēng rèn jí xiǎng yòng de zhī shi hé shí jiàn zhè yī wán zhěng xì tǒng xiān huó de zhěng tǐ xìng wén huà tǐ xì",
       "vi": "mà tập trung vào cả một hệ thống văn hóa hoàn chỉnh, sống động: tri thức và thực hành của người Trung Quốc về nấu nướng và thưởng thức món ăn.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -3498,8 +3498,8 @@
         {
           "index": 91,
           "hanzi": "知识",
-          "pinyin": "zhī shí",
-          "pinyin_base": "zhī shí",
+          "pinyin": "zhī shi",
+          "pinyin_base": "zhī shi",
           "chars": [
             {
               "char": "知",
@@ -3511,10 +3511,10 @@
             },
             {
               "char": "识",
-              "pinyin": "shí",
-              "pinyin_base": "shí",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "shi",
+              "pinyin_base": "shi",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -4720,8 +4720,8 @@
       "start": 48.61,
       "end": 54.61,
       "zh": "但今天我们讲的中餐是中国人关于烹饪和享用的知识和实践，",
-      "pinyin": "dàn jīn tiān wǒ men jiǎng de zhōng cān shì zhōng guó rén guān yú pēng rèn hé xiǎng yòng de zhī shí hé shí jiàn",
-      "pinyin_base": "dàn jīn tiān wǒ men jiǎng de zhōng cān shì zhōng guó rén guān yú pēng rèn hé xiǎng yòng de zhī shí hé shí jiàn",
+      "pinyin": "dàn jīn tiān wǒ men jiǎng de zhōng cān shì zhōng guó rén guān yú pēng rèn hé xiǎng yòng de zhī shi hé shí jiàn",
+      "pinyin_base": "dàn jīn tiān wǒ men jiǎng de zhōng cān shì zhōng guó rén guān yú pēng rèn hé xiǎng yòng de zhī shi hé shí jiàn",
       "vi": "Nhưng ẩm thực Trung Hoa mà hôm nay chúng ta nói là tri thức và thực hành của người Trung Quốc về nấu nướng và thưởng thức,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -5207,8 +5207,8 @@
         {
           "index": 140,
           "hanzi": "知识",
-          "pinyin": "zhī shí",
-          "pinyin_base": "zhī shí",
+          "pinyin": "zhī shi",
+          "pinyin_base": "zhī shi",
           "chars": [
             {
               "char": "知",
@@ -5220,10 +5220,10 @@
             },
             {
               "char": "识",
-              "pinyin": "shí",
-              "pinyin_base": "shí",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "shi",
+              "pinyin_base": "shi",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -5338,8 +5338,8 @@
       "start": 55.11,
       "end": 58.37,
       "zh": "所以一下子把我们的知识维度就拓展开了。",
-      "pinyin": "suó yǐ yí xià zi bá wǒ men de zhī shí wéi dù jiù tuò zhǎn kāi le",
-      "pinyin_base": "suǒ yǐ yī xià zi bǎ wǒ men de zhī shí wéi dù jiù tuò zhǎn kāi le",
+      "pinyin": "suó yǐ yí xià zi bá wǒ men de zhī shi wéi dù jiù tuò zhǎn kāi le",
+      "pinyin_base": "suǒ yǐ yī xià zi bǎ wǒ men de zhī shi wéi dù jiù tuò zhǎn kāi le",
       "vi": "nên tầm hiểu biết của chúng ta được mở rộng hẳn.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -5509,8 +5509,8 @@
         {
           "index": 148,
           "hanzi": "知识",
-          "pinyin": "zhī shí",
-          "pinyin_base": "zhī shí",
+          "pinyin": "zhī shi",
+          "pinyin_base": "zhī shi",
           "chars": [
             {
               "char": "知",
@@ -5522,10 +5522,10 @@
             },
             {
               "char": "识",
-              "pinyin": "shí",
-              "pinyin_base": "shí",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "shi",
+              "pinyin_base": "shi",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -8947,8 +8947,8 @@
       "start": 92.35,
       "end": 99.51,
       "zh": "大家都在海外也传播关于中餐的这个知识体系，同时也在分享关于中餐的这个烹饪。",
-      "pinyin": "dà jiā dōu zài hǎi wài yě chuán bō guān yú zhōng cān de zhè ge zhī shí tǐ xì tóng shí yě zài fēn xiǎng guān yú zhōng cān de zhè ge pēng rèn",
-      "pinyin_base": "dà jiā dōu zài hǎi wài yě chuán bō guān yú zhōng cān de zhè ge zhī shí tǐ xì tóng shí yě zài fēn xiǎng guān yú zhōng cān de zhè ge pēng rèn",
+      "pinyin": "dà jiā dōu zài hǎi wài yě chuán bō guān yú zhōng cān de zhè ge zhī shi tǐ xì tóng shí yě zài fēn xiǎng guān yú zhōng cān de zhè ge pēng rèn",
+      "pinyin_base": "dà jiā dōu zài hǎi wài yě chuán bō guān yú zhōng cān de zhè ge zhī shi tǐ xì tóng shí yě zài fēn xiǎng guān yú zhōng cān de zhè ge pēng rèn",
       "vi": "ai cũng đang lan tỏa tri thức về ẩm thực Trung Hoa ở nước ngoài, đồng thời chia sẻ cách nấu món Hoa.",
       "confidence": 0.932,
       "low_confidence": false,
@@ -9306,8 +9306,8 @@
         {
           "index": 258,
           "hanzi": "知识",
-          "pinyin": "zhī shí",
-          "pinyin_base": "zhī shí",
+          "pinyin": "zhī shi",
+          "pinyin_base": "zhī shi",
           "chars": [
             {
               "char": "知",
@@ -9319,10 +9319,10 @@
             },
             {
               "char": "识",
-              "pinyin": "shí",
-              "pinyin_base": "shí",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "shi",
+              "pinyin_base": "shi",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -10350,8 +10350,8 @@
       "start": 106.91,
       "end": 112.49,
       "zh": "家的味道、家乡的风味，是亿万民众共有的生活记忆与情感纽带，",
-      "pinyin": "jiā de wèi dào jiā xiāng de fēng wèi shì yì wàn mín zhòng gòng yǒu de shēng huó jì yì yǔ qíng gán niǔ dài",
-      "pinyin_base": "jiā de wèi dào jiā xiāng de fēng wèi shì yì wàn mín zhòng gòng yǒu de shēng huó jì yì yǔ qíng gǎn niǔ dài",
+      "pinyin": "jiā de wèi dao jiā xiāng de fēng wèi shì yì wàn mín zhòng gòng yǒu de shēng huó jì yì yǔ qíng gán niǔ dài",
+      "pinyin_base": "jiā de wèi dao jiā xiāng de fēng wèi shì yì wàn mín zhòng gòng yǒu de shēng huó jì yì yǔ qíng gǎn niǔ dài",
       "vi": "Hương vị gia đình, hương vị quê nhà là ký ức sống và sợi dây tình cảm chung của hàng trăm triệu người,",
       "confidence": 0.93,
       "low_confidence": false,
@@ -10421,8 +10421,8 @@
         {
           "index": 289,
           "hanzi": "味道",
-          "pinyin": "wèi dào",
-          "pinyin_base": "wèi dào",
+          "pinyin": "wèi dao",
+          "pinyin_base": "wèi dao",
           "chars": [
             {
               "char": "味",
@@ -10434,10 +10434,10 @@
             },
             {
               "char": "道",
-              "pinyin": "dào",
-              "pinyin_base": "dào",
-              "tone": 4,
-              "tone_base": 4,
+              "pinyin": "dao",
+              "pinyin_base": "dao",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -12294,8 +12294,8 @@
       "start": 126.19,
       "end": 131.71,
       "zh": "实际上也拓展了我们在讲中餐烹饪和饮食的这个知识体系。",
-      "pinyin": "shí jì shàng yě tuò zhǎn le wǒ men zài jiǎng zhōng cān pēng rèn hé yǐn shí de zhè ge zhī shí tǐ xì",
-      "pinyin_base": "shí jì shàng yě tuò zhǎn le wǒ men zài jiǎng zhōng cān pēng rèn hé yǐn shí de zhè ge zhī shí tǐ xì",
+      "pinyin": "shí jì shàng yě tuò zhǎn le wǒ men zài jiǎng zhōng cān pēng rèn hé yǐn shí de zhè ge zhī shi tǐ xì",
+      "pinyin_base": "shí jì shàng yě tuò zhǎn le wǒ men zài jiǎng zhōng cān pēng rèn hé yǐn shí de zhè ge zhī shi tǐ xì",
       "vi": "thực ra cũng mở rộng hệ thống tri thức về nấu nướng và ăn uống kiểu Hoa.",
       "confidence": 0.93,
       "low_confidence": false,
@@ -12759,8 +12759,8 @@
         {
           "index": 355,
           "hanzi": "知识",
-          "pinyin": "zhī shí",
-          "pinyin_base": "zhī shí",
+          "pinyin": "zhī shi",
+          "pinyin_base": "zhī shi",
           "chars": [
             {
               "char": "知",
@@ -12772,10 +12772,10 @@
             },
             {
               "char": "识",
-              "pinyin": "shí",
-              "pinyin_base": "shí",
-              "tone": 2,
-              "tone_base": 2,
+              "pinyin": "shi",
+              "pinyin_base": "shi",
+              "tone": 5,
+              "tone_base": 5,
               "sandhi_rule": null
             }
           ],
@@ -15873,8 +15873,8 @@
     {
       "index": 15,
       "hanzi": "知识",
-      "pinyin": "zhī shí",
-      "pinyin_base": "zhī shí",
+      "pinyin": "zhī shi",
+      "pinyin_base": "zhī shi",
       "chars": [
         {
           "char": "知",
@@ -15886,10 +15886,10 @@
         },
         {
           "char": "识",
-          "pinyin": "shí",
-          "pinyin_base": "shí",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "shi",
+          "pinyin_base": "shi",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -18743,8 +18743,8 @@
     {
       "index": 91,
       "hanzi": "知识",
-      "pinyin": "zhī shí",
-      "pinyin_base": "zhī shí",
+      "pinyin": "zhī shi",
+      "pinyin_base": "zhī shi",
       "chars": [
         {
           "char": "知",
@@ -18756,10 +18756,10 @@
         },
         {
           "char": "识",
-          "pinyin": "shí",
-          "pinyin_base": "shí",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "shi",
+          "pinyin_base": "shi",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -20422,8 +20422,8 @@
     {
       "index": 140,
       "hanzi": "知识",
-      "pinyin": "zhī shí",
-      "pinyin_base": "zhī shí",
+      "pinyin": "zhī shi",
+      "pinyin_base": "zhī shi",
       "chars": [
         {
           "char": "知",
@@ -20435,10 +20435,10 @@
         },
         {
           "char": "识",
-          "pinyin": "shí",
-          "pinyin_base": "shí",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "shi",
+          "pinyin_base": "shi",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -20709,8 +20709,8 @@
     {
       "index": 148,
       "hanzi": "知识",
-      "pinyin": "zhī shí",
-      "pinyin_base": "zhī shí",
+      "pinyin": "zhī shi",
+      "pinyin_base": "zhī shi",
       "chars": [
         {
           "char": "知",
@@ -20722,10 +20722,10 @@
         },
         {
           "char": "识",
-          "pinyin": "shí",
-          "pinyin_base": "shí",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "shi",
+          "pinyin_base": "shi",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -24416,8 +24416,8 @@
     {
       "index": 258,
       "hanzi": "知识",
-      "pinyin": "zhī shí",
-      "pinyin_base": "zhī shí",
+      "pinyin": "zhī shi",
+      "pinyin_base": "zhī shi",
       "chars": [
         {
           "char": "知",
@@ -24429,10 +24429,10 @@
         },
         {
           "char": "识",
-          "pinyin": "shí",
-          "pinyin_base": "shí",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "shi",
+          "pinyin_base": "shi",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -25501,8 +25501,8 @@
     {
       "index": 289,
       "hanzi": "味道",
-      "pinyin": "wèi dào",
-      "pinyin_base": "wèi dào",
+      "pinyin": "wèi dao",
+      "pinyin_base": "wèi dao",
       "chars": [
         {
           "char": "味",
@@ -25514,10 +25514,10 @@
         },
         {
           "char": "道",
-          "pinyin": "dào",
-          "pinyin_base": "dào",
-          "tone": 4,
-          "tone_base": 4,
+          "pinyin": "dao",
+          "pinyin_base": "dao",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
@@ -27794,8 +27794,8 @@
     {
       "index": 355,
       "hanzi": "知识",
-      "pinyin": "zhī shí",
-      "pinyin_base": "zhī shí",
+      "pinyin": "zhī shi",
+      "pinyin_base": "zhī shi",
       "chars": [
         {
           "char": "知",
@@ -27807,10 +27807,10 @@
         },
         {
           "char": "识",
-          "pinyin": "shí",
-          "pinyin_base": "shí",
-          "tone": 2,
-          "tone_base": 2,
+          "pinyin": "shi",
+          "pinyin_base": "shi",
+          "tone": 5,
+          "tone_base": 5,
           "sandhi_rule": null
         }
       ],
