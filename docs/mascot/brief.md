@@ -12,7 +12,7 @@ server/.venv/Scripts/python.exe docs/mascot/xuat_webp.py docs/ref/tmp/hd
 ## Nhân vật
 
 - Gấu trúc con **tròn vo, mũm mĩm**: đầu tròn to hơn nửa chiều cao, má phính, thân như quả bóng, bụng phệ, tay chân ngắn mập. Nhìn từ xa chỉ thấy các hình tròn, không có góc cạnh, không thấy cổ.
-- Mắt đen láy ánh nâu, to, đặt thấp và cách xa nhau, có hai đốm sáng, tròng nâu sẫm kín mắt với quầng nâu ấm ở nửa dưới, **không có lòng trắng** (dễ thành trợn mắt), không có vệt phản chiếu đè lên mắt. Quầng mắt nhỏ, xuôi ra ngoài và xuống dưới. Mũi, miệng nhỏ xíu nằm sát nhau. Má hồng.
+- Mắt nhỏ như hạt nhãn, đen láy hơi nâu ở đáy, đặt thấp và cách xa nhau, có hai đốm sáng, **không có lòng trắng** (dễ thành trợn mắt). Khi vui (`cheer`) thì cười híp mắt: hai vòng cung màu ngà trên quầng đen. Quầng mắt nhỏ, xuôi ra ngoài và xuống dưới. Mũi, miệng nhỏ xíu nằm sát nhau. Má hồng.
 - **Dấu nhận diện:** khăn quàng đỏ son `#d63d2a`, huy hiệu tròn vàng `#f2b632` khắc chữ 你. Có ở mọi tư thế, trừ khi bị cảnh che.
 - Chất liệu như **tượng gốm sứ tráng men**: nhẵn, bóng, vệt phản chiếu sắc nét, không có lông. Phần trắng ngả ngà, phần đen hơi ngả tím than, lòng tai hồng.
 - Không làm giống linh vật của trang khác: không khăn xanh, không huy hiệu dấu tick, không mèo.
@@ -25,7 +25,7 @@ server/.venv/Scripts/python.exe docs/mascot/xuat_webp.py docs/ref/tmp/hd
 
 **Phần chung (dán vào mọi prompt):**
 
-> Cute 3D rendered baby panda mascot, extremely round and chubby like a plush ball, oversized round head wider than tall with puffy cheeks, ball-shaped body with a big belly, no visible neck, very short stubby arms and legs, smooth glossy glazed porcelain figurine material with crisp window reflections, no fur, big round deep-brown eyes filling the whole eye with no visible white, a soft warm brown glow in the lower half and two clean round highlights, eyes set low and wide apart, small soft eye patches sloping outward and down, rosy cheeks, tiny black nose, ivory-white and warm charcoal glaze, wearing a vermilion red scarf with a round gold medallion engraved with the Chinese character 你. Soft key light from the upper left, gentle warm rim light, subtle ambient occlusion. Full subject in frame with a small margin, isolated on a transparent background, no ground, no text other than what is described, no watermark.
+> Cute 3D rendered baby panda mascot, extremely round and chubby like a plush ball, oversized round head wider than tall with puffy cheeks, ball-shaped body with a big belly, no visible neck, very short stubby arms and legs, smooth glossy glazed porcelain figurine material with crisp window reflections, no fur, small round shiny black button eyes with a hint of brown at the bottom, no visible white and two clean round highlights, eyes set low and wide apart, small soft eye patches sloping outward and down, rosy cheeks, tiny black nose, ivory-white and warm charcoal glaze, wearing a vermilion red scarf with a round gold medallion engraved with the Chinese character 你. Soft key light from the upper left, gentle warm rim light, subtle ambient occlusion. Full subject in frame with a small margin, isolated on a transparent background, no ground, no text other than what is described, no watermark.
 
 **Phần loại trừ (nếu công cụ có ô negative):**
 

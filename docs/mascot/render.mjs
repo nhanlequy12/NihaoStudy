@@ -9,11 +9,11 @@ const rad = Math.PI / 180;
 // Ma trận xoay đầu (cột trước): ngửa/cúi x, quay y, nghiêng z; đảo để đưa điểm về hệ của khối
 const rot = (x, y, z) => { const [a, b, c] = [x, y, z].map((v) => v * rad), [ca, sa, cb, sb, cc, sc] = [Math.cos(a), Math.sin(a), Math.cos(b), Math.sin(b), Math.cos(c), Math.sin(c)];
   return [cc * cb, cc * sb * sa - sc * ca, cc * sb * ca + sc * sa, sc * cb, sc * sb * sa + cc * ca, sc * sb * ca - cc * sa, -sb, cb * sa, cb * ca]; };
-const base = { w: 1, h: 1, head: [0, 0, 0], arm: [[-.92, -.12, .42], [-.74, -.40, .82], [.92, -.12, .42], [.74, -.40, .82]], leg: [[-.60, -.90, .78], [.60, -.90, .78]], cam: [0, .9, 11], tgt: [0, .80, 0], fov: 4.6, mouth: 1, tail: 0, prop: 0, propPos: [0, 0, 0], propRot: [0, 0, 0], look: [0, 0] };
+const base = { w: 1, h: 1, head: [0, 0, 0], arm: [[-.92, -.12, .42], [-.74, -.40, .82], [.92, -.12, .42], [.74, -.40, .82]], leg: [[-.60, -.90, .78], [.60, -.90, .78]], cam: [0, .9, 11], tgt: [0, .80, 0], fov: 4.6, mouth: 1, tail: 0, prop: 0, propPos: [0, 0, 0], propRot: [0, 0, 0], look: [0, 0], happy: 0 };
 const poses = {
   ride: { w: 1.1, head: [2, 10, -8], arm: [[-.95, -.30, .32], [-1.02, -.84, .50], [1.20, .10, .30], [1.62, .46, .45]], cam: [.8, 1.9, 11], tgt: [.05, .46, 0], fov: 4.0, tail: 1, prop: 1, propPos: [.1, -1.30, .2], propRot: [14, 14, 8] },
   cards: { h: 1.05, head: [4, 0, 6], arm: [[-1.22, -.24, .50], [-1.40, -.70, 1.02], [1.22, -.24, .50], [1.40, -.70, 1.02]], leg: [[-.62, -1.02, .82], [.62, -1.02, .82]], prop: 2, tgt: [0, .72, 0], fov: 4.4 },
-  cheer: { w: 1.06, head: [-5, 0, 4], arm: [[-1.20, .14, .25], [-1.60, .56, .40], [1.20, .14, .25], [1.60, .56, .40]] },
+  cheer: { w: 1.06, happy: 1, head: [-5, 0, 4], arm: [[-1.20, .14, .25], [-1.60, .56, .40], [1.20, .14, .25], [1.60, .56, .40]] },
   peek: { h: .7, head: [2, 0, 0], arm: [[-1.15, .0, .9], [-1.22, .62, 1.18], [1.15, .0, .9], [1.22, .62, 1.18]], mouth: 0, prop: 4, cam: [0, 1.7, 11], tgt: [0, 1.87, 0], fov: 7.3, look: [0, .04] },
   assist: { head: [0, 4, -7], arm: [[-.92, -.12, .42], [-.74, -.40, .82], [1.20, .12, .35], [1.56, .50, .55]], tgt: [.10, .84, 0], fov: 4.7 },
   listen: { head: [2, 0, 7], mouth: 0, prop: 3, tgt: [0, .86, 0], fov: 4.7 },
@@ -43,7 +43,7 @@ void main(){ vec4 c = texelFetch(t, ivec2(gl_FragCoord.xy), 0) / n; vec3 x = c.r
     gl.bindFramebuffer(gl.FRAMEBUFFER, fb); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, ac, 0); gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
     gl.useProgram(P); const u = (n) => gl.getUniformLocation(P, n);
     gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tx); gl.uniform1i(u("uGlyph"), 0); gl.uniform2f(u("uRes"), W, H); gl.uniformMatrix3fv(u("uHead"), false, o.H); gl.uniformMatrix3fv(u("uProp3"), false, o.P); gl.uniform3fv(u("uArm"), o.arm.flat()); gl.uniform3fv(u("uLeg"), o.leg.flat());
-    for (const [k, v] of [["uCam", o.cam], ["uTgt", o.tgt], ["uPropPos", o.propPos]]) gl.uniform3fv(u(k), v); gl.uniform2fv(u("uLook"), o.look); gl.uniform1f(u("uFov"), o.fov); gl.uniform1f(u("uMouth"), o.mouth); gl.uniform1f(u("uTail"), o.tail); gl.uniform1i(u("uProp"), o.prop);
+    for (const [k, v] of [["uCam", o.cam], ["uTgt", o.tgt], ["uPropPos", o.propPos]]) gl.uniform3fv(u(k), v); gl.uniform2fv(u("uLook"), o.look); gl.uniform1f(u("uFov"), o.fov); gl.uniform1f(u("uMouth"), o.mouth); gl.uniform1f(u("uTail"), o.tail); gl.uniform1i(u("uProp"), o.prop); gl.uniform1i(u("uHappy"), o.happy);
     gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); gl.enable(gl.SCISSOR_TEST); const S = 128, px = new Float32Array(4);
     // Vẽ từng ô nhỏ rồi nhường máy, để card đồ hoạ không bị treo
     for (let s = 0; s < spp; s++) { gl.uniform1f(u("uSeed"), s + 1); for (let y = 0; y < H; y += S) for (let x = 0; x < W; x += S) { gl.scissor(x, y, S, S); gl.drawArrays(gl.TRIANGLES, 0, 3); gl.readPixels(x, y, 1, 1, gl.RGBA, gl.FLOAT, px); } if (gl.isContextLost()) throw new Error("mất ngữ cảnh đồ hoạ"); await new Promise((r) => setTimeout(r)); }

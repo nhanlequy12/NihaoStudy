@@ -3,12 +3,12 @@
 precision highp float; precision highp int; precision highp sampler2D;
 uniform vec2 uRes; uniform float uSeed;
 uniform mat3 uHead, uProp3; uniform vec3 uArm[4], uLeg[2]; uniform vec3 uCam, uTgt, uPropPos; uniform vec2 uLook;
-uniform float uFov, uMouth, uTail; uniform int uProp;
+uniform float uFov, uMouth, uTail; uniform int uProp, uHappy;
 uniform sampler2D uGlyph;               // 5 ô ngang: 你 飞 山 茶 灯
 out vec4 outColor;
 
 const vec3 NECK = vec3(0., .60, 0.);
-const vec3 EYE = vec3(.635, .655, 1.05), ER = vec3(.350, .360, .22);
+const vec3 EYE = vec3(.60, .64, 1.09), ER = vec3(.250, .270, .19);
 const float EA = .36;                   // góc mắt xoay ra ngoài theo mặt cầu
 const vec3 MED = vec3(0., .10, 1.12);
 
@@ -68,7 +68,7 @@ vec3 ride(vec3 p) { vec3 k = uProp3 * (p - uPropPos); k.y -= .045 * k.x * k.x; r
 vec2 map(vec3 p) {
   vec3 h = uHead * (p - NECK), m = mir(h);
   vec2 r = vec2(skin(p), 0.);
-  r = U(r, ell(eyeL(m), ER), 1.);
+  if (uHappy == 0) r = U(r, ell(eyeL(m), ER), 1.);
   r = U(r, smin(ell(h - vec3(0, .575, 1.205), vec3(.115, .062, .07)), ell(h - vec3(0, .54, 1.215), vec3(.056, .055, .055)), .06), 2.);
   if (uMouth > 0.) { r = U(r, max(mouthCut(h, .02), h.z - 1.03 + .5 * h.x * h.x), 3.); r = U(r, max(ell(h - vec3(0, .195, 1.03), vec3(.145, .10, .12)), mouthCut(h, .0)), 4.); }
   for (int i = 0; i < 2; i++) { vec3 f = normalize(uLeg[i] - vec3(float(i * 2 - 1) * .44, -.70, .15) + vec3(0, .16, .6)); r = U(r, pads(p, uLeg[i] + f * .375, f, 1.1), 5.); }
@@ -98,12 +98,16 @@ vec3 skinColor(vec3 p) {
   float body = min(dBody(p), dHead(q)), b = edge(min(dArms(p), dLegs(p)) - body, .012);
   float ear = edge(dEars(q) - dHead(q), .012); b = max(b, ear);
   if (dBody(p) < dHead(q)) b = max(b, edge(.02 + .12 * abs(p.x) - p.y, .012));
-  if (q.z > .2) { vec2 e = m.xy - vec2(.668, .605); e = mat2(.84, -.54, .54, .84) * e; b = max(b, edge((length(e / vec2(.42, .485)) - 1.) * .45, .012)); }
+  if (q.z > .2) { vec2 e = m.xy - vec2(.655, .585); e = mat2(.84, -.54, .54, .84) * e; b = max(b, edge((length(e / vec2(.355, .475)) - 1.) * .45, .012)); }
   vec3 w = vec3(.90, .87, .835);
   if (q.z > .1) w = mix(w, vec3(.95, .30, .27), .60 * smoothstep(.27, .03, length((m.xy - vec2(1.10, .30)) * vec2(1., 1.2))));
   if (uMouth <= 0. && q.z > .7) { float x = abs(m.x), y = q.y - .335, arc = abs(length(vec2(x - .105, y)) - .105); float l = max(arc - .017, y - .01); l = min(l, max(x - .015, abs(q.y - .415) - .09)); w = mix(w, vec3(.05, .022, .025), edge(l, .005)); }
   vec3 k = vec3(.012, .011, .018);
   if (ear > .5) k = mix(k, vec3(.42, .085, .10), smoothstep(.30, .16, length(m.xy - vec2(1.0, 1.73))) * step(-.05, q.z));
+  if (uHappy == 1 && q.z > .2) {        // cười híp mắt: vòng cung sáng vẽ trên quầng đen
+    vec2 a = m.xy - vec2(.625, .53); a.x *= .92; float f = max(abs(length(a) - .20) - .036, -a.y); f = min(f, length(vec2(abs(a.x) - .20, a.y)) - .036);
+    return mix(mix(w, k, b), vec3(.93, .90, .86), edge(f, .006));
+  }
   return mix(w, k, b);
 }
 
@@ -132,15 +136,12 @@ void main() {
   vec3 p = ro + rd * t, n = nrm(p), v = -rd, h = uHead * (p - NECK), m = mir(h), c = vec3(.8), glow = vec3(0);
   float gl = .085, rough = .035, wrap = .25, metal = 0.;
   if (id == 0) { c = skinColor(p); gl *= mix(.12, 1., smoothstep(.42, .62, length(m - EYE))); }   // quầng mắt bớt bóng để không loá cạnh mắt
-  else if (id == 1) {
+  else if (id == 1) {                   // mắt hạt nhãn: đen láy, hơi nâu ở đáy, hai đốm sáng
     vec2 g = eyeL(m).xy / ER.xy; float s = sign(h.x); vec2 d = (g - vec2(-.10, 0.) - vec2(s, 1.) * uLook) * vec2(s, 1.);
-    c = mix(vec3(.17, .052, .022), vec3(.020, .008, .007), smoothstep(-.85, .15, d.y));
-    c = mix(c, vec3(.006, .003, .004), smoothstep(.70, .48, length(d - vec2(0, .08))));
-    c = mix(c, vec3(.010, .005, .006), smoothstep(.80, .98, length(g)));   // viền mắt sẫm, không có lòng trắng
-    c *= mix(1., .35, smoothstep(.35, .95, g.y));                   // bóng mí trên
-    glow = vec3(1.9) * smoothstep(.325, .305, length(d - vec2(-.25, .33))) + vec3(1.3) * smoothstep(.135, .118, length(d - vec2(.30, -.32)));
-    glow += vec3(.27, .088, .034) * smoothstep(.24, .0, abs(length(g) - .68)) * smoothstep(-.12, -.66, d.y);
-    gl = 0.; wrap = .3;                                             // không phản chiếu phòng, chỉ giữ hai đốm sáng cho mắt trong
+    c = mix(vec3(.05, .02, .012), vec3(.007, .004, .005), smoothstep(-.95, -.3, d.y));
+    c = mix(c, vec3(.006, .003, .004), smoothstep(.80, .98, length(g)));
+    glow = vec3(1.9) * smoothstep(.36, .34, length(d - vec2(-.27, .34))) + vec3(1.5) * smoothstep(.15, .13, length(d - vec2(.30, -.34)));
+    wrap = .3;
   } else if (id == 2) { c = vec3(.030, .018, .022); }
   else if (id == 3) { c = vec3(.30, .022, .032); gl = .02; rough = .4; }
   else if (id == 4) { c = vec3(.95, .26, .27); wrap = .5; }
