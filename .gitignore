@@ -14,3 +14,6 @@ server/**/__pycache__/
 server/models_cache/
 media_store/
 .env
+
+# Ảnh tham chiếu trang khác và bản ghép so sánh: chỉ xem trên máy, không đưa lên repo công khai
+docs/ref/

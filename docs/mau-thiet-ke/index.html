@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi" data-skin="panda">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Bảng mẫu thiết kế gấu trúc</title>
+<link rel="icon" href="../../icons/icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@900&family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@700&text=%E8%8C%B6%E5%B1%B1%E7%81%AF%E7%AC%BC%E7%86%8A%E7%8C%AB%E4%BD%A0%E5%A5%BD%E5%AD%A6%E4%B8%AD%E6%96%87&display=swap">
+<link rel="stylesheet" href="../../css/tokens.css">
+<script>if (new URLSearchParams(location.search).get("theme") === "light") document.documentElement.dataset.theme = "light";</script>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 17px/1.6 var(--font); }
+h1, h2, h3, .num { font-family: var(--font-display); font-weight: var(--fw-display); line-height: 1.12; margin: 0; letter-spacing: -.01em; }
+p { margin: 0; }
+img { height: auto; }
+.zh { font-family: var(--font-zh); font-weight: 700; }
+.wrap { width: min(1296px, 100% - 2 * var(--gutter)); margin-inline: auto; }
+section { padding-block: 56px; }
+h2 { font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem); margin-bottom: 24px; }
+.btn { display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border: 0; border-radius: var(--radius-pill); font: 700 17px var(--font); cursor: pointer; transition: transform var(--dur-press) var(--ease-out), background-color var(--dur-fast) var(--ease-out); }
+.btn:active { transform: scale(var(--press)); }
+.btn:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.cta { background: var(--cta); color: var(--on-cta); } .cta:hover { background: var(--cta-hover); }
+.dark { background: var(--btn-dark); color: var(--on-btn-dark); }
+.white { background: var(--on-poster); color: var(--paper-ink); min-height: 48px; padding: 0 22px; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+
+.hero { position: relative; overflow: hidden; background: radial-gradient(120% 130% at 78% 30%, var(--hero-from), var(--hero-to) 75%); color: var(--on-poster); padding: 72px 0 80px; }
+.hero .wrap { display: grid; grid-template-columns: 1.05fr 1fr; gap: 24px; align-items: center; }
+.hero h1 { font-size: var(--fs-hero); }
+.hero h1 em { font-style: normal; color: var(--cta); }
+.hero p { font-size: 19px; max-width: 34em; margin: 20px 0 28px; color: var(--on-poster-2); }
+.stage { position: relative; min-height: 520px; }
+.stage img { position: absolute; width: 74%; left: 9%; top: 6px; }
+.stage .flash { position: absolute; }
+
+.flash { width: 172px; padding: 12px 12px 16px; border-radius: 20px; background: var(--paper); color: var(--paper-ink); box-shadow: 0 6px 0 var(--paper-edge), var(--shadow); text-align: center; position: relative; }
+.flash::before { content: ""; position: absolute; inset: 7px; border: 2px solid var(--paper-line); border-radius: 14px; pointer-events: none; }
+.flash svg { width: 100%; height: 84px; display: block; margin-top: 4px; }
+.flash .zh { font-size: 46px; line-height: 1.15; display: block; }
+.flash .py { font-weight: 700; font-size: 18px; } .flash .vi { font-size: 15px; color: var(--paper-muted); display: block; line-height: 1.3; }
+.t1 { color: var(--card-tone1); } .t2 { color: var(--card-tone2); } .t3 { color: var(--card-tone3); } .t5 { color: var(--card-tone5); }
+
+.sw { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 14px; }
+.sw > div { border-radius: var(--radius); padding: 16px; min-height: 116px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid var(--border); }
+.sw b { font-size: 16px; } .sw span { font-size: 14px; }
+.posters > div { color: var(--on-poster); border: 0; }
+
+.type { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; }
+.type .big { font-size: clamp(2.5rem, 1rem + 5.4vw, 5.5rem); }
+.label { font-size: 14px; color: var(--muted); margin-bottom: 6px; }
+
+.grid { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 18px; }
+.poster { border-radius: var(--radius-lg); padding: 26px; color: var(--on-poster); position: relative; overflow: hidden; min-height: 220px; }
+.poster h3 { font-size: 28px; } .poster p { color: var(--on-poster-2); margin: 6px 0 16px; max-width: 17em; }
+.poster img { position: absolute; right: -6px; bottom: -10px; width: 48%; }
+.poster.tall { grid-row: span 2; min-height: 520px; } .poster.tall img { width: 62%; right: 19%; bottom: -14px; }
+.poster.wide { grid-column: span 2; }
+.poster.peek img { width: 250px; right: 26px; bottom: 0; }
+.today { background: var(--surface); border-radius: var(--radius-lg); padding: 26px; border: 1px solid var(--border); }
+.today li { display: flex; gap: 12px; align-items: center; padding: 11px 0; border-bottom: 1px solid var(--border); }
+.today ul { list-style: none; margin: 10px 0 0; padding: 0; } .today li:last-child { border: 0; }
+.box { width: 26px; height: 26px; border-radius: 8px; border: 2px solid var(--border-input); flex: none; display: grid; place-items: center; }
+.on .box { background: var(--green); border-color: var(--green); } .box svg { width: 16px; fill: none; stroke: var(--bg); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.hsk .num { font-size: clamp(3rem, 2rem + 4vw, 5.5rem); }
+.bar { position: relative; height: 26px; border-radius: 99px; background: rgba(0, 0, 0, .3); margin: 44px 0 10px; }
+.bar i { position: absolute; left: 38%; width: 22%; top: 4px; bottom: 4px; border-radius: 99px; background: var(--on-poster); }
+.bar b { position: absolute; left: 49%; top: -44px; transform: translateX(-50%); background: var(--cta); color: var(--on-cta); border-radius: 10px; padding: 3px 12px; white-space: nowrap; }
+.ticks { display: flex; justify-content: space-between; font-weight: 700; font-size: 15px; }
+@media (max-width: 900px) {
+  .hero .wrap, .type, .grid { grid-template-columns: minmax(0, 1fr); } .poster.wide { grid-column: auto; } .poster.tall { min-height: 560px; }
+  .stage { min-height: 430px; } .stage .flash { scale: .72; } .poster.peek { min-height: 300px; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="tea" viewBox="0 0 160 90"><path d="M62 22c-7-7 7-10 0-18M82 22c-7-7 7-10 0-18" fill="none" stroke="#b9aa8d" stroke-width="4" stroke-linecap="round"/><ellipse cx="74" cy="80" rx="52" ry="8" fill="#0e4f40"/><path d="M34 32h80c0 28-14 44-40 44S34 60 34 32Z" fill="#188064"/><path d="M112 40c20-4 22 22-6 22" fill="none" stroke="#188064" stroke-width="8"/><ellipse cx="74" cy="33" rx="40" ry="8" fill="#0e4f40"/><ellipse cx="74" cy="34" rx="33" ry="5.500" fill="#c98a2b"/><path d="M50 52c6 12 12 16 20 18" stroke="#6cc3a5" stroke-width="4" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="hill" viewBox="0 0 160 90"><circle cx="118" cy="24" r="14" fill="#f4b92f"/><path d="M6 84 54 18l32 44 18-22 50 44Z" fill="#1d4b80"/><path d="M54 18 38 40l10 6 8-8 8 8 8-4Z" fill="#fff"/><path d="M50 84l54-44 50 44Z" fill="#3f77b4"/><path d="M14 60c10-8 20 4 30-2s18 2 24 0" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="lamp" viewBox="0 0 160 90"><path d="M80 2v10M80 66v18" stroke="#8a5208" stroke-width="4" stroke-linecap="round"/><ellipse cx="80" cy="39" rx="40" ry="27" fill="#d63d2a"/><path d="M80 12c-24 8-24 46 0 54M80 12c24 8 24 46 0 54M80 12v54" stroke="#8f1f13" stroke-width="3" fill="none"/><rect x="62" y="8" width="36" height="8" rx="4" fill="#f4b92f"/><rect x="62" y="62" width="36" height="8" rx="4" fill="#f4b92f"/><path d="M52 28c4-6 8-8 12-10" stroke="#ff9d86" stroke-width="5" stroke-linecap="round" fill="none"/></symbol>
+</svg>
+
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Học tiếng Trung miễn phí, <em>đúng cấp HSK</em></h1>
+    <p>Kiểm tra đầu vào để biết nên bắt đầu từ cấp nào. Mỗi ngày có sẵn từ cần ôn, bài mới và câu luyện nói.</p>
+    <div class="row"><button class="btn cta">Kiểm tra trình độ</button><button class="btn dark">Thử thẻ từ vựng</button></div>
+  </div>
+  <div class="stage">
+    <img src="../../public/mascot/ride.svg" alt="Gấu trúc cưỡi thẻ chữ Hán" width="640" height="630">
+    <div class="flash" style="right:0;top:-24px;rotate:9deg;scale:.72"><svg><use href="#hill"/></svg><span class="zh" lang="zh-CN">山</span><span class="py t1" lang="zh-Latn">shān</span><span class="vi">núi</span></div>
+    <div class="flash" style="right:-6px;bottom:-40px;rotate:7deg"><svg><use href="#tea"/></svg><span class="zh" lang="zh-CN">茶</span><span class="py t2" lang="zh-Latn">chá</span><span class="vi">trà</span></div>
+    <div class="flash" style="left:6px;bottom:-64px;rotate:-8deg;scale:.86"><svg><use href="#lamp"/></svg><span class="zh" lang="zh-CN">灯笼</span><span class="py" lang="zh-Latn"><span class="t1">dēng</span><span class="t5">long</span></span><span class="vi">đèn lồng</span></div>
+  </div>
+</div></div>
+
+<section class="wrap"><h2>Bảng màu</h2>
+  <div class="sw" id="base"></div>
+  <h3 style="font-size:22px;margin:32px 0 14px">Poster</h3>
+  <div class="sw posters" id="posters"></div>
+</section>
+
+<section class="wrap"><h2>Chữ</h2>
+  <div class="type">
+    <div><p class="label">Tiêu đề: Nunito 900</p><p class="big num">Học trước, quên sau.</p>
+      <p class="label" style="margin-top:20px">Chữ thường: Be Vietnam Pro</p><p>Ôn tập ngắt quãng: từ đã quên ôn lại sau 10 phút, từ nhớ càng chắc thì lịch ôn càng thưa. Đúng từ 70% để mở bài tiếp theo.</p></div>
+    <div><p class="label">Chữ Hán: Noto Sans SC 700</p><p class="zh" lang="zh-CN" style="font-size:88px;line-height:1.2">熊猫你好</p>
+      <p class="label" style="margin-top:12px">Pinyin</p><p style="font-size:26px;font-weight:700" lang="zh-Latn">xióngmāo · nǐ hǎo · lǜ chá</p></div>
+  </div>
+</section>
+
+<section class="wrap"><h2>Thẻ mẫu</h2>
+  <div class="grid">
+    <div class="poster tall" style="background:var(--p-ngoc)"><h3>Thẻ từ vựng</h3><p>5.000 từ HSK 1 đến HSK 6, có pinyin và âm Hán Việt</p><button class="btn white">Ôn 5 phút</button><img src="../../public/mascot/cards.svg" alt="" width="512" height="620"></div>
+    <div class="poster" style="background:var(--p-man)"><h3>Luyện nghe</h3><p>Nghe rồi chép chính tả</p><img src="../../public/mascot/listen.svg" alt="" width="400" height="400" style="width:44%;right:4px;bottom:0"></div>
+    <div class="poster" style="background:var(--p-son)"><h3>Luyện nói</h3><p>Đọc theo câu mẫu</p><img src="../../public/mascot/cheer.svg" alt="" width="560" height="640" style="width:41%;right:10px;bottom:-24px"></div>
+    <div class="poster wide peek" style="background:var(--p-ho)"><h3>Đề thi thử</h3><p>Làm cả đề hoặc luyện từng phần</p><img src="../../public/mascot/peek.svg" alt="" width="512" height="330"></div>
+    <div class="poster wide hsk" style="background:var(--p-cham)"><p style="margin:0;font-weight:700">Cấp dự đoán (ví dụ)</p><div class="num">HSK 3</div><div class="bar"><i></i><b>khoảng 600 từ</b></div><div class="ticks"><span>HSK 1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>HSK 6</span></div></div>
+    <div class="today"><h3 style="font-size:26px">Hôm nay <span style="font:600 15px var(--font);color:var(--muted)">2/4 việc, ví dụ</span></h3><ul>
+      <li class="on"><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.500l5 5L19.500 7"/></svg></span>Ôn thẻ đến hạn</li><li class="on"><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.500l5 5L19.500 7"/></svg></span>Học bài mới</li>
+      <li><span class="box"></span>Viết 3 chữ Hán</li><li><span class="box"></span>Nói theo 5 câu mẫu</li></ul></div>
+  </div>
+</section>
+<script>
+// Tỉ lệ tương phản tính từ màu thật của token, không gõ tay
+const css = getComputedStyle(document.documentElement), v = (n) => css.getPropertyValue(n).trim();
+const lum = (h) => { const c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((x) => x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
+const ratio = (a, b) => { const [x, y] = [lum(v(a)), lum(v(b))].sort((p, q) => q - p); return (x + .05) / (y + .05); };
+window.fails = [];
+const card = (name, bg, fg, min = 4.5) => { const r = ratio(bg, fg); if (r < min) fails.push([name, r.toFixed(2)]); return `<div style="background:var(${bg});color:var(${fg})"><b>${name}</b><span>${v(fg)} trên ${v(bg)}<br>${r.toFixed(1)}:1</span></div>`; };
+base.innerHTML = [["Mực tàu / giấy dó", "--bg", "--text"], ["Chữ phụ", "--bg", "--muted"], ["Mặt thẻ", "--surface", "--text-2"], ["Chữ phụ trên thẻ", "--surface", "--muted"], ["Mặt thẻ đậm", "--surface-2", "--muted"], ["Vàng hoàng kim, nút chính", "--cta", "--on-cta"], ["Chữ vàng", "--bg", "--cta-text"], ["Nút phụ", "--btn-dark", "--on-btn-dark"], ["Chữ đỏ son", "--bg", "--accent-text"], ["Nền đỏ son, chữ to", "--accent", "--on-poster", 3], ["Đúng, đã xong", "--bg", "--green"], ["Viền ô nhập", "--bg", "--border-input", 3], ["Thẻ giấy", "--paper", "--paper-ink"], ["Nghĩa trên thẻ", "--paper", "--paper-muted"], ["Tiêu đề vàng trên hero", "--hero-from", "--cta", 3]].map((x) => card(...x)).join("");
+posters.innerHTML = [["Đỏ son", "--p-son"], ["Xanh ngọc bích", "--p-ngoc"], ["Tím mận", "--p-man"], ["Xanh chàm", "--p-cham"], ["Hổ phách", "--p-ho"], ["Nâu trà", "--p-tra"], ["Hồng đào", "--p-dao"]].map(([n, b]) => card(n, b, "--on-poster")).join("");
+for (const t of [1, 2, 3, 4, 5]) card("thanh " + t, "--paper", "--card-tone" + t);
+if (fails.length) console.error("Tương phản chưa đạt", JSON.stringify(fails));
+</script>
+</body>
+</html>
