@@ -31,8 +31,8 @@ h2 { font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem); margin-bottom: 24px; }
 .hero h1 { font-size: var(--fs-hero); }
 .hero h1 em { font-style: normal; color: var(--cta); }
 .hero p { font-size: 19px; max-width: 34em; margin: 20px 0 28px; color: var(--on-poster-2); }
-.stage { position: relative; min-height: 520px; }
-.stage img { position: absolute; width: 74%; left: 9%; top: 6px; }
+.stage { position: relative; min-height: 540px; }
+.stage img { position: absolute; width: 78%; left: 8%; top: 0; }
 .stage .flash { position: absolute; }
 
 .flash { width: 172px; padding: 12px 12px 16px; border-radius: 20px; background: var(--paper); color: var(--paper-ink); box-shadow: 0 6px 0 var(--paper-edge), var(--shadow); text-align: center; position: relative; }
@@ -55,7 +55,7 @@ h2 { font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem); margin-bottom: 24px; }
 .poster { border-radius: var(--radius-lg); padding: 26px; color: var(--on-poster); position: relative; overflow: hidden; min-height: 220px; }
 .poster h3 { font-size: 28px; } .poster p { color: var(--on-poster-2); margin: 6px 0 16px; max-width: 17em; }
 .poster img { position: absolute; right: -6px; bottom: -10px; width: 48%; }
-.poster.tall { grid-row: span 2; min-height: 520px; } .poster.tall img { width: 62%; right: 19%; bottom: -14px; }
+.poster.tall { grid-row: span 2; min-height: 540px; } .poster.tall img { width: 66%; right: 17%; bottom: 4px; }
 .poster.wide { grid-column: span 2; }
 .poster.peek img { width: 250px; right: 26px; bottom: 0; }
 .today { background: var(--surface); border-radius: var(--radius-lg); padding: 26px; border: 1px solid var(--border); }
@@ -88,7 +88,7 @@ h2 { font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem); margin-bottom: 24px; }
     <div class="row"><button class="btn cta">Kiểm tra trình độ</button><button class="btn dark">Thử thẻ từ vựng</button></div>
   </div>
   <div class="stage">
-    <img src="../../public/mascot/ride.svg" alt="Gấu trúc cưỡi thẻ chữ Hán" width="640" height="630">
+    <img src="../../public/mascot/ride.svg" alt="Gấu trúc cưỡi thẻ chữ Hán" width="640" height="600">
     <div class="flash" style="right:0;top:-24px;rotate:9deg;scale:.72"><svg><use href="#hill"/></svg><span class="zh" lang="zh-CN">山</span><span class="py t1" lang="zh-Latn">shān</span><span class="vi">núi</span></div>
     <div class="flash" style="right:-6px;bottom:-40px;rotate:7deg"><svg><use href="#tea"/></svg><span class="zh" lang="zh-CN">茶</span><span class="py t2" lang="zh-Latn">chá</span><span class="vi">trà</span></div>
     <div class="flash" style="left:6px;bottom:-64px;rotate:-8deg;scale:.86"><svg><use href="#lamp"/></svg><span class="zh" lang="zh-CN">灯笼</span><span class="py" lang="zh-Latn"><span class="t1">dēng</span><span class="t5">long</span></span><span class="vi">đèn lồng</span></div>
@@ -112,10 +112,10 @@ h2 { font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem); margin-bottom: 24px; }
 
 <section class="wrap"><h2>Thẻ mẫu</h2>
   <div class="grid">
-    <div class="poster tall" style="background:var(--p-ngoc)"><h3>Thẻ từ vựng</h3><p>5.000 từ HSK 1 đến HSK 6, có pinyin và âm Hán Việt</p><button class="btn white">Ôn 5 phút</button><img src="../../public/mascot/cards.svg" alt="" width="512" height="620"></div>
-    <div class="poster" style="background:var(--p-man)"><h3>Luyện nghe</h3><p>Nghe rồi chép chính tả</p><img src="../../public/mascot/listen.svg" alt="" width="400" height="400" style="width:44%;right:4px;bottom:0"></div>
-    <div class="poster" style="background:var(--p-son)"><h3>Luyện nói</h3><p>Đọc theo câu mẫu</p><img src="../../public/mascot/cheer.svg" alt="" width="560" height="640" style="width:41%;right:10px;bottom:-24px"></div>
-    <div class="poster wide peek" style="background:var(--p-ho)"><h3>Đề thi thử</h3><p>Làm cả đề hoặc luyện từng phần</p><img src="../../public/mascot/peek.svg" alt="" width="512" height="330"></div>
+    <div class="poster tall" style="background:var(--p-ngoc)"><h3>Thẻ từ vựng</h3><p>5.000 từ HSK 1 đến HSK 6, có pinyin và âm Hán Việt</p><button class="btn white">Ôn 5 phút</button><img src="../../public/mascot/cards.svg" alt="" width="512" height="560"></div>
+    <div class="poster" style="background:var(--p-man)"><h3>Luyện nghe</h3><p>Nghe rồi chép chính tả</p><img src="../../public/mascot/listen.svg" alt="" width="440" height="440" style="width:44%;right:4px;bottom:0"></div>
+    <div class="poster" style="background:var(--p-son)"><h3>Luyện nói</h3><p>Đọc theo câu mẫu</p><img src="../../public/mascot/cheer.svg" alt="" width="600" height="580" style="width:50%;right:4px;bottom:-8px"></div>
+    <div class="poster wide peek" style="background:var(--p-ho)"><h3>Đề thi thử</h3><p>Làm cả đề hoặc luyện từng phần</p><img src="../../public/mascot/peek.svg" alt="" width="512" height="318"></div>
     <div class="poster wide hsk" style="background:var(--p-cham)"><p style="margin:0;font-weight:700">Cấp dự đoán (ví dụ)</p><div class="num">HSK 3</div><div class="bar"><i></i><b>khoảng 600 từ</b></div><div class="ticks"><span>HSK 1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>HSK 6</span></div></div>
     <div class="today"><h3 style="font-size:26px">Hôm nay <span style="font:600 15px var(--font);color:var(--muted)">2/4 việc, ví dụ</span></h3><ul>
       <li class="on"><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.500l5 5L19.500 7"/></svg></span>Ôn thẻ đến hạn</li><li class="on"><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.500l5 5L19.500 7"/></svg></span>Học bài mới</li>

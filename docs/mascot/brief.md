@@ -4,8 +4,8 @@
 
 ## Nhân vật
 
-- Gấu trúc con, đầu to bằng nửa chiều cao, thân tròn, tay chân ngắn.
-- Mắt nâu hổ phách to, có hai đốm sáng. Quầng mắt đen xuôi ra ngoài và xuống dưới để mặt hiền. Má hồng, miệng cười.
+- Gấu trúc con **tròn vo, mũm mĩm**: đầu tròn to hơn nửa chiều cao, má phính, thân như quả bóng, bụng phệ, tay chân ngắn mập. Nhìn từ xa chỉ thấy các hình tròn, không có góc cạnh, không thấy cổ.
+- Mắt đen láy ánh nâu, đặt thấp và cách xa nhau, có hai đốm sáng, **không có viền trắng quanh mắt** (dễ thành trợn mắt). Quầng mắt nhỏ, xuôi ra ngoài và xuống dưới. Mũi, miệng nhỏ xíu nằm sát nhau. Má hồng.
 - **Dấu nhận diện:** khăn quàng đỏ son `#d63d2a`, huy hiệu tròn vàng `#f2b632` khắc chữ 你. Có ở mọi tư thế, trừ khi bị cảnh che.
 - Lông trắng ngà `#f8f3ea`, phần đen ngả tím than `#322f3d`, không dùng đen tuyền.
 - Không làm giống linh vật của trang khác: không khăn xanh, không huy hiệu dấu tick, không mèo.
@@ -18,11 +18,11 @@
 
 **Phần chung (dán vào mọi prompt):**
 
-> Cute 3D rendered baby panda mascot, chibi proportions with an oversized round head, soft glossy vinyl toy material, big sparkling amber-brown eyes with two highlights, black eye patches sloping gently outward and down, rosy cheeks, tiny black nose, ivory-white and warm charcoal fur, wearing a vermilion red scarf with a round gold medallion engraved with the Chinese character 你. Soft key light from the upper left, gentle warm rim light, subtle ambient occlusion. Full subject in frame with a small margin, isolated on a transparent background, no ground, no text other than what is described, no watermark.
+> Cute 3D rendered baby panda mascot, extremely round and chubby like a plush ball, oversized round head wider than tall with puffy cheeks, ball-shaped body with a big belly, no visible neck, very short stubby arms and legs, soft matte plush-vinyl toy material, glossy dark eyes with a warm brown glow and two highlights, eyes set low and wide apart, small soft eye patches sloping outward and down, rosy cheeks, tiny black nose, ivory-white and warm charcoal fur, wearing a vermilion red scarf with a round gold medallion engraved with the Chinese character 你. Soft key light from the upper left, gentle warm rim light, subtle ambient occlusion. Full subject in frame with a small margin, isolated on a transparent background, no ground, no text other than what is described, no watermark.
 
 **Phần loại trừ (nếu công cụ có ô negative):**
 
-> cat, green scarf, check mark badge, extra limbs, extra fingers, realistic fur, dark mood, background scenery, latin text, blurry, cropped
+> slim body, long limbs, visible neck, white sclera, staring eyes, angry look, cat, green scarf, check mark badge, extra limbs, extra fingers, realistic fur, dark mood, background scenery, latin text, blurry, cropped
 
 ## Các tư thế
 
