@@ -1,13 +1,20 @@
 # Linh vật gấu trúc của Nǐ hǎo
 
-Ảnh 3D tạo xong thì bỏ vào `public/mascot/`, đặt đúng tên tệp trong bảng dưới. Trong lúc chờ, trang dùng bản SVG tạm vẽ bằng `node docs/mascot/panda-svg.mjs`.
+Ảnh đang dùng trong `public/mascot/` được dựng 3D ngay trong dự án, không cần công cụ tạo ảnh. Dáng, chất liệu, ánh sáng nằm ở `panda.frag`; tư thế và góc máy nằm ở `render.mjs`. Dựng lại (cần card đồ hoạ, khoảng nửa phút một ảnh):
+
+```powershell
+node docs/mascot/render.mjs docs/ref/tmp/hd 1100 40
+server/.venv/Scripts/python.exe docs/mascot/xuat_webp.py docs/ref/tmp/hd
+```
+
+Đã có: `ride`, `cards`, `cheer`, `peek`, `assist`, `listen`. Phần prompt bên dưới chỉ dùng khi muốn thay bằng ảnh từ công cụ tạo ảnh: đặt đúng tên tệp trong bảng rồi bỏ vào `public/mascot/`.
 
 ## Nhân vật
 
 - Gấu trúc con **tròn vo, mũm mĩm**: đầu tròn to hơn nửa chiều cao, má phính, thân như quả bóng, bụng phệ, tay chân ngắn mập. Nhìn từ xa chỉ thấy các hình tròn, không có góc cạnh, không thấy cổ.
-- Mắt đen láy ánh nâu, đặt thấp và cách xa nhau, có hai đốm sáng, **không có viền trắng quanh mắt** (dễ thành trợn mắt). Quầng mắt nhỏ, xuôi ra ngoài và xuống dưới. Mũi, miệng nhỏ xíu nằm sát nhau. Má hồng.
+- Mắt đen láy ánh nâu, to, đặt thấp và cách xa nhau, có hai đốm sáng, tròng nâu hạt dẻ gần kín mắt, **lòng trắng chỉ là viền mảnh** (nhiều hơn dễ thành trợn mắt). Quầng mắt nhỏ, xuôi ra ngoài và xuống dưới. Mũi, miệng nhỏ xíu nằm sát nhau. Má hồng.
 - **Dấu nhận diện:** khăn quàng đỏ son `#d63d2a`, huy hiệu tròn vàng `#f2b632` khắc chữ 你. Có ở mọi tư thế, trừ khi bị cảnh che.
-- Lông trắng ngà `#f8f3ea`, phần đen ngả tím than `#322f3d`, không dùng đen tuyền.
+- Chất liệu như **tượng gốm sứ tráng men**: nhẵn, bóng, vệt phản chiếu sắc nét, không có lông. Phần trắng ngả ngà, phần đen hơi ngả tím than, lòng tai hồng.
 - Không làm giống linh vật của trang khác: không khăn xanh, không huy hiệu dấu tick, không mèo.
 
 ## Cách tạo
@@ -18,11 +25,11 @@
 
 **Phần chung (dán vào mọi prompt):**
 
-> Cute 3D rendered baby panda mascot, extremely round and chubby like a plush ball, oversized round head wider than tall with puffy cheeks, ball-shaped body with a big belly, no visible neck, very short stubby arms and legs, soft matte plush-vinyl toy material, glossy dark eyes with a warm brown glow and two highlights, eyes set low and wide apart, small soft eye patches sloping outward and down, rosy cheeks, tiny black nose, ivory-white and warm charcoal fur, wearing a vermilion red scarf with a round gold medallion engraved with the Chinese character 你. Soft key light from the upper left, gentle warm rim light, subtle ambient occlusion. Full subject in frame with a small margin, isolated on a transparent background, no ground, no text other than what is described, no watermark.
+> Cute 3D rendered baby panda mascot, extremely round and chubby like a plush ball, oversized round head wider than tall with puffy cheeks, ball-shaped body with a big belly, no visible neck, very short stubby arms and legs, smooth glossy glazed porcelain figurine material with crisp window reflections, no fur, big glossy chestnut-brown eyes with two highlights and only a thin rim of white, eyes set low and wide apart, small soft eye patches sloping outward and down, rosy cheeks, tiny black nose, ivory-white and warm charcoal glaze, wearing a vermilion red scarf with a round gold medallion engraved with the Chinese character 你. Soft key light from the upper left, gentle warm rim light, subtle ambient occlusion. Full subject in frame with a small margin, isolated on a transparent background, no ground, no text other than what is described, no watermark.
 
 **Phần loại trừ (nếu công cụ có ô negative):**
 
-> slim body, long limbs, visible neck, white sclera, staring eyes, angry look, cat, green scarf, check mark badge, extra limbs, extra fingers, realistic fur, dark mood, background scenery, latin text, blurry, cropped
+> slim body, long limbs, visible neck, large white sclera, staring eyes, angry look, cat, green scarf, check mark badge, extra limbs, extra fingers, realistic fur, matte skin, dark mood, background scenery, latin text, blurry, cropped
 
 ## Các tư thế
 
