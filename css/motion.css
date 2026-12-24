@@ -1,0 +1,63 @@
+/* =========================================================
+   Bộ chuyển động dùng chung cho giao diện gấu trúc (cần css/tokens.css và <html data-skin="panda">).
+   Xem thử: docs/mau-thiet-ke/chuyen-dong.html. Pháo giấy và chuyển trang có hướng: js/motion.js.
+
+   .arrive      hiện lần lượt, --i là thứ tự, --wait là chờ chung
+   .float       trôi nhẹ, --phase 0–1 để lệch nhịp
+   .breathe     thở (linh vật)
+   .press       lún khi bấm
+   .tick-pop    dấu tick nảy; <path class="check-draw" pathLength="1"> tự vẽ
+   .ring-fill   <circle pathLength="1"> chạy tới --v (0–1)
+   .marquee     > * là hai dải giống nhau, trôi vô tận
+   .scene-track > .scene   cảnh dính một màn hình, giữ thêm --hold màn hình
+   Mỗi lớp dùng một thuộc tính riêng (transform, translate, scale) nên ghép được với nhau.
+   ========================================================= */
+@keyframes m-arrive { from { opacity: 0; transform: translateY(var(--reveal-y)); } }
+@keyframes m-float { 50% { translate: 0 calc(-1 * var(--float-y)); } }
+@keyframes m-breathe { 50% { translate: 0 -2px; scale: 1.015 0.985; } }
+@keyframes m-tick { from { opacity: 0; scale: 0.3; } 60% { opacity: 1; scale: 1.18; } }
+@keyframes m-draw { from { stroke-dashoffset: 1; } }
+@keyframes m-marquee { to { transform: translateX(-100%); } }
+
+.arrive { animation: m-arrive var(--dur-scene) var(--ease-out) calc(var(--wait, 0ms) + var(--i, 0) * var(--stagger)) backwards; }
+.float { animation: m-float var(--dur-float) ease-in-out calc(var(--phase, 0) * -1 * var(--dur-float)) infinite; }
+.breathe { transform-origin: 50% 100%; animation: m-breathe var(--dur-breathe) ease-in-out infinite; }
+.press { transition: scale var(--dur-press) var(--ease-out); }
+.press:active { scale: var(--press); }
+
+.tick-pop { animation: m-tick var(--dur-base) var(--ease-out) calc(var(--i, 0) * var(--stagger)) backwards; }
+.check-draw, .ring-fill { stroke-dasharray: 1; }
+.check-draw { animation: m-draw var(--dur-base) var(--ease-out) calc(var(--i, 0) * var(--stagger) + 80ms) backwards; }
+.ring-fill { stroke-dashoffset: calc(1 - var(--v, 1)); animation: m-draw 900ms var(--ease-out) backwards; }
+
+.marquee { display: flex; overflow: hidden; }
+.marquee > * { flex: none; animation: m-marquee var(--dur-marquee) linear infinite; }
+.marquee:is(:hover, :focus-within) > * { animation-play-state: paused; }
+
+/* Điện thoại cuộn bình thường; cảnh chỉ dính ở màn hình rộng, đủ cao */
+@media (min-width: 900px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
+  .scene-track { height: calc((1 + var(--hold)) * 100svh); }
+  .scene { position: sticky; top: 0; height: 100svh; overflow: hidden; border-radius: var(--radius-scene) var(--radius-scene) 0 0; }
+}
+
+/* ---------- Chuyển trang ----------
+   js/motion.js đặt data-nav="forward|back|fade" rồi gọi startViewTransition; thanh menu đứng yên. */
+@view-transition { navigation: auto; }
+@keyframes m-out { to { opacity: 0; transform: translateX(calc(var(--nav-x, 0px) * -1)); } }
+@keyframes m-in { from { opacity: 0; transform: translateX(var(--nav-x, 0px)); } }
+[data-nav="forward"] { --nav-x: 32px; }
+[data-nav="back"] { --nav-x: -32px; }
+::view-transition-old(root) { animation: m-out 200ms var(--ease-in-out) both; }
+::view-transition-new(root) { animation: m-in 260ms var(--ease-out) 60ms both; }
+::view-transition-group(site-nav) { animation-duration: 0s; }
+
+.confetti { position: fixed; inset: 0; z-index: 90; overflow: hidden; pointer-events: none; }
+.confetti i { position: absolute; width: 10px; height: 14px; border-radius: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-skin="panda"] { --reveal-y: 0px; --press: 1; --stagger: 0ms; }
+  .float, .breathe, .marquee > *, .tick-pop, .check-draw, .ring-fill { animation: none; }
+  .marquee { overflow-x: auto; }
+  .marquee > * + * { display: none; }
+  [data-nav] { --nav-x: 0px; }
+}

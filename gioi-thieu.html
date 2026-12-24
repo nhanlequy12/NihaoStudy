@@ -1,21 +1,19 @@
 <!DOCTYPE html>
-<html lang="vi" data-theme="light">
+<html lang="vi" data-skin="panda" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Nǐ hǎo: Tự học tiếng Trung miễn phí, luyện thi HSK 1-6</title>
   <meta name="description" content="Tự học tiếng Trung miễn phí theo lộ trình HSK 1-6 cho người Việt: phát âm, từ vựng kèm âm Hán Việt, ngữ pháp, đọc hiểu, luyện nói và đề thi thử. Không cần tài khoản.">
-  <meta name="theme-color" content="#f7f5f1">
+  <meta name="theme-color" content="#1a4378">
   <script>
     (function (root) {
       root.classList.add("js");
       // landing.js tải được mà lỗi giữa chừng (chưa có lm): bỏ js để trang về bản không JS
       addEventListener("load", () => root.classList.contains("lm") || root.classList.remove("js"));
       try {
-        if (JSON.parse(localStorage.getItem("nihaostudy.v1")).settings.theme !== "dark") return;
-        root.dataset.theme = "dark";
-        document.querySelector("meta[name=theme-color]").content = "#141210";
-      } catch (e) { /* khách mới hoặc không đọc được localStorage: giữ giao diện sáng */ }
+        if (localStorage.getItem("nihaostudy.landing-theme") === "light") root.dataset.theme = "light";
+      } catch (e) { /* không đọc được localStorage: giữ giao diện tối */ }
     })(document.documentElement);
   </script>
   <link rel="canonical" href="https://nhanlequy12.github.io/NihaoStudy/gioi-thieu.html">
@@ -37,9 +35,11 @@
   <!-- Phông con có ǎ ǐ ǒ ǔ ǚ phải đứng TRƯỚC tệp chính: bản chia nhỏ của Google thiếu các chữ này -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&text=a%C7%8Ei%C7%90o%C7%92u%C7%94%C3%BC%C7%9A%CC%8C&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@900&display=swap">
   <!-- Chỉ tải các chữ Hán có trên trang; thêm chữ mới thì thêm vào &text= -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@500&text=HSK%E3%80%82%E3%80%8A%E3%80%8B%E4%B8%AD%E4%BA%AC%E4%BA%BA%E4%BB%96%E4%BD%A0%E5%87%86%E5%8C%97%E5%8F%AB%E5%90%97%E5%9B%BD%E5%9C%A8%E5%A4%87%E5%A4%A7%E5%A5%BD%E5%A6%88%E5%AE%B6%E5%B8%88%E6%84%8F%E6%88%91%E6%97%B6%E6%98%8E%E6%98%AF%E6%9C%89%E6%B3%A8%E7%8E%8B%E7%BA%B2%E8%80%81%E8%80%83%E8%8C%B6%E8%AF%95%E9%97%B4%E9%A9%AC%E9%AA%82%E9%BA%BB%EF%BC%8C%EF%BC%9F&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@500;700&text=HSK%E3%80%82%E3%80%8A%E3%80%8B%E4%B8%AD%E4%BA%AC%E4%BA%BA%E4%BB%96%E4%BD%A0%E5%87%86%E5%8C%97%E5%8F%AB%E5%90%97%E5%9B%BD%E5%9C%A8%E5%A4%87%E5%A4%A7%E5%A5%BD%E5%A6%88%E5%AE%B6%E5%B8%88%E6%84%8F%E6%88%91%E6%97%B6%E6%98%8E%E6%98%AF%E6%9C%89%E6%B3%A8%E7%8E%8B%E7%BA%B2%E8%80%81%E8%80%83%E8%8C%B6%E8%AF%95%E9%97%B4%E9%A9%AC%E9%AA%82%E9%BA%BB%EF%BC%8C%EF%BC%9F%E5%B1%B1%E7%81%AF%E7%AC%BC%E4%BC%9E%E9%9D%A2%E6%9D%A1%E9%B1%BC&display=swap">
   <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/motion.css">
   <link rel="stylesheet" href="css/landing.css">
   <link rel="stylesheet" href="css/landing-motion.css">
   <script src="js/landing.js" defer onerror="document.documentElement.classList.remove('js')"></script>
@@ -51,6 +51,17 @@
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
   <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><path d="M12 4 3.5 8.5 12 13l8.5-4.5L12 4ZM4 12.5l8 4.2 8-4.2M4 16.3l8 4.2 8-4.2"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4ZM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></symbol>
+  <symbol id="p-shan" viewBox="0 0 160 90"><circle cx="118" cy="24" r="14" fill="#f4b92f"/><path d="M6 84 54 18l32 44 18-22 50 44Z" fill="#1d4b80"/><path d="M54 18 38 40l10 6 8-8 8 8 8-4Z" fill="#fff"/><path d="M50 84l54-44 50 44Z" fill="#3f77b4"/><path d="M14 60c10-8 20 4 30-2s18 2 24 0" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="p-cha" viewBox="0 0 160 90"><path d="M62 22c-7-7 7-10 0-18M82 22c-7-7 7-10 0-18" fill="none" stroke="#b9aa8d" stroke-width="4" stroke-linecap="round"/><ellipse cx="74" cy="80" rx="52" ry="8" fill="#0e4f40"/><path d="M34 32h80c0 28-14 44-40 44S34 60 34 32Z" fill="#188064"/><path d="M112 40c20-4 22 22-6 22" fill="none" stroke="#188064" stroke-width="8"/><ellipse cx="74" cy="33" rx="40" ry="8" fill="#0e4f40"/><ellipse cx="74" cy="34" rx="33" ry="5.5" fill="#c98a2b"/><path d="M50 52c6 12 12 16 20 18" stroke="#6cc3a5" stroke-width="4" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="p-denglong" viewBox="0 0 160 90"><path d="M80 2v10M80 66v18" stroke="#8a5208" stroke-width="4" stroke-linecap="round"/><ellipse cx="80" cy="39" rx="40" ry="27" fill="#d63d2a"/><path d="M80 12c-24 8-24 46 0 54M80 12c24 8 24 46 0 54M80 12v54" stroke="#8f1f13" stroke-width="3" fill="none"/><rect x="62" y="8" width="36" height="8" rx="4" fill="#f4b92f"/><rect x="62" y="62" width="36" height="8" rx="4" fill="#f4b92f"/><path d="M52 28c4-6 8-8 12-10" stroke="#ff9d86" stroke-width="5" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="p-san" viewBox="0 0 160 90"><path d="M80 8V4M80 44v32c0 10 15 10 15 0" fill="none" stroke="#8a5208" stroke-width="5" stroke-linecap="round"/><path d="M22 50C24 22 50 9 80 9s56 13 58 41c-9-9-20-9-29 0-9-9-20-9-29 0-9-9-20-9-29 0-9-9-20-9-29 0Z" fill="#7a3f97"/><path d="M80 9c-17 8-28 22-29 41 9-9 20-9 29 0 9-9 20-9 29 0C108 31 97 17 80 9Z" fill="#a569c0"/><path d="M36 34c5-8 11-12 18-15" fill="none" stroke="#d9b5e8" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="p-miantiao" viewBox="0 0 160 90"><path d="m98 4 12 38M112 2l4 40" stroke="#8a5208" stroke-width="5" stroke-linecap="round"/><path d="M38 42c2-16 18-22 30-16 8-10 28-8 32 2 14-2 22 6 22 14Z" fill="#f0b63c"/><path d="M46 42c0-10 10-14 16-8s2 10 12 6 6-14 18-10 4 14 18 10" fill="none" stroke="#c9861a" stroke-width="3.5" stroke-linecap="round"/><path d="M26 42h108c0 26-18 42-54 42S26 68 26 42Z" fill="#c2372b"/><path d="M26 42h108v7H26Z" fill="#8f1f13"/><path d="M42 58c5 10 12 14 22 17" fill="none" stroke="#f08a78" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="p-yu" viewBox="0 0 160 90"><path d="M104 46 140 20c-7 16-7 36 0 52Z" fill="#c95f17"/><path d="M66 22c8-14 24-14 34-10-4 6-8 12-10 18Z" fill="#c95f17"/><path d="M20 47C36 18 88 14 112 46 90 78 38 76 20 47Z" fill="#ef8a34"/><path d="M52 27c10 12 10 28 0 41" fill="none" stroke="#c95f17" stroke-width="4" stroke-linecap="round"/><path d="M66 38c6 4 6 10 0 14M82 36c6 4 6 14 0 18" fill="none" stroke="#ffc48a" stroke-width="4" stroke-linecap="round"/><circle cx="38" cy="42" r="5.5" fill="#1b2230"/><circle cx="36" cy="40" r="1.8" fill="#fff"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
 </svg>
 
@@ -67,8 +78,9 @@
       <a href="#hoi-dap">Hỏi đáp</a>
     </nav>
     <div class="header-cta">
-      <a class="btn btn-primary" data-after-hero href="index.html#/start">Bắt đầu học</a>
-      <a class="btn btn-quiet header-continue" href="index.html#/">Học tiếp</a>
+      <button class="icon-btn js-only" id="theme-btn" type="button" aria-label="Đổi sang giao diện sáng"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <a class="header-continue" href="index.html#/">Học tiếp</a>
+      <a class="btn btn-primary press" href="index.html#/start/test">Kiểm tra trình độ</a>
     </div>
     <button class="icon-btn" id="menu-btn" type="button" aria-label="Mở menu" aria-haspopup="dialog" aria-controls="menu"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
   </div>
@@ -93,15 +105,43 @@
   <section class="hero" id="hero" tabindex="-1">
     <div class="wrap">
       <div class="hero-text">
-        <h1><span>Học tiếng Trung</span> <span>từ con số 0</span> <span>đến HSK 6</span></h1>
-        <p class="lead">Lộ trình tự học miễn phí cho người Việt theo chuẩn HSK (kỳ thi năng lực tiếng Trung): phát âm, từ vựng, ngữ pháp, hội thoại và luyện thi.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="index.html#/start">Bắt đầu học ngay</a>
-          <a class="link-arrow" href="index.html#/start/test">Kiểm tra trình độ đầu vào<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <h1 class="arrive"><span>Học tiếng Trung</span> <span>miễn phí,</span> <em>đúng cấp HSK</em></h1>
+        <p class="lead arrive" style="--i:1">Kiểm tra đầu vào để biết nên bắt đầu từ cấp nào. Mỗi ngày có sẵn từ cần ôn, bài mới và câu luyện nói.</p>
+        <div class="hero-cta arrive" style="--i:2">
+          <a class="btn btn-primary btn-big press" href="index.html#/start/test">Kiểm tra trình độ<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-dark btn-big press" href="index.html#/lesson/1">Học thử bài 1</a>
+        </div>
+        <ul class="hero-facts arrive" style="--i:3">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Không cần tài khoản</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Miễn phí toàn bộ 279 bài học</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-cards"/></svg><a href="index.html#/words/hsk2">5.000 từ HSK có pinyin và âm Hán Việt</a></li>
+        </ul>
+      </div>
+      <div class="hero-stage">
+        <div class="hero-panda arrive"><img class="breathe" src="public/mascot/ride.webp" alt="Gấu trúc quàng khăn đỏ, vẫy tay, cưỡi trên một thẻ chữ Hán" width="840" height="933" fetchpriority="high"></div>
+        <ul class="fcs" aria-label="Thẻ từ vựng nghe thử">
+          <li class="fc-shan arrive" style="--i:1"><button class="fc float press" type="button" data-say="山" style="--phase:0" aria-label="山 shān, núi. Bấm để nghe"><svg aria-hidden="true"><use href="#p-shan"/></svg><span class="fc-zh" lang="zh-CN"><span class="ch" data-t="1">山</span></span><span class="fc-py" lang="zh-Latn"><span class="ct1">shān</span></span><span class="fc-vi">núi</span></button></li>
+          <li class="fc-cha arrive" style="--i:2"><button class="fc float press" type="button" data-say="茶" style="--phase:0.35" aria-label="茶 chá, trà. Bấm để nghe"><svg aria-hidden="true"><use href="#p-cha"/></svg><span class="fc-zh" lang="zh-CN"><span class="ch" data-t="2">茶</span></span><span class="fc-py" lang="zh-Latn"><span class="ct2">chá</span></span><span class="fc-vi">trà</span></button></li>
+          <li class="fc-denglong arrive" style="--i:3"><button class="fc float press" type="button" data-say="灯笼" style="--phase:0.7" aria-label="灯笼 dēnglong, đèn lồng. Bấm để nghe"><svg aria-hidden="true"><use href="#p-denglong"/></svg><span class="fc-zh" lang="zh-CN"><span class="ch" data-t="1">灯</span><span class="ch" data-t="5">笼</span></span><span class="fc-py" lang="zh-Latn"><span class="ct1">dēng</span><span class="ct5">long</span></span><span class="fc-vi">đèn lồng</span></button></li>
+          <li class="fc-san arrive" style="--i:4"><button class="fc float press" type="button" data-say="伞" style="--phase:0.15" aria-label="伞 sǎn, ô, dù. Bấm để nghe"><svg aria-hidden="true"><use href="#p-san"/></svg><span class="fc-zh" lang="zh-CN"><span class="ch" data-t="3">伞</span></span><span class="fc-py" lang="zh-Latn"><span class="ct3">sǎn</span></span><span class="fc-vi">ô, dù</span></button></li>
+          <li class="fc-miantiao arrive" style="--i:5"><button class="fc float press" type="button" data-say="面条" style="--phase:0.55" aria-label="面条 miàntiáo, mì sợi. Bấm để nghe"><svg aria-hidden="true"><use href="#p-miantiao"/></svg><span class="fc-zh" lang="zh-CN"><span class="ch" data-t="4">面</span><span class="ch" data-t="2">条</span></span><span class="fc-py" lang="zh-Latn"><span class="ct4">miàn</span><span class="ct2">tiáo</span></span><span class="fc-vi">mì sợi</span></button></li>
+          <li class="fc-yu arrive" style="--i:6"><button class="fc float press" type="button" data-say="鱼" style="--phase:0.85" aria-label="鱼 yú, cá. Bấm để nghe"><svg aria-hidden="true"><use href="#p-yu"/></svg><span class="fc-zh" lang="zh-CN"><span class="ch" data-t="2">鱼</span></span><span class="fc-py" lang="zh-Latn"><span class="ct2">yú</span></span><span class="fc-vi">cá</span></button></li>
+        </ul>
+        <div class="listen arrive js-only" style="--i:7">
+          <p role="status" data-listen-msg>Bấm một thẻ để nghe</p>
+          <button class="btn press" type="button" data-listen><svg class="ic" aria-hidden="true"><use href="#i-sound"/></svg>Nghe thử một từ</button>
         </div>
       </div>
+    </div>
+  </section>
 
-      <figure class="hero-sheet">
+  <section class="section write" id="viet-chu">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2>Viết chữ Hán đúng thứ tự&nbsp;nét</h2>
+        <p class="lead">Mỗi chữ trong bài học đều có nét mẫu để xem rồi viết theo.</p>
+      </div>
+      <figure class="write-sheet">
         <div class="sheet">
           <div class="sheet-grid">
             <div class="sheet-row" lang="zh-Latn"><div class="staff t3">nǐ</div><div class="staff t3">hǎo</div></div>
@@ -124,12 +164,6 @@
           <button class="btn btn-quiet" type="button" data-replay aria-label="Viết lại chữ 你好 từng nét"><svg class="ic" aria-hidden="true"><use href="#i-repeat"/></svg>Viết lại</button>
         </figcaption>
       </figure>
-
-      <ul class="hero-facts">
-        <li>Miễn phí, không cần đăng ký tài khoản</li>
-        <li>279 bài học từ HSK 1 đến HSK 6 (bản&nbsp;2.0)</li>
-        <li>Tự động lưu tiến độ học trên máy</li>
-      </ul>
     </div>
   </section>
 
@@ -406,7 +440,7 @@
         <li><a href="index.html#/words/3"><span class="bars-lv">Cấp 3</span> <span class="bars-track"><i data-bar style="--v:0.276;--i:2"></i></span> <span class="bars-n">491 <small>từ</small></span></a></li>
         <li><a href="index.html#/words/4"><span class="bars-lv">Cấp 4</span> <span class="bars-track"><i data-bar style="--v:0.557;--i:3"></i></span> <span class="bars-n">990 <small>từ</small></span></a></li>
         <li><a href="index.html#/words/5"><span class="bars-lv">Cấp 5</span> <span class="bars-track"><i data-bar style="--v:0.889;--i:4"></i></span> <span class="bars-n">1.579 <small>từ</small></span></a></li>
-        <li><a href="index.html#/words/6"><span class="bars-lv">Cấp 6</span> <span class="bars-track"><i data-bar style="--v:1.000;--i:4"></i></span> <span class="bars-n">1.777 <small>từ</small></span></a></li>
+        <li><a href="index.html#/words/6"><span class="bars-lv">Cấp 6</span> <span class="bars-track"><i data-bar style="--v:1.0;--i:4"></i></span> <span class="bars-n">1.777 <small>từ</small></span></a></li>
       </ol>
       <div class="bars-foot">
         <p>Bài học chính theo HSK 2.0, kèm 26 bài bổ sung từ vựng HSK 3.0 cho cấp 1&nbsp;đến&nbsp;4. Cấp 5&nbsp;và&nbsp;6 chưa có bài bổ sung, học thêm qua danh sách từ vựng.</p>

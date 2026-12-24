@@ -1,6 +1,8 @@
 /* Trang giới thiệu (gioi-thieu.html). Kiểu chuyển động: css/landing-motion.css.
 
-   header             nhận "scrolled" khi đã cuộn, "past-hero" khi #hero và #bat-dau đều ngoài màn hình (lúc đó [data-after-hero] mới hiện)
+   header             nhận "scrolled" khi đã cuộn, "past-hero" khi #hero và #bat-dau đều ngoài màn hình
+   #theme-btn         đổi sáng/tối, nhớ trong localStorage "nihaostudy.landing-theme"
+   button[data-say]   đọc chữ Hán bằng giọng zh-CN của máy; [data-listen] đọc lần lượt từng thẻ, [data-listen-msg] báo khi thiếu giọng
    dialog#menu        mở bằng #menu-btn, đóng bằng [data-close], liên kết, màn che hoặc Esc
    data-reveal        hiện khi cuộn tới
    i[data-bar]        chạy ngang từ 0 tới --v, --i để so le; khung cha giữ bo góc và overflow
@@ -71,18 +73,57 @@
     mark.style.cssText = "position:absolute;top:0;left:0;width:1px;height:8px;pointer-events:none";
     document.body.prepend(mark);
     new IntersectionObserver(([e]) => header.classList.toggle("scrolled", !e.isIntersecting)).observe(mark);
-    // Nút đỏ trên header chỉ hiện khi không có nút đỏ nào khác trên màn hình (hero và CTA cuối trang)
-    const onScreen = new Map(), swap = $$(".header-cta a", header);
+    const seen = new Map();
     const io = new IntersectionObserver((list) => {
-      list.forEach((e) => onScreen.set(e.target, e.isIntersecting));
-      const had = document.activeElement;
-      const past = header.classList.toggle("past-hero", ![...onScreen.values()].some(Boolean));
-      // nút đang giữ focus vừa bị ẩn (hoặc đang mờ dần đi): chuyển focus sang nút thay chỗ nó
-      const gone = had.hasAttribute("data-after-hero") ? !past : getComputedStyle(had).visibility === "hidden";
-      if (swap.includes(had) && gone) swap.find((a) => a !== had).focus({ preventScroll: true });
+      list.forEach((e) => seen.set(e.target, e.isIntersecting));
+      header.classList.toggle("past-hero", ![...seen.values()].some(Boolean));
     }, { rootMargin: `-${header.offsetHeight}px 0px 0px 0px` });
     $$("#hero, #bat-dau").forEach((el) => io.observe(el));
   }
+
+  // ---------- Sáng / tối ----------
+  const themeBtn = $("#theme-btn");
+  const showTheme = () => {
+    const light = root.dataset.theme === "light";
+    themeBtn.setAttribute("aria-label", `Đổi sang giao diện ${light ? "tối" : "sáng"}`);
+    $("use", themeBtn).setAttribute("href", light ? "#i-moon" : "#i-sun");
+  };
+  themeBtn.addEventListener("click", () => {
+    root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
+    try { localStorage.setItem("nihaostudy.landing-theme", root.dataset.theme); } catch (e) { /* không lưu được thì chỉ đổi cho lần xem này */ }
+    showTheme();
+  });
+  showTheme();
+
+  // ---------- Thẻ bấm nghe ----------
+  const synth = window.speechSynthesis, fcs = $$("[data-say]"), listenMsg = $("[data-listen-msg]"), SYL_MS = 380, TONE_MS = 620;
+  const NO_VOICE = "Máy chưa có giọng đọc tiếng Trung";
+  synth?.getVoices();   // gọi trước để danh sách giọng kịp tải
+  let turn = 0, nextFc = 0;
+  const sayCard = (fc) => {
+    const me = ++turn, chars = $$(".ch", fc);
+    fcs.forEach((x) => x.classList.remove("say"));
+    chars.forEach((c, i) => c.style.setProperty("--n", i));
+    replay(fc, "say");
+    const shown = new Promise((ok) => setTimeout(ok, TONE_MS + (chars.length - 1) * SYL_MS));
+    const spoken = new Promise((ok) => {
+      if (!synth) { listenMsg.textContent = NO_VOICE; return ok(); }
+      const all = synth.getVoices(), zh = all.filter((v) => /^(zh|cmn)([-_](hans|cn).*)?$/i.test(v.lang));
+      if (all.length && !zh.length) { listenMsg.textContent = NO_VOICE; return ok(); }
+      synth.cancel();
+      const u = new SpeechSynthesisUtterance(fc.dataset.say);
+      u.lang = "zh-CN"; u.rate = 0.8; u.voice = zh.find((v) => /Xiaoxiao|Google/i.test(v.name)) || zh[0] || null;
+      u.onend = u.onerror = ok;
+      synth.speak(u);
+      setTimeout(ok, 4000);   // có máy không bao giờ báo onend
+    });
+    Promise.all([shown, spoken]).then(() => { if (me === turn) fc.classList.remove("say"); });
+  };
+  fcs.forEach((fc) => fc.addEventListener("click", () => sayCard(fc)));
+  $("[data-listen]").addEventListener("click", () => {
+    const on = fcs.filter((fc) => fc.offsetParent);   // điện thoại chỉ hiện ba thẻ
+    sayCard(on[nextFc++ % on.length]);
+  });
 
   // ---------- Menu điện thoại ----------
   // showModal lo sẵn: giữ focus, phần sau bất hoạt, Esc, trả focus về nút

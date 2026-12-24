@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi" data-skin="panda" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Bộ chuyển động gấu trúc</title>
+<link rel="icon" href="../../icons/icon.svg">
+<link rel="stylesheet" href="../../css/tokens.css"><link rel="stylesheet" href="../../css/motion.css">
+<style>
+body { margin: 0; padding: 32px; background: var(--bg); color: var(--text); font: 400 17px/1.6 var(--font); }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+section { background: var(--surface); border-radius: var(--radius-lg); padding: 22px; min-height: 180px; }
+h2 { margin: 0 0 14px; font-size: 18px; } button { min-height: 48px; padding: 0 20px; border: 0; border-radius: 99px; background: var(--cta); color: var(--on-cta); font: 700 16px var(--font); cursor: pointer; }
+ul { margin: 0; padding: 0; list-style: none; } li { padding: 6px 0; } svg { fill: none; stroke: var(--green); stroke-width: 4; stroke-linecap: round; }
+.marquee span { padding-right: 24px; white-space: nowrap; } #page { padding: 14px; border-radius: 12px; background: var(--p-cham); view-transition-name: none; }
+</style>
+</head>
+<body>
+<main>
+  <section><h2>Hiện lần lượt</h2><ul id="list"><li>Ôn thẻ đến hạn</li><li>Học bài mới</li><li>Viết 3 chữ Hán</li></ul></section>
+  <section><h2>Trôi và thở</h2><img class="breathe" src="../../public/mascot/assist-256.webp" alt="" width="102" height="128"><img class="float" src="../../public/mascot/assist-256.webp" alt="" width="102" height="128"></section>
+  <section><h2>Tick và vòng tiến độ</h2><svg class="tick-pop" width="64" height="64" viewBox="0 0 24 24" aria-hidden="true"><path class="check-draw" pathLength="1" d="m5 13 4.5 4.5L19 7"/></svg><svg width="84" height="84" viewBox="0 0 48 48" aria-hidden="true"><circle class="ring-fill" pathLength="1" style="--v:.75" cx="24" cy="24" r="20" transform="rotate(-90 24 24)"/></svg></section>
+  <section><h2>Dải trôi</h2><div class="marquee"><div><span>山 núi</span><span>茶 trà</span><span>伞 ô</span><span>鱼 cá</span><span>灯笼 đèn lồng</span></div><div aria-hidden="true"><span>山 núi</span><span>茶 trà</span><span>伞 ô</span><span>鱼 cá</span><span>灯笼 đèn lồng</span></div></div></section>
+  <section><h2>Pháo giấy</h2><button class="press" id="boom" type="button">Trả lời đúng</button></section>
+  <section><h2>Chuyển trang</h2><p id="page">Trang 1</p><button class="press" id="back" type="button">Lùi</button> <button class="press" id="next" type="button">Tiếp</button></section>
+</main>
+<script src="../../js/motion.js"></script>
+<script>
+document.querySelectorAll("#list li").forEach((li, i) => { li.classList.add("arrive"); li.style.setProperty("--i", i); });
+boom.onclick = () => Motion.confetti(boom);
+let n = 1;
+const to = (d) => Motion.go(d > 0 ? "forward" : "back", () => { n += d; page.textContent = `Trang ${n}`; });
+next.onclick = () => to(1); back.onclick = () => to(-1);
+</script>
+</body>
+</html>

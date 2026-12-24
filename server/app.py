@@ -905,6 +905,7 @@ for _pub_url, _pub_rel in (
     ("/css", "css"),
     ("/js", "js"),
     ("/icons", "icons"),
+    ("/public", "public"),
     ("/data/media", "data/media"),
     ("/data/exams", "data/exams"),
 ):

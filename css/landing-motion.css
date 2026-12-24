@@ -19,10 +19,9 @@
   html.js [data-reveal]:not(.in) { opacity: 0; }
   html.js .hz-draw:not(.play) .seg { transform: scaleX(0); }
   html.js :not(.in) > [data-bar] { transform: scaleX(0); }
-  html.js header:not(.past-hero) [data-after-hero] { opacity: 0; visibility: hidden; }
   .is-off { visibility: hidden; }
   /* js/landing.js tải quá chậm hoặc hỏng giữa chừng (chưa có html.lm): sau 3 giây tự hiện hết */
-  html.js:not(.lm) :is([data-reveal], .hz-draw .seg, [data-after-hero]) { animation: lm-show 1ms 3s forwards; }
+  html.js:not(.lm) :is([data-reveal], .hz-draw .seg) { animation: lm-show 1ms 3s forwards; }
   html.js:not(.lm) [data-bar] { animation: lm-bar 1ms 3s forwards; }
 }
 @keyframes lm-bar { to { transform: scaleX(var(--v)); } }
@@ -49,11 +48,23 @@
 .btn:active, .mic:active, .icon-btn:active { transform: scale(var(--press)); }
 .option:active:not([aria-disabled="true"]) { transform: scale(0.98); }
 
-header { transition: background-color var(--dur-fast), border-color var(--dur-fast); }
-header [data-after-hero] {
-  transition: opacity var(--dur-base) var(--ease-out), visibility 0s var(--dur-base), transform var(--dur-press) var(--ease-out), background-color var(--dur-fast);
-}
-header.past-hero [data-after-hero] { transition-delay: 0s; }
+.site-header::before { transition: opacity var(--dur-base) var(--ease-out); }
+
+/* ---------- Thẻ bấm nghe ----------
+   Chữ Hán đi lên xuống đúng đường thanh điệu: 1 ngang cao, 2 đi lên, 3 xuống rồi lên, 4 đi xuống */
+@keyframes tone-1 { 25%, 75% { transform: translateY(-0.16em); } }
+@keyframes tone-2 { 25% { transform: translateY(0.12em); } 75% { transform: translateY(-0.18em); } }
+@keyframes tone-3 { 20% { transform: translateY(-0.02em); } 50% { transform: translateY(0.18em); } 80% { transform: translateY(-0.12em); } }
+@keyframes tone-4 { 25% { transform: translateY(-0.18em); } 75% { transform: translateY(0.12em); } }
+@keyframes tone-5 { 50% { transform: scale(0.92); } }
+@keyframes fc-wave { from { opacity: 0.7; scale: 1; } to { opacity: 0; scale: 1.16; } }
+.fc { transition: scale var(--dur-base) var(--ease-spring); }
+.fc.say { scale: 1.06; animation-play-state: paused; }
+.fc.say .ch { animation: 620ms var(--ease-in-out) calc(var(--n) * 380ms) both; }
+.fc.say [data-t="1"] { animation-name: tone-1; } .fc.say [data-t="2"] { animation-name: tone-2; } .fc.say [data-t="3"] { animation-name: tone-3; }
+.fc.say [data-t="4"] { animation-name: tone-4; } .fc.say [data-t="5"] { animation-name: tone-5; }
+.fc::after { content: ""; position: absolute; inset: 0; border: 3px solid var(--cta); border-radius: inherit; opacity: 0; pointer-events: none; }
+.fc.say::after { animation: fc-wave 700ms var(--ease-out) 2; }
 
 /* ---------- Hỏi đáp ---------- */
 summary .chev { transition: transform var(--dur-base) var(--ease-out); }
@@ -105,6 +116,9 @@ html:has(#menu[open]) { overflow: hidden; }
   .option:active:not([aria-disabled="true"]) { transform: none; }
   .option.wrong { animation: none; }
   .link-arrow:hover svg { transform: none; }
+  .fc.say .ch, .fc.say::after { animation: none; }
+  .fc.say::after { opacity: 1; }
+  .fc:is(.say, :hover) { scale: none; }
   summary .chev { transition: none; }
   .mic.rec::after { animation: lm-pulse 1s 2; }
   #menu, #menu[open] { transform: none; }
