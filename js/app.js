@@ -20,15 +20,29 @@
     if (name === "") { const s = Store.state; return !Object.keys(s.cards).length && !s.completedLessons.length && !Path.started(); } // chưa có tiến độ ở cấp cao
     return name === "pinyin" || name === "radicals" || (name === "lesson" && a >= 1 && a <= 24) || (name === "start" && a === "test") || (name === "step" && /^s0-\d+$/.test(a));
   }
-  function loadRest() {
+  // Tải trước một tệp, hỏng thì thử lại 2 lần: thiếu một tệp dữ liệu là thiếu cả chục bài học
+  // (trả về địa chỉ tải được; lần sau thêm ?r= vì trình duyệt nhớ kết quả hỏng của địa chỉ cũ)
+  const fetchAhead = (src, n = 0) => new Promise((done) => {
+    const href = n ? `${src}?r=${n}` : src, l = Object.assign(document.createElement("link"), { rel: "preload", as: "script", href });
+    if (!l.relList?.supports?.("preload")) return done(src); // trình duyệt cũ: nạp thẳng như thường
+    l.onload = () => done(href);
+    l.onerror = () => { n < 2 ? setTimeout(() => fetchAhead(src, n + 1).then(done), 1000) : done(href); };
+    document.head.appendChild(l);
+  });
+  async function loadRest() {
     let failed = 0;
-    const jobs = [...document.querySelectorAll('script[type="text/plain"][src]')].map((old) => new Promise((done) => {
-      const s = document.createElement("script");
-      s.async = false; // tải song song, chạy đúng thứ tự
-      s.onload = done; s.onerror = () => { failed++; done(); };
-      s.src = old.getAttribute("src");
-      document.body.appendChild(s);
-    }));
+    const files = [...document.querySelectorAll('script[type="text/plain"][src]')].map((old) => fetchAhead(old.getAttribute("src")));
+    const jobs = [];
+    for (const file of files) { // tải song song, chạy đúng thứ tự
+      const src = await file;
+      jobs.push(new Promise((done) => {
+        const s = document.createElement("script");
+        s.async = false;
+        s.onload = done; s.onerror = () => { failed++; done(); };
+        s.src = src;
+        document.body.appendChild(s);
+      }));
+    }
     return Promise.all(jobs).then(() => {
       Views.sortLessons(); Path.reset();
       App.loaded = loaded = true;
