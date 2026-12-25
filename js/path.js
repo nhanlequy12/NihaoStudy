@@ -364,7 +364,7 @@
       </div>
       <h2>Các giai đoạn</h2>
       <ol class="stage-list">${STAGES.map(card).join("")}</ol>
-      <p class="small muted">Giai đoạn 1–6 chia các bài học HSK 2.0 thành phần nhỏ. Bài HSK đã hoàn thành trước đây được tính là xong mọi phần. Học theo HSK 3.0 (đề cương 2025) thì xem thêm <a href="#/lessons/h3">bài bổ sung HSK 3.0</a> và <a href="#/words">từ vựng theo cấp</a>.</p>`;
+      <p class="small muted">Giai đoạn 1–6 chia các bài học HSK 2.0 thành phần nhỏ. Bài HSK đã hoàn thành trước đây được tính là xong mọi phần. Học theo HSK 3.0 (đề cương 2025) thì xem thêm <a href="#/lessons/h3">bài bổ sung HSK 3.0</a> và <a href="#/words">từ vựng theo cấp</a>. Thời gian tham khảo và việc cần làm ở mỗi giai đoạn: <a href="#/roadmap">lộ trình chi tiết</a>.</p>`;
     return { html };
   }
 

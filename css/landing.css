@@ -103,7 +103,8 @@ html:not(.js) [data-replay] { display: none; }
 }
 #menu::backdrop { background: color-mix(in srgb, var(--bg) 76%, transparent); }
 .menu-head .icon-btn { margin-right: calc(-1 * var(--space-2)); }
-.menu-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--space-2); font-weight: 700; }
+.menu-head [data-theme-btn] { margin: 0 var(--space-2) 0 auto; }
+.menu-head { display: flex; align-items: center; margin-bottom: var(--space-2); font-weight: 700; }
 .menu-links a { display: flex; align-items: center; min-height: 56px; color: var(--text); font-size: var(--fs-lg); font-weight: 600; text-decoration: none; }
 .menu-links li + li { border-top: 1px solid var(--border); }
 .menu-cta { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); margin-top: var(--space-4); }
@@ -694,12 +695,12 @@ html:not(.js) #bang-ngay { display: none; }
 .auto-btn, .guide-btn { position: fixed; z-index: 40; bottom: calc(var(--space-4) + env(safe-area-inset-bottom, 0px)); border: 0; }
 .auto-btn { left: calc(var(--space-4) + env(safe-area-inset-left, 0px)); display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; padding: 0 var(--space-4) 0 var(--space-3); border-radius: 99px; background: var(--btn-dark); color: var(--on-btn-dark); box-shadow: var(--shadow), 0 0 0 1px rgb(255 248 236 / 0.24); font-size: var(--fs-sm); font-weight: 600; }
 .auto-btn span { white-space: nowrap; }
-/* Ở đầu trang: đứng cao hơn phần hé ra dưới hero. Bắt đầu cuộn: hạ xuống, thu thành nút tròn; điện thoại chỉ giữ khi đang chạy */
+/* Ở đầu trang: đứng cao hơn phần hé ra dưới hero. Bắt đầu cuộn: hạ xuống, thu thành nút tròn; lề hẹp hơn nút (dưới 1344px) thì chỉ giữ khi đang chạy */
 @media (min-width: 900px) { .js body:not(:has(.scrolled)) { --lift-up: 96px; } }
 .auto-btn, .guide-btn { translate: 0 calc(-1 * var(--lift-up, 0px)); transition: translate var(--dur-base) var(--ease-out), scale var(--dur-press) var(--ease-out); }
 body:has(.scrolled) .auto-btn { width: 44px; padding: 0; justify-content: center; }
 body:has(.scrolled) .auto-btn span { position: absolute; clip-path: inset(50%); }
-@media (max-width: 899px) { body:has(.past-hero) .auto-btn:not(.on) { display: none; } }
+@media (max-width: 1343px) { body:has(.scrolled) .auto-btn:not(.on) { display: none; } }
 .guide-btn { right: calc(var(--space-4) + env(safe-area-inset-right, 0px)); display: grid; place-items: end center; width: 56px; height: 56px; padding: 0; overflow: hidden; border-radius: 50%; background: var(--cta); box-shadow: var(--shadow), 0 0 0 3px var(--paper); }
 .guide-btn img { width: 46px; height: auto; margin-bottom: -10px; }
 .guide { inset: auto calc(var(--space-4) + env(safe-area-inset-right, 0px)) calc(100px + env(safe-area-inset-bottom, 0px)) auto; width: min(340px, calc(100vw - 2 * var(--space-4))); max-height: calc(100dvh - 180px - var(--lift-up, 0px)); margin: 0; padding: var(--space-4) var(--space-3) var(--space-3); overflow-y: auto; border: 1px solid var(--border); border-radius: var(--radius-lg) var(--radius-lg) var(--radius-xs) var(--radius-lg); background: var(--surface); color: var(--text); box-shadow: var(--shadow-lg); }
@@ -711,8 +712,16 @@ body:has(.scrolled) .auto-btn span { position: absolute; clip-path: inset(50%); 
 .guide small { color: var(--muted); font-size: var(--fs-sm); }
 .strip .icon-btn { right: auto; left: 50%; translate: -50% 0; } /* góc phải là chỗ của trợ lý */
 @media (hover: hover) and (pointer: fine) { .guide a:hover { background: var(--surface-2); } }
-@media (min-width: 900px) and (max-width: 1359px) { body:has(.scrolled) .auto-btn { left: 4px; } } /* nằm trọn trong lề trang */
 @media (min-width: 900px) { .guide { bottom: calc(92px + var(--lift-up, 0px)); } }
+/* Dưới 1344px lề hẹp hơn nút nên nút nổi đè lên chữ khi cuộn: gấu trúc lên header (điện thoại thì nút sáng tối vào menu) */
+.guide-top { display: none; }
+@media (max-width: 1023px) { .js .header-cta [data-theme-btn] { display: none; } }
+@media (max-width: 1343px) {
+  .guide-btn { display: none; }
+  .guide-top { display: inline-grid; place-items: end center; width: 44px; height: 44px; margin-right: var(--space-2); overflow: hidden; border-radius: 50%; background: var(--cta); box-shadow: inset 0 0 0 2px var(--paper); }
+  .guide-top img { width: 36px; height: auto; margin-bottom: -8px; }
+  .guide { inset: calc(72px + env(safe-area-inset-top, 0px)) calc(var(--space-4) + env(safe-area-inset-right, 0px)) auto auto; max-height: calc(100dvh - 88px); border-radius: var(--radius-lg); transform-origin: 40% 0; }
+}
 @supports not selector(:popover-open) { .guide, .guide-btn { display: none; } } /* trình duyệt cũ: bảng sẽ nằm lộ ra trang */
 @media print { .auto-btn, .guide-btn { display: none; } }
 

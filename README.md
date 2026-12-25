@@ -68,7 +68,7 @@ Nguyên tắc rút ra từ research:
 
 ```
 index.html          app học (giao diện khung)
-gioi-thieu.html     trang giới thiệu, khách mới thấy đầu tiên (docs/trang-gioi-thieu.md)
+gioi-thieu.html     trang giới thiệu, địa chỉ gốc luôn mở trang này trước (docs/trang-gioi-thieu.md)
 css/tokens.css      design token dùng chung: màu, chữ, khoảng cách, chuyển động
 css/style.css       giao diện app (hỗ trợ dark mode, mobile)
 css/landing*.css    giao diện và chuyển động trang giới thiệu

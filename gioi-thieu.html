@@ -93,7 +93,8 @@
       <a href="#hoi-dap">Hỏi đáp</a>
     </nav>
     <div class="header-cta">
-      <button class="icon-btn js-only" id="theme-btn" type="button" aria-label="Đổi sang giao diện sáng"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="icon-btn js-only" data-theme-btn type="button" aria-label="Đổi sang giao diện sáng"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="icon-btn guide-top press" type="button" popovertarget="tro-ly" aria-label="Trợ lý gấu trúc: tìm chỗ cần học"><img src="public/mascot/assist-256.webp" alt="" width="204" height="256" decoding="async" fetchpriority="low"></button>
       <a class="header-continue" href="index.html#/">Học tiếp</a>
       <a class="btn btn-primary press" href="index.html#/start/test">Kiểm tra trình độ</a>
     </div>
@@ -102,7 +103,7 @@
 </header>
 
 <dialog id="menu" aria-label="Menu">
-  <div class="menu-head">Menu<button class="icon-btn" type="button" data-close aria-label="Đóng menu"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div class="menu-head">Menu<button class="icon-btn" data-theme-btn type="button" aria-label="Đổi sang giao diện sáng"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg></button><button class="icon-btn" type="button" autofocus data-close aria-label="Đóng menu"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
   <ul class="menu-links">
     <li><a href="#cach-hoc">Cách học</a></li>
     <li><a href="#ke-hoach">Kế hoạch</a></li>
@@ -570,7 +571,7 @@
   </div>
 </footer>
 
-<!-- Hai nút nổi: tự cuộn qua các cảnh, và trợ lý (bảng popover của trình duyệt, chạy được khi tắt JS) -->
+<!-- Hai nút nổi: tự cuộn qua các cảnh, và trợ lý (dưới 1344px trợ lý nằm trên header, .guide-top; bảng popover của trình duyệt, chạy được khi tắt JS) -->
 <button class="auto-btn js-only press" type="button" data-auto><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span>Xem tự chạy</span></button>
 <button class="guide-btn press" type="button" popovertarget="tro-ly" aria-label="Trợ lý gấu trúc: tìm chỗ cần học"><img class="breathe" src="public/mascot/assist-256.webp" alt="" width="204" height="256" decoding="async" fetchpriority="low"></button>
 <div class="guide" id="tro-ly" popover role="dialog" aria-labelledby="tro-ly-hoi">

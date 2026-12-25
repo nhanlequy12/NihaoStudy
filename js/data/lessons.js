@@ -740,10 +740,10 @@ window.ROADMAP = [
 
 // Thói quen 30 phút mỗi ngày (tham khảo HSK Lord)
 window.DAILY_ROUTINE = [
-  { min: "0–8", what: "Ôn thẻ SRS đến hạn", route: "#/review", key: "review" },
-  { min: "8–20", what: "Học phần bài học mới (từ vựng + ngữ pháp)", route: "#/lessons", key: "lesson" },
+  { min: "0–8", what: "Ôn thẻ đến hạn", route: "#/review", key: "review" },
+  { min: "8–20", what: "Học bài mới", route: "#/lessons", key: "lesson" },
   { min: "20–25", what: "Luyện viết 3 chữ Hán", route: "#/write", key: "write" },
-  { min: "25–30", what: "Nói theo 5 câu mẫu hoặc nghe thanh điệu", route: "#/speak", key: "speak" },
+  { min: "25–30", what: "Nói 5 câu mẫu hoặc nghe thanh điệu", route: "#/speak", key: "speak" },
 ];
 
 // Nguồn nghe/đọc miễn phí được nhiều bài đánh giá gợi ý cho người mới

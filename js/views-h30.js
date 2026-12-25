@@ -22,9 +22,8 @@
       const n = window.H3 ? learnedIn(H3.byLevel(lv)) : 0, total = TOTALS.h3[lv]; // chưa tải xong thì trang chủ chỉ vẽ sớm cho người chưa có thẻ
       return `<a href="#/words/${lv}" class="h3-bar"><span class="small"><b>Cấp ${lv}</b> <span class="muted">${n}/${total}</span></span><div class="progress"><span style="width:${(n / total) * 100}%"></span></div></a>`;
     }).join("");
-    return `<div class="card mt"><div class="row between"><div><div class="eyebrow">HSK 3.0 · đề cương 2025</div><h3 style="margin:4px 0 0">${d > 0 ? `Còn ${d} ngày đến kỳ thi HSK 3.0 đầu tiên (13/12/2026)` : d === 0 ? "Hôm nay là kỳ thi HSK 3.0 đầu tiên" : "HSK 3.0 đã chính thức áp dụng"}</h3></div>
-      <div class="row h3-actions"><a class="btn btn-sm" href="#/words">Từ vựng 3.0</a><a class="btn btn-sm" href="#/lessons/h3">Bài bổ sung</a><a class="btn btn-sm" href="#/exam">Đề luyện 3.0</a></div></div>
-      <p class="small muted" style="margin:8px 0 10px">Số từ HSK 3.0 đã có trong bộ thẻ ôn tập, theo từng cấp. Từ đã học ở các bài HSK 2.0 cũng được tính.</p>
+    return `<div class="card"><div class="row between"><div><div class="eyebrow">HSK 3.0 · đề cương 2025</div><h3 style="margin:4px 0 0">${d > 0 ? `Còn ${d} ngày đến kỳ thi HSK 3.0 đầu tiên (13/12/2026)` : d === 0 ? "Hôm nay là kỳ thi HSK 3.0 đầu tiên" : "HSK 3.0 đã chính thức áp dụng"}</h3></div></div>
+      <p class="small muted" style="margin:8px 0 10px">Số từ đã có trong bộ thẻ ôn tập, theo từng cấp.</p>
       <div class="h3-bars">${bars}</div></div>`;
   }
 

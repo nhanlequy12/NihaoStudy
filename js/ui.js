@@ -117,7 +117,7 @@
 
   // Vùng nắm để kéo: tay nắm + nhãn nhóm đầu tiên. touch-action:none để trình duyệt không giành cử chỉ cuộn ở đây;
   // phần còn lại của bảng vẫn cuộn bình thường.
-  const dragZone = [sheet.querySelector(".sheet-handle"), sheet.querySelector(".side-label")].filter(Boolean);
+  const dragZone = [sheet.querySelector(".sheet-handle")];
   dragZone.forEach((z) => { z.style.touchAction = "none"; });
 
   // Vuốt xuống để đóng bảng "Thêm": bảng bám theo ngón tay, nền mờ nhạt dần theo quãng kéo;

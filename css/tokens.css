@@ -131,8 +131,8 @@
 }
 
 
-/* ---- Giao diện gấu trúc (nhánh redesign/panda) ----
-   Bật bằng <html data-skin="panda">, nên app chưa đổi cho tới khi gắn thuộc tính này.
+/* ---- Giao diện gấu trúc ----
+   Bật bằng <html data-skin="panda">: cả app và trang giới thiệu.
    Dùng lại đúng tên token ở trên; chỉ thêm tên mới cho thứ trước đây chưa có. Mặc định tối, data-theme="light" là giấy dó.
    Tỉ lệ tương phản đo trực tiếp trên docs/mau-thiet-ke/index.html. */
 :root[data-skin="panda"] {
@@ -177,6 +177,7 @@
   --cta-text: #7e5400;
   --btn-dark: #1b2a44; --accent: #b93222; --accent-text: #ab2c1d;
   --green: #17694c; --green-soft: #dcefe2; --blue: #1f5aa0;
+  --tone1: #22599a; --tone2: #1a6b42; --tone4: #b02c22; --tone5: #545e65;   /* đậm hơn một chút: giấy dó tối hơn nền trắng cũ */
   --shadow-sm: 0 1px 2px rgba(74, 52, 14, 0.08);
   --shadow: 0 2px 4px rgba(74, 52, 14, 0.06), 0 10px 24px rgba(74, 52, 14, 0.1);
   --shadow-lg: 0 4px 10px rgba(74, 52, 14, 0.08), 0 28px 60px rgba(74, 52, 14, 0.18);

@@ -157,15 +157,15 @@
     return n;
   }
 
-  // ---------- Menu "Luyện tập": mỗi dạng bài một dòng, chọn chuẩn HSK ngay trên dòng ----------
+  // ---------- Trang "Luyện tập": mỗi dạng bài một dòng, chọn chuẩn HSK ngay trên dòng ----------
   // Chuẩn dùng gần nhất được nhớ lại, để bấm thẳng vào dòng là vào đúng chuẩn đang học
   const lastStd = () => { try { return localStorage.getItem("practice.std") === "hsk3" ? "hsk3" : "hsk2"; } catch (e) { return "hsk2"; } };
   const rememberStd = (std) => { try { localStorage.setItem("practice.std", std); } catch (e) {} };
-  function rowHtml(f, cls = "") {
+  function rowHtml(f) {
     const std = f.std.includes(lastStd()) ? lastStd() : f.std[0];
     const isNew = f.badge && Object.values(f.badge).includes("NEW");
     const soon = !ready(f.key);
-    return `<div class="pm-row ${cls}">
+    return `<div class="pm-row card-row">
       <a class="pm-item" href="#/practice/${f.key}/${std}" data-practice="${f.key}" data-std-go="${std}">
         <span class="pm-ic tone-${f.tone}">${ic(f.icon)}</span>
         <span class="pm-text"><span class="pm-name">${esc(f.name)}${isNew ? ` <span class="pm-new">Mới</span>` : ""}${soon ? ` <span class="pm-soon">Sắp có</span>` : ""}</span>
@@ -173,36 +173,16 @@
       <span class="pm-stds" aria-label="Chọn chuẩn HSK">${["hsk2", "hsk3"].map((k) => f.std.includes(k) ? `<a class="pm-std ${k === std ? "on" : ""}" href="#/practice/${f.key}/${k}" data-std-go="${k}" title="${esc(nameIn(f, k))}">${k === "hsk2" ? "HSK 2.0" : "HSK 3.0"}</a>` : "").join("")}</span>
     </div>`;
   }
-  const rowsHtml = (cls) => FEATURES.map((f) => rowHtml(f, cls)).join("");
-  // nhớ chuẩn vừa chọn (bắt ở tầng tài liệu, dùng cho cả menu và trang tổng hợp)
+  const rowsHtml = () => FEATURES.map((f) => rowHtml(f)).join("");
+  // nhớ chuẩn vừa chọn (bắt ở tầng tài liệu)
   document.addEventListener("click", (e) => { const a = e.target.closest("[data-std-go]"); if (a) rememberStd(a.dataset.stdGo); });
-
-  function initMenu() {
-    const btn = document.getElementById("practice-btn"), pop = document.getElementById("practice-menu");
-    if (!btn || !pop) return;
-    const close = () => { if (pop.contains(document.activeElement)) btn.focus({ preventScroll: true }); pop.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); };
-    const open = () => {
-      pop.innerHTML = `<div class="pm-list">${rowsHtml("")}</div><div class="pm-foot"><a href="#/practice">${ic("target")} Tất cả bài luyện</a><a href="#/notebook">${ic("notebook")} Sổ tay</a></div>`;
-      pop.classList.add("open");
-      const r = btn.getBoundingClientRect(), h = pop.offsetHeight;
-      pop.style.top = Math.max(12, Math.min(r.top - 14, innerHeight - h - 12)) + "px";
-      pop.style.transformOrigin = `0 ${r.top + r.height / 2 - parseFloat(pop.style.top)}px`;   // bung ra từ nút vừa bấm
-      btn.setAttribute("aria-expanded", "true");
-      const first = pop.querySelector("a"); if (first) first.focus({ preventScroll: true });
-    };
-    btn.onclick = (e) => { e.stopPropagation(); pop.classList.contains("open") ? close() : open(); };
-    document.addEventListener("click", (e) => { if (pop.classList.contains("open") && !pop.contains(e.target) && e.target !== btn) close(); });
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && pop.classList.contains("open")) { close(); btn.focus(); } });
-    window.addEventListener("hashchange", close);
-    window.addEventListener("resize", close);
-  }
 
   // ---------- Trang #/practice ----------
   function hub() {
     const p = pstate();
     const last = p.history.slice(0, 5);
     const html = `<h1>Luyện tập</h1><p class="subtitle">Chọn dạng bài, chuẩn HSK 2.0 hoặc 3.0 rồi chọn cấp. Kết quả tự động lưu, câu sai thêm được vào sổ tay.</p>
-      <div class="pm-hub">${rowsHtml("card-row")}</div>
+      <div class="pm-hub">${rowsHtml()}</div>
       <div class="grid grid-2 mt">
         <div class="card"><h3 style="margin-top:0">Lần luyện gần đây</h3>${last.length ? `<ul class="hist">${last.map((h) => `<li><span>${esc(h.title)}</span><span class="muted small">${new Date(h.at).toLocaleDateString("vi-VN")} · ${h.correct}/${h.total} · ${h.score} điểm</span></li>`).join("")}</ul>` : `<p class="muted small">Chưa có lần luyện nào.</p>`}</div>
         <div class="card"><h3 style="margin-top:0">Sổ tay</h3><p class="muted small">${Store.state.notebook.length} mục đã lưu để ôn lại.</p><a class="btn" href="#/notebook">${ic("notebook")} Mở sổ tay</a> <a class="btn" href="#/exam">${ic("exam")} Thi thử</a></div>
@@ -317,5 +297,5 @@
     };
   }
 
-  window.Practice = { FEATURES, STD, register, ready, feature, nameIn, wordsOf, sentencesOf, glossary, tokens, lookup, viNorm, viBare, record, best, addToNotebook, pinyin: { MARK, analyze, spans, target: pyTarget, matches: pyMatches }, setup, results, hub, view, notebook, initMenu, pstate };
+  window.Practice = { FEATURES, STD, register, ready, feature, nameIn, wordsOf, sentencesOf, glossary, tokens, lookup, viNorm, viBare, record, best, addToNotebook, pinyin: { MARK, analyze, spans, target: pyTarget, matches: pyMatches }, setup, results, hub, view, notebook, pstate };
 })();

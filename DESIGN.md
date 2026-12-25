@@ -12,13 +12,14 @@ Mọi giá trị dưới đây là biến CSS trong `css/tokens.css` (`:root` v�
 | `--text`, `--text-2`, `--muted` | Chữ chính, chữ phụ, chú thích |
 | `--border`, `--border-strong` | Viền thẻ, viền nút |
 | `--border-input` | Viền ô nhập (ô tìm, ô chọn, ô số): đậm hơn để đạt 3:1 |
-| `--primary` (đỏ son) | Chỉ cho **một** hành động chính mỗi màn hình, huy hiệu đếm thẻ |
+| `--cta`, `--on-cta` (vàng) | Chỉ cho **một** hành động chính mỗi màn hình |
+| `--primary` (đỏ son) | Huy hiệu đếm thẻ, mục đang phát, nhấn phụ |
 | `--green` / `--danger` / `--gold` / `--blue` | Đúng, sai, đang học/nhắc nhở, thông tin |
 | `--tone1`…`--tone5` | Màu thanh điệu của pinyin (1 xanh dương, 2 xanh lá, 3 tím, 4 đỏ, nhẹ xám đậm) |
 | `--hero-from`, `--hero-to`, `--hero-ink`, `--hero-sub` | Khối kêu gọi cuối trang giới thiệu |
 | `--selected`, `--on-selected` | Mục đang chọn: tab, chip, đáp án đã chọn, số câu, nút cài đặt |
 
-Giao diện sáng/tối: người dùng chọn trong thanh bên hoặc Cài đặt; lần đầu theo hệ điều hành. Thanh trạng thái điện thoại (`theme-color`) đổi theo.
+App và trang giới thiệu dùng chung bộ màu gấu trúc (`data-skin="panda"`) và chung lựa chọn sáng/tối; lần đầu là nền tối. Nút chính màu `--cta` (vàng), chữ `--on-cta`. Thanh trạng thái điện thoại (`theme-color`) đổi theo.
 
 ## Chữ
 
@@ -49,8 +50,11 @@ Bộ icon nét mảnh 24×24 vẽ riêng trong `js/ui.js`, nét 1,8, gọi bằn
 
 ## Điều hướng
 
-- **Máy tính**: thanh bên 3 nhóm. *Học*: Trang chủ, Bài học, Từ vựng, Hội thoại, Đọc hiểu, Bộ thủ, Pinyin, Lộ trình. *Luyện*: Luyện tập (menu bung ra), Ôn tập, Luyện viết, Luyện nói, Thi thử. *Công cụ*: Sổ tay, Từ điển, Cài đặt, Nguồn dữ liệu.
-- **Điện thoại**: thanh tab 5 mục (Trang chủ, Học, Ôn tập, Luyện tập, Thêm). Các trang nhóm Học có **dải chip** ở đầu trang: Bài học · Từ vựng · Hội thoại · Đọc hiểu · Bộ thủ · Pinyin.
+- **Máy tính**: thanh bên 7 mục: Trang chủ, Học, Luyện tập, Ôn tập, Thi thử, Từ điển, và Cài đặt ở dưới cùng. Không thêm mục con vào thanh bên.
+- **Dải chip** ở đầu trang (mọi cỡ màn, `SUB` trong `js/app.js`) chứa mục con. *Học*: Lộ trình · Bài học · Từ vựng · Hội thoại · Đọc hiểu · Video · Pinyin · Bộ thủ. *Luyện tập*: Dạng bài · Luyện viết · Luyện nói · Sổ tay.
+- **Điện thoại**: thanh tab 5 mục (Trang chủ, Học, Ôn tập, Luyện tập, Thêm). Bảng «Thêm» chỉ có những mục chưa nằm ở thanh tab hay dải chip.
+- **Địa chỉ gốc** luôn mở trang giới thiệu, app ở `#/…`; app đã cài lên máy thì vào thẳng app. Máy đã học dở thì nút chính của trang giới thiệu là «Học tiếp».
+- **Trang chủ app** chỉ có việc hôm nay, bốn thói quen, video và tiến độ; số liệu khác ở trang Thống kê.
 - **Luyện tập**: 10 dạng bài, mỗi dòng có lựa chọn HSK 2.0 / HSK 3.0; chuẩn dùng gần nhất được nhớ lại.
 
 ## Chuyển động
@@ -71,7 +75,7 @@ Nguyên tắc: ít mà có lý do. Đổi tab và phím tắt **không** có hi�
 - Hiệu ứng hover luôn nằm trong `@media (hover: hover) and (pointer: fine)` để không bị «dính» trên điện thoại.
 - Chuyển trang trong app: `Motion.dir()` chọn hướng (vào bài thì tiến, ra thì lùi, cùng cấp thì mờ), đổi tab trong một trang thì không chạy. Thanh điều hướng đứng yên.
 - Màn kết quả dùng `UI.resultArt(đạt, tỉ lệ)`; số cần đếm lên gắn `data-count`. Lớp chuyển động dùng chung ở `css/motion.css`.
-- Trang giới thiệu có hai nút nổi: «Xem tự chạy» (trái) tự cuộn qua từng cảnh, dừng ngay khi cuộn tay, chạm hoặc bấm phím; trợ lý gấu trúc (phải) là bảng `popover` dẫn tới 5 chỗ hay cần, không phải khung chat. Nội dung cố định ở hai góc dưới phải chừa chỗ cho hai nút này. Bắt đầu cuộn thì nút tự chạy thu thành nút tròn 44px; trên điện thoại nó ẩn đi trừ khi đang chạy.
+- Trang giới thiệu có hai nút nổi: «Xem tự chạy» (trái) tự cuộn qua từng cảnh, dừng ngay khi cuộn tay, chạm hoặc bấm phím; trợ lý gấu trúc (phải) là bảng `popover` dẫn tới 5 chỗ hay cần, không phải khung chat. Màn dưới 1344px có lề hẹp hơn nút, nên gấu trúc nằm trên header (`.guide-top`) và nút tự chạy ẩn khi đã cuộn. Nội dung cố định ở hai góc dưới phải chừa chỗ cho hai nút này. Bắt đầu cuộn thì nút tự chạy thu thành nút tròn 44px; trên điện thoại nó ẩn đi trừ khi đang chạy.
 - Thẻ học (hero, xấp thẻ, thẻ ôn tập) luôn là giấy, kể cả nền tối, để màu thanh điệu đọc được. Các phần cùng mục hiện so le 60ms qua `--i`; gấu trúc thở lệch nhịp qua `--phase`.
 - Câu mới trong bài luyện hiện cả cụm cùng lúc, mờ từ 0,4 (không từ 0) để không chớp trống.
 - Có `prefers-reduced-motion`: bỏ chuyển động vị trí và co giãn (rung khi sai, co khi nhấn, bảng trượt chỉ mờ dần), giữ đổi màu và mờ dần.

@@ -1,7 +1,7 @@
 /* Trang giới thiệu (gioi-thieu.html). Kiểu chuyển động: css/landing-motion.css.
 
    header             nhận "scrolled" khi đã cuộn, "past-hero" khi #hero và #bat-dau đều ngoài màn hình
-   #theme-btn         đổi sáng/tối, nhớ trong localStorage "nihaostudy.landing-theme"
+   [data-theme-btn]   đổi sáng/tối, nhớ trong localStorage "nihaostudy.landing-theme"
    button[data-say]   đọc chữ Hán bằng giọng zh-CN của máy; [data-listen] đọc lần lượt từng thẻ, [data-listen-msg] báo khi thiếu giọng
    .scene[data-scene] cảnh cuộn: --p và data-step đổi theo vị trí cuộn; khi không dính thì chạy một lượt lúc cuộn tới
    .board             xếp hạng tuần từ tiến độ thật của app (js/week.js), chưa có thì giữ ví dụ trong HTML
@@ -86,17 +86,19 @@
   }
 
   // ---------- Sáng / tối ----------
-  const themeBtn = $("#theme-btn");
+  const themeBtns = $$("[data-theme-btn]");   // trên header, và trong menu điện thoại
   const showTheme = () => {
     const light = root.dataset.theme === "light";
-    themeBtn.setAttribute("aria-label", `Đổi sang giao diện ${light ? "tối" : "sáng"}`);
-    $("use", themeBtn).setAttribute("href", light ? "#i-moon" : "#i-sun");
+    themeBtns.forEach((b) => {
+      b.setAttribute("aria-label", `Đổi sang giao diện ${light ? "tối" : "sáng"}`);
+      $("use", b).setAttribute("href", light ? "#i-moon" : "#i-sun");
+    });
   };
-  themeBtn.addEventListener("click", () => {
+  themeBtns.forEach((b) => b.addEventListener("click", () => {
     root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
     try { localStorage.setItem("nihaostudy.landing-theme", root.dataset.theme); } catch (e) { /* không lưu được thì chỉ đổi cho lần xem này */ }
     showTheme();
-  });
+  }));
   showTheme();
 
   // ---------- Thẻ bấm nghe ----------
@@ -251,8 +253,10 @@
     t.addEventListener("click", () => pickTab(t));
     t.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft" || e.key === "ArrowRight") { const n = tabs[(i + 1) % tabs.length]; pickTab(n); n.focus(); } });
   });
-  let mine = null;
-  try { mine = weekBoard(JSON.parse(localStorage.getItem("nihaostudy.v1"))?.log); } catch (e) { /* tiến độ hỏng hoặc bị chặn: giữ bảng ví dụ */ }
+  let mine = null, saved = null;
+  try { saved = JSON.parse(localStorage.getItem("nihaostudy.v1")); mine = weekBoard(saved?.log); } catch (e) { /* tiến độ hỏng hoặc bị chặn: giữ bảng ví dụ */ }
+  // Đã học dở: nút chính ở đầu trang vào thẳng kế hoạch hôm nay
+  if (Object.keys(saved?.log || {}).length) $$(".header-cta .btn, .hero-cta .btn-primary").forEach((a) => { a.href = "index.html#/"; a.firstChild.data = "Học tiếp"; });
   if (mine) {
     const fill = (id, rows) => {
       const max = Math.max(1, ...rows.map((x) => x.xp)), list = $("ol", $(id)), model = $("li", list);

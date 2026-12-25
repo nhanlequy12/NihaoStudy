@@ -3,11 +3,14 @@
   const view = document.getElementById("view");
 
   // Nhóm của từng trang, để tô sáng đúng mục trên thanh tab điện thoại
-  const TAB_OF = { "": "home", start: "learn", path: "learn", step: "learn", lessons: "learn", lesson: "learn", words: "learn", dialogues: "learn", read: "learn", media: "learn", pinyin: "learn", radicals: "learn", roadmap: "learn", review: "review", practice: "practice", notebook: "practice" };
-  const SIDE_OF = { lesson: "/lessons", notebook: "/notebook", path: "/start", step: "/start", media: "/media" };
-  const LEARN = [["lessons", "Bài học", "book"], ["words", "Từ vựng", "words"], ["dialogues", "Hội thoại", "chat"], ["read", "Đọc hiểu", "read"], ["media", "Video 3 dòng", "video"], ["radicals", "Bộ thủ", "radical"], ["pinyin", "Pinyin", "pinyin"]];
-  const LEARN_OF = { lessons: "lessons", words: "words", dialogues: "dialogues", read: "read", media: "media", radicals: "radicals", pinyin: "pinyin" };
-  const learnNav = (cur) => `<nav class="learn-nav" aria-label="Mục học">${LEARN.map(([k, v, i]) => `<a href="#/${k}" class="${k === cur ? "active" : ""}"${k === cur ? ' aria-current="page"' : ""}>${ic(i)}<span>${v}</span></a>`).join("")}</nav>`;
+  const TAB_OF = { "": "home", stats: "home", start: "learn", path: "learn", step: "learn", lessons: "learn", lesson: "learn", words: "learn", dialogues: "learn", read: "learn", media: "learn", pinyin: "learn", radicals: "learn", roadmap: "learn", review: "review", practice: "practice", write: "practice", speak: "practice", notebook: "practice" };
+  const SIDE_OF = { home: "/", learn: "/lessons", practice: "/practice" }; // thanh bên: theo nhóm trong TAB_OF
+  // Dải mục con ở đầu trang của hai nhóm Học và Luyện tập
+  const SUB = {
+    learn: ["Mục học", [["start", "Lộ trình", "map"], ["lessons", "Bài học", "book"], ["words", "Từ vựng", "words"], ["dialogues", "Hội thoại", "chat"], ["read", "Đọc hiểu", "read"], ["media", "Video", "video"], ["pinyin", "Pinyin", "pinyin"], ["radicals", "Bộ thủ", "radical"]]],
+    practice: ["Mục luyện tập", [["practice", "Dạng bài", "target"], ["write", "Luyện viết", "pen"], ["speak", "Luyện nói", "mic"], ["notebook", "Sổ tay", "notebook"]]],
+  };
+  const subNav = ([label, items], cur) => `<nav class="learn-nav" aria-label="${label}">${items.map(([k, v, i]) => `<a href="#/${k}" class="${k === cur ? "active" : ""}"${k === cur ? ' aria-current="page"' : ""}>${ic(i)}<span>${v}</span></a>`).join("")}</nav>`;
 
   // Nạp hai đợt: phần lõi và HSK 1–2 vẽ trang ngay, dữ liệu các cấp còn lại tải nền (danh sách trong index.html).
   // Trang cần đủ dữ liệu thì hiện khung chờ rồi tự vẽ khi tải xong.
@@ -75,9 +78,9 @@
       console.error(err);
       r = { html: `<div class="card center empty"><h2>Trang gặp lỗi</h2><p class="muted">${Views.util.esc(err.message || err)}</p><a class="btn btn-primary" href="#/">Về trang chủ</a></div>` };
     }
-    // Dải mục "Học" trên điện thoại: Bài học · Từ vựng · Hội thoại · Đọc hiểu · Bộ thủ · Pinyin, một chạm là tới
-    const learnKey = LEARN_OF[name] && !(name === "read" && parts[1]) && !(name === "media" && parts[1]) ? LEARN_OF[name] : null;
-    view.innerHTML = (learnKey ? learnNav(learnKey) : "") + r.html;
+    // Trang con (một bài đọc, một video, một dạng bài, bài kiểm tra đầu vào) thì không có dải mục
+    const sub = SUB[TAB_OF[name]], hasSub = sub && sub[1].some(([k]) => k === name) && !(parts[1] && ["read", "media", "start", "practice"].includes(name));
+    view.innerHTML = (hasSub ? subNav(sub, name) : "") + r.html;
     if (r.after) r.after(view);
     // trang không có h2: báo h3 là cấp 2 để trình đọc màn hình không bị nhảy cấp
     if (!view.querySelector("h2")) view.querySelectorAll("h3").forEach((h) => h.setAttribute("aria-level", "2"));
@@ -87,9 +90,9 @@
     fitTabs(view);
     shortenSubtitle(view);
     window.scrollTo(0, 0);
-    const sideKey = SIDE_OF[name] || "/" + name;
+    const sideKey = SIDE_OF[TAB_OF[name]] || "/" + name;
     document.querySelectorAll("[data-route]").forEach((a) => {
-      const on = a.dataset.route === sideKey;
+      const on = a.dataset.route === (a.classList.contains("sheet-link") ? "/" + name : sideKey);
       a.classList.toggle("active", on);
       if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
@@ -165,13 +168,14 @@
   function setTheme(t) {
     document.documentElement.dataset.theme = t;
     Store.state.settings.theme = t; Store.save();
+    try { localStorage.setItem("nihaostudy.landing-theme", t); } catch (e) { /* trang giới thiệu giữ màu mặc định */ }
     const dark = t === "dark";
     document.querySelectorAll(".theme-toggle use").forEach((u) => u.setAttribute("href", dark ? "#i-sun" : "#i-moon"));
     const lbl = document.querySelector("#theme-toggle span");
     if (lbl) lbl.textContent = dark ? "Giao diện sáng" : "Giao diện tối";
     ["light", "dark"].forEach((x) => { const b = document.getElementById(x); if (b) b.setAttribute("aria-pressed", x === t); }); // hai nút ở Cài đặt
     // màu thanh trạng thái theo giao diện đang chọn (có thể khác giao diện của hệ điều hành)
-    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => (m.content = dark ? "#141210" : "#f7f5f1"));
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => (m.content = dark ? "#0d1420" : "#f6eedd"));
   }
 
   function setZh(size) {
@@ -182,7 +186,7 @@
   window.App = { WAIT, loaded: false, route, updateBadge, setTheme, setZh, setFocus, fitTabs: () => fitTabs(view), keyHandler: null };
 
   // init
-  setTheme(Store.state.settings.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+  setTheme(document.documentElement.dataset.theme); // đã chọn ở đầu index.html, dùng chung với trang giới thiệu
   setZh(Store.state.settings.zhSize);
   document.querySelectorAll(".theme-toggle").forEach((b) => b.onclick = () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
   document.getElementById("more-btn").onclick = () => UI.openSheet();
@@ -191,7 +195,6 @@
     if (e.key === "Escape" && document.getElementById("sheet").classList.contains("open")) { UI.closeSheet(true); return; }
     if (App.keyHandler && !e.ctrlKey && !e.metaKey && !e.altKey) App.keyHandler(e); // Ctrl+C là chép, không phải chọn đáp án C
   });
-  Practice.initMenu();
   let shown = location.hash;
   window.addEventListener("hashchange", () => {
     const dir = Motion.dir(shown, location.hash);

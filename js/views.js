@@ -64,10 +64,6 @@
     const routineDone = DAILY_ROUTINE.filter((r) => routine[r.key]).length;
     const dateStr = new Date().toLocaleDateString("vi-VN", { weekday: "long", day: "numeric", month: "numeric" });
 
-    // heatmap 8 tuần
-    const days = [];
-    for (let i = 55; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); const k = Store.today(d); const v = s.log[k]; const n = v ? (v.reviews || 0) + (v.newWords || 0) * 2 + (v.lessons || 0) * 10 : 0; days.push(`<span class="${n === 0 ? "" : n < 10 ? "l1" : n < 30 ? "l2" : "l3"}" title="${k}: ${n} điểm hoạt động"></span>`); }
-
     // Một việc chính cho hôm nay: ôn thẻ đến hạn trước, rồi học bài mới (bài tiếp theo của lộ trình nếu chưa xong Nhập môn)
     // người đã học bài HSK từ trước (chưa đụng tới lộ trình mới) vẫn giữ nút học tiếp như cũ
     const cont = window.Path && (done === 0 || Path.started()) ? Path.next() : null;
@@ -81,55 +77,26 @@
       <div class="level-bars mt">${levelStats().map((x) => `<a class="level-bar" href="#/lessons/${x.level}"><span class="small"><b>${x.name}</b> <span class="muted">${x.done}/${x.lessons} bài</span></span><div class="progress ${x.color}"><span style="width:${x.lessons ? (x.done / x.lessons) * 100 : 0}%"></span></div></a>`).join("")}</div></div>`;
 
     const html = `
-      ${fresh ? `<section class="hero">
-        <h1>Học tiếng Trung từ con số 0</h1>
-        <p>Học phát âm và thanh điệu trước, sau đó đến từ vựng, ngữ pháp, hội thoại theo cấp HSK. Giải thích bằng tiếng Việt, từ vựng kèm âm Hán Việt.</p>
-        <div class="row"><a class="btn btn-primary btn-lg" href="#/start">Bắt đầu học ${ic("next")}</a><a class="btn btn-ghost btn-lg" href="#/start/test">Kiểm tra trình độ đầu vào</a></div>
-      </section>` : `<section class="card today">
-        <div class="today-head"><div><div class="eyebrow">${esc(dateStr)}</div><h1>Kế hoạch hôm nay</h1></div>
-          <div class="streak-chip ${streak ? "on" : ""}" title="Số ngày học liên tiếp">${ic("flame")}<b>${streak}</b><span>ngày liên tiếp</span></div></div>
-        <div class="today-actions">${primary}</div>
-        <div class="today-foot"><span class="small muted">Thói quen hôm nay: <b>${routineDone}/${DAILY_ROUTINE.length}</b> hoạt động</span><div class="routine-dots">${DAILY_ROUTINE.map((r) => `<span class="${routine[r.key] ? "on" : ""}" title="${esc(r.what)}"></span>`).join("")}</div></div>
-      </section>`}
+      <section class="poster">
+        <div class="poster-text">${fresh ? `
+          <h1>Học tiếng Trung từ con số 0</h1>
+          <p>Học phát âm và thanh điệu trước, sau đó đến từ vựng, ngữ pháp, hội thoại theo cấp HSK.</p>
+          <div class="poster-cta"><a class="btn btn-primary btn-lg" href="#/start">Bắt đầu học ${ic("next")}</a><a class="btn btn-lg" href="#/start/test">Kiểm tra trình độ</a></div>` : `
+          <p class="poster-day">${esc(dateStr)}<span title="Số ngày học liên tiếp">${ic("flame")}<b>${streak}</b> ngày liên tiếp</span></p>
+          <h1>Kế hoạch hôm nay</h1>
+          <div class="poster-cta">${primary}</div>`}
+        </div>
+        <img class="breathe" src="public/mascot/ride.webp" alt="" width="840" height="933">
+      </section>
 
       ${cont && !fresh ? `<div class="mt">${Path.homeCard()}</div>` : ""}
+      ${fresh ? "" : `<div class="row between mt course-row"><h2 style="margin:0">Thói quen 30 phút</h2><span class="muted">Xong ${routineDone}/${DAILY_ROUTINE.length}</span></div>
+      <div class="routine">${DAILY_ROUTINE.map((r) => `<a class="card ${routine[r.key] ? "done" : ""}" href="${r.route}"><span class="routine-ic">${ic(routine[r.key] ? "check" : { review: "repeat", lesson: "book", write: "pen", speak: "mic" }[r.key])}</span><span><b>${esc(r.what)}</b><small>Phút ${r.min}${routine[r.key] ? " · đã xong" : ""}</small></span></a>`).join("")}</div>`}
       <div id="ml-today"></div>
       <div class="row between mt course-row"><h2 style="margin:0">Tiến độ</h2>
         <div class="segmented" role="tablist" aria-label="Chương trình">${[["hsk3", "HSK 3.0"], ["hsk2", "HSK 2.0"]].map(([k, v]) => `<button role="tab" aria-selected="${course === k}" class="${course === k ? "active" : ""}" data-course="${k}">${v}</button>`).join("")}</div></div>
-      <div class="mt">${course === "hsk3" && window.H3V ? H3V.homeCard() : hsk2Progress}</div>
-
-      ${fresh ? "" : `<div class="grid grid-3 mt stat-row">
-        <div class="card stat"><div class="stat-value" data-count>${learnedWords}</div><div class="stat-label">từ trong bộ thẻ</div></div>
-        <div class="card stat"><div class="stat-value green" data-count>${st.mature}</div><div class="stat-label">từ đã thuộc (≥ 21 ngày)</div></div>
-        <div class="card stat"><div class="stat-value gold" data-count>${s.xp}</div><div class="stat-label">điểm kinh nghiệm</div></div>
-      </div>`}
-
-      <div class="grid grid-2 mt">
-        <div class="card">
-          <h3>Thói quen 30 phút mỗi ngày</h3>
-          <div class="checklist">
-            ${DAILY_ROUTINE.map((r) => `<label class="${routine[r.key] ? "done" : ""}"><input type="checkbox" disabled ${routine[r.key] ? "checked" : ""}><span style="flex:1"><b>${r.min} phút</b> · ${esc(r.what)}</span><a class="btn btn-sm" href="${r.route}">Mở ${ic("next")}</a></label>`).join("")}
-          </div>
-          <p class="small muted" style="margin:10px 0 0">Tự động đánh dấu khi xong từng hoạt động.</p>
-        </div>
-        <div class="card">
-          <h3>Bộ thẻ ôn tập <span class="muted" style="font-weight:600">· ${st.total} thẻ</span></h3>
-          <div class="row small"><span class="pill gold">Mới học ${st.learning}</span><span class="pill blue">Đang ôn ${st.young}</span><span class="pill green">Đã thuộc ${st.mature}</span></div>
-          ${fresh ? "" : `<div class="forecast mt" aria-label="Dự báo số thẻ 7 ngày tới">${st.forecast.map((n, i) => { const mx = Math.max(1, ...st.forecast); return `<div title="${n} thẻ"><span style="height:${Math.round((n / mx) * 100)}%"></span><small>${i === 0 ? "Nay" : "+" + i}</small></div>`; }).join("")}</div>`}
-          <p class="small muted" style="margin:10px 0 0">Thẻ viết đến hạn: <a href="#/write">${wdue}</a> · Bài đọc đã làm: <a href="#/read">${Object.keys(s.readings || {}).length}/${TOTALS.readings}</a></p>
-        </div>
-      </div>
-
-      ${fresh ? "" : `<div class="card mt">
-        <div class="row between"><h3 style="margin:0">Hoạt động 8 tuần gần đây</h3><a class="small" href="#/stats">Xem thống kê đầy đủ</a></div>
-        <div class="heat mt">${days.join("")}</div>
-      </div>`}
-
-      <div class="grid grid-3 mt">
-        <a class="card lesson-card" href="#/pinyin"><div class="lesson-icon">拼</div><div class="lesson-body"><div class="lesson-title">Pinyin</div><div class="lesson-meta">Thanh mẫu, vận mẫu, luyện nghe thanh điệu</div></div></a>
-        <a class="card lesson-card" href="#/write"><div class="lesson-icon">写</div><div class="lesson-body"><div class="lesson-title">Luyện viết</div><div class="lesson-meta">Xem thứ tự nét, viết và kiểm tra từng nét</div></div></a>
-        <a class="card lesson-card" href="#/speak"><div class="lesson-icon">说</div><div class="lesson-body"><div class="lesson-title">Luyện nói</div><div class="lesson-meta">Nghe câu mẫu, đọc theo, xem phần trăm khớp</div></div></a>
-      </div>`;
+      ${course === "hsk3" && window.H3V ? H3V.homeCard() : hsk2Progress}
+      ${fresh ? "" : `<p class="mt"><a href="#/stats">Xem thống kê đầy đủ</a></p>`}`;
     return {
       html,
       after(el) {
