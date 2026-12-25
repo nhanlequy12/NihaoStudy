@@ -247,7 +247,7 @@
         if (!ok) o.classList.add("wrong");
         box.querySelector("#fb").innerHTML = `<div class="feedback ${ok ? "ok" : "bad"}">${ok ? "Chính xác!" : "Chưa đúng. Đáp án: " + esc(cur.answer) + " (thanh " + (cur.idx + 1) + ")"}</div><button class="btn btn-primary mt" id="nx">Câu tiếp ${ic("next")}</button>`;
         box.querySelector("#nx").onclick = next;
-        box.querySelector("#nx").focus();
+        Motion.focus(box.querySelector("#nx"));
       });
     }
     next();
@@ -385,7 +385,7 @@
       fb.innerHTML = `<div class="feedback ${ok ? "ok" : "bad"}">${ok ? "Chính xác!" : "Chưa đúng."} Đáp án: ${answerHtml}</div><div class="center mt"><button class="btn btn-primary" id="nx">${i + 1 < list.length ? `Câu tiếp ${ic("next")}` : "Xem kết quả"}</button></div>`;
       box.querySelector("#check") && (box.querySelector("#check").disabled = true);
       fb.querySelector("#nx").onclick = () => { i++; render(); };
-      fb.querySelector("#nx").focus();
+      Motion.focus(fb.querySelector("#nx"));
     }
     function finish() {
       const pct = Math.round((correct / list.length) * 100);

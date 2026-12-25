@@ -4,7 +4,7 @@
 
    .arrive      hiện lần lượt, --i là thứ tự, --wait là chờ chung
    .float       trôi nhẹ, --phase 0–1 để lệch nhịp
-   .breathe     thở (linh vật)
+   .breathe     thở (linh vật), --phase 0–1 để lệch nhịp
    .press       lún khi bấm
    .tick-pop    dấu tick nảy; <path class="check-draw" pathLength="1"> tự vẽ
    .ring-fill   <circle pathLength="1"> chạy tới --v (0–1)
@@ -23,7 +23,7 @@
 
 .arrive { animation: m-arrive var(--dur-scene) var(--ease-out) calc(var(--wait, 0ms) + var(--i, 0) * var(--stagger)) backwards; }
 .float { animation: m-float var(--dur-float) ease-in-out calc(var(--phase, 0) * -1 * var(--dur-float)) infinite; }
-.breathe { transform-origin: 50% 100%; animation: m-breathe var(--dur-breathe) ease-in-out infinite; }
+.breathe { transform-origin: 50% 100%; animation: m-breathe var(--dur-breathe) ease-in-out calc(var(--phase, 0) * -1 * var(--dur-breathe)) infinite; }
 .press { transition: scale var(--dur-press) var(--ease-out); }
 .press:active { scale: var(--press); }
 

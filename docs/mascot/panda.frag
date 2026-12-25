@@ -127,8 +127,8 @@ vec3 skinColor(vec3 p) {
   if (uMouth <= 0. && q.z > .7) { float x = abs(m.x), y = q.y - .335, arc = abs(length(vec2(x - .105, y)) - .105); float l = max(arc - .017, y - .01); l = min(l, max(x - .015, abs(q.y - .415) - .09)); w = mix(w, vec3(.05, .022, .025), edge(l, .005)); }
   vec3 k = vec3(.012, .011, .018);
   if (ear > .5) k = mix(k, vec3(.42, .085, .10), smoothstep(.30, .16, length(m.xy - vec2(1.0, 1.73))) * step(-.05, q.z));
-  if (uHappy == 1 && q.z > .2) {        // cười híp mắt: vòng cung sáng vẽ trên quầng đen
-    vec2 a = m.xy - vec2(.625, .53); a.x *= .92; float f = max(abs(length(a) - .20) - .036, -a.y); f = min(f, length(vec2(abs(a.x) - .20, a.y)) - .036);
+  if (uHappy > 0 && q.z > .2) {         // 1 cười híp mắt, 2 ngủ (cung võng xuống): vòng cung sáng vẽ trên quầng đen
+    vec2 a = m.xy - vec2(.625, .53); a.x *= .92; if (uHappy == 2) a.y = .16 - a.y; float f = max(abs(length(a) - .20) - .036, -a.y); f = min(f, length(vec2(abs(a.x) - .20, a.y)) - .036);
     return mix(mix(w, k, b), vec3(.93, .90, .86), edge(f, .006));
   }
   return mix(w, k, b);

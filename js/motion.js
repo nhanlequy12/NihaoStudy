@@ -58,5 +58,11 @@ window.Motion = (() => {
     // bị lượt sau cắt ngang thì finished vẫn xong; lỗi trong update vẫn báo ra ngoài
     try { await t.updateCallbackDone; await t.finished; } finally { if (root.dataset.nav === dir) delete root.dataset.nav; }
   }
-  return { confetti, count, dir, go };
+  // focus() tự cuộn thì trang nhảy tức thì ngay lúc dấu ✓ đang hiện
+  function focus(el) {
+    el.focus({ preventScroll: true });
+    el.scrollIntoView({ block: "nearest", behavior: calm.matches ? "auto" : "smooth" });
+  }
+
+  return { confetti, count, dir, focus, go };
 })();

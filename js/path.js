@@ -244,7 +244,7 @@
       if (q.kind !== "listen" && q.say) TTS.speak(q.say);
       box.querySelector("#fb").innerHTML = `<div class="feedback ${ok ? "ok" : "bad"}">${ok ? "Chính xác!" : "Chưa đúng."} Đáp án: ${esc(q.explain)}</div>
         <div class="center mt"><button class="btn btn-primary" id="nx">${i + 1 < list.length ? "Câu tiếp" : mode === "practice" ? "Xong" : "Xem kết quả"} ${ic("next")}</button></div>`;
-      const nx = box.querySelector("#nx"); nx.onclick = () => { i++; render(); }; nx.focus();
+      const nx = box.querySelector("#nx"); nx.onclick = () => { i++; render(); }; Motion.focus(nx);
     }
     render();
   }

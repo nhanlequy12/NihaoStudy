@@ -32,7 +32,7 @@
   // Lề trên rất lớn: phần tử nằm phía trên màn hình (mở bằng #neo, khôi phục vị trí cuộn) cũng tính là đã tới
   const onScreen = (el) => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; };
   const now = () => performance.now();
-  // Chống tranh chú ý: mỗi lúc chỉ một chuyển động tự chạy. who = chủ của chuyển động, các thanh cùng khối chung một chủ
+  // Chống tranh chú ý: mỗi lúc chỉ một mục có chuyển động tự chạy. who = chủ của chuyển động, các phần cùng mục chung một chủ và hiện so le theo --i
   let auto = { who: null, until: 0 };
   const left = () => (auto.who && onScreen(auto.who) ? Math.max(0, auto.until - now()) : 0);
   const claim = (el, who, ms) => {
@@ -59,11 +59,11 @@
 
   // Hết lượt thì hiện luôn, không chạy
   once($$("[data-reveal]"), 0.15, (el) => {
-    el.classList.toggle("still", !claim(el, el, REVEAL_MS));
+    el.classList.toggle("still", !claim(el, el.closest("section") || el, REVEAL_MS));
     el.classList.add("in");
   });
   once($$("[data-bar]").map((b) => b.parentElement), 0.15, (track) => {
-    const still = !claim(track, track.closest("[data-reveal], section"), REVEAL_MS);
+    const still = !claim(track, track.closest("section"), REVEAL_MS);
     track.classList.toggle("still", still);
     track.classList.add("in");
   });
@@ -109,6 +109,7 @@
     fcs.forEach((x) => x.classList.remove("say"));
     chars.forEach((c, i) => c.style.setProperty("--n", i));
     replay(fc, "say");
+    replay($(".hero-panda img"), "nod");   // gấu trúc nghiêng đầu nghe
     const shown = new Promise((ok) => setTimeout(ok, TONE_MS + (chars.length - 1) * SYL_MS));
     const spoken = new Promise((ok) => {
       if (!synth) { listenMsg.textContent = NO_VOICE; return ok(); }
@@ -131,9 +132,25 @@
 
   // ---------- Cảnh cuộn ----------
   const stuck = matchMedia("(min-width: 900px) and (min-height: 600px) and (prefers-reduced-motion: no-preference)");
-  const LEVELS = [0, 150, 300, 600, 1200, 2500, 5000].map((n) => n.toLocaleString("vi-VN"));   // tổng từ HSK 2.0 tính đến từng cấp
+  const COUNTS = [0, 150, 300, 600, 1200, 2500, 5000], LEVELS = COUNTS.map((n) => n.toLocaleString("vi-VN"));   // tổng từ HSK 2.0 tính đến từng cấp
   const cap = $("#cap");
+  // Cảnh tự đổi cấp: số và núm chạy tới giá trị mới. Kéo tay thì đổi ngay
+  let ease = 0;
+  const runLevel = (n) => {
+    const from = Math.round(cap.value), t0 = now(), mix = (a, b, k) => Math.round(COUNTS[a] + (COUNTS[b] - COUNTS[a]) * k).toLocaleString("vi-VN");
+    showLevel(n);
+    if (calm.matches || from === n || n > 5 || from > 5) return;
+    cap.step = "any";
+    const tick = () => {
+      const k = Math.min(1, (now() - t0) / 380), e = 1 - (1 - k) ** 3, v = from + (n - from) * e;
+      cap.value = v; cap.style.setProperty("--fill", `${(v / 6) * 100}%`);
+      $("[data-level-words]").textContent = `${mix(from, n, e)}–${mix(from + 1, n + 1, e)}`;
+      if (k < 1) ease = requestAnimationFrame(tick); else showLevel(n);
+    };
+    tick();
+  };
   const showLevel = (n) => {
+    cancelAnimationFrame(ease); cap.step = 1;
     const words = n < 6 ? `${LEVELS[n]}–${LEVELS[n + 1]}` : LEVELS[6], got = n ? `Đạt HSK ${n}` : "Chưa đạt HSK 1";
     cap.value = n; cap.style.setProperty("--fill", `${(n / 6) * 100}%`);
     cap.setAttribute("aria-valuetext", n < 6 ? `${got}, khoảng ${LEVELS[n]} đến ${LEVELS[n + 1]} từ` : `${got}, khoảng ${words} từ`);
@@ -142,10 +159,10 @@
     $("[data-level-next]").textContent = `Nên bắt đầu từ giai đoạn ${Math.min(n + 1, 6)} · HSK ${Math.min(n + 1, 6)}. Kéo thanh để xem từng cấp.`;
   };
   let dragged = false;
-  cap.addEventListener("input", () => { dragged = true; showLevel(+cap.value); });
+  cap.addEventListener("input", () => { dragged = true; showLevel(Math.round(cap.value)); });
   const SCENES = {
     pain: { steps: 3 },
-    level: { steps: 3, show: (el, n) => { if (!dragged) showLevel(n); } },
+    level: { steps: 3, show: (el, n) => { if (!dragged) runLevel(n); } },
     day: { steps: 5, show: (el, n) => {
       $$(".jobs li", el).forEach((li, i) => li.classList.toggle("done", i < n));
       $(".day-arc", el).style.setProperty("--v", n / 4);
@@ -197,7 +214,7 @@
     return list;
   });
   let tour = 0;   // số lượt đang chạy; đổi số là lượt cũ tự thôi
-  const stopAuto = () => { if (!tour) return; tour = 0; $("span", autoBtn).textContent = "Xem tự chạy"; $("use", autoBtn).setAttribute("href", "#i-play"); };
+  const stopAuto = () => { if (!tour) return; tour = 0; autoBtn.classList.remove("on"); $("span", autoBtn).textContent = "Xem tự chạy"; $("use", autoBtn).setAttribute("href", "#i-play"); };
   const glide = (to, run) => new Promise((done) => {
     const from = scrollY, dist = to - from, ms = calm.matches ? 0 : Math.min(2200, Math.max(700, (Math.abs(dist) / innerHeight) * 1200)), t0 = performance.now();
     const tick = (t) => {
@@ -210,7 +227,7 @@
   });
   async function runAuto() {
     const run = (tour = performance.now()), max = root.scrollHeight - innerHeight;
-    $("span", autoBtn).textContent = "Dừng"; $("use", autoBtn).setAttribute("href", "#i-pause");
+    autoBtn.classList.add("on"); $("span", autoBtn).textContent = "Dừng"; $("use", autoBtn).setAttribute("href", "#i-pause");
     const all = stops().map(([y, wait]) => [Math.max(0, Math.min(y, max)), wait]), rest = all.filter(([y]) => y > scrollY + 40);
     for (const [y, wait] of rest.length ? rest : all) {   // đang ở cuối trang thì chạy lại từ đầu
       await glide(y, run);

@@ -97,7 +97,7 @@ img, svg { max-width: 100%; }
     backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px);
     border-bottom: 1px solid var(--border);
   }
-  html { scroll-padding-top: calc(var(--topbar-h) + env(safe-area-inset-top, 0px) + 8px); } /* scrollIntoView không chui dưới thanh trên */
+  html { scroll-padding-top: calc(var(--topbar-h) + env(safe-area-inset-top, 0px) + 8px); scroll-padding-bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom, 0px) + 12px); } /* scrollIntoView không chui dưới hai thanh */
   .topbar .brand { margin-right: auto; font-size: 1.05rem; }
   .topbar .brand-logo { width: 32px; height: 32px; font-size: 1.05rem; }
   .tabbar {
@@ -632,6 +632,12 @@ body.focus-mode .timer { position: fixed; top: 16px; right: 20px; z-index: 70; b
 
 /* Khung chờ khi tải */
 .skeleton-list { display: grid; gap: 10px; }
+.boot .skeleton:first-child { width: min(60%, 320px); height: 40px; margin-bottom: 8px; }
+/* câu mới hiện nhẹ thay vì thay cứng */
+@keyframes q-in { from { opacity: 0.4; transform: translateY(var(--reveal-y)); } }
+/* câu mới ngắn làm trang co lại; neo cuộn sẽ trả vị trí cũ tức thì ngay khi khung nhận xét hiện ra */
+html:has(.quiz-q) { overflow-anchor: none; }
+.quiz-progress ~ * { animation: q-in var(--dur-fast) var(--ease-out); }
 /* nhịp mờ nhẹ, trễ 300ms để lần tải nhanh không nhấp nháy */
 .skeleton { height: 64px; border-radius: var(--radius-sm); background: var(--surface-2); animation: sk 1.2s ease-in-out 300ms infinite; }
 @keyframes sk { 50% { opacity: 0.55; } }

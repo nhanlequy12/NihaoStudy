@@ -71,7 +71,9 @@ Nguyên tắc: ít mà có lý do. Đổi tab và phím tắt **không** có hi�
 - Hiệu ứng hover luôn nằm trong `@media (hover: hover) and (pointer: fine)` để không bị «dính» trên điện thoại.
 - Chuyển trang trong app: `Motion.dir()` chọn hướng (vào bài thì tiến, ra thì lùi, cùng cấp thì mờ), đổi tab trong một trang thì không chạy. Thanh điều hướng đứng yên.
 - Màn kết quả dùng `UI.resultArt(đạt, tỉ lệ)`; số cần đếm lên gắn `data-count`. Lớp chuyển động dùng chung ở `css/motion.css`.
-- Trang giới thiệu có hai nút nổi: «Xem tự chạy» (trái) tự cuộn qua từng cảnh, dừng ngay khi cuộn tay, chạm hoặc bấm phím; trợ lý gấu trúc (phải) là bảng `popover` dẫn tới 5 chỗ hay cần, không phải khung chat. Nội dung cố định ở hai góc dưới phải chừa chỗ cho hai nút này.
+- Trang giới thiệu có hai nút nổi: «Xem tự chạy» (trái) tự cuộn qua từng cảnh, dừng ngay khi cuộn tay, chạm hoặc bấm phím; trợ lý gấu trúc (phải) là bảng `popover` dẫn tới 5 chỗ hay cần, không phải khung chat. Nội dung cố định ở hai góc dưới phải chừa chỗ cho hai nút này. Bắt đầu cuộn thì nút tự chạy thu thành nút tròn 44px; trên điện thoại nó ẩn đi trừ khi đang chạy.
+- Thẻ học (hero, xấp thẻ, thẻ ôn tập) luôn là giấy, kể cả nền tối, để màu thanh điệu đọc được. Các phần cùng mục hiện so le 60ms qua `--i`; gấu trúc thở lệch nhịp qua `--phase`.
+- Câu mới trong bài luyện hiện cả cụm cùng lúc, mờ từ 0,4 (không từ 0) để không chớp trống.
 - Có `prefers-reduced-motion`: bỏ chuyển động vị trí và co giãn (rung khi sai, co khi nhấn, bảng trượt chỉ mờ dần), giữ đổi màu và mờ dần.
 - Sai: rung ±3px trong 180ms; đúng: dấu ✓ bật nảy và tự vẽ trong 250ms. Pháo giấy chỉ ở màn kết quả khi đạt. Khung chờ tải: mờ nhịp 1.2s, trễ 300ms.
 
