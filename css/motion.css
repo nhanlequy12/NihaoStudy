@@ -1,5 +1,5 @@
 /* =========================================================
-   Bộ chuyển động dùng chung cho giao diện gấu trúc (cần css/tokens.css và <html data-skin="panda">).
+   Bộ chuyển động dùng chung cho trang giới thiệu và app (cần css/tokens.css).
    Xem thử: docs/mau-thiet-ke/chuyen-dong.html. Pháo giấy và chuyển trang có hướng: js/motion.js.
 
    .arrive      hiện lần lượt, --i là thứ tự, --wait là chờ chung
@@ -17,6 +17,8 @@
 @keyframes m-breathe { 50% { translate: 0 -2px; scale: 1.015 0.985; } }
 @keyframes m-tick { from { opacity: 0; scale: 0.3; } 60% { opacity: 1; scale: 1.18; } }
 @keyframes m-draw { from { stroke-dashoffset: 1; } }
+@keyframes m-wipe { from { clip-path: inset(0 100% 0 0); } }
+@keyframes m-grow { from { transform: scaleX(0); } }
 @keyframes m-marquee { to { transform: translateX(-100%); } }
 
 .arrive { animation: m-arrive var(--dur-scene) var(--ease-out) calc(var(--wait, 0ms) + var(--i, 0) * var(--stagger)) backwards; }
@@ -45,12 +47,15 @@
    js/motion.js đặt data-nav="forward|back|fade" rồi gọi startViewTransition; thanh menu đứng yên. */
 @view-transition { navigation: auto; }
 @keyframes m-out { to { opacity: 0; transform: translateX(calc(var(--nav-x, 0px) * -1)); } }
-@keyframes m-in { from { opacity: 0; transform: translateX(var(--nav-x, 0px)); } }
+@keyframes m-in { from { opacity: 0; transform: translate(var(--nav-x, 0px), var(--nav-y, 0px)); } }
 [data-nav="forward"] { --nav-x: 32px; }
 [data-nav="back"] { --nav-x: -32px; }
+[data-nav="fade"] { --nav-y: 8px; }
+::view-transition { background: var(--bg); pointer-events: none; }   /* nền tối không chớp trắng; bấm tiếp được ngay */
 ::view-transition-old(root) { animation: m-out 200ms var(--ease-in-out) both; }
 ::view-transition-new(root) { animation: m-in 260ms var(--ease-out) 60ms both; }
-::view-transition-group(site-nav) { animation-duration: 0s; }
+::view-transition-group(*) { animation-duration: 0s; }
+::view-transition-group(root) { animation-duration: 320ms; }
 
 .confetti { position: fixed; inset: 0; z-index: 90; overflow: hidden; pointer-events: none; }
 .confetti i { position: absolute; width: 10px; height: 14px; border-radius: 2px; }
@@ -61,9 +66,9 @@
 @supports (animation-timeline: scroll()) { .read-bar { transform: none; animation: m-read linear both; animation-timeline: scroll(root); } }
 
 @media (prefers-reduced-motion: reduce) {
-  :root[data-skin="panda"] { --reveal-y: 0px; --press: 1; --stagger: 0ms; }
+  :root { --reveal-y: 0px; --press: 1; --stagger: 0ms; }
   .float, .breathe, .marquee > *, .tick-pop, .check-draw, .ring-fill { animation: none; }
   .marquee { overflow-x: auto; }
   .marquee > * + * { display: none; }
-  [data-nav] { --nav-x: 0px; }
+  [data-nav] { --nav-x: 0px; --nav-y: 0px; }
 }

@@ -250,8 +250,9 @@
         const from = `${MODES[mode].name} · ${doc.title || what}`;
         Practice.record({ type: "media", title: `Luyện từ ${what} · ${from}`, score: right * 10, correct: right, total, seconds });
         body.innerHTML = `<div class="center mpx-done">
+            ${UI.resultArt(right >= total * 0.7, right / total)}
             <h3>Xong lượt luyện</h3>
-            <div class="result-stats"><div><b>${right}/${total}</b><span>đúng</span></div><div><b>${right * 10}</b><span>điểm</span></div></div>
+            <div class="result-stats"><div><b>${right}/${total}</b><span>đúng</span></div><div><b data-count>${right * 10}</b><span>điểm</span></div></div>
             ${wrong.length ? `<ul class="mpx-wrong">${wrong.map((w) => `<li><span class="zh">${esc(w.hz)}</span><span class="muted small">${esc(w.vi)}</span></li>`).join("")}</ul>` : `<p class="muted small">Không có câu sai.</p>`}
             <div class="row center mt">
               <button type="button" class="btn btn-primary" id="mpx-again">${ic("repeat")} Làm lại</button>

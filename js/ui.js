@@ -99,6 +99,11 @@
   // ---------- Bảng "Thêm" (điện thoại) ----------
   const sheet = document.getElementById("sheet"), backdrop = document.getElementById("sheet-backdrop");
   window.UI = {
+    // Hình ở màn kết quả: gấu trúc trong vòng điểm chạy tới v (0–1); pháo giấy khi đạt do js/app.js lo
+    resultArt(ok, v = 1, pose = ok ? "trophy" : "cards") {
+      const [w, h] = { trophy: [723, 1006], cards: [856, 994], cheer: [886, 929] }[pose];
+      return `<div class="result-art${ok ? " ok" : ""}"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="55"/><circle class="ring-fill" pathLength="1" cx="60" cy="60" r="55" style="--v:${Math.max(0, Math.min(1, v || 0)).toFixed(3)}"/></svg><img class="breathe" src="public/mascot/${pose}.webp" alt="" width="${w}" height="${h}"></div>`;
+    },
     openSheet() {
       sheet.style.transform = ""; backdrop.style.opacity = ""; sheet.classList.add("open"); backdrop.classList.add("open");
       const first = sheet.querySelector(".sheet-link"); if (first) first.focus({ preventScroll: true });

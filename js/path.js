@@ -457,7 +457,7 @@
             onFinish(pct, c, n) {
               const r = saveResult(x.id, pct, false, words);
               const nx = st.steps[i + 1];
-              box.innerHTML = `<div class="card center"><div class="result-ic ${r.pass ? "ok" : ""}">${ic(r.pass ? "trophy" : "repeat")}</div><h2 style="margin:6px 0">${pct}% · ${c}/${n} câu đúng</h2>
+              box.innerHTML = `<div class="card center">${UI.resultArt(r.pass, pct / 100)}<h2 style="margin:6px 0"><span data-count>${pct}%</span> · ${c}/${n} câu đúng</h2>
                 <p class="muted">${r.pass ? `Hoàn thành Bài ${i + 1}.${r.added ? ` Đã thêm ${r.added} từ mới vào bộ thẻ ôn tập, thẻ đến hạn hiện ở mục Ôn tập.` : ""}${nx ? ` Bài ${i + 2} đã mở.` : " Bài kiểm tra tổng hợp đã mở."}` : `Cần đạt ${PASS}% để mở bài sau. Xem lại phần Học hoặc Luyện tập rồi làm lại.`}</p>
                 <div class="row center"><button class="btn" id="again">Làm lại</button>${r.pass ? `<a class="btn btn-primary" href="${nx ? `#/step/${nx.id}` : `#/step/${st.test.id}`}">${nx ? `Bài ${i + 2}: ${esc(nx.title)}` : "Làm kiểm tra tổng hợp"} ${ic("next")}</a>` : `<a class="btn btn-primary" href="#/step/${x.id}/learn">Xem lại bài</a>`}</div></div>`;
               box.querySelector("#again").onclick = go;
@@ -492,7 +492,7 @@
           onFinish(pct, c, n) {
             App.setFocus(false);
             const r = saveResult(st.test.id, pct, true);
-            box.innerHTML = `<div class="card center"><div class="result-ic ${r.pass ? "ok" : ""}">${ic(r.pass ? "trophy" : "repeat")}</div><h2 style="margin:6px 0">${pct}% · ${c}/${n} câu đúng</h2>
+            box.innerHTML = `<div class="card center">${UI.resultArt(r.pass, pct / 100)}<h2 style="margin:6px 0"><span data-count>${pct}%</span> · ${c}/${n} câu đúng</h2>
               <p class="muted">${r.pass ? `Hoàn thành ${esc(st.name)} · ${esc(st.title)}. Tiếp theo là từ vựng HSK 1 ở Giai đoạn 1.` : `Cần đạt ${PASS}%. Xem lại các bài có điểm thấp rồi làm lại, mỗi lần là một đề khác.`}</p>
               <div class="row center"><button class="btn" id="again">Làm đề khác</button>${r.pass ? `<a class="btn btn-primary" href="#/path/1">Vào Giai đoạn 1 · HSK 1 ${ic("next")}</a>` : `<a class="btn btn-primary" href="#/path/${st.id}">Về danh sách bài</a>`}</div></div>`;
             box.querySelector("#again").onclick = () => App.route();
@@ -587,7 +587,7 @@
 
   // ---------- Giai đoạn 1–6: một phần nhỏ của bài HSK ----------
   function resultCard(box, r, pct, c, n, text, nextBtn, again, backHref) {
-    box.innerHTML = `<div class="card center"><div class="result-ic ${r.pass ? "ok" : ""}">${ic(r.pass ? "trophy" : "repeat")}</div><h2 style="margin:6px 0">${pct}% · ${c}/${n} câu đúng</h2>
+    box.innerHTML = `<div class="card center">${UI.resultArt(r.pass, pct / 100)}<h2 style="margin:6px 0"><span data-count>${pct}%</span> · ${c}/${n} câu đúng</h2>
       <p class="muted">${r.pass ? text : `Cần đạt ${PASS}% để mở bài sau. Xem lại phần Học hoặc Luyện tập rồi làm lại.`}</p>
       <div class="row center"><button class="btn" id="again">Làm lại</button>${r.pass ? nextBtn : `<a class="btn btn-primary" href="${backHref}">Xem lại bài</a>`}</div></div>`;
     box.querySelector("#again").onclick = again;

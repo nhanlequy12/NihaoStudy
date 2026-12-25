@@ -191,7 +191,6 @@
   let mine = null;
   try { mine = weekBoard(JSON.parse(localStorage.getItem("nihaostudy.v1"))?.log); } catch (e) { /* tiến độ hỏng hoặc bị chặn: giữ bảng ví dụ */ }
   if (mine) {
-    const DAYS = ["Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ nhật"], SHORT = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"];
     const fill = (id, rows) => {
       const max = Math.max(1, ...rows.map((x) => x.xp)), list = $("ol", $(id)), model = $("li", list);
       list.replaceChildren(...rows.map((x) => {
@@ -202,8 +201,8 @@
         return li;
       }));
     };
-    fill("#bang-tuan", mine.weeks.map((x) => ({ ...x, me: !x.ago, name: ["Tuần này", "Tuần trước"][x.ago] || `${x.ago} tuần trước` })));
-    fill("#bang-ngay", mine.days.map((x) => ({ ...x, me: x.today, rank: SHORT[x.i], name: DAYS[x.i] })));
+    fill("#bang-tuan", mine.weeks.map((x) => ({ ...x, me: !x.ago })));
+    fill("#bang-ngay", mine.days.map((x) => ({ ...x, me: x.today, rank: x.short })));
     $("[data-board-note]").textContent = "Số liệu trên máy này";
   }
   once([board, $(".ringed")], 0.4, (el) => el.classList.add("in"));

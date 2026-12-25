@@ -180,12 +180,13 @@
   function initMenu() {
     const btn = document.getElementById("practice-btn"), pop = document.getElementById("practice-menu");
     if (!btn || !pop) return;
-    const close = () => { pop.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); };
+    const close = () => { if (pop.contains(document.activeElement)) btn.focus({ preventScroll: true }); pop.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); };
     const open = () => {
       pop.innerHTML = `<div class="pm-list">${rowsHtml("")}</div><div class="pm-foot"><a href="#/practice">${ic("target")} Tất cả bài luyện</a><a href="#/notebook">${ic("notebook")} Sổ tay</a></div>`;
       pop.classList.add("open");
       const r = btn.getBoundingClientRect(), h = pop.offsetHeight;
       pop.style.top = Math.max(12, Math.min(r.top - 14, innerHeight - h - 12)) + "px";
+      pop.style.transformOrigin = `0 ${r.top + r.height / 2 - parseFloat(pop.style.top)}px`;   // bung ra từ nút vừa bấm
       btn.setAttribute("aria-expanded", "true");
       const first = pop.querySelector("a"); if (first) first.focus({ preventScroll: true });
     };
@@ -268,9 +269,9 @@
   function results(box, r) {
     const mm = Math.floor(r.seconds / 60), ss = String(r.seconds % 60).padStart(2, "0");
     box.innerHTML = `<div class="card center result-card">
-        <div class="big-ic">${ic(r.isBest ? "trophy" : "check")}</div>
+        ${UI.resultArt(r.isBest || r.correct >= r.total * 0.7, r.total ? r.correct / r.total : 0)}
         <h2 style="margin:4px 0">${r.isBest ? "Điểm cao mới" : "Hoàn thành"}</h2>
-        <div class="result-stats"><div><b>${r.score}</b><span>điểm</span></div><div><b>${r.correct}/${r.total}</b><span>đúng</span></div><div><b>${mm}:${ss}</b><span>thời gian</span></div></div>
+        <div class="result-stats"><div><b data-count>${r.score}</b><span>điểm</span></div><div><b>${r.correct}/${r.total}</b><span>đúng</span></div><div><b>${mm}:${ss}</b><span>thời gian</span></div></div>
       </div>
       ${r.wrong.length ? `<div class="card mt"><div class="row between"><h3 style="margin:0">Cần ôn lại (${r.wrong.length})</h3></div>
         <ul class="wrong-list">${r.wrong.map((w) => `<li class="${w.hz.length > 6 ? "is-sent" : ""}"><span class="zh wl-hz">${esc(w.hz)}</span><span class="wl-body"><span>${pyHtml(w.py || "")}</span><span class="muted">${esc(w.vi || "")}</span>${w.note ? `<span class="small muted">${esc(w.note)}</span>` : ""}</span>${speakBtn(w.say || w.hz)}</li>`).join("")}</ul></div>` : `<p class="muted center mt">Đúng hết, không có mục cần ôn lại.</p>`}

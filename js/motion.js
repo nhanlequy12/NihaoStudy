@@ -1,5 +1,7 @@
 /* Phần chuyển động phải dùng JS; kiểu nằm ở css/motion.css.
    Motion.confetti(el)     pháo giấy bung từ giữa el (bỏ qua khi máy bật giảm chuyển động)
+   Motion.count(el)        số đầu tiên trong el đếm lên từ 0
+   Motion.dir(from, to)    hướng giữa hai địa chỉ #/… của app; null nếu chỉ đổi tab trong cùng một trang
    Motion.go(dir, update)  đổi nội dung có hướng: "forward" | "back" | "fade"; trình duyệt cũ thì đổi thẳng */
 window.Motion = (() => {
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
@@ -21,13 +23,40 @@ window.Motion = (() => {
     box.remove();
   }
 
+  function count(el) {
+    const node = el.firstChild, m = node && /\d[\d.]*/.exec(node.data || "");
+    if (calm.matches || !m) return;
+    const full = node.data, n = +m[0].replace(/\./g, ""), t0 = performance.now();
+    const tick = (t) => {
+      const k = Math.min(1, Math.max(0, t - t0) / 700);
+      node.data = k < 1 ? full.replace(m[0], Math.round(n * (1 - (1 - k) ** 3)).toLocaleString("vi-VN")) : full;
+      if (k < 1) requestAnimationFrame(tick);
+    };
+    if (n) requestAnimationFrame(tick);
+  }
+
+  // Cấp 1: các mục trên menu · cấp 2: một bài, một phần luyện · cấp 3: từng bước trong lộ trình
+  const LEVEL = { lesson: 2, path: 2, step: 3 };
+  function place(hash) {
+    const [name = "", id = ""] = hash.replace(/^#\/?/, "").split("/");
+    const level = LEVEL[name] || (id && /^(read|media|practice|exam|start)$/.test(name) ? 2 : 1);
+    return { name, id, level, key: level > 1 ? `${name}/${id}` : name };
+  }
+  function dir(from, to) {
+    const a = place(from), b = place(to);
+    if (a.key === b.key) return null;
+    if (a.level !== b.level) return b.level > a.level ? "forward" : "back";
+    return a.name === b.name && a.id && b.id && +a.id !== +b.id && !isNaN(a.id - b.id) ? (+b.id > +a.id ? "forward" : "back") : "fade";
+  }
+
   async function go(dir, update) {
     if (!document.startViewTransition) return void (await update());
     const root = document.documentElement;
     root.dataset.nav = dir;
     const t = document.startViewTransition(update);
+    t.ready.catch(() => {});   // bị lượt sau cắt ngang không phải là lỗi
     // bị lượt sau cắt ngang thì finished vẫn xong; lỗi trong update vẫn báo ra ngoài
     try { await t.updateCallbackDone; await t.finished; } finally { if (root.dataset.nav === dir) delete root.dataset.nav; }
   }
-  return { confetti, go };
+  return { confetti, count, dir, go };
 })();

@@ -115,11 +115,17 @@
   }
   addEventListener("resize", () => fitTabs(view));
   // các trang tự vẽ lại một phần (đổi tab trong trang) cũng cần kiểm tra lại; bỏ qua trình phát video (đổi chữ liên tục)
+  // Màn kết quả và số liệu vừa hiện: đếm số, tung pháo giấy khi đạt (mỗi phần tử một lần)
+  const fresh = (sel) => [...view.querySelectorAll(`${sel}:not([data-ran])`)].filter((el) => (el.dataset.ran = "1"));
+  function enliven() {
+    fresh("[data-count]").forEach(Motion.count);
+    fresh(".result-art.ok").forEach((el) => setTimeout(() => { if (el.isConnected) Motion.confetti(el); }, 450));   // chờ vòng điểm chạy và trang cuộn tới
+  }
   let fitRaf = 0;
   new MutationObserver((ms) => {
     if (ms.every((m) => m.target.closest && m.target.closest(".mp-layout, .ly-sync"))) return;
     cancelAnimationFrame(fitRaf);
-    fitRaf = requestAnimationFrame(() => fitTabs(view));
+    fitRaf = requestAnimationFrame(() => { fitTabs(view); enliven(); });
   }).observe(view, { childList: true, subtree: true });
 
   function updateBadge() {
@@ -160,7 +166,12 @@
     if (App.keyHandler && !e.ctrlKey && !e.metaKey && !e.altKey) App.keyHandler(e); // Ctrl+C là chép, không phải chọn đáp án C
   });
   Practice.initMenu();
-  window.addEventListener("hashchange", route);
+  let shown = location.hash;
+  window.addEventListener("hashchange", () => {
+    const dir = Motion.dir(shown, location.hash);
+    shown = location.hash;
+    if (dir) Motion.go(dir, route); else route();
+  });
   if (!location.hash) location.hash = "#/";
   route();
 })();

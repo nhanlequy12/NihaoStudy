@@ -98,9 +98,9 @@
       <div class="mt">${course === "hsk3" && window.H3V ? H3V.homeCard() : hsk2Progress}</div>
 
       ${fresh ? "" : `<div class="grid grid-3 mt stat-row">
-        <div class="card stat"><div class="stat-value">${learnedWords}</div><div class="stat-label">từ trong bộ thẻ</div></div>
-        <div class="card stat"><div class="stat-value green">${st.mature}</div><div class="stat-label">từ đã thuộc (≥ 21 ngày)</div></div>
-        <div class="card stat"><div class="stat-value gold">${s.xp}</div><div class="stat-label">điểm kinh nghiệm</div></div>
+        <div class="card stat"><div class="stat-value" data-count>${learnedWords}</div><div class="stat-label">từ trong bộ thẻ</div></div>
+        <div class="card stat"><div class="stat-value green" data-count>${st.mature}</div><div class="stat-label">từ đã thuộc (≥ 21 ngày)</div></div>
+        <div class="card stat"><div class="stat-value gold" data-count>${s.xp}</div><div class="stat-label">điểm kinh nghiệm</div></div>
       </div>`}
 
       <div class="grid grid-2 mt">
@@ -401,7 +401,7 @@
         Store.save();
         App.updateBadge();
       }
-      box.innerHTML = `<div class="card center"><div class="result-ic ${pass ? "ok" : ""}">${ic(pass ? "trophy" : "repeat")}</div><h2 style="margin:6px 0">${pct}% · ${correct}/${list.length} câu đúng</h2>
+      box.innerHTML = `<div class="card center">${UI.resultArt(pass, pct / 100)}<h2 style="margin:6px 0"><span data-count>${pct}%</span> · ${correct}/${list.length} câu đúng</h2>
         <p class="muted">${pass ? `Hoàn thành ${esc(lessonName(L))}.${added ? ` Đã thêm ${added} từ mới vào bộ thẻ ôn tập và bộ thẻ viết.` : ""}${READINGS.find((r) => r.after === L.id) ? ` Đã mở bài đọc mới: <a href="#/read/${READINGS.find((r) => r.after === L.id).id}">đọc ngay</a>.` : ""}` : "Cần đạt 70% để hoàn thành bài. Xem lại từ vựng rồi làm lại."}</p>
         <div class="row center"><button class="btn" id="again">Làm lại</button>${pass ? `<a class="btn btn-primary" href="#/review">Ôn tập ngay</a>${L.h3 ? (H3.lessons[L.no] ? `<a class="btn" href="#/lesson/${H3.lessons[L.no].id}">Bài bổ sung ${L.no + 1} ${ic("next")}</a>` : "") : nextLessonOf(L) ? `<a class="btn" href="#/lesson/${nextLessonOf(L).id}">${lessonName(nextLessonOf(L))} ${ic("next")}</a>` : ""}` : `<a class="btn btn-primary" href="#/lesson/${L.id}/vocab">Xem lại từ vựng</a>`}</div></div>`;
       box.querySelector("#again").onclick = () => quiz(box, L, words);
@@ -433,7 +433,7 @@
           if (!queue.length) {
             Store.markRoutine("review");
             const s2 = SRS.stats(), hard = SRS.hardest(8).map(vocabById).filter(Boolean);
-            box.innerHTML = `<div class="card center"><div class="result-ic ok">${ic("check")}</div><h2 style="margin:6px 0">${doneCount ? `Đã ôn ${doneCount} thẻ` : "Hết thẻ đến hạn"}</h2><p class="muted">Bộ thẻ: ${s2.total} từ · Ngày mai: ${s2.forecast[1]} thẻ · 7 ngày tới: ${s2.forecast.reduce((a, b) => a + b, 0)} thẻ</p>
+            box.innerHTML = `<div class="card center">${UI.resultArt(!!doneCount, 1, "cheer")}<h2 style="margin:6px 0">${doneCount ? `Đã ôn ${doneCount} thẻ` : "Hết thẻ đến hạn"}</h2><p class="muted">Bộ thẻ: ${s2.total} từ · Ngày mai: ${s2.forecast[1]} thẻ · 7 ngày tới: ${s2.forecast.reduce((a, b) => a + b, 0)} thẻ</p>
               <div class="row center"><a class="btn btn-primary" href="#/lessons">Học bài mới</a><button class="btn" id="extra">Ôn thêm 10 thẻ bất kỳ</button>${WSRS.dueIds().length ? `<a class="btn" href="#/write">${ic("pen")} ${WSRS.dueIds().length} thẻ viết đến hạn</a>` : ""}</div></div>
               ${hard.length ? `<div class="card mt"><h3>Từ hay quên nhất</h3><div class="row">${hard.map((w) => `<span class="pill red zh" title="${esc(w.vi)}">${esc(w.hz)} ${esc(w.py)} · quên ${Store.state.cards[w.id].lapses} lần</span>`).join("")}</div><button class="btn btn-sm mt" id="hardbtn">Ôn các từ này</button></div>` : ""}`;
             box.querySelector("#extra").onclick = () => { queue = shuffle(SRS.allIds()).slice(0, 10); render(); };
@@ -947,7 +947,7 @@
     const r = READINGS.find((x) => x.id === id);
     if (!r) return notFound("Không tìm thấy bài đọc", "Bài này không tồn tại.", "#/read", "Xem danh sách bài đọc");
     const toks = segmentReading(r.zh, r.extra);
-    const html = `<a href="#/read" class="backlink">${ic("back")} Đọc hiểu</a>
+    const html = `<i class="read-bar reading-bar" aria-hidden="true"></i><a href="#/read" class="backlink">${ic("back")} Đọc hiểu</a>
       <div class="row between"><div><div class="eyebrow">Bài đọc · sau bài ${r.after} · ${LEVELS[r.level].name}</div><h1>${esc(r.title)}</h1></div></div>
       <div class="row mb">${speakBtn(r.zh, "btn")}<button class="btn" id="slow">${ic("volume")} Đọc chậm</button><button class="btn" id="tpy">Hiện pinyin</button><button class="btn" id="tvi">Hiện bản dịch</button></div>
       <div class="card"><div class="zh rtext" id="rtext">${toks.map((k, i) => k.w ? `<span class="rtok" data-i="${i}">${esc(k.t)}</span>` : esc(k.t)).join("")}</div>
@@ -978,7 +978,7 @@
             const prev = Store.state.readings[r.id];
             if (!prev || prev.score < score) { Store.state.readings[r.id] = { done: true, score, at: Date.now() }; Store.addXp(5 + score * 3); Store.save(); }
             const next = READINGS.find((x) => x.after > r.after);
-            qbox.innerHTML = `<div class="card center"><div class="result-ic ${score === 3 ? "ok" : ""}">${ic(score === 3 ? "trophy" : "repeat")}</div><h3 style="margin:4px 0">${score}/3 câu đúng</h3><div class="row center"><button class="btn" id="rq-again">Làm lại</button>${next ? `<a class="btn btn-primary" href="#/read/${next.id}">Bài đọc tiếp ${ic("next")}</a>` : `<a class="btn btn-primary" href="#/read">Danh sách bài đọc</a>`}</div></div>`;
+            qbox.innerHTML = `<div class="card center">${UI.resultArt(score === 3, score / 3)}<h3 style="margin:4px 0">${score}/3 câu đúng</h3><div class="row center"><button class="btn" id="rq-again">Làm lại</button>${next ? `<a class="btn btn-primary" href="#/read/${next.id}">Bài đọc tiếp ${ic("next")}</a>` : `<a class="btn btn-primary" href="#/read">Danh sách bài đọc</a>`}</div></div>`;
             qbox.querySelector("#rq-again").onclick = () => { qi = 0; score = 0; renderQ(); };
             return;
           }

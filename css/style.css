@@ -374,6 +374,9 @@ a.pill.pill { background: var(--surface-2); color: var(--text-2); } /* liên k�
 .option:is(.correct, .wrong)::after { content: ""; position: absolute; top: 6px; right: 6px; width: 18px; height: 18px; background: var(--c); -webkit-mask: var(--mark) center / contain no-repeat; mask: var(--mark) center / contain no-repeat; }
 .option.correct { --c: var(--green); --mark: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='m5 12.5 4.5 4.5L19 7.5'/></svg>"); background: var(--green-soft); }
 .option.wrong { --c: var(--danger); --mark: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><path d='M6 6l12 12M18 6 6 18'/></svg>"); background: var(--danger-soft); animation: shake 180ms var(--ease-out); }
+/* dấu ✓ bật nảy và tự vẽ từ trái sang; chỉ vạch của câu vừa làm mới chạy trên thanh tiến độ */
+.option.correct::after { animation: m-tick var(--dur-base) var(--ease-out), m-wipe var(--dur-base) var(--ease-out) 60ms backwards; }
+.quiz-progress span:is(.ok, .bad):has(+ .cur) { animation: m-grow var(--dur-base) var(--ease-out); transform-origin: 0 50%; }
 @keyframes shake { 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
 /* đáp án pinyin: chưa trả lời thì không lộ thanh điệu qua màu */
 .option.py-opt:not(.correct):not(.wrong) :is(.t1, .t2, .t3, .t4, .t5) { color: inherit; }
@@ -389,8 +392,8 @@ a.pill.pill { background: var(--surface-2); color: var(--text-2); } /* liên k�
 @media (hover: hover) and (pointer: fine) { .tile:hover { border-color: var(--border-strong); background: var(--surface-2); } }
 .feedback { margin-top: 16px; padding: 14px 16px; border-radius: var(--radius-sm); font-weight: 600; }
 .feedback.ok { background: var(--green-soft); color: var(--green); }
-.feedback { animation: fb-in 120ms var(--ease-out); }
-@keyframes fb-in { from { opacity: 0; } }
+.feedback { animation: fb-in var(--dur-fast) var(--ease-out); }
+@keyframes fb-in { from { opacity: 0; transform: translateY(var(--reveal-y)); } }
 .feedback.bad { background: var(--danger-soft); color: var(--danger); }
 .quiz-progress { display: flex; gap: 4px; margin-bottom: 16px; }
 .quiz-progress span { flex: 1; height: 7px; border-radius: 4px; background: var(--surface-3); }
@@ -486,7 +489,7 @@ select, input[type="number"] { min-height: 44px; padding: 9px 12px; border: 1px 
 .dialog-backdrop { position: fixed; inset: 0; z-index: 130; display: grid; place-items: center; padding: 20px; background: rgba(20, 14, 8, 0.45); opacity: 0; transition: opacity var(--dur-fast) var(--ease-out); }
 .dialog-backdrop.show { opacity: 1; }
 .dialog { width: min(420px, 100%); background: var(--surface); border-radius: var(--radius-lg); padding: 24px; box-shadow: var(--shadow-lg); transform: scale(0.96); transition: transform var(--dur-fast) var(--ease-out); }
-.dialog-backdrop.show .dialog { transform: none; }
+.dialog-backdrop.show .dialog { transform: none; transition: transform var(--dur-base) var(--ease-spring); }
 .dialog h3 { margin: 10px 0 6px; }
 .dialog p { color: var(--muted); }
 .dialog-ic { width: 44px; height: 44px; border-radius: var(--radius-sm); display: grid; place-items: center; background: var(--blue-soft); color: var(--blue); }
@@ -554,9 +557,12 @@ select, input[type="number"] { min-height: 44px; padding: 9px 12px; border: 1px 
 .big-ic .ic { width: 32px; height: 32px; }
 .card.empty { padding: var(--space-7) var(--space-5); }
 /* biểu tượng tròn ở màn kết quả (dùng chung) */
-.result-ic { width: 64px; height: 64px; margin: 0 auto var(--space-3); border-radius: 50%; display: grid; place-items: center; background: var(--gold-soft); color: var(--gold-text); }
-.result-ic.ok { background: var(--green-soft); color: var(--green); }
-.result-ic .ic { width: 32px; height: 32px; }
+.result-art { position: relative; width: 132px; height: 132px; margin: 0 auto var(--space-3); display: grid; place-items: center; }
+.result-art svg { position: absolute; inset: 0; rotate: -90deg; fill: var(--gold-soft); stroke: var(--surface-3); stroke-width: 7; }
+.result-art .ring-fill { fill: none; stroke: var(--gold); }
+.result-art.ok svg { fill: var(--green-soft); }
+.result-art.ok .ring-fill { stroke: var(--green); }
+.result-art img { position: relative; width: auto; height: 96px; }
 
 /* Trang chủ */
 .today { padding: 26px 28px; }
@@ -672,7 +678,7 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--selected); }
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-lg);
   padding: 14px; display: none;
 }
-.practice-menu.open { display: block; }
+.practice-menu.open { display: block; opacity: 1; transform: none; }
 @media (max-width: 1023px) { .practice-menu { display: none !important; } }
 .pm-item .pm-text { min-width: 0; }
 .pm-item { display: flex; align-items: center; gap: 12px; padding: 8px 10px; border-radius: var(--radius-sm); color: inherit; text-decoration: none !important; transition: background-color var(--dur-fast) var(--ease-out); }
@@ -879,7 +885,7 @@ button, [role="button"], .tab-link, .side-link, .sheet-link, .tabs button, .segm
   transition-property: transform, background-color, border-color, color, box-shadow;
   transition-duration: var(--dur-press), var(--dur-fast), var(--dur-fast), var(--dur-fast), var(--dur-fast);
 }
-.btn:active:not(:disabled), .chips button:active, .sheet-link:active, .tab-link:active .tab-ic, .lesson-card:active, .py-cell:active, .char-picker button:active, .segmented button:active, .tabs button:active, .icon-btn:active, .learn-nav a:active { transform: scale(0.97); }
+.btn:active:not(:disabled), .chips button:active, .sheet-link:active, .tab-link:active .tab-ic, .lesson-card:active, .py-cell:active, .char-picker button:active, .segmented button:active, .tabs button:active, .icon-btn:active, .learn-nav a:active { transform: scale(var(--press)); }
 .option:active:not(:disabled) { transform: scale(0.98); }
 .side-link:active { background: var(--surface-3); }
 
@@ -899,10 +905,11 @@ button, [role="button"], .tab-link, .side-link, .sheet-link, .tabs button, .segm
 @media (hover: hover) and (pointer: fine) { .pm-row.card-row:hover { border-color: var(--border-strong); } .pm-row .pm-item:hover { background: transparent; } .pm-list .pm-row:hover { background: var(--surface-2); } }
 .pm-item:active .pm-ic { transform: scale(0.94); }
 .pm-ic { transition: transform var(--dur-press) var(--ease-out); }
-/* menu bung ra từ nút "Luyện tập": gốc biến đổi ở mép trái, ngang với nút */
+/* menu bung ra từ nút "Luyện tập": gốc biến đổi ở mép trái, ngang với nút (js/practice.js đặt); đóng thì thu về đó, nhanh hơn lúc mở */
 .practice-menu { width: min(1000px, calc(100vw - var(--sidebar-w) - 24px)); transform-origin: left center; }
-.practice-menu.open { animation: pm-in var(--dur-fast) var(--ease-out); }
-@keyframes pm-in { from { opacity: 0; transform: translateX(-4px) scale(0.98); } }
+.practice-menu { opacity: 0; transform: scale(0.94); transition: opacity 140ms var(--ease-out), transform 140ms var(--ease-out), display 140ms allow-discrete; }
+.practice-menu.open { transition-duration: var(--dur-base); }
+@starting-style { .practice-menu.open { opacity: 0; transform: scale(0.94); } }
 @media (max-width: 1180px) { .pm-list { grid-template-columns: 1fr; } .practice-menu { width: min(520px, calc(100vw - var(--sidebar-w) - 24px)); } }
 /* điện thoại: lựa chọn HSK xuống dòng dưới tên bài, thẳng hàng với chữ */
 @media (max-width: 600px) {
@@ -1031,8 +1038,9 @@ html:has(.sheet.open) { overflow: hidden; }
    ========================================================= */
 @media (prefers-reduced-motion: reduce) {
   .option.correct, .option.wrong, .fx-seg, .fx-opt, .feedback, .flashcard.reveal > *, .result-card,
-  .practice-menu.open, .rain-input input.shake, .skeleton { animation: none !important; }
-  .btn, .option, .toast, .dialog, .sheet, .tabbar, .od-chip, .ps-slot, .lk-pop, .chang-ic, .practice-btn > .ic, .dlg-chev, .pm-ic, .qa-others summary::before { transition-property: opacity, background-color, border-color, color !important; }
+  .option::after, .quiz-progress span, .rain-input input.shake, .skeleton { animation: none !important; }
+  .practice-menu { transform: none; }
+  .btn, .option, .toast, .dialog, .dialog-backdrop.show .dialog, .sheet, .tabbar, .od-chip, .ps-slot, .lk-pop, .chang-ic, .practice-btn > .ic, .dlg-chev, .pm-ic, .qa-others summary::before { transition-property: opacity, background-color, border-color, color !important; }
   .btn:active, .option:active, .chips button:active, .sheet-link:active, .tab-link:active .tab-ic, .lesson-card:active,
   .py-cell:active, .char-picker button:active, .segmented button:active, .tabs button:active, .icon-btn:active, .learn-nav a:active,
   .pm-std:active, .pm-item:active .pm-ic { transform: none !important; }
@@ -1053,3 +1061,22 @@ html:has(.sheet.open) { overflow: hidden; }
 .sync-mode label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
 .sync-mode input { width: 18px; height: 18px; margin: 0; }
 .sync-text { display: block; width: 100%; box-sizing: border-box; margin: 10px 0; padding: 9px 12px; min-height: 72px; resize: vertical; border: 1px solid var(--border-input); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); font: 0.8rem/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; word-break: break-all; }
+
+/* =========================================================
+   Chuyển trang (js/motion.js): nội dung trượt, các thanh điều hướng đứng yên
+   ========================================================= */
+.sidebar { view-transition-name: app-side; }
+@media (max-width: 1023px) {
+  .topbar { view-transition-name: app-top; }
+  .tabbar { view-transition-name: app-tabs; }
+  .sheet-backdrop { view-transition-name: app-dim; }
+  .sheet { view-transition-name: app-sheet; }
+}
+/* thanh và bảng trượt: chỉ hiện bản đang sống, để bảng "Thêm" tự trượt xuống như thường */
+::view-transition-old(app-side), ::view-transition-old(app-top), ::view-transition-old(app-tabs), ::view-transition-old(app-dim), ::view-transition-old(app-sheet) { display: none; }
+::view-transition-new(app-side), ::view-transition-new(app-top), ::view-transition-new(app-tabs), ::view-transition-new(app-dim), ::view-transition-new(app-sheet) { animation: none; }
+
+/* Vạch tiến độ đọc bài */
+.reading-bar { position: fixed; left: 0; right: 0; top: 0; z-index: 61; height: 3px; background: var(--primary); transform-origin: 0 50%; pointer-events: none; }
+@media (max-width: 1023px) { .reading-bar { top: calc(var(--topbar-h) + env(safe-area-inset-top, 0px)); } }
+@media (min-width: 1024px) { .reading-bar { left: var(--sidebar-w); } }

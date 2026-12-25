@@ -1,4 +1,4 @@
-// Trang Thống kê (#/stats): bộ thẻ, dự báo ôn tập, tỉ lệ nhớ, từ theo cấp HSK, lịch sử thi thử, lịch hoạt động 12 tháng, từ khó nhất.
+// Trang Thống kê (#/stats): bộ thẻ, dự báo ôn tập, tỉ lệ nhớ, từ theo cấp HSK, lịch sử thi thử, xếp hạng tuần, lịch hoạt động 12 tháng, từ khó nhất.
 // Biểu đồ vẽ tay bằng HTML/CSS và SVG nhỏ, màu lấy từ biến CSS nên tự đổi theo giao diện sáng/tối.
 (function () {
   const DAY = 86400000;
@@ -44,7 +44,7 @@
 
   // ---------- Từng khối ----------
   function tile(value, label, sub) {
-    return `<div class="card stat"><div class="stat-value">${value}</div><div class="stat-label">${label}</div>${sub ? `<div class="st-sub">${sub}</div>` : ""}</div>`;
+    return `<div class="card stat"><div class="stat-value" data-count>${value}</div><div class="stat-label">${label}</div>${sub ? `<div class="st-sub">${sub}</div>` : ""}</div>`;
   }
 
   function deckCard(split, wsplit) {
@@ -207,6 +207,17 @@
     </div>`;
   }
 
+  function weekCard(log) {
+    const b = weekBoard(log);
+    if (!b) return "";
+    const rows = (list, no, me, head) => {
+      const mx = Math.max(1, ...list.map((x) => x.xp));
+      return `<div><h3 class="st-sub-h" style="margin-top:0">${head}</h3><ol class="st-rank">${list.map((x) => `<li${me(x) ? ' class="me" aria-current="true"' : ""}><span class="no">${no(x)}</span><b>${x.name}</b><span class="n">${fmt(x.xp)} XP</span><div class="progress"><span style="width:${(x.xp / mx) * 100}%"></span></div></li>`).join("")}</ol></div>`;
+    };
+    return `<div class="card mt"><h3 style="margin:0">Xếp hạng tuần</h3>
+      <div class="st-week">${rows(b.weeks, (x) => x.rank, (x) => !x.ago, "12 tuần gần nhất, theo điểm")}${rows(b.days, (x) => x.short, (x) => x.today, "Tuần này, từng ngày")}</div></div>`;
+  }
+
   function hardestCard(s) {
     const pick = (deck, kind) => Object.entries(deck || {}).filter(([, c]) => c.lapses > 0 || c.ef < 2.5).map(([id, c]) => ({ id, c, kind }));
     const list = pick(s.cards, "Thẻ ôn tập").concat(pick(s.writeCards, "Viết"))
@@ -232,7 +243,7 @@
     const steps = Object.values((s.path && s.path.steps) || {}).filter((x) => x && x.done).length;
     const fresh = !split.total && !wsplit.total && !done && !days && !(s.exams || []).length && !(s.exams3 || []).length;
 
-    const html = `<h1>Thống kê</h1>
+    const html = `<div class="st-page"><h1>Thống kê</h1>
       <p class="subtitle">Số từ đã học, số thẻ cần ôn sắp tới và các từ hay quên. Số liệu chỉ lưu trên trình duyệt này.</p>
       ${fresh ? `<div class="card center st-empty"><h3 style="margin-top:0">Chưa có gì để thống kê</h3><p class="small muted">Các biểu đồ bên dưới có số liệu sau khi học xong bài đầu tiên.</p><a class="btn btn-primary" href="#/start">${ic("play")} Bắt đầu học</a></div>` : ""}
       <div class="grid st-tiles${fresh ? " mt" : ""}">
@@ -243,13 +254,16 @@
         ${tile(fmt(s.xp), "điểm kinh nghiệm")}
         ${tile(fmt(days), "ngày đã học", s.createdAt ? `từ ${ddmm(s.createdAt)}/${s.createdAt.slice(0, 4)}` : "")}
       </div>
+      ${weekCard(log)}
       <div class="grid grid-2 mt">${deckCard(split, wsplit)}${forecastCard()}</div>
       <div class="grid grid-2 mt">${retentionCard(log)}${levelsCard(s.cards)}</div>
       <div class="mt">${calendarCard(log)}</div>
-      <div class="grid grid-2 mt">${examsCard(s)}${hardestCard(s)}</div>`;
+      <div class="grid grid-2 mt">${examsCard(s)}${hardestCard(s)}</div></div>`;
     return {
       html,
       after(el) {
+        const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("seen"); io.unobserve(e.target); } }), { threshold: 0.2 });
+        el.querySelectorAll(".card").forEach((c) => io.observe(c));
         // Lịch hoạt động: cuộn về tuần mới nhất nếu khung hẹp
         const b = el.querySelector(".st-cal-body");
         if (b) b.scrollLeft = b.scrollWidth;

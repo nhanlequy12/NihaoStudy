@@ -55,20 +55,24 @@ Bộ icon nét mảnh 24×24 vẽ riêng trong `js/ui.js`, nét 1,8, gọi bằn
 
 ## Chuyển động
 
-Nguyên tắc: ít mà có lý do. Thao tác lặp hàng trăm lần mỗi ngày (chuyển trang, đổi tab, phím tắt) **không** có hiệu ứng.
+Nguyên tắc: ít mà có lý do. Đổi tab và phím tắt **không** có hiệu ứng; chuyển trang thì ngắn (dưới 0,4 giây) và không chặn thao tác tiếp theo.
 
 | Biến | Giá trị | Dùng cho |
 |---|---|---|
-| `--ease-out` | `cubic-bezier(0.23, 1, 0.32, 1)` | Phản hồi, hiện ra, bật về |
+| `--ease-out` | `cubic-bezier(0.22, 1, 0.36, 1)` | Phản hồi, hiện ra, bật về |
+| `--ease-spring` | `cubic-bezier(0.34, 1.56, 0.64, 1)` | Hộp thoại bật ra, gấu trúc ló lên |
+| `--ease-in-out` | `cubic-bezier(0.65, 0, 0.35, 1)` | Nội dung cũ rời đi khi chuyển trang |
 | `--ease-drawer` | `cubic-bezier(0.32, 0.72, 0, 1)` | Bảng «Thêm» trượt lên |
-| `--dur-press` | 120ms | Co 3% khi nhấn (`:active`) |
-| `--dur-fast` | 160ms | Đổi màu, menu bung |
-| `--dur-base` | 220ms | Bật về sau khi vuốt, mũi tên mở/đóng |
+| `--dur-press` | 120ms | Co lại khi nhấn (`:active`) |
+| `--dur-fast` | 180ms | Đổi màu, khung nhận xét hiện ra |
+| `--dur-base` | 250ms | Bật về sau khi vuốt, mũi tên mở/đóng |
 
 - Chỉ animate `transform` và `opacity`; không dùng `transition: all`.
 - Hiệu ứng hover luôn nằm trong `@media (hover: hover) and (pointer: fine)` để không bị «dính» trên điện thoại.
+- Chuyển trang trong app: `Motion.dir()` chọn hướng (vào bài thì tiến, ra thì lùi, cùng cấp thì mờ), đổi tab trong một trang thì không chạy. Thanh điều hướng đứng yên.
+- Màn kết quả dùng `UI.resultArt(đạt, tỉ lệ)`; số cần đếm lên gắn `data-count`. Lớp chuyển động dùng chung ở `css/motion.css`.
 - Có `prefers-reduced-motion`: bỏ chuyển động vị trí và co giãn (rung khi sai, co khi nhấn, bảng trượt chỉ mờ dần), giữ đổi màu và mờ dần.
-- Sai: rung ±3px trong 180ms; đúng: chỉ đổi màu, không nảy. Khung chờ tải: mờ nhịp 1.2s, trễ 300ms.
+- Sai: rung ±3px trong 180ms; đúng: dấu ✓ bật nảy và tự vẽ trong 250ms. Pháo giấy chỉ ở màn kết quả khi đạt. Khung chờ tải: mờ nhịp 1.2s, trễ 300ms.
 
 ## Cử chỉ
 
