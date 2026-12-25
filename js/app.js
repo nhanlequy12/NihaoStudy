@@ -9,9 +9,35 @@
   const LEARN_OF = { lessons: "lessons", words: "words", dialogues: "dialogues", read: "read", media: "media", radicals: "radicals", pinyin: "pinyin" };
   const learnNav = (cur) => `<nav class="learn-nav" aria-label="Mục học">${LEARN.map(([k, v, i]) => `<a href="#/${k}" class="${k === cur ? "active" : ""}"${k === cur ? ' aria-current="page"' : ""}>${ic(i)}<span>${v}</span></a>`).join("")}</nav>`;
 
+  // Nạp hai đợt: phần lõi và HSK 1–2 vẽ trang ngay, dữ liệu các cấp còn lại tải nền (danh sách trong index.html).
+  // Trang cần đủ dữ liệu thì hiện khung chờ rồi tự vẽ khi tải xong.
+  const WAIT = view.innerHTML;
+  let loaded = false, waiting = false;
+  function early(name, a) {
+    if (name === "") { const s = Store.state; return !Object.keys(s.cards).length && !s.completedLessons.length && !Path.started(); } // chưa có tiến độ ở cấp cao
+    return name === "pinyin" || name === "radicals" || (name === "lesson" && a >= 1 && a <= 24) || (name === "start" && a === "test") || (name === "step" && /^s0-\d+$/.test(a));
+  }
+  function loadRest() {
+    let failed = 0;
+    const jobs = [...document.querySelectorAll('script[type="text/plain"][src]')].map((old) => new Promise((done) => {
+      const s = document.createElement("script");
+      s.async = false; // tải song song, chạy đúng thứ tự
+      s.onload = done; s.onerror = () => { failed++; done(); };
+      s.src = old.getAttribute("src");
+      document.body.appendChild(s);
+    }));
+    return Promise.all(jobs).then(() => {
+      Views.sortLessons(); Path.reset();
+      App.loaded = loaded = true;
+      if (failed) toast("Chưa tải đủ dữ liệu bài học. Kiểm tra mạng rồi tải lại trang.", { type: "error" });
+      if (waiting) route();
+    });
+  }
+
   function route() {
     const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
     const name = parts[0] || "";
+    waiting = !loaded && !early(name, parts[1]);
     App.keyHandler = null;
     setFocus(false);
     UI.closeSheet();
@@ -19,7 +45,7 @@
     TTS.stop();
     let r;
     try {
-      switch (name) {
+      if (waiting) r = { html: WAIT }; else switch (name) {
         case "": r = Views.home(); break;
         case "roadmap": r = Views.roadmap(); break;
         case "start": r = Path.start(parts[1]); break;
@@ -153,7 +179,7 @@
     Store.state.settings.zhSize = size || "normal"; Store.save();
   }
 
-  window.App = { route, updateBadge, setTheme, setZh, setFocus, fitTabs: () => fitTabs(view), keyHandler: null };
+  window.App = { WAIT, loaded: false, route, updateBadge, setTheme, setZh, setFocus, fitTabs: () => fitTabs(view), keyHandler: null };
 
   // init
   setTheme(Store.state.settings.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
@@ -172,6 +198,9 @@
     shown = location.hash;
     if (dir) Motion.go(dir, route); else route();
   });
+  let start;
+  App.ready = new Promise((r) => (start = r)).then(loadRest);
   if (!location.hash) location.hash = "#/";
   route();
+  setTimeout(start, 50); // vẽ xong mới tranh băng thông; không dùng requestAnimationFrame vì thẻ nền không chạy
 })();

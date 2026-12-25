@@ -31,16 +31,17 @@
   // Bài 301–309: từ có trong danh sách HSK 2.0 bản 2012 nhưng bài cũ (bản 2010) chưa dạy; xếp vào cuối cấp tương ứng
   const isBS = (l) => typeof l.id === "number" && l.id > 300;
   const lessonName = (l) => (l.h3 ? l.label : isBS(l) ? `Bổ sung 2012 · Bài ${l.id - 300}` : `Bài ${l.id}`);
-  LESSONS.sort((a, b) => levelOfLesson(a) - levelOfLesson(b) || isBS(a) - isBS(b) || a.id - b.id);
+  const sortLessons = () => LESSONS.sort((a, b) => levelOfLesson(a) - levelOfLesson(b) || isBS(a) - isBS(b) || a.id - b.id);
+  sortLessons();
   const nextLessonOf = (L) => LESSONS[LESSONS.indexOf(L) + 1];
   function levelStats() {
     const s = Store.state;
     return Object.keys(LEVELS).map((k) => {
       const lv = +k, ls = LESSONS.filter((l) => levelOfLesson(l) === lv), ws = VOCAB.filter((w) => levelOfWord(w) === lv);
-      return { level: lv, name: LEVELS[k].name, color: LEVELS[k].color, lessons: ls.length, done: ls.filter((l) => s.completedLessons.includes(l.id)).length, words: ws.length, learned: ws.filter((w) => s.cards[w.id]).length };
+      return { level: lv, name: LEVELS[k].name, color: LEVELS[k].color, lessons: TOTALS.lessons[lv], done: ls.filter((l) => s.completedLessons.includes(l.id)).length, words: ws.length, learned: ws.filter((w) => s.cards[w.id]).length };
     }).filter((x) => x.lessons > 0);
   }
-  const maxLevel = () => Math.max(...LESSONS.map(levelOfLesson));
+  const maxLevel = () => Math.max(...Object.keys(TOTALS.lessons));
 
   function sentenceHtml(zh, py, vi, who) {
     return `<div class="sentence">${who ? `<span class="who">${esc(who)}</span>` : ""}<div class="body"><div class="zh">${esc(zh)}</div><div class="py">${pyHtml(py)}</div><div class="vi">${esc(vi)}</div></div>${speakBtn(zh)}</div>`;
@@ -76,7 +77,7 @@
       ? `<a class="btn btn-primary btn-lg" href="#/review">${ic("repeat")} Ôn ${st.due} thẻ đến hạn</a>${next || cont ? `<a class="btn btn-lg" href="${nextLink}">${ic(cont ? "play" : "book")} ${nextLabel}</a>` : ""}`
       : `<a class="btn btn-primary btn-lg" href="${nextLink}">${ic(cont ? "play" : "book")} ${nextLabel}</a>${wdue ? `<a class="btn btn-lg" href="#/write">${ic("pen")} ${wdue} thẻ viết đến hạn</a>` : ""}`;
 
-    const hsk2Progress = `<div class="card"><div class="row between"><h3 style="margin:0">Bài học HSK 2.0 cấp 1–${maxLevel()}</h3><span class="small muted">${done}/${LESSONS.length} bài · ${learnedWords} từ trong thẻ</span></div>
+    const hsk2Progress = `<div class="card"><div class="row between"><h3 style="margin:0">Bài học HSK 2.0 cấp 1–${maxLevel()}</h3><span class="small muted">${done}/${Object.values(TOTALS.lessons).reduce((a, b) => a + b)} bài · ${learnedWords} từ trong thẻ</span></div>
       <div class="level-bars mt">${levelStats().map((x) => `<a class="level-bar" href="#/lessons/${x.level}"><span class="small"><b>${x.name}</b> <span class="muted">${x.done}/${x.lessons} bài</span></span><div class="progress ${x.color}"><span style="width:${x.lessons ? (x.done / x.lessons) * 100 : 0}%"></span></div></a>`).join("")}</div></div>`;
 
     const html = `
@@ -115,7 +116,7 @@
           <h3>Bộ thẻ ôn tập <span class="muted" style="font-weight:600">· ${st.total} thẻ</span></h3>
           <div class="row small"><span class="pill gold">Mới học ${st.learning}</span><span class="pill blue">Đang ôn ${st.young}</span><span class="pill green">Đã thuộc ${st.mature}</span></div>
           ${fresh ? "" : `<div class="forecast mt" aria-label="Dự báo số thẻ 7 ngày tới">${st.forecast.map((n, i) => { const mx = Math.max(1, ...st.forecast); return `<div title="${n} thẻ"><span style="height:${Math.round((n / mx) * 100)}%"></span><small>${i === 0 ? "Nay" : "+" + i}</small></div>`; }).join("")}</div>`}
-          <p class="small muted" style="margin:10px 0 0">Thẻ viết đến hạn: <a href="#/write">${wdue}</a> · Bài đọc đã làm: <a href="#/read">${Object.keys(s.readings || {}).length}/${READINGS.length}</a></p>
+          <p class="small muted" style="margin:10px 0 0">Thẻ viết đến hạn: <a href="#/write">${wdue}</a> · Bài đọc đã làm: <a href="#/read">${Object.keys(s.readings || {}).length}/${TOTALS.readings}</a></p>
         </div>
       </div>
 
@@ -134,7 +135,7 @@
       after(el) {
         el.querySelectorAll("[data-course]").forEach((b) => b.onclick = () => { s.settings.course = b.dataset.course; Store.save(); App.route(); });
         // cấp hiện tại: giai đoạn lộ trình đang học (Giai đoạn 0 tính cấp 1), không thì cấp của bài HSK tiếp theo
-        if (window.MediaLevel) MediaLevel.mount(el.querySelector("#ml-today"), { level: cont ? cont.stage.level || 1 : next ? levelOfLesson(next) : maxLevel(), seed: Store.today(), title: "Video hôm nay" });
+        App.ready.then(() => window.MediaLevel && MediaLevel.mount(el.querySelector("#ml-today"), { level: cont ? cont.stage.level || 1 : next ? levelOfLesson(next) : maxLevel(), seed: Store.today(), title: "Video hôm nay" }));
       },
     };
   }
@@ -997,5 +998,5 @@
     };
   }
 
-  window.Views = { home, roadmap, pinyin, radicals, lessons, lesson, dialogues, review, write, speak, dictionary, settings, readList, reading, util: { esc, pyHtml, speakBtn, bindSpeak, sentenceHtml, shuffle, mmss, bare, pyQuery } };
+  window.Views = { sortLessons, home, roadmap, pinyin, radicals, lessons, lesson, dialogues, review, write, speak, dictionary, settings, readList, reading, util: { esc, pyHtml, speakBtn, bindSpeak, sentenceHtml, shuffle, mmss, bare, pyQuery } };
 })();

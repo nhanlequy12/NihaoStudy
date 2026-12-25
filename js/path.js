@@ -713,7 +713,7 @@
     const st = STAGES[0], PER = 6;
     const pool = st.steps.flatMap((x) => x.quiz.filter((q) => q.t === "tone" || q.t === "listen").map((q) => ({ q, x })));
     const a = shuffle(pool).slice(0, 8).map((o) => expand(o.q, o.x, st));
-    const levels = STAGES.filter((s) => s.id > 0);
+    const levels = () => STAGES.filter((s) => s.id > 0); // đủ sáu cấp khi dữ liệu tải nền xong
     const wordQ = (s) => shuffle(s.lessons.flatMap((l) => idx().lw.get(l) || [])).slice(0, PER).map((w) => expand({ t: "mean", id: w.id }, null, s));
     const html = `<a href="#/start" class="backlink">${ic("back")} Bắt đầu học</a><h1>Kiểm tra đầu vào</h1>
       <p class="subtitle">Khoảng 5–15 phút, gồm 8 câu nghe pinyin và thanh điệu, sau đó mỗi cấp HSK ${PER} câu từ vựng, bắt đầu từ HSK 1. Đúng từ ${PASS}% thì sang cấp tiếp theo, chưa đạt thì dừng. Kết quả chỉ để gợi ý chỗ bắt đầu.</p><div id="quiz"></div>`;
@@ -723,9 +723,10 @@
         const box = el.querySelector("#quiz"), res = [];
         let pa = 0;
         runQuiz(box, a, { sections: [{ name: "Phần 1 · Pinyin và thanh điệu", from: 0, to: a.length }], onFinish(pct) { pa = pct; round(0); } });
-        function round(k) {
-          if (k >= levels.length) return show();
-          const s = levels[k], items = wordQ(s);
+        async function round(k) {
+          if (!App.loaded) { box.innerHTML = App.WAIT; await App.ready; if (!box.isConnected) return; }
+          if (k >= levels().length) return show();
+          const s = levels()[k], items = wordQ(s);
           runQuiz(box, items, {
             sections: [{ name: `Phần ${k + 2} · Từ vựng HSK ${s.level}`, from: 0, to: items.length }],
             onFinish(pct) { res.push({ s, pct }); if (pct >= PASS) round(k + 1); else show(); },
@@ -733,7 +734,7 @@
         }
         function show() {
           let passed = 0; for (const x of res) { if (x.pct >= PASS) passed = x.s.id; else break; }
-          const skip = pa >= PASS, target = skip ? Math.min(passed + 1, levels[levels.length - 1].id) : 0, tg = STAGES.find((s) => s.id === target);
+          const skip = pa >= PASS, target = skip ? Math.min(passed + 1, levels().at(-1).id) : 0, tg = STAGES.find((s) => s.id === target);
           box.innerHTML = `<div class="card"><h2 style="margin-top:0">Kết quả: pinyin ${pa}%${res.map((x) => ` · HSK ${x.s.level} ${x.pct}%`).join("")}</h2>
             <p>${!skip ? `Nên học <b>Giai đoạn 0 · Nhập môn</b> trước (1–2 tuần) để phát âm đúng từ đầu.${passed ? ` Phần từ vựng đạt đến HSK ${passed}, học xong Nhập môn thì làm lại kiểm tra này để xếp lên giai đoạn sau.` : ""}`
               : target === 1 ? `Đạt phần pinyin, có thể <b>bỏ qua Giai đoạn 0</b> và bắt đầu từ HSK 1. Các bài Nhập môn vẫn mở để xem lại khi cần.`
@@ -755,5 +756,5 @@
       <div class="lesson-meta">Tiếp theo: ${esc(n.label.replace(/^[^·]+· /, ""))}</div><div class="progress green mt"><span style="width:${(d / total) * 100}%"></span></div></div><span class="pill">${d}/${total}</span></a>`;
   }
 
-  window.Path = { bridge: true, start, stage, step, next, started, homeCard, syllableTable, markTone, examNote, isDone, unlocked, stageOpen, expand, saveResult };
+  window.Path = { bridge: true, reset: () => { IDX = null; }, start, stage, step, next, started, homeCard, syllableTable, markTone, examNote, isDone, unlocked, stageOpen, expand, saveResult };
 })();

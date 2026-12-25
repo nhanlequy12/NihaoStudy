@@ -91,7 +91,7 @@ js/views-exam.js    màn hình thi thử
 js/app.js           định tuyến
 ```
 
-Thêm cấp độ mới: tạo tệp `js/data/hskN-x.js` theo mẫu các tệp HSK 3/4 (IIFE push vào `window.VOCAB` và `window.LESSONS`, mỗi từ có `level`), rồi thêm thẻ `<script>` vào `index.html` sau `lessons.js`.
+Thêm cấp độ mới: tạo tệp `js/data/hskN-x.js` theo mẫu các tệp HSK 3/4 (IIFE push vào `window.VOCAB` và `window.LESSONS`, mỗi từ có `level`), rồi thêm `<script src="…" type="text/plain">` vào `index.html` sau `lessons.js` (tệp loại này do `js/app.js` nạp nền sau khi vẽ trang đầu) và sửa `TOTALS` cuối `js/data/lessons.js` (`node data/scripts/check_logic.js` báo nếu lệch).
 
 ## Nếu không nghe thấy tiếng Trung
 

@@ -30,6 +30,10 @@ const { Store, SRS, TranslateDrill, DictationDrill } = w;
 const at = (s) => { clock = new Date(s + "+07:00").getTime(); };
 const ok = (name, fn) => { fn(); console.log("✓", name); };
 
+ok("TOTALS trong js/data/lessons.js khớp dữ liệu thật", () => {
+  const by = (list, f) => list.reduce((o, x) => ({ ...o, [f(x)]: (o[f(x)] || 0) + 1 }), {});
+  assert.equal(JSON.stringify(w.TOTALS), JSON.stringify({ lessons: by(w.LESSONS, (l) => l.level || w.levelOfId(l.id)), h3: by(w.H3.words, (x) => x.h3), readings: w.READINGS.length }));
+});
 ok("học 20h, 6h sáng hôm sau, 20h hôm sau nữa là chuỗi 3 ngày", () => {
   for (const t of ["2026-12-14T20:00", "2026-12-15T06:00", "2026-12-16T20:00"]) { at(t); Store.logToday("reviews", 1); }
   assert.equal(Store.state.streak.count, 3);

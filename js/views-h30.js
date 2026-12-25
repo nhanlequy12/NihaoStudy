@@ -8,12 +8,19 @@
   const SKILL = {"chu-de-an-uong": "Chủ đề ăn uống", "chu-de-mau-sac": "Chủ đề màu sắc", "chu-de-quan-ao": "Chủ đề quần áo", "chu-de-thoi-tiet": "Chủ đề thời tiết", "doc-chi-tiet": "Đọc: chi tiết", "doc-dai-tu": "Đọc: đại từ", "doc-dien-tu": "Đọc: điền từ", "doc-doan-van": "Đọc: đoạn văn", "doc-hieu-cau": "Đọc: hiểu câu", "doc-hoi-dap": "Đọc: hỏi – đáp", "doc-lien-ket": "Đọc: liên kết đoạn", "doc-lien-ket-cau": "Đọc: liên kết câu", "doc-mach-van": "Đọc: mạch văn", "doc-ngu-canh": "Đọc: ngữ cảnh", "doc-ngu-phap": "Đọc: ngữ pháp", "doc-nguyen-nhan": "Đọc: nguyên nhân", "doc-quan-diem": "Đọc: quan điểm", "doc-so": "Đọc: con số", "doc-so-lieu": "Đọc: số liệu", "doc-suy-luan": "Đọc: suy luận", "doc-thoi-gian": "Đọc: thời gian", "doc-tu-vung": "Đọc: từ vựng", "doc-vi-tri": "Đọc: vị trí", "doc-y-chinh": "Đọc: ý chính", "nghe-chi-tiet": "Nghe: chi tiết", "nghe-dai-tu": "Nghe: đại từ", "nghe-dia-diem": "Nghe: địa điểm", "nghe-doan-van": "Nghe: đoạn văn", "nghe-hanh-dong": "Nghe: hành động", "nghe-hoi-thoai": "Nghe: hội thoại", "nghe-hoi-thoai-dai": "Nghe: hội thoại dài", "nghe-ngu-canh": "Nghe: ngữ cảnh", "nghe-nguyen-nhan": "Nghe: nguyên nhân", "nghe-noi-dung-chinh": "Nghe: nội dung chính", "nghe-phan-hoi": "Nghe: chọn câu đáp", "nghe-phu-dinh": "Nghe: phủ định", "nghe-quan-diem": "Nghe: quan điểm", "nghe-so": "Nghe: con số", "nghe-so-lieu": "Nghe: số liệu", "nghe-suy-luan": "Nghe: suy luận", "nghe-thai-do": "Nghe: thái độ", "nghe-thoi-gian": "Nghe: thời gian", "nghe-trinh-tu": "Nghe: trình tự", "nghe-tu-vung": "Nghe: từ vựng", "nghe-vi-tri": "Nghe: vị trí", "nghe-y-chinh": "Nghe: ý chính", "nghe-y-dinh": "Nghe: ý định", "ngu-phap-bie": "Ngữ pháp: 别", "ngu-phap-bo-ngu-ket-qua": "Ngữ pháp: bổ ngữ kết quả", "ngu-phap-bo-ngu-trang-thai": "Ngữ pháp: bổ ngữ trạng thái", "ngu-phap-cau-hoi-ma": "Ngữ pháp: câu hỏi 吗", "ngu-phap-dai-tu-nghi-van": "Ngữ pháp: đại từ nghi vấn", "ngu-phap-dong-tu-nang-nguyen": "Ngữ pháp: động từ năng nguyện", "ngu-phap-luong-tu": "Ngữ pháp: lượng từ", "ngu-phap-phu-dinh": "Ngữ pháp: phủ định", "ngu-phap-shi-de": "Ngữ pháp: 是…的", "ngu-phap-so-sanh-bi": "Ngữ pháp: so sánh 比", "ngu-phap-suiran-danshi": "Ngữ pháp: 虽然…但是", "ngu-phap-tai-le": "Ngữ pháp: 太…了", "ngu-phap-yi-ye-mei": "Ngữ pháp: 一…也没", "ngu-phap-yinwei": "Ngữ pháp: 因为", "ngu-phap-zhengzai": "Ngữ pháp: 正在", "viet-bo-thu": "Viết: bộ thủ", "viet-cau-tao-chu": "Viết: cấu tạo chữ", "viet-chu-han": "Viết: chữ Hán", "viet-dat-cau": "Viết: đặt câu", "viet-doan-van": "Viết: đoạn văn", "viet-ke-chuyen": "Viết: kể chuyện", "viet-nghi-luan": "Viết: nghị luận", "viet-ung-dung": "Viết: văn bản ứng dụng"};
   const skillName = (k) => SKILL[k] || k.replace(/-/g, " ");
 
+  const EXAM_DATE = "2026-12-13"; // kỳ thi HSK 3.0 đầu tiên trên toàn cầu
+  function daysToExam() {
+    const t = new Date(EXAM_DATE + "T00:00:00"), now = new Date();
+    now.setHours(0, 0, 0, 0);
+    return Math.round((t - now) / 86400000);
+  }
+
   // ---------- Thẻ trên trang chủ ----------
   function homeCard() {
-    const d = H3.daysToExam();
+    const d = daysToExam();
     const bars = [1, 2, 3, 4, 5, 6].map((lv) => {
-      const ws = H3.byLevel(lv), n = learnedIn(ws);
-      return `<a href="#/words/${lv}" class="h3-bar"><span class="small"><b>Cấp ${lv}</b> <span class="muted">${n}/${ws.length}</span></span><div class="progress"><span style="width:${ws.length ? (n / ws.length) * 100 : 0}%"></span></div></a>`;
+      const n = window.H3 ? learnedIn(H3.byLevel(lv)) : 0, total = TOTALS.h3[lv]; // chưa tải xong thì trang chủ chỉ vẽ sớm cho người chưa có thẻ
+      return `<a href="#/words/${lv}" class="h3-bar"><span class="small"><b>Cấp ${lv}</b> <span class="muted">${n}/${total}</span></span><div class="progress"><span style="width:${(n / total) * 100}%"></span></div></a>`;
     }).join("");
     return `<div class="card mt"><div class="row between"><div><div class="eyebrow">HSK 3.0 · đề cương 2025</div><h3 style="margin:4px 0 0">${d > 0 ? `Còn ${d} ngày đến kỳ thi HSK 3.0 đầu tiên (13/12/2026)` : d === 0 ? "Hôm nay là kỳ thi HSK 3.0 đầu tiên" : "HSK 3.0 đã chính thức áp dụng"}</h3></div>
       <div class="row h3-actions"><a class="btn btn-sm" href="#/words">Từ vựng 3.0</a><a class="btn btn-sm" href="#/lessons/h3">Bài bổ sung</a><a class="btn btn-sm" href="#/exam">Đề luyện 3.0</a></div></div>

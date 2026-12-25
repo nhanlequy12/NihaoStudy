@@ -760,3 +760,6 @@ window.RESOURCES = [
 
 // Cấp HSK 2.0 của bài không ghi sẵn level (bài 1–149 và 150–270)
 window.levelOfId = (id) => (id <= 12 ? 1 : id <= 24 ? 2 : id <= 44 ? 3 : id <= 84 ? 4 : id <= 149 ? 5 : 6);
+
+// Tổng của cả bộ dữ liệu: trang chủ vẽ trước khi các cấp cao tải xong (js/app.js). check_logic.js kiểm khớp với dữ liệu thật.
+window.TOTALS = { lessons: { 1: 13, 2: 12, 3: 21, 4: 41, 5: 71, 6: 121 }, h3: { 1: 300, 2: 197, 3: 491, 4: 990, 5: 1579, 6: 1777 }, readings: 37 };

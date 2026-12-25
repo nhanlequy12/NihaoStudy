@@ -1,7 +1,6 @@
 // HSK 3.0 (đề cương 2025): nối dữ liệu từ, bài học bổ sung và đề luyện vào web.
 // Từ đã có trong 149 bài cũ dùng chung đối tượng (và thẻ ôn tập) với VOCAB; từ mới có id "h3_<chữ>".
 (function () {
-  const EXAM_DATE = "2026-12-13"; // kỳ thi HSK 3.0 đầu tiên trên toàn cầu
   const byHz = new Map();
   VOCAB.forEach((w) => { if (!byHz.has(w.hz)) byHz.set(w.hz, w); });
 
@@ -76,14 +75,7 @@
     return p79;
   }
 
-  function daysToExam() {
-    const t = new Date(EXAM_DATE + "T00:00:00"), now = new Date();
-    now.setHours(0, 0, 0, 0);
-    return Math.round((t - now) / 86400000);
-  }
-
   window.H3 = {
-    EXAM_DATE,
     words,
     extraList: () => [...extra.values()],
     byLevel: (lv) => words.filter((w) => w.h3 === lv),
@@ -92,6 +84,5 @@
     findLesson: (id) => lessons.find((L) => L.id === id),
     loadExams,
     load79,
-    daysToExam,
   };
 })();
