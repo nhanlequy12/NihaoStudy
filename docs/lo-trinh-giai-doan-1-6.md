@@ -88,19 +88,16 @@ Thời lượng là thời gian học phần mới, chưa tính ôn thẻ hằng
 - HSK 5: r92, r100, r108, r116, r124, r132, r140, r149.
 - HSK 6: r159, r169, …, r259, r270.
 
-## Khóa / mở và đồng bộ
+## Tiến độ và đồng bộ
 
-- **Mở phần:** phần sau mở khi phần trước (hoặc bài ôn chặng trước) đạt từ 70%. Trượt thì phần sau vẫn khóa và không thêm từ vào bộ thẻ.
-- **Mở giai đoạn:** giai đoạn N mở khi có một trong ba điều kiện:
-  - Đạt kiểm tra tổng hợp Giai đoạn N−1.
-  - Được xếp lên qua kiểm tra đầu vào.
-  - Đã học dở giai đoạn đó, kể cả bằng bài HSK cũ.
+- **Không khóa (từ 25/12/2026):** mọi giai đoạn, phần, bài đọc và kiểm tra tổng hợp đều mở sẵn, để người đã học tới HSK 3 vào thẳng HSK 3. Các dòng nói về khóa trong nhật ký bên dưới là cách làm cũ.
+- **Gợi ý bài tiếp theo:** đi tiếp từ bài làm gần nhất (`path.last`), không kéo về giai đoạn trước. Trượt (dưới 70%) thì phần đó chưa tính xong và không thêm từ vào bộ thẻ.
 - **SRS:** qua phần nào thì từ của phần đó vào bộ thẻ ôn tập (SRS) và bộ thẻ viết (WSRS), dùng `saveResult` sẵn có. Trang giai đoạn nhắc số thẻ đến hạn.
 - **Đồng bộ hai chiều với `completedLessons`:**
   - Bài HSK cũ đã hoàn thành được tính là xong mọi phần của bài đó.
   - Qua hết các phần của một bài thì bài cũ được đánh dấu hoàn thành. Bài đọc (`#/read`) và tiến độ cấp ở trang Bài học dùng chung dấu này.
 - **Kiểm tra tổng hợp (`#/step/sN-test`):**
-  - Mở khi xong mọi phần và bài ôn. Trang này dẫn tới đề thi thử `#/exam/N` sinh bằng `js/exam.js`.
+  - Làm lúc nào cũng được. Trang này dẫn tới đề thi thử `#/exam/N` sinh bằng `js/exam.js`.
   - Đạt khi tổng điểm từ 70% (HSK 1–2: 140/200, HSK 3–6: 210/300). Mốc đậu của đề thật là 60%.
   - Kết quả lưu vào `exams` như trang thi thử. Lần thi đạt 70% nào của cấp N trong lịch sử cũng được tính, kể cả lần thi trước khi có lộ trình.
   - Trang kết quả thi thử có thêm một dòng «Lộ trình · Giai đoạn N» cho người đang học lộ trình.

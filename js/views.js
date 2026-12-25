@@ -55,7 +55,9 @@
     const s = Store.state, st = SRS.stats();
     const learnedWords = Object.keys(s.cards).length;
     const done = s.completedLessons.filter((id) => typeof id === "number").length;
-    const next = LESSONS.find((l) => !s.completedLessons.includes(l.id));
+    // bài chưa học ngay sau bài vừa xong (vào thẳng HSK 3 thì không bị kéo về Bài 1), hết thì vòng lại đầu
+    const todo = (l) => !s.completedLessons.includes(l.id), lastAt = LESSONS.findIndex((l) => l.id === s.completedLessons.at(-1));
+    const next = LESSONS.slice(lastAt + 1).find(todo) || LESSONS.find(todo);
     const streak = Store.streakAlive();
     const routine = s.routine[Store.today()] || {};
     const fresh = learnedWords === 0 && done === 0 && s.toneDrill.total === 0;
@@ -115,7 +117,7 @@
     const html = `
       <h1>Lộ trình</h1>
       <p class="subtitle">Các giai đoạn học từ con số 0 đến HSK ${maxLevel()}, kèm thời gian tham khảo khi học 30–45 phút mỗi ngày. Tính từ lúc bắt đầu: HSK 1 (150 từ) 2–3 tháng, HSK 2 (300 từ) 5–6 tháng, HSK 3 (600 từ) 9–12 tháng, HSK 4 (1.200 từ) 18–24 tháng, HSK 5 (2.500 từ) 30–40 tháng.</p>
-      <div class="tip">${ic("play")} Học theo từng bước: bài nhỏ 15–30 phút, có kiểm tra cuối bài, mở khóa dần. <a href="#/start">Vào Bắt đầu học</a></div>
+      <div class="tip">${ic("play")} Học theo từng bước: bài nhỏ 15–30 phút, có kiểm tra cuối bài, vào thẳng cấp nào cũng được. <a href="#/start">Vào Bắt đầu học</a></div>
       <div class="warn"><b>Nguyên tắc:</b> học đều 30 phút mỗi ngày, không dồn 4 giờ vào cuối tuần. Luyện kỹ thanh điệu, học từ kèm câu ví dụ, thời gian đầu không quá 10 từ mới mỗi ngày.</div>
       <div class="stack mt">
       ${ROADMAP.map((p, i) => `
@@ -370,7 +372,7 @@
         App.updateBadge();
       }
       box.innerHTML = `<div class="card center">${UI.resultArt(pass, pct / 100)}<h2 style="margin:6px 0"><span data-count>${pct}%</span> · ${correct}/${list.length} câu đúng</h2>
-        <p class="muted">${pass ? `Hoàn thành ${esc(lessonName(L))}.${added ? ` Đã thêm ${added} từ mới vào bộ thẻ ôn tập và bộ thẻ viết.` : ""}${READINGS.find((r) => r.after === L.id) ? ` Đã mở bài đọc mới: <a href="#/read/${READINGS.find((r) => r.after === L.id).id}">đọc ngay</a>.` : ""}` : "Cần đạt 70% để hoàn thành bài. Xem lại từ vựng rồi làm lại."}</p>
+        <p class="muted">${pass ? `Hoàn thành ${esc(lessonName(L))}.${added ? ` Đã thêm ${added} từ mới vào bộ thẻ ôn tập và bộ thẻ viết.` : ""}${READINGS.find((r) => r.after === L.id) ? ` Bài đọc đi kèm: <a href="#/read/${READINGS.find((r) => r.after === L.id).id}">đọc ngay</a>.` : ""}` : "Cần đạt 70% để hoàn thành bài. Xem lại từ vựng rồi làm lại."}</p>
         <div class="row center"><button class="btn" id="again">Làm lại</button>${pass ? `<a class="btn btn-primary" href="#/review">Ôn tập ngay</a>${L.h3 ? (H3.lessons[L.no] ? `<a class="btn" href="#/lesson/${H3.lessons[L.no].id}">Bài bổ sung ${L.no + 1} ${ic("next")}</a>` : "") : nextLessonOf(L) ? `<a class="btn" href="#/lesson/${nextLessonOf(L).id}">${lessonName(nextLessonOf(L))} ${ic("next")}</a>` : ""}` : `<a class="btn btn-primary" href="#/lesson/${L.id}/vocab">Xem lại từ vựng</a>`}</div></div>`;
       box.querySelector("#again").onclick = () => quiz(box, L, words);
     }
@@ -907,7 +909,7 @@
     const s = Store.state;
     const groups = levelStats().map((x) => ({ x, rs: READINGS.filter((r) => r.level === x.level) })).filter((g) => g.rs.length);
     const html = `<h1>Đọc hiểu</h1><p class="subtitle">${READINGS.length} bài đọc dùng từ trong các bài đã học, mỗi bài 100–385 chữ và 3 câu hỏi. Bấm vào từ bất kỳ để xem pinyin và nghĩa.</p>
-      ${groups.map((g) => `<h2>${g.x.name}</h2><div class="grid grid-2">${g.rs.map((r) => { const done = s.readings[r.id]; const open = s.completedLessons.includes(r.after); return `<a class="card lesson-card ${done ? "done" : ""}" href="#/read/${r.id}"><div class="lesson-icon">${done ? "✓" : "读"}</div><div class="lesson-body"><div class="lesson-title">${esc(r.title)}</div><div class="lesson-meta">Sau bài ${r.after} · ${[...r.zh].filter((c) => /[一-鿿]/.test(c)).length} chữ${done ? ` · ${done.score}/3 câu đúng` : ""}</div></div>${open ? `<span class="pill green">Mở</span>` : ""}</a>`; }).join("")}</div>`).join("")}`;
+      ${groups.map((g) => `<h2>${g.x.name}</h2><div class="grid grid-2">${g.rs.map((r) => { const done = s.readings[r.id]; return `<a class="card lesson-card ${done ? "done" : ""}" href="#/read/${r.id}"><div class="lesson-icon">${done ? "✓" : "读"}</div><div class="lesson-body"><div class="lesson-title">${esc(r.title)}</div><div class="lesson-meta">Sau bài ${r.after} · ${[...r.zh].filter((c) => /[一-鿿]/.test(c)).length} chữ${done ? ` · ${done.score}/3 câu đúng` : ""}</div></div></a>`; }).join("")}</div>`).join("")}`;
     return { html };
   }
 

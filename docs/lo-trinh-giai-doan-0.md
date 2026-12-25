@@ -7,7 +7,7 @@
 | Trang «Bắt đầu học» (`#/start`) | Giới thiệu lộ trình, nút Bắt đầu / Tiếp tục học, kiểm tra đầu vào tùy chọn, danh sách giai đoạn 0–6 kèm thời gian dự kiến và thanh tiến độ |
 | Trang giai đoạn (`#/path/0`) | 10 bài nối tiếp có chấm trạng thái (xong / đang học / khóa), thanh tiến độ, nhắc ôn thẻ đến hạn |
 | Bài nhỏ (`#/step/s0-N`) | 3 phần: Học (mục tiêu, nội dung, từ vựng mới, mẫu câu) · Luyện tập (luyện nhanh không tính điểm + công cụ sẵn có) · Kiểm tra nhanh |
-| Mở khóa | Bài sau mở khi bài trước đạt từ 70%; bài kiểm tra tổng hợp mở khi xong cả 10 bài |
+| Mở khóa | Không khóa: mọi giai đoạn, bài và kiểm tra đều mở sẵn (từ 25/12/2026). Đạt từ 70% thì tính là xong |
 | Ôn tập ngắt quãng | Qua bài thì từ vựng của bài vào bộ thẻ SRS và bộ thẻ luyện viết sẵn có |
 | Kiểm tra tổng hợp (`#/step/s0-test`) | 20 câu dạng đề HSK: Phần 1 Nghe (12), Phần 2 Đọc (8), lấy ngẫu nhiên từ 10 bài |
 | Kiểm tra đầu vào (`#/start/test`) | 14 câu: 8 câu pinyin/thanh điệu, 6 câu từ HSK 1; đạt 70% phần pinyin thì được bỏ qua Nhập môn |

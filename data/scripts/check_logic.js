@@ -34,6 +34,16 @@ ok("TOTALS trong js/data/lessons.js khớp dữ liệu thật", () => {
   const by = (list, f) => list.reduce((o, x) => ({ ...o, [f(x)]: (o[f(x)] || 0) + 1 }), {});
   assert.equal(JSON.stringify(w.TOTALS), JSON.stringify({ lessons: by(w.LESSONS, (l) => l.level || w.levelOfId(l.id)), h3: by(w.H3.words, (x) => x.h3), readings: w.READINGS.length }));
 });
+ok("lộ trình không khóa: vào thẳng HSK 3 thì gợi ý đi tiếp ở HSK 3, không kéo về Nhập môn", () => {
+  const { Path } = w, keep = JSON.stringify(Store.state);
+  Path.reset(); w.App = { updateBadge() {} };
+  assert.equal(Path.next().stage.id, 0);
+  const st = w.STAGES.find((s) => s.id === 3), id = st.steps[4].id;
+  Path.saveResult(id, 40, false); assert.equal(Path.next().href, "#/step/" + id);              // trượt: làm lại phần này
+  Path.saveResult(id, 90, false); assert.equal(Path.next().href, "#/step/" + st.steps[5].id);  // đạt: phần kế tiếp
+  Path.saveResult("s0-1", 90, false); assert.equal(Path.next().href, "#/step/s0-2");           // quay lại Nhập môn thì theo Nhập môn
+  Object.assign(Store.state, JSON.parse(keep));
+});
 ok("học 20h, 6h sáng hôm sau, 20h hôm sau nữa là chuỗi 3 ngày", () => {
   for (const t of ["2026-12-14T20:00", "2026-12-15T06:00", "2026-12-16T20:00"]) { at(t); Store.logToday("reviews", 1); }
   assert.equal(Store.state.streak.count, 3);

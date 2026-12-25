@@ -17,9 +17,6 @@
 .stage-list + p { margin-top: var(--space-4); }
 .stage-body { flex: 1; min-width: 0; display: grid; gap: 6px; }
 .stage-body .progress { margin-top: 2px; }
-/* khóa: chìm vào nền và chữ phụ, không dùng opacity vì chữ sẽ dưới 4.5:1 */
-.stage.locked .card.stage-card, .step.locked .step-card { background: transparent; box-shadow: none; color: var(--muted); }
-.stage.locked .progress { display: none; }
 
 /* ---------- Danh sách bài của một giai đoạn ---------- */
 .steps { gap: 10px; }
@@ -49,7 +46,6 @@
 .step-card .lesson-meta .ic { width: 14px; height: 14px; vertical-align: -2px; }
 .step.current .step-card { border-color: var(--text-2); }
 .step.done .step-card { border-color: color-mix(in srgb, var(--green) 40%, var(--border)); }
-.step.locked .step-card { cursor: not-allowed; }
 .path-home .lesson-body .progress { max-width: 360px; }
 @media (max-width: 480px) {
   .step { grid-template-columns: 28px 1fr; gap: 8px; }
@@ -170,7 +166,6 @@ a.part-chip:hover { text-decoration: none; }
 .part-chip.done { border-color: color-mix(in srgb, var(--green) 45%, var(--border)); background: var(--green-soft); color: var(--green); }
 .part-chip.cur { border-color: var(--primary); background: var(--primary); color: #fff; }
 .part-chip.read { border-style: dashed; }
-.part-chip.locked { border-color: var(--border); background: transparent; color: var(--muted); cursor: not-allowed; }
 details.chang { padding: 0; margin-bottom: 10px; }
 details.chang > summary {
   list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 14px 16px; min-height: 52px;

@@ -4,7 +4,7 @@
 // - Điều hướng (mở trang): trả index.html trong bộ nhớ đệm khi mất mạng.
 // - CDN (dữ liệu nét chữ, Google Fonts): lưu khi dùng, để chữ đã xem vẫn luyện viết được khi offline.
 // Đổi VERSION khi sửa chính tệp này (hoặc muốn ép tải lại toàn bộ); nội dung js/css tự cập nhật qua stale-while-revalidate.
-const VERSION = "v19";
+const VERSION = "v20";
 const SHELL = "nihao-shell-" + VERSION;
 const CDN = "nihao-cdn-v1"; // giữ qua các phiên bản: tệp CDN đều có số phiên bản cố định
 const KEEP = [SHELL, CDN];
