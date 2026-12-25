@@ -128,5 +128,16 @@ ok("luyện tập từ video: câu hỏi cố định, đáp án nằm trong ph�
   }
   assert(w.MediaPractice.build(doc, "fill").every((it) => it.opts.some((o) => o.hz === it.hz)));
 });
+ok("bảng tuần ở trang giới thiệu: tuần bắt đầu thứ Hai, tuần này luôn có mặt với đúng hạng", () => {
+  run("js/week.js");
+  const now = new Date(2026, 11, 27, 9), B = (log, n = now) => w.weekBoard(log, n);   // Chủ nhật
+  assert.equal(B({}, now), null); assert.equal(B(undefined), null);
+  const a = B({ "2026-12-21": { xp: 10 }, "2026-12-27": { xp: 5 }, "2026-12-20": { xp: 40 }, "2026-12-14": { xp: 1 } });
+  assert.equal(JSON.stringify(a.weeks), '[{"ago":1,"xp":41,"rank":1},{"ago":0,"xp":15,"rank":2}]');
+  assert.equal(a.days.length, 7); assert(a.days[6].today && a.days[6].xp === 5);
+  const log = {}; for (let i = 1; i <= 6; i++) log[w.Store.today(new Date(2026, 11, 27 - 7 * i, 12))] = { xp: i * 10 };
+  const b = B(log).weeks; assert.equal(b.length, 5); assert.equal(JSON.stringify(b[4]), '{"ago":0,"xp":0,"rank":7}');
+  assert.equal(B({ "2026-12-28": { xp: 3 } }, new Date(2026, 11, 28, 0, 5)).days.length, 1);   // vừa sang thứ Hai
+});
 console.log("Không có lỗi");
 process.exit(0);

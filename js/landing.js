@@ -3,6 +3,9 @@
    header             nhận "scrolled" khi đã cuộn, "past-hero" khi #hero và #bat-dau đều ngoài màn hình
    #theme-btn         đổi sáng/tối, nhớ trong localStorage "nihaostudy.landing-theme"
    button[data-say]   đọc chữ Hán bằng giọng zh-CN của máy; [data-listen] đọc lần lượt từng thẻ, [data-listen-msg] báo khi thiếu giọng
+   .scene[data-scene] cảnh cuộn: --p và data-step đổi theo vị trí cuộn; khi không dính thì chạy một lượt lúc cuộn tới
+   .board             xếp hạng tuần từ tiến độ thật của app (js/week.js), chưa có thì giữ ví dụ trong HTML
+   [data-strip]       dừng / chạy dải thẻ cuối trang
    dialog#menu        mở bằng #menu-btn, đóng bằng [data-close], liên kết, màn che hoặc Esc
    data-reveal        hiện khi cuộn tới
    i[data-bar]        chạy ngang từ 0 tới --v, --i để so le; khung cha giữ bo góc và overflow
@@ -11,7 +14,6 @@
 
    data-demo:
    tone     button[data-tone] chọn path[data-path] (data-dur, data-label) và [data-panel]; [data-dot] chạy theo đường
-   quiz     data-answer · button[data-opt] (sai thì data-msg) · [data-fb][data-right] · [data-again] · [data-reveal-tone] chỉ tô màu khi đúng
    card     [data-card] có [data-back] · [data-flip] (data-label-again) và [data-grades] thay nhau · [data-grade][data-msg] · [data-status]
             vuốt: phải Tốt, trái Quên. Phím: Space lật, 1–4 chấm, ← →
    lookup   button.lk-w[data-hz|py|hv|vi|tone] đổ vào [data-f] trong .lk-pop; nhiều âm tiết: data-py="Zhōng|guó" data-tone="1|2"
@@ -125,6 +127,94 @@
     sayCard(on[nextFc++ % on.length]);
   });
 
+  // ---------- Cảnh cuộn ----------
+  const stuck = matchMedia("(min-width: 900px) and (min-height: 600px) and (prefers-reduced-motion: no-preference)");
+  const LEVELS = [0, 150, 300, 600, 1200, 2500, 5000].map((n) => n.toLocaleString("vi-VN"));   // tổng từ HSK 2.0 tính đến từng cấp
+  const cap = $("#cap");
+  const showLevel = (n) => {
+    const words = n < 6 ? `${LEVELS[n]}–${LEVELS[n + 1]}` : LEVELS[6], got = n ? `Đạt HSK ${n}` : "Chưa đạt HSK 1";
+    cap.value = n; cap.style.setProperty("--fill", `${(n / 6) * 100}%`);
+    cap.setAttribute("aria-valuetext", n < 6 ? `${got}, khoảng ${LEVELS[n]} đến ${LEVELS[n + 1]} từ` : `${got}, khoảng ${words} từ`);
+    $("[data-level-label]").textContent = `${got}, vốn từ khoảng`;
+    $("[data-level-words]").textContent = words;
+    $("[data-level-next]").textContent = `Nên bắt đầu từ giai đoạn ${Math.min(n + 1, 6)} · HSK ${Math.min(n + 1, 6)}. Kéo thanh để xem từng cấp.`;
+  };
+  let dragged = false;
+  cap.addEventListener("input", () => { dragged = true; showLevel(+cap.value); });
+  const SCENES = {
+    pain: { steps: 3 },
+    level: { steps: 3, show: (el, n) => { if (!dragged) showLevel(n); } },
+    day: { steps: 5, show: (el, n) => {
+      $$(".jobs li", el).forEach((li, i) => li.classList.toggle("done", i < n));
+      $(".day-arc", el).style.setProperty("--v", n / 4);
+      $("[data-day-n]", el).textContent = `${n}/4`;
+    } },
+  };
+  const scenes = $$(".scene[data-scene]").map((el) => ({ el, track: el.parentElement, ...SCENES[el.dataset.scene] }));
+  const setStep = (sc, n) => { if (+sc.el.dataset.step === n && sc.set) return; sc.set = true; sc.el.dataset.step = n; sc.show?.(sc.el, n); };
+  const bar = $(".read-bar"), barByJs = !CSS.supports("animation-timeline", "scroll()");
+  const onScroll = () => {
+    if (barByJs) bar.style.transform = `scaleX(${scrollY / Math.max(1, root.scrollHeight - innerHeight)})`;
+    if (!stuck.matches) return;
+    scenes.forEach((sc) => {
+      const r = sc.track.getBoundingClientRect(), hold = r.height - 2 * innerHeight, p = -r.top / hold;
+      if (r.top > innerHeight || r.bottom < 0) return;
+      sc.el.classList.toggle("near", p > -0.35);
+      setStep(sc, Math.max(0, Math.min(sc.steps - 1, Math.floor(p * sc.steps))));
+      // vòng tròn lan ra trong lúc chuyển sang câu hỏi cuối
+      if (sc.el.dataset.scene === "pain") sc.el.style.setProperty("--disc", Math.max(0, Math.min(1, (p - 0.52) / 0.18)));
+    });
+  };
+  let frame = 0;
+  const queue = () => { frame ||= requestAnimationFrame(() => { frame = 0; onScroll(); }); };
+  addEventListener("scroll", queue, { passive: true });
+  addEventListener("resize", queue);
+  // Không dính: mỗi cảnh chạy một lượt khi cuộn tới; giảm chuyển động thì hiện luôn bước cuối
+  const playScene = (sc, n = 0) => { if (stuck.matches) return onScroll(); setStep(sc, n); if (n < sc.steps - 1) setTimeout(playScene, 700, sc, n + 1); };
+  const settle = () => { if (stuck.matches) onScroll(); else scenes.forEach((sc) => { if (calm.matches || sc.ran) setStep(sc, sc.steps - 1); }); };
+  if (!stuck.matches && !calm.matches) scenes.forEach((sc) => setStep(sc, 0));
+  scenes.forEach((sc) => once([$(".shots, .jobs, .huge", sc.el)], 0.35, () => { sc.ran = true; if (!stuck.matches && !calm.matches) playScene(sc); }));
+  [stuck, calm].forEach((m) => m.addEventListener("change", settle));
+  settle(); onScroll();
+  // Tab tới liên kết trong cảnh đang bị cảnh sau che thì cuộn về lại cảnh đó
+  scenes.forEach((sc) => sc.track.addEventListener("focusin", (e) => {
+    if (stuck.matches && e.target.matches(":focus-visible") && sc.track.getBoundingClientRect().bottom < innerHeight * 1.9) scrollTo({ top: scrollY + sc.track.getBoundingClientRect().bottom - 2 * innerHeight, behavior: "instant" });
+  }));
+
+  // ---------- Bảng điểm tuần ----------
+  const board = $(".board"), tabs = $$("[role=tab]", board);
+  const pickTab = (t) => tabs.forEach((x) => { const on = x === t; x.setAttribute("aria-selected", on); x.tabIndex = on ? 0 : -1; $(`#${x.getAttribute("aria-controls")}`).hidden = !on; });
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => pickTab(t));
+    t.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft" || e.key === "ArrowRight") { const n = tabs[(i + 1) % tabs.length]; pickTab(n); n.focus(); } });
+  });
+  let mine = null;
+  try { mine = weekBoard(JSON.parse(localStorage.getItem("nihaostudy.v1"))?.log); } catch (e) { /* tiến độ hỏng hoặc bị chặn: giữ bảng ví dụ */ }
+  if (mine) {
+    const DAYS = ["Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ nhật"], SHORT = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"];
+    const fill = (id, rows) => {
+      const max = Math.max(1, ...rows.map((x) => x.xp)), list = $("ol", $(id)), model = $("li", list);
+      list.replaceChildren(...rows.map((x) => {
+        const li = model.cloneNode(true);
+        li.className = x.me ? "me" : "";
+        $(".rank", li).textContent = x.rank; $("b", li).textContent = x.name; $(".board-n", li).textContent = `${x.xp.toLocaleString("vi-VN")} XP`;
+        $("i", li).style.setProperty("--v", x.xp / max);
+        return li;
+      }));
+    };
+    fill("#bang-tuan", mine.weeks.map((x) => ({ ...x, me: !x.ago, name: ["Tuần này", "Tuần trước"][x.ago] || `${x.ago} tuần trước` })));
+    fill("#bang-ngay", mine.days.map((x) => ({ ...x, me: x.today, rank: SHORT[x.i], name: DAYS[x.i] })));
+    $("[data-board-note]").textContent = "Số liệu trên máy này";
+  }
+  once([board, $(".ringed")], 0.4, (el) => el.classList.add("in"));
+
+  const stripBtn = $("[data-strip]");
+  stripBtn.addEventListener("click", () => {
+    const off = $("#dai-the").classList.toggle("paused");
+    stripBtn.setAttribute("aria-pressed", off);
+    $("use", stripBtn).setAttribute("href", off ? "#i-play" : "#i-pause");
+  });
+
   // ---------- Menu điện thoại ----------
   // showModal lo sẵn: giữ focus, phần sau bất hoạt, Esc, trả focus về nút
   const menu = $("#menu"), menuBtn = $("#menu-btn");
@@ -157,35 +247,6 @@
       };
       btns.forEach((b) => b.addEventListener("click", () => pick(b.dataset.tone, true)));
       pick("1");
-    },
-
-    quiz(el) {
-      const opts = $$("[data-opt]", el), fb = $("[data-fb]", el), again = $("[data-again]", el), tone = $("[data-reveal-tone]", el);
-      const ask = fb.textContent;
-      let done = false;
-      // đúng: khóa đáp án, tô màu thanh, hiện «Làm lại»; làm lại thì ngược lại
-      const setDone = (on) => {
-        done = on;
-        opts.forEach((o) => { o.classList.remove("correct", "wrong"); o.setAttribute("aria-disabled", on); });
-        tone.classList.toggle(`t${tone.dataset.revealTone}`, on);
-        again.classList.toggle("is-off", !on);
-      };
-      again.hidden = false;
-      setDone(false);
-      again.addEventListener("click", () => {
-        opts[0].focus({ preventScroll: true });
-        setDone(false);
-        fb.textContent = ask; fb.classList.remove("ok", "bad");
-      });
-      opts.forEach((b) => b.addEventListener("click", () => {
-        if (done) return;
-        const ok = b.dataset.opt === el.dataset.answer;
-        setDone(ok);
-        replay(b, ok ? "correct" : "wrong");
-        fb.textContent = ok ? fb.dataset.right : b.dataset.msg;
-        fb.classList.toggle("ok", ok); fb.classList.toggle("bad", !ok);
-        replay(fb, "fb-in");
-      }));
     },
 
     card(el) {

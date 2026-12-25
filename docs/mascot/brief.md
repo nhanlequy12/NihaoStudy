@@ -7,7 +7,7 @@ node docs/mascot/render.mjs docs/ref/tmp/hd 1100 40
 server/.venv/Scripts/python.exe docs/mascot/xuat_webp.py docs/ref/tmp/hd
 ```
 
-Đã có: `ride`, `cards`, `cheer`, `peek`, `assist`, `listen`. Phần prompt bên dưới chỉ dùng khi muốn thay bằng ảnh từ công cụ tạo ảnh: đặt đúng tên tệp trong bảng rồi bỏ vào `public/mascot/`.
+Đã có: `ride`, `cards`, `cheer`, `peek`, `assist`, `listen`, `flag`, `trophy`, `mic`. Chưa có: `exam`, `books`. Phần prompt bên dưới chỉ dùng khi muốn thay bằng ảnh từ công cụ tạo ảnh: đặt đúng tên tệp trong bảng rồi bỏ vào `public/mascot/`.
 
 ## Nhân vật
 

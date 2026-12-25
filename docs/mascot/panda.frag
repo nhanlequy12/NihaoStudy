@@ -54,7 +54,7 @@ float skin(vec3 p) {
   return smin(d, dArms(p), .06);
 }
 
-// ---------- khối: da 0, mắt 1, mũi 2, miệng 3, lưỡi 4, đệm chân 5, khăn 6, huy hiệu 7, thẻ 8, tai nghe vàng 9, tai nghe đỏ 10 ----------
+// ---------- khối: da 0, mắt 1, mũi 2, miệng 3, lưỡi 4, đệm chân 5, khăn 6, huy hiệu 7, thẻ 8, tai nghe vàng 9, tai nghe đỏ 10, kim loại vàng 11, đầu micro 12 ----------
 vec2 U(vec2 a, float d, float m) { return d < a.x ? vec2(d, m) : a; }
 float pads(vec3 p, vec3 c, vec3 f, float s) {   // c: tâm bàn, f: hướng mặt bàn
   vec3 r = normalize(cross(vec3(0, 1, .001), f)), u = cross(f, r); vec3 q = p - c; q = vec3(dot(q, r), dot(q, u), dot(q, f)) / s;
@@ -65,6 +65,28 @@ float pads(vec3 p, vec3 c, vec3 f, float s) {   // c: tâm bàn, f: hướng m�
 vec3 fan(vec3 p, int i) { float f = float(i), s = f * .28; vec3 k = p - vec3(f * .80, -.30 - abs(f) * .10, 1.32 - abs(f) * .09); k.xy = mat2(cos(s), sin(s), -sin(s), cos(s)) * k.xy; return k; }
 const vec3 FB = vec3(.42, .56, .035), CB = vec3(2.15, .055, 1.12);
 vec3 ride(vec3 p) { vec3 k = uProp3 * (p - uPropPos); k.y -= .045 * k.x * k.x; return k; }
+// Đồ cầm tay: 5 cờ đuôi nheo, 6 cúp, 7 micro
+vec2 held(vec3 p) {
+  vec3 k = uProp3 * (p - uPropPos);
+  if (uProp == 5) {
+    vec2 r = vec2(min(cap(k, vec3(0, -.62, 0), vec3(0, 1.72, 0), .045, .045), length(k - vec3(0, 1.76, 0)) - .095), 11.);
+    vec3 q = k - vec3(.02, 1.26, 0); q.z -= .10 * sin(q.x * 4.6) * smoothstep(0., .4, q.x); q.y -= .05 * sin(q.x * 4.6);
+    float d = max(max((abs(q.y) - .44 + .33 * q.x) * .95, -q.x), abs(q.z) - .012) - .025;
+    return U(r, d * .8, 10.);
+  }
+  if (uProp == 6) {
+    k /= .9; vec3 b = k - vec3(0, .30, 0); float rad = length(k.xz);
+    float d = smax(max(ell(b, vec3(.46, .54, .46)), b.y), -ell(b, vec3(.40, .46, .40)), .02);
+    d = min(d, length(vec2(rad - .43, b.y)) - .042);
+    d = smin(d, cap(k, vec3(0, -.18, 0), vec3(0, -.42, 0), .075, .085), .10);
+    vec3 a = vec3(abs(k.x) - .50, k.y - .13, k.z); d = smin(d, length(vec2(length(a.xy / vec2(1., 1.15)) - .17, a.z)) - .045, .03);
+    d = smin(d, length(vec2(max(rad - .19, 0.), max(abs(k.y + .43) - .02, 0.))) - .035, .05);
+    vec2 r = U(vec2(d, 11.), length(vec2(max(rad - .25, 0.), max(abs(k.y + .55) - .06, 0.))) - .035, 10.); return vec2(r.x * .9, r.y);
+  }
+  vec2 r = vec2(cap(k, vec3(0, -.72, 0), vec3(0, .02, 0), .085, .125), 10.);
+  r = U(r, length(vec2(length(k.xz) - .135, k.y - .06)) - .045, 11.);
+  return U(r, length(k - vec3(0, .24, 0)) - .215, 12.);
+}
 vec2 map(vec3 p) {
   vec3 h = uHead * (p - NECK), m = mir(h);
   vec2 r = vec2(skin(p), 0.);
@@ -72,7 +94,7 @@ vec2 map(vec3 p) {
   r = U(r, smin(ell(h - vec3(0, .575, 1.205), vec3(.115, .062, .07)), ell(h - vec3(0, .54, 1.215), vec3(.056, .055, .055)), .06), 2.);
   if (uMouth > 0.) { r = U(r, max(mouthCut(h, .02), h.z - 1.03 + .5 * h.x * h.x), 3.); r = U(r, max(ell(h - vec3(0, .195, 1.03), vec3(.145, .10, .12)), mouthCut(h, .0)), 4.); }
   for (int i = 0; i < 2; i++) { vec3 f = normalize(uLeg[i] - vec3(float(i * 2 - 1) * .44, -.70, .15) + vec3(0, .16, .6)); r = U(r, pads(p, uLeg[i] + f * .375, f, 1.1), 5.); }
-  if (uProp != 2 && uProp != 4) for (int i = 0; i < 2; i++) if (uArm[i * 2 + 1].y > uArm[i * 2].y) { vec3 c = uArm[i * 2 + 1], f = normalize(vec3(c.x * .06, .05, 1)); r = U(r, pads(p, c + f * .335, f, .90), 5.); }
+  if (uProp != 2 && uProp != 4) for (int i = 0; i < 2; i++) if (!(uProp > 4 && i == 1) && uArm[i * 2 + 1].y > uArm[i * 2].y) { vec3 c = uArm[i * 2 + 1], f = normalize(vec3(c.x * .06, .05, 1)); r = U(r, pads(p, c + f * .335, f, .90), 5.); }
   if (uProp != 4) {                      // khăn và huy hiệu
     vec3 q = p - vec3(0, .40, .04); q.y += .12 * q.z - .06 * abs(q.x); float a = atan(q.x, q.z);
     float ring = length(q.xz / vec2(1.03, 1.)) - .80, sc = length(vec2(ring, q.y * .95)) - .20 + .020 * sin(q.y * 30. + 1.6 * sin(a * 2.5 + 1.));
@@ -85,6 +107,7 @@ vec2 map(vec3 p) {
   }
   if (uProp == 1) r = U(r, box(ride(p), CB, .05) * .85, 8.);
   if (uProp == 2) for (int i = -1; i < 2; i++) r = U(r, box(fan(p, i), FB, .03), 8.);
+  if (uProp > 4) { vec2 k = held(p); r = U(r, k.x, k.y); }
   if (uProp == 3) {
     vec3 k = h - vec3(0, .72, .10); float t = length(vec2((length(k.xy / vec2(1.60, 1.60)) - 1.) * 1.58, k.z * .8)) - .085; r = U(r, max(t, -k.y - .05), 9.);
     vec3 e = m - vec3(1.60, .70, .12); r = U(r, ell(e, vec3(.18, .40, .40)), 9.); r = U(r, ell(e + vec3(.15, 0, 0), vec3(.17, .47, .47)), 10.); }
@@ -155,7 +178,9 @@ void main() {
     c = vec3(.94, .85, .68);
     if (top) { c = vec3(.95, .90, .80); vec2 e = b - abs(q); c = mix(c, vec3(.74, .05, .03), edge(abs(min(e.x, e.y) - mg) - lw, .004)); c = mix(c, vec3(.02, .022, .04), glyph(uvG, gi)); }
     gl = .04; rough = .3;
-  } else if (id == 9) { c = vec3(.96, .44, .04); }
+  } else if (id == 11) { c = vec3(1., .56, .09); metal = .6; rough = .08; }
+  else if (id == 12) { vec3 k = normalize(uProp3 * (p - uPropPos) - vec3(0, .24, 0)); vec2 g = abs(fract(vec2(atan(k.x, k.z) * 3.183, asin(clamp(k.y, -1., 1.)) * 3.183)) - .5); c = mix(vec3(.93, .86, .72), vec3(.16, .10, .06), smoothstep(.36, .42, max(g.x, g.y))); rough = .06; }
+  else if (id == 9) { c = vec3(.96, .44, .04); }
   else { c = vec3(.74, .035, .02); }
 
   vec3 L = jit(normalize(vec3(-.52, .72, .66)), .5), R = jit(normalize(vec3(.85, .40, -.55)), .3), F = normalize(vec3(.5, .05, .9));

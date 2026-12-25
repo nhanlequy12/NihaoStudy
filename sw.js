@@ -4,7 +4,7 @@
 // - Điều hướng (mở trang): trả index.html trong bộ nhớ đệm khi mất mạng.
 // - CDN (dữ liệu nét chữ, Google Fonts): lưu khi dùng, để chữ đã xem vẫn luyện viết được khi offline.
 // Đổi VERSION khi sửa chính tệp này (hoặc muốn ép tải lại toàn bộ); nội dung js/css tự cập nhật qua stale-while-revalidate.
-const VERSION = "v14";
+const VERSION = "v15";
 const SHELL = "nihao-shell-" + VERSION;
 const CDN = "nihao-cdn-v1"; // giữ qua các phiên bản: tệp CDN đều có số phiên bản cố định
 const KEEP = [SHELL, CDN];
@@ -16,7 +16,7 @@ const FIXED = ["index.html", "manifest.webmanifest", "icons/icon-192.png", "icon
   // tệp chỉ nạp khi mở trang (đề luyện HSK 3.0, từ cấp 7–9): lưu sẵn để dùng offline ngay sau khi cài
   "js/data/h30-exams.js", "js/data/h30-words-79.js",
   // trang giới thiệu
-  "gioi-thieu.html", "public/mascot/ride.webp", "css/motion.css", "css/landing.css", "css/landing-motion.css", "js/landing.js"]
+  "gioi-thieu.html", "public/mascot/ride.webp", "public/mascot/cards.webp", "public/mascot/listen.webp", "public/mascot/mic.webp", "public/mascot/peek.webp", "public/mascot/flag.webp", "public/mascot/trophy.webp", "public/mascot/cheer.webp", "public/anh/kiem-tra-nghe.webp", "public/anh/kiem-tra-tu.webp", "public/anh/kiem-tra-ket-qua.webp", "css/motion.css", "css/landing.css", "css/landing-motion.css", "js/week.js", "js/landing.js"]
   .map((p) => new URL(p, SCOPE).href);
 // Chỉ lưu CDN trong danh sách này (không bao giờ lưu API, đăng nhập...)
 const CDN_HOSTS = ["cdn.jsdelivr.net", "fonts.googleapis.com", "fonts.gstatic.com", "unpkg.com", "cdnjs.cloudflare.com"];

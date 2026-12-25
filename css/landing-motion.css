@@ -8,7 +8,6 @@
 @keyframes lm-rise { from { opacity: 0; transform: translateY(var(--lm-y)); } }
 @keyframes lm-pop { from { opacity: 0; transform: scale(var(--lm-scale)); } }
 @keyframes lm-fade { from { opacity: 0; } }
-@keyframes lm-shake { 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
 @keyframes lm-ring { from { transform: scale(1); opacity: 0.6; } to { transform: scale(1.45); opacity: 0; } }
 @keyframes lm-pulse { 50% { opacity: 1; } }
 @keyframes lm-seg { from { transform: scaleX(0); } }
@@ -37,7 +36,7 @@
 .hz-draw.play .seg { animation: lm-seg var(--d) linear calc(var(--t) + var(--hz-delay, 0ms)) backwards; }
 
 /* ---------- Nút, liên kết ---------- */
-.btn, .option, .mic, .lk-w, .icon-btn, .tone-tabs button {
+.btn, .mic, .lk-w, .icon-btn, .tone-tabs button {
   transition: transform var(--dur-press) var(--ease-out), background-color var(--dur-fast), border-color var(--dur-fast), color var(--dur-fast);
 }
 .link-arrow svg { transition: transform var(--dur-fast) var(--ease-out); }
@@ -46,7 +45,6 @@
   .link-arrow:hover svg { transform: translateX(3px); }
 }
 .btn:active, .mic:active, .icon-btn:active { transform: scale(var(--press)); }
-.option:active:not([aria-disabled="true"]) { transform: scale(0.98); }
 
 .site-header::before { transition: opacity var(--dur-base) var(--ease-out); }
 
@@ -66,9 +64,37 @@
 .fc::after { content: ""; position: absolute; inset: 0; border: 3px solid var(--cta); border-radius: inherit; opacity: 0; pointer-events: none; }
 .fc.say::after { animation: fc-wave 700ms var(--ease-out) 2; }
 
+/* ---------- Thẻ poster, cảnh cuộn ---------- */
+.poster img, .poster .papers { transition: scale var(--dur-base) var(--ease-out), translate var(--dur-base) var(--ease-out); }
+.js .shots img { transition: opacity var(--dur-scene) var(--ease-out); }
+.js .level[data-step="0"] img:nth-child(-n + 2), .js .level[data-step="1"] img:is(:first-child, :last-child), .js .level[data-step="2"] img:nth-child(n + 2) { opacity: 0; }
+.day-arc { transition: stroke-dashoffset 500ms var(--ease-out); }
+.js .day[data-step] .jobs li:not(.done) .tick { background: none; box-shadow: inset 0 0 0 2px var(--border-input); }
+.js .day[data-step] .jobs li:not(.done) .tick .ic { visibility: hidden; }
+.jobs .done .tick { animation: m-tick var(--dur-base) var(--ease-out); }
+.js .day[data-step]:not([data-step="4"]) .week-strip .now { background: var(--surface-3); color: inherit; box-shadow: inset 0 0 0 2px var(--green); }
+.day[data-step="4"] .week-strip .now { animation: m-tick var(--dur-base) var(--ease-out); }
+@media (min-width: 900px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
+  .js .pain-step { transition: opacity var(--dur-scene) var(--ease-out), transform var(--dur-scene) var(--ease-out); }
+  .js .pain[data-step="0"] .pain-step:nth-of-type(n + 2), .js .pain[data-step="1"] .pain-step:not(:nth-of-type(2)) { opacity: 0; transform: translateY(28px); }
+  .js .pain:not([data-step="2"]) .pain-ask { opacity: 0; transform: none; }
+  .js .pain-ask img { transition: transform 600ms var(--ease-spring) 120ms; }
+  .js .pain:not([data-step="2"]) .pain-ask img { transform: translateY(100%); }
+  .js .copy-row .mizi svg { transition: opacity 500ms var(--ease-out) calc(var(--i) * 90ms + 200ms); }
+  .js .pain:not(.near) .copy-row .mizi svg { opacity: 1; }
+}
+.ringed .check-draw { animation: none; }
+.js .ringed:not(.in) .check-draw { stroke-dashoffset: 1; }
+.js .ringed.in .check-draw { animation: m-draw 800ms var(--ease-in-out) 200ms backwards; }
+@keyframes wave { 50% { transform: scaleY(calc(1.15 - var(--h))); } }
+.say:has(.rec) .wave i { background: var(--accent); animation: wave 420ms ease-in-out infinite; }
+.say:has(.rec) .wave i:nth-child(3n) { animation-duration: 340ms; } .say:has(.rec) .wave i:nth-child(4n) { animation-duration: 520ms; }
+.board-bar i { transition: transform var(--dur-slow) var(--ease-out); }
+.js .board:not(.in) .board-bar i { transform: scaleX(0); }
+
 /* ---------- Hỏi đáp ---------- */
-summary .chev { transition: transform var(--dur-base) var(--ease-out); }
-details[open] > summary .chev { transform: rotate(180deg); }
+summary .plus { transition: transform var(--dur-base) var(--ease-out); }
+details[open] > summary .plus { transform: rotate(45deg); }
 details[open] > :not(summary) { animation: lm-fade var(--dur-base) var(--ease-out); }
 
 /* ---------- Menu điện thoại: dialog trượt từ dưới lên ---------- */
@@ -85,9 +111,6 @@ html:has(#menu[open]) { overflow: hidden; }
 /* ---------- Mockup ---------- */
 [data-demo="tone"] [data-path] { transition: opacity var(--dur-fast); }
 
-.option.wrong { animation: lm-shake 180ms var(--ease-out); }
-[data-reveal-tone] { transition: color var(--dur-fast); }
-.fb-in { animation: lm-fade 120ms var(--ease-out); }
 
 [data-card] { touch-action: pan-y; -webkit-user-select: none; user-select: none; }
 @media screen { html.js [data-card]:not(.flipped) [data-back] { visibility: hidden; } }
@@ -113,13 +136,14 @@ html:has(#menu[open]) { overflow: hidden; }
   .hz-draw.play .hz-ink { animation: lm-fade var(--dur-base); }
   html.js [data-bar] { transform: scaleX(var(--v)) !important; transition: none; animation: none !important; }
   [data-card].flipped [data-back] > *, .lk-pop.swap > * { --lm-y: 0px; }
-  .option:active:not([aria-disabled="true"]) { transform: none; }
-  .option.wrong { animation: none; }
   .link-arrow:hover svg { transform: none; }
   .fc.say .ch, .fc.say::after { animation: none; }
   .fc.say::after { opacity: 1; }
-  .fc:is(.say, :hover) { scale: none; }
-  summary .chev { transition: none; }
+  .fc:is(.say, :hover), .poster:hover img { scale: none; }
+  .poster:hover .papers { translate: none; }
+  .jobs .done .tick, .week-strip .now.now, .ringed.in .check-draw { animation: none; }
+  summary .plus { transition: none; }
+  .wave i, .shots img { transition: none; animation: none !important; }
   .mic.rec::after { animation: lm-pulse 1s 2; }
   #menu, #menu[open] { transform: none; }
   #menu { opacity: 0; }

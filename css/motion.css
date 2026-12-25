@@ -9,7 +9,7 @@
    .tick-pop    dấu tick nảy; <path class="check-draw" pathLength="1"> tự vẽ
    .ring-fill   <circle pathLength="1"> chạy tới --v (0–1)
    .marquee     > * là hai dải giống nhau, trôi vô tận
-   .scene-track > .scene   cảnh dính một màn hình, giữ thêm --hold màn hình
+   .scene-track > .scene   cảnh dính một màn hình, giữ thêm --hold màn hình (cần html.js, không có JS thì là mục thường)
    Mỗi lớp dùng một thuộc tính riêng (transform, translate, scale) nên ghép được với nhau.
    ========================================================= */
 @keyframes m-arrive { from { opacity: 0; transform: translateY(var(--reveal-y)); } }
@@ -32,12 +32,13 @@
 
 .marquee { display: flex; overflow: hidden; }
 .marquee > * { flex: none; animation: m-marquee var(--dur-marquee) linear infinite; }
-.marquee:is(:hover, :focus-within) > * { animation-play-state: paused; }
+.marquee:is(:hover, :focus-within, .paused) > * { animation-play-state: paused; }
 
 /* Điện thoại cuộn bình thường; cảnh chỉ dính ở màn hình rộng, đủ cao */
 @media (min-width: 900px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
-  .scene-track { height: calc((1 + var(--hold)) * 100svh); }
-  .scene { position: sticky; top: 0; height: 100svh; overflow: hidden; border-radius: var(--radius-scene) var(--radius-scene) 0 0; }
+  /* đứng yên --hold màn hình, rồi thêm một màn hình cho mục sau trượt đè lên (mục sau: margin-top: -100svh) */
+  html.js .scene-track { height: calc((2 + var(--hold)) * 100svh); }
+  html.js .scene { position: sticky; top: 0; height: 100svh; overflow: hidden; border-radius: var(--radius-scene) var(--radius-scene) 0 0; }
 }
 
 /* ---------- Chuyển trang ----------
@@ -53,6 +54,11 @@
 
 .confetti { position: fixed; inset: 0; z-index: 90; overflow: hidden; pointer-events: none; }
 .confetti i { position: absolute; width: 10px; height: 14px; border-radius: 2px; }
+
+/* Vạch tiến độ đọc trang; trình duyệt chưa có scroll() thì js/landing.js đặt transform */
+@keyframes m-read { from { transform: scaleX(0); } }
+.read-bar { transform: scaleX(0); }
+@supports (animation-timeline: scroll()) { .read-bar { transform: none; animation: m-read linear both; animation-timeline: scroll(root); } }
 
 @media (prefers-reduced-motion: reduce) {
   :root[data-skin="panda"] { --reveal-y: 0px; --press: 1; --stagger: 0ms; }
