@@ -5,6 +5,8 @@
    button[data-say]   đọc chữ Hán bằng giọng zh-CN của máy; [data-listen] đọc lần lượt từng thẻ, [data-listen-msg] báo khi thiếu giọng
    .scene[data-scene] cảnh cuộn: --p và data-step đổi theo vị trí cuộn; khi không dính thì chạy một lượt lúc cuộn tới
    .board             xếp hạng tuần từ tiến độ thật của app (js/week.js), chưa có thì giữ ví dụ trong HTML
+   [data-auto]        "Xem tự chạy": tự cuộn qua từng cảnh; cuộn tay, chạm hay bấm phím là dừng
+   #tro-ly            bảng trợ lý, mở bằng popover của trình duyệt
    [data-strip]       dừng / chạy dải thẻ cuối trang
    dialog#menu        mở bằng #menu-btn, đóng bằng [data-close], liên kết, màn che hoặc Esc
    data-reveal        hiện khi cuộn tới
@@ -180,6 +182,50 @@
   scenes.forEach((sc) => sc.track.addEventListener("focusin", (e) => {
     if (stuck.matches && e.target.matches(":focus-visible") && sc.track.getBoundingClientRect().bottom < innerHeight * 1.9) scrollTo({ top: scrollY + sc.track.getBoundingClientRect().bottom - 2 * innerHeight, behavior: "instant" });
   }));
+
+  // ---------- Xem tự chạy ----------
+  const autoBtn = $("[data-auto]"), HEAD = 64;
+  // Các điểm dừng [vị trí cuộn, thời gian đứng xem]. Cảnh dính: mỗi bước một điểm; mục cao hơn màn hình: chia thành nhiều đoạn
+  const stops = () => $$("main > :is(section, .scene-track)[id]").flatMap((el) => {
+    const r = el.getBoundingClientRect(), top = r.top + scrollY, sc = scenes.find((x) => x.track === el);
+    if (sc && stuck.matches) {
+      const hold = r.height - 2 * innerHeight, n = sc.steps;
+      return Array.from({ length: n }, (_, i) => [top + ((i + 0.5) / n) * hold, n > 3 && i < n - 1 ? 650 : 2000]);
+    }
+    const view = innerHeight - HEAD, list = [[top - HEAD, 2000]];
+    for (let y = top - HEAD + view * 0.8; y + innerHeight * 0.75 < top + r.height; y += view * 0.8) list.push([y, 1500]);
+    return list;
+  });
+  let tour = 0;   // số lượt đang chạy; đổi số là lượt cũ tự thôi
+  const stopAuto = () => { if (!tour) return; tour = 0; $("span", autoBtn).textContent = "Xem tự chạy"; $("use", autoBtn).setAttribute("href", "#i-play"); };
+  const glide = (to, run) => new Promise((done) => {
+    const from = scrollY, dist = to - from, ms = calm.matches ? 0 : Math.min(2200, Math.max(700, (Math.abs(dist) / innerHeight) * 1200)), t0 = performance.now();
+    const tick = (t) => {
+      if (tour !== run) return done();
+      const k = ms ? Math.min(1, Math.max(0, t - t0) / ms) : 1;
+      scrollTo({ top: from + dist * (k < 0.5 ? 4 * k ** 3 : 1 - (2 - 2 * k) ** 3 / 2), behavior: "instant" });
+      if (k < 1) requestAnimationFrame(tick); else done();
+    };
+    requestAnimationFrame(tick);
+  });
+  async function runAuto() {
+    const run = (tour = performance.now()), max = root.scrollHeight - innerHeight;
+    $("span", autoBtn).textContent = "Dừng"; $("use", autoBtn).setAttribute("href", "#i-pause");
+    const all = stops().map(([y, wait]) => [Math.max(0, Math.min(y, max)), wait]), rest = all.filter(([y]) => y > scrollY + 40);
+    for (const [y, wait] of rest.length ? rest : all) {   // đang ở cuối trang thì chạy lại từ đầu
+      await glide(y, run);
+      if (tour === run) await new Promise((r) => setTimeout(r, wait));
+      if (tour !== run) return;
+    }
+    stopAuto();
+  }
+  autoBtn.addEventListener("click", () => (tour ? stopAuto() : runAuto()));
+  ["wheel", "touchmove", "pointerdown", "keydown"].forEach((n) => addEventListener(n, (e) => { if (!autoBtn.contains(e.target)) stopAuto(); }, { passive: true }));
+  document.addEventListener("visibilitychange", () => { if (document.hidden) stopAuto(); });
+
+  // Trợ lý: liên kết tới mục trong trang thì đóng bảng lại
+  const guide = $("#tro-ly");
+  guide.addEventListener("click", (e) => { if (e.target.closest("a[href^='#']")) guide.hidePopover?.(); });
 
   // ---------- Bảng điểm tuần ----------
   const board = $(".board"), tabs = $$("[role=tab]", board);

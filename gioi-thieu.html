@@ -568,5 +568,19 @@
     <p class="foot-legal">© 2026 <span lang="zh-Latn">Nǐ hǎo</span><br>Nǐ hǎo là dự án tự học, không thuộc đơn vị tổ chức thi HSK. Dữ liệu nét chữ từ Hanzi Writer.</p>
   </div>
 </footer>
+
+<!-- Hai nút nổi: tự cuộn qua các cảnh, và trợ lý (bảng popover của trình duyệt, chạy được khi tắt JS) -->
+<button class="auto-btn js-only press" type="button" data-auto><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span>Xem tự chạy</span></button>
+<button class="guide-btn press" type="button" popovertarget="tro-ly" aria-label="Trợ lý gấu trúc: tìm chỗ cần học"><img class="breathe" src="public/mascot/assist-256.webp" alt="" width="204" height="256" decoding="async" fetchpriority="low"></button>
+<div class="guide" id="tro-ly" popover role="dialog" aria-labelledby="tro-ly-hoi">
+  <p id="tro-ly-hoi"><span class="zh" lang="zh-CN">你好</span>! Cần tìm gì?</p>
+  <ul>
+    <li><a href="index.html#/start"><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg><span><b>Mới bắt đầu</b><small>4 thanh điệu và đếm từ 1 đến 10</small></span></a></li>
+    <li><a href="index.html#/start/test"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span><b>Đã học rồi</b><small>Kiểm tra trình độ, 5 đến 15 phút</small></span></a></li>
+    <li><a href="index.html#/dictionary"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span><b>Tra một từ</b><small>Chữ Hán, pinyin hoặc tiếng Việt</small></span></a></li>
+    <li><a href="index.html#/exam"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg><span><b>Sắp thi HSK</b><small>Đề thi thử từ HSK 1 đến HSK 6</small></span></a></li>
+    <li><a href="#hoi-dap"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg><span><b>Hỏi về trang này</b><small>Phí, lưu tiến độ, thiết bị</small></span></a></li>
+  </ul>
+</div>
 </body>
 </html>
